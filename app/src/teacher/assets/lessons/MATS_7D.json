@@ -44,83 +44,80 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "L’équation x² + x + 1 = 0 n’a pas de solution réelle. En a-t-elle d’autres ?"
+      "L’équation x² + 1 = 0 n’a pas de solution réelle. En inventant un nombre i tel que i² = −1, on peut résoudre toutes les équations du second degré."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Forme algébrique",
      "lines": [
-      "ℂ est l’ensemble des nombres z = x + iy (x, y réels) avec i² = −1 ; x = Re(z), y = Im(z) ; z est réel si Im(z) = 0, imaginaire pur si Re(z) = 0.",
-      "Dans un repère orthonormé direct, z est l’affixe du point M(x ; y).",
-      "Conjugué : z̄ = x − iy ; il est compatible avec les opérations.",
-      "Module : |z| = OM = √(x² + y²) ; |zz’| = |z||z’| ; |z + z’| ≤ |z| + |z’| ; AB = |zB − zA|.",
-      "Argument : arg z = (u⃗ ; OM⃗) [2π] ; arg(zz’) = arg z + arg z’ ; arg(z/z’) = arg z − arg z’ ; arg(zⁿ) = n arg z.",
-      "Forme trigonométrique : z = r(cos θ + i sin θ) avec r = |z|, θ = arg z.",
-      "Équation az² + bz + c = 0 (a ≠ 0) : Δ = b² − 4ac ; si δ est une racine carrée de Δ, les solutions sont (−b ± δ)/(2a) ; à coefficients réels et Δ < 0, les solutions sont conjuguées (−b ± i√(−Δ))/(2a)."
+      "ℂ : ensemble des nombres z = a + ib avec a, b réels et i² = −1.",
+      "a = Re(z) partie réelle ; b = Im(z) partie imaginaire ; z réel si b = 0 ; imaginaire pur si a = 0.",
+      "a + ib = a’ + ib’ ⇔ a = a’ et b = b’.",
+      "Opérations comme dans ℝ en remplaçant i² par −1."
      ]
     },
     {
-     "h": "Équations du second degré (exemples du manuel)",
+     "h": "II. Représentation géométrique",
      "lines": [
-      "z² − 2z cos θ + 1 = 0 : Δ’ = −sin² θ ⇒ z = cos θ ± i sin θ.",
-      "3x² + 2x + 2 = 0 : Δ’ = 1 − 6 = −5 ⇒ x = (−1 ± i√5)/3."
+      "Dans un repère orthonormé (O ; u⃗, v⃗), z = a + ib est l’affixe du point M(a ; b) et du vecteur OM⃗.",
+      "Affixe de AB⃗ : z_B − z_A ; milieu de [AB] : (z_A + z_B)/2."
      ]
     },
     {
-     "h": "Propriétés du module et de l’argument",
-     "lines": [],
-     "table": [
-      [
-       "Opération",
-       "Module",
-       "Argument"
-      ],
-      [
-       "zz’",
-       "|z||z’|",
-       "arg z + arg z’"
-      ],
-      [
-       "z/z’",
-       "|z|/|z’|",
-       "arg z − arg z’"
-      ],
-      [
-       "zⁿ",
-       "|z|ⁿ",
-       "n arg z"
-      ],
-      [
-       "z̄",
-       "|z|",
-       "−arg z"
-      ]
+     "h": "III. Conjugué",
+     "lines": [
+      "z̄ = a − ib (symétrique de M par rapport à l’axe des abscisses).",
+      "z + z̄ = 2Re(z) ; z − z̄ = 2i Im(z) ; z z̄ = a² + b².",
+      "Conjugué d’une somme, d’un produit, d’un quotient = somme, produit, quotient des conjugués.",
+      "z réel ⇔ z̄ = z ; z imaginaire pur ⇔ z̄ = −z.",
+      "Pour écrire un quotient sous forme algébrique, on multiplie par le conjugué du dénominateur."
+     ]
+    },
+    {
+     "h": "IV. Module et argument",
+     "lines": [
+      "Module : |z| = √(a² + b²) = OM ; AB = |z_B − z_A|.",
+      "|zz’| = |z||z’| ; |z/z’| = |z|/|z’| ; |z + z’| ≤ |z| + |z’|.",
+      "Argument (z ≠ 0) : θ = (u⃗, OM⃗) [2π] avec cos θ = a/|z| et sin θ = b/|z|.",
+      "arg(zz’) = arg z + arg z’ ; arg(z/z’) = arg z − arg z’ ; arg(zⁿ) = n arg z [2π].",
+      "Forme trigonométrique : z = r(cos θ + i sin θ), r = |z|."
+     ]
+    },
+    {
+     "h": "V. Équations du second degré",
+     "lines": [
+      "az² + bz + c = 0 (a ≠ 0) ; Δ = b² − 4ac.",
+      "Coefficients réels : Δ > 0 : deux racines réelles ; Δ = 0 : une racine double −b/2a ; Δ < 0 : deux racines complexes conjuguées (−b ± i√(−Δ))/2a.",
+      "Coefficients complexes : on cherche δ tel que δ² = Δ (δ = x + iy : x² − y² = Re Δ ; 2xy = Im Δ ; x² + y² = |Δ|), puis z = (−b ± δ)/2a."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "z = x + iy ; i² = −1.",
-      "|z| = √(x² + y²) ; AB = |zB − zA|.",
-      "arg(zz’) = arg z + arg z’.",
-      "z = r(cos θ + i sin θ).",
-      "Δ < 0 (réels) : solutions conjuguées."
+      "i² = −1 ; z z̄ = |z|².",
+      "|z| = √(a² + b²) ; cos θ = a/|z|, sin θ = b/|z|.",
+      "Δ < 0 : z = (−b ± i√−Δ)/2a."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Module de 3 + 4i ?",
-      "→ Réponse : 5.",
-      "Exemple 2 : Résoudre z² + z + 1 = 0.",
-      "→ Réponse : Δ = −3 ⇒ z = (−1 ± i√3)/2."
+      "Écrire sous forme algébrique (2 + i)/(1 − i).",
+      "Solution : (2 + i)(1 + i)/((1 − i)(1 + i)) = (2 + 2i + i − 1)/2 = 1/2 + (3/2)i."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Forme trigonométrique de 1 + i et 1 − i ?",
-      "→ Solution : 1 + i = √2(cos π/4 + i sin π/4) ; 1 − i = √2(cos(−π/4) + i sin(−π/4))."
+      "Module et argument de z = 1 + i√3, puis forme trigonométrique.",
+      "Solution : |z| = √(1 + 3) = 2 ; cos θ = 1/2, sin θ = √3/2 ⇒ θ = π/3 ; z = 2(cos π/3 + i sin π/3)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Résoudre dans ℂ : z² − 2z + 5 = 0.",
+      "Solution : Δ = 4 − 20 = −16 = (4i)² ; z₁ = (2 + 4i)/2 = 1 + 2i ; z₂ = 1 − 2i."
      ]
     }
    ]
@@ -166,78 +163,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment prouver avec les complexes qu’un triangle est rectangle isocèle ?"
+      "Multiplier un nombre complexe par i revient à faire tourner son point d’un quart de tour. Les complexes sont un outil puissant pour la géométrie."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Notation exponentielle",
      "lines": [
-      "On note e^(iθ) = cos θ + i sin θ ; tout complexe non nul s’écrit z = re^(iθ) avec r = |z| et θ = arg z ; e^(iθ)e^(iθ’) = e^(i(θ+θ’)), 1/e^(iθ) = e^(−iθ).",
-      "Configurations (A, B, C, D distincts d’affixes zA, zB, zC, zD) : (zA − zB)/(zA − zC) réel ⇔ A, B, C alignés ; (zA − zB)/(zD − zC) réel ⇔ (AB) ∥ (CD) ; imaginaire pur ⇔ (AB) ⊥ (CD) ; (zA − zB)/(zA − zC) = ki (k ≠ 0) ⇔ ABC rectangle en A ; = ±i ⇔ rectangle isocèle en A ; de module 1 ⇔ isocèle en A ; = e^(±iπ/3) ⇔ équilatéral.",
-      "Pour Z = (z − b)/(z − a) : |Z| = MB/MA et arg Z = (MA⃗ ; MB⃗) [2π]. |Z| = 1 ⇔ M sur la médiatrice de [AB] ; Z réel ⇔ M sur (AB) ; Z imaginaire pur ⇔ M sur le cercle de diamètre [AB]."
+      "On note e^(iθ) = cos θ + i sin θ ; tout z ≠ 0 s’écrit z = r e^(iθ) (r = |z|, θ = arg z).",
+      "e^(iθ) × e^(iθ’) = e^(i(θ + θ’)) ; 1/e^(iθ) = e^(−iθ) ; (e^(iθ))ⁿ = e^(inθ).",
+      "Formule de Moivre : (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.",
+      "Formules d’Euler : cos θ = (e^(iθ) + e^(−iθ))/2 ; sin θ = (e^(iθ) − e^(−iθ))/(2i) (utiles pour linéariser)."
      ]
     },
     {
-     "h": "Configurations",
-     "lines": [],
-     "table": [
-      [
-       "Condition sur (zA − zB)/(zA − zC)",
-       "Interprétation"
-      ],
-      [
-       "réel",
-       "A, B, C alignés"
-      ],
-      [
-       "ki, k ≠ 0",
-       "ABC rectangle en A"
-      ],
-      [
-       "±i",
-       "rectangle isocèle en A"
-      ],
-      [
-       "module 1",
-       "isocèle en A"
-      ],
-      [
-       "e^(±iπ/3)",
-       "équilatéral"
-      ]
-     ]
-    },
-    {
-     "h": "Exemple du manuel",
+     "h": "II. Interprétation géométrique",
      "lines": [
-      "Z réel ⇔ (MA⃗ ; MB⃗) = 0 [π] ou M = B : la droite (AB) privée de A.",
-      "Z imaginaire pur ⇔ (MA⃗ ; MB⃗) = π/2 [π] ou M = B : le cercle de diamètre [AB] privé de A."
+      "Pour A, B, C distincts : |(z_C − z_A)/(z_B − z_A)| = AC/AB et arg((z_C − z_A)/(z_B − z_A)) = (AB⃗, AC⃗) [2π].",
+      "A, B, C alignés ⇔ (z_C − z_A)/(z_B − z_A) réel ; (AB) ⊥ (AC) ⇔ ce quotient est imaginaire pur.",
+      "|z − z_A| = R : cercle de centre A de rayon R ; |z − z_A| = |z − z_B| : médiatrice de [AB]."
+     ]
+    },
+    {
+     "h": "III. Écritures complexes des transformations",
+     "lines": [
+      "Translation de vecteur d’affixe b : z’ = z + b.",
+      "Homothétie de centre Ω(ω), de rapport k : z’ − ω = k(z − ω).",
+      "Rotation de centre Ω, d’angle θ : z’ − ω = e^(iθ)(z − ω)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "z = re^(iθ).",
-      "Quotient réel : alignement ou parallélisme.",
-      "Quotient imaginaire pur : orthogonalité.",
-      "= ±i : triangle rectangle isocèle.",
-      "|Z| = MB/MA ; arg Z = (MA⃗ ; MB⃗)."
+      "z = r e^(iθ) ; e^(iθ)e^(iθ’) = e^(i(θ+θ’)).",
+      "arg((z_C − z_A)/(z_B − z_A)) = (AB⃗, AC⃗).",
+      "Rotation : z’ − ω = e^(iθ)(z − ω)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Forme exponentielle de 1 − i ?",
-      "→ Réponse : √2 e^(−iπ/4).",
-      "Exemple 2 : Que signifie (zA − zB)/(zA − zC) = i ?",
-      "→ Réponse : AB = AC et (AC⃗ ; AB⃗) = π/2 : ABC rectangle isocèle en A."
+      "Écrire (1 + i)⁸ sous forme algébrique.",
+      "Solution : 1 + i = √2 e^(iπ/4) ⇒ (1 + i)⁸ = (√2)⁸ e^(2iπ) = 16."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "A(2 + i), B(2i) et Z = (z − 2i)/(z − 2 − i). Ensemble des M tels que |Z| = 1 ?",
-      "→ Solution : MB = MA : la médiatrice de [AB]."
+      "A(1), B(3 + 2i), C(−1 + 2i). Montrer que ABC est rectangle isocèle en A.",
+      "Solution : (z_C − z_A)/(z_B − z_A) = (−2 + 2i)/(2 + 2i) = (−2 + 2i)(2 − 2i)/8 = 8i/8 = i : module 1 (AC = AB) et argument π/2 : triangle rectangle isocèle en A."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Écrire sous forme exponentielle z = −1 + i et en déduire z⁴.",
+      "Solution : |z| = √2, arg z = 3π/4 ⇒ z = √2 e^(3iπ/4) ; z⁴ = 4 e^(3iπ) = −4."
      ]
     }
    ],
@@ -327,85 +307,71 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Une fonction continue qui change de signe s’annule-t-elle forcément ?"
+      "Peut-on prouver qu’une équation comme x³ + x − 1 = 0 a une solution sans la calculer ? Les limites, la continuité et la dérivation donnent les outils nécessaires."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Opérations et formes indéterminées",
      "lines": [
-      "f est continue en a si lim(x→a) f(x) = f(a) ; si f n’est pas définie en a mais a une limite finie l, son prolongement par continuité vaut l en a.",
-      "L’image d’un intervalle par une fonction continue est un intervalle (d’un segment, un segment [m ; M]).",
-      "Théorème des valeurs intermédiaires : si f est continue sur [a ; b], tout réel k entre f(a) et f(b) a au moins un antécédent ; si de plus f est strictement monotone, il est unique ; en particulier si f(a)f(b) < 0, f s’annule. f est dérivable en x0 si [f(x0 + h) − f(x0)]/h a une limite finie f’(x0) : la tangente a pour pente f’(x0) ; une limite infinie donne une tangente verticale ; des dérivées à droite et à gauche différentes donnent un point anguleux.",
-      "(g ∘ f)’ = f’ × g’ ∘ f.",
-      "Si f’’ s’annule en a en changeant de signe, le point d’abscisse a est un point d’inflexion.",
-      "Une fonction continue strictement monotone sur I est une bijection de I sur f(I) ; si f’(x0) ≠ 0, (f⁻¹)’(y0) = 1/f’(f⁻¹(y0))."
+      "Les limites de sommes, produits et quotients se calculent par opérations sauf dans les cas indéterminés : ∞ − ∞, 0 × ∞, ∞/∞, 0/0.",
+      "Pour lever l’indétermination : factoriser par le terme de plus haut degré, simplifier, multiplier par l’expression conjuguée.",
+      "En ±∞, un polynôme a la limite de son terme de plus haut degré ; une fraction rationnelle celle du quotient des termes de plus haut degré."
      ]
     },
     {
-     "h": "Dérivées successives",
-     "lines": [],
-     "table": [
-      [
-       "f(x)",
-       "f⁽ⁿ⁾(x)"
-      ],
-      [
-       "xⁿ",
-       "n!"
-      ],
-      [
-       "sin x",
-       "sin(x + nπ/2)"
-      ],
-      [
-       "cos x",
-       "cos(x + nπ/2)"
-      ]
-     ]
-    },
-    {
-     "h": "Dérivée d’une composée",
+     "h": "II. Théorèmes usuels sur les limites",
      "lines": [
-      "h(x) = √(x² + x + 1) : h’(x) = (2x + 1)/(2√(x² + x + 1))."
+      "Comparaison : f ≥ g et lim g = +∞ ⇒ lim f = +∞.",
+      "Gendarmes : g ≤ f ≤ h et lim g = lim h = l ⇒ lim f = l.",
+      "Composée : lim_{x→a} u(x) = b et lim_{X→b} v(X) = c ⇒ lim_{x→a} v(u(x)) = c.",
+      "Asymptotes : verticale x = a (limite infinie en a), horizontale y = b, oblique y = ax + b (lim [f(x) − (ax + b)] = 0)."
      ]
     },
     {
-     "h": "Inégalité des accroissements finis (exemple du manuel)",
+     "h": "III. Continuité",
      "lines": [
-      "Si m ≤ f’ ≤ M sur [a ; b], alors m(b − a) ≤ f(b) − f(a) ≤ M(b − a).",
-      "f = sin sur [0 ; π/6] : √3/2 ≤ cos x ≤ 1 ⇒ (√3/2)x ≤ sin x ≤ x."
+      "f continue en a : lim_{x→a} f(x) = f(a) ; les fonctions usuelles sont continues sur leur domaine.",
+      "Théorème des valeurs intermédiaires : f continue sur [a ; b], tout k entre f(a) et f(b) a au moins un antécédent dans [a ; b].",
+      "Si de plus f est strictement monotone, l’équation f(x) = k a une solution unique.",
+      "Prolongement par continuité en a si lim_{x→a} f(x) = l finie."
      ]
     },
     {
-     "h": "Point d’inflexion (exemple)",
+     "h": "IV. Dérivation",
      "lines": [
-      "f(x) = x⁴ − 6x² + 1 : f’’(x) = 12x² − 12 s’annule en ±1 en changeant de signe ⇒ I(1 ; −4) et J(−1 ; −4)."
+      "f dérivable en a : lim_{h→0} (f(a + h) − f(a))/h = f’(a) finie ; tangente : y = f’(a)(x − a) + f(a).",
+      "Dérivées usuelles : (xⁿ)’ = nxⁿ⁻¹ ; (√x)’ = 1/(2√x) ; (1/x)’ = −1/x² ; (sin x)’ = cos x ; (cos x)’ = −sin x.",
+      "(uv)’ = u’v + uv’ ; (u/v)’ = (u’v − uv’)/v² ; (uⁿ)’ = nu’uⁿ⁻¹ ; (v∘u)’ = u’·v’∘u.",
+      "f’ > 0 sur I ⇒ f strictement croissante ; f’ < 0 ⇒ strictement décroissante ; f’ s’annule en changeant de signe ⇒ extremum local."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "TVI : f continue, k entre f(a) et f(b).",
-      "Monotone stricte : solution unique.",
-      "Dérivée à droite ≠ à gauche : point anguleux.",
-      "f’’ change de signe : point d’inflexion.",
-      "(f⁻¹)’(y0) = 1/f’(x0)."
+      "Formes indéterminées : ∞ − ∞, 0 × ∞, ∞/∞, 0/0.",
+      "TVI + stricte monotonie ⇒ solution unique.",
+      "Tangente : y = f’(a)(x − a) + f(a)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : (f⁻¹)’(1) pour f(x) = x⁵ + x + 1 ?",
-      "→ Réponse : f(0) = 1, f’(0) = 1 ⇒ (f⁻¹)’(1) = 1.",
-      "Exemple 2 : Pourquoi x³ − x − 1 = 0 a-t-elle une solution entre 1 et 2 ?",
-      "→ Réponse : f(1) = −1 < 0, f(2) = 5 > 0 et f est continue : TVI."
+      "Calculer lim_{x→+∞} (2x² − x + 3)/(x² + 1) et lim_{x→1} (x² − 1)/(x − 1).",
+      "Solution : même limite que 2x²/x² = 2 ; (x − 1)(x + 1)/(x − 1) = x + 1 → 2."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "f(x) = x⁵ + x + 1 : calculer (f⁻¹)’(3).",
-      "→ Solution : f(1) = 3 ; f’(x) = 5x⁴ + 1 ⇒ f’(1) = 6 ; (f⁻¹)’(3) = 1/6."
+      "Montrer que x³ + x − 1 = 0 a une unique solution α dans [0 ; 1] ; encadrer α à 10⁻¹ près.",
+      "Solution : f(x) = x³ + x − 1 continue, f’(x) = 3x² + 1 > 0 ; f(0) = −1 < 0 < f(1) = 1 ⇒ α unique ; f(0,6) < 0 < f(0,7) ⇒ 0,6 < α < 0,7."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Équation de la tangente à la courbe de f(x) = √x au point d’abscisse 4.",
+      "Solution : f(4) = 2 ; f’(x) = 1/(2√x) ⇒ f’(4) = 1/4 ; y = (1/4)(x − 4) + 2 = x/4 + 1."
      ]
     }
    ],
@@ -495,82 +461,70 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment savoir qu’une courbe a un axe de symétrie sans la tracer ?"
+      "Pour tracer avec précision la courbe d’une fonction, on suit toujours le même plan d’étude."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Généralités",
      "lines": [
-      "Df est l’ensemble des réels x pour lesquels f(x) existe. f est paire si Df est symétrique par rapport à 0 et f(−x) = f(x) ; impaire si f(−x) = −f(x) ; périodique de période T si f(x + T) = f(x).",
-      "La droite x = a est axe de symétrie de C si f(2a − x) = f(x) (ou si f est paire dans le repère d’origine O’(a ; 0)) ; le point (a ; b) est centre de symétrie si f(2a − x) + f(x) = 2b.",
-      "Les théorèmes sur les limites d’une somme, d’un produit et d’un quotient laissent des formes indéterminées (∞ − ∞, 0 × ∞, ∞/∞, 0/0).",
-      "Asymptotes : si lim(x→x0) f(x) = ±∞, la droite x = x0 est asymptote verticale ; si lim(x→±∞) f(x) = l, la droite y = l est asymptote horizontale ; si lim [f(x) − (ax + b)] = 0, la droite y = ax + b est asymptote oblique.",
-      "Si f(x)/x tend vers ±∞, la courbe a une branche parabolique de direction (Oy)."
+      "Domaine de définition ; parité (f(−x) = ±f(x)) ; périodicité.",
+      "Axe de symétrie x = a : f(2a − x) = f(x) ; centre de symétrie Ω(a ; b) : f(2a − x) + f(x) = 2b."
      ]
     },
     {
-     "h": "Exemples d’asymptotes",
-     "lines": [],
-     "table": [
-      [
-       "Fonction",
-       "Limite",
-       "Asymptote"
-      ],
-      [
-       "1/x²",
-       "→ +∞ en 0",
-       "x = 0"
-      ],
-      [
-       "2 − 1/x",
-       "→ 2 en ±∞",
-       "y = 2"
-      ],
-      [
-       "x + 1 − 1/(x − 3)",
-       "f(x) − (x + 1) → 0",
-       "y = x + 1"
-      ]
-     ]
-    },
-    {
-     "h": "Plan d’étude d’une fonction",
+     "h": "II. Plan d’étude d’une fonction",
      "lines": [
-      "Ensemble de définition, ensemble d’étude (parité, périodicité), limites aux bornes, continuité, dérivabilité, sens de variation, tableau de variations, branches infinies et tangentes, représentation graphique."
+      "1) Domaine de définition et réduction éventuelle (parité, périodicité).",
+      "2) Limites aux bornes et asymptotes.",
+      "3) Dérivée, signe de f’, tableau de variations.",
+      "4) Points particuliers : intersections avec les axes, tangentes remarquables, points d’inflexion (f’’ change de signe).",
+      "5) Position de la courbe par rapport à l’asymptote : signe de f(x) − (ax + b).",
+      "6) Tracé de la courbe."
      ]
     },
     {
-     "h": "Exemple du manuel",
+     "h": "III. Fonction réciproque",
      "lines": [
-      "f(x) = x − 1 + 4/(x − 2) : asymptotes x = 2 et y = x − 1 ; f’(x) = x(x − 4)/(x − 2)².",
-      "Maximum local f(0) = −3 ; minimum local f(4) = 5."
+      "Si f est continue et strictement monotone sur I, elle est une bijection de I sur f(I).",
+      "f⁻¹ a le même sens de variation que f ; sa courbe est symétrique de celle de f par rapport à la droite y = x.",
+      "(f⁻¹)’(y₀) = 1/f’(x₀) si y₀ = f(x₀) et f’(x₀) ≠ 0."
+     ]
+    },
+    {
+     "h": "IV. Exemple : f(x) = (x² + 1)/(x − 1)",
+     "lines": [
+      "D_f = ℝ \\ {1} ; f(x) = x + 1 + 2/(x − 1).",
+      "Asymptotes : x = 1 (verticale) et y = x + 1 (oblique) ; f(x) − (x + 1) = 2/(x − 1) : courbe au-dessus pour x > 1, au-dessous pour x < 1.",
+      "f’(x) = (x² − 2x − 1)/(x − 1)² ; f’ s’annule en 1 ± √2 : maximum en 1 − √2, minimum en 1 + √2.",
+      "Centre de symétrie : Ω(1 ; 2), intersection des asymptotes."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Paire : f(−x) = f(x) ; impaire : f(−x) = −f(x).",
-      "Axe x = a : f(2a − x) = f(x).",
-      "Centre (a ; b) : f(2a − x) + f(x) = 2b.",
-      "Formes indéterminées.",
-      "Asymptotes verticale, horizontale, oblique."
+      "Plan : domaine, limites, dérivée, variations, asymptotes, points particuliers, tracé.",
+      "Courbes de f et f⁻¹ symétriques par rapport à y = x."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : f(x) = x³ est-elle paire ou impaire ?",
-      "→ Réponse : Impaire : (−x)³ = −x³.",
-      "Exemple 2 : Que signifie lim(x→±∞) f(x)/x = ±∞ ?",
-      "→ Réponse : La courbe a une branche parabolique de direction (Oy)."
+      "Dresser le tableau de variations de f(x) = x³ − 3x + 1.",
+      "Solution : f’(x) = 3(x − 1)(x + 1) : f croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante sur [1 ; +∞[ ; f(−1) = 3 (maximum local), f(1) = −1 (minimum local) ; limites −∞ et +∞."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Montrer que x = 2 est axe de symétrie de la courbe de f(x) = 4/(x(x − 4)).",
-      "→ Solution : f(4 − x) = 4/((4 − x)(−x)) = 4/(x(x − 4)) = f(x)."
+      "Montrer que f(x) = x³ − 3x + 1 a un point d’inflexion.",
+      "Solution : f’’(x) = 6x s’annule en 0 en changeant de signe : point d’inflexion I(0 ; 1) ; tangente y = −3x + 1."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "f(x) = 2x + 1 sur ℝ. Déterminer f⁻¹.",
+      "Solution : y = 2x + 1 ⇔ x = (y − 1)/2 : f⁻¹(x) = (x − 1)/2."
      ]
     }
    ],
@@ -654,70 +608,65 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi ln transforme-t-elle les produits en sommes ?"
+      "Une population double tous les 10 ans. Au bout de combien d’années aura-t-elle été multipliée par 50 ? Les fonctions ln et exp répondent à ce genre de question."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Logarithme népérien",
      "lines": [
-      "ln est la fonction dérivable sur ]0 ; +∞[ de dérivée 1/x qui s’annule en 1 ; elle est strictement croissante, négative sur ]0 ; 1[, positive sur ]1 ; +∞[. ln(ab) = ln a + ln b ; ln(a/b) = ln a − ln b ; ln(aᵖ) = p ln a ; ln √a = ½ ln a. ln est une bijection de ]0 ; +∞[ sur ℝ ; e est le réel tel que ln e = 1 (e ≈ 2,718).",
-      "Limites : ln x → +∞ en +∞, → −∞ en 0⁺ ; ln x/x → 0 ; x ln x → 0 en 0⁺ ; ln(1 + h)/h → 1.",
-      "(ln u)’ = u’/u ; u’/u a pour primitive ln|u|. exp est la réciproque de ln : y = eˣ ⇔ x = ln y ; eˣ > 0 ; e^(a+b) = eᵃeᵇ ; (eˣ)’ = eˣ ; (eᵘ)’ = u’eᵘ ; eˣ → +∞ en +∞, → 0 en −∞ ; eˣ/x → +∞ ; xeˣ → 0 en −∞.",
-      "Pour a > 0 : aᵇ = e^(b ln a) ; (aˣ)’ = (ln a)aˣ ; log_a x = ln x / ln a.",
-      "Croissances comparées : eˣ/xⁿ → +∞ et ln x/xⁿ → 0 en +∞."
+      "ln est la primitive sur ]0 ; +∞[ de x ↦ 1/x qui s’annule en 1 : ln 1 = 0 ; (ln x)’ = 1/x.",
+      "ln(ab) = ln a + ln b ; ln(a/b) = ln a − ln b ; ln(1/a) = −ln a ; ln(aⁿ) = n ln a ; ln √a = ½ ln a.",
+      "ln est strictement croissante : ln a = ln b ⇔ a = b ; ln a < ln b ⇔ a < b ; ln x > 0 ⇔ x > 1.",
+      "Le nombre e vérifie ln e = 1 (e ≈ 2,718).",
+      "Limites : lim_{x→0⁺} ln x = −∞ ; lim_{x→+∞} ln x = +∞ ; lim ln x / x = 0 (x→+∞) ; lim x ln x = 0 (x→0⁺) ; lim_{x→0} ln(1 + x)/x = 1.",
+      "(ln u)’ = u’/u (u > 0) ; une primitive de u’/u est ln|u|."
      ]
     },
     {
-     "h": "Tableau de variations de ln",
-     "lines": [],
-     "table": [
-      [
-       "x",
-       "0",
-       "1",
-       "e",
-       "+∞"
-      ],
-      [
-       "ln x",
-       "−∞",
-       "0",
-       "1",
-       "+∞"
-      ]
-     ]
-    },
-    {
-     "h": "Limites usuelles",
+     "h": "II. Exponentielle",
      "lines": [
-      "lim(x→+∞) ln x/x = 0 ; lim(x→0⁺) x ln x = 0 ; lim(h→0) ln(1 + h)/h = 1.",
-      "lim(x→+∞) eˣ/x = +∞ ; lim(x→−∞) xeˣ = 0 ; approximation : eʰ ≈ 1 + h près de 0."
+      "exp est la bijection réciproque de ln : y = eˣ ⇔ x = ln y (y > 0).",
+      "eˣ > 0 ; e⁰ = 1 ; eᵃ⁺ᵇ = eᵃeᵇ ; e⁻ᵃ = 1/eᵃ ; (eᵃ)ⁿ = eⁿᵃ ; ln(eˣ) = x ; e^(ln x) = x (x > 0).",
+      "(eˣ)’ = eˣ ; (eᵘ)’ = u’eᵘ ; exp est strictement croissante.",
+      "Limites : lim_{x→−∞} eˣ = 0 ; lim_{x→+∞} eˣ = +∞ ; lim eˣ/x = +∞ ; lim x eˣ = 0 (x→−∞) ; lim_{x→0} (eˣ − 1)/x = 1.",
+      "Les courbes de ln et exp sont symétriques par rapport à la droite y = x."
+     ]
+    },
+    {
+     "h": "III. Puissances et croissances comparées",
+     "lines": [
+      "Pour a > 0 : aˣ = e^(x ln a) ; logarithme de base a : log_a x = ln x/ln a (log décimal : base 10).",
+      "x^α = e^(α ln x) pour x > 0.",
+      "En +∞ : l’exponentielle l’emporte sur les puissances, qui l’emportent sur le logarithme : lim eˣ/xⁿ = +∞ ; lim (ln x)/xⁿ = 0."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "(ln x)’ = 1/x ; ln(ab) = ln a + ln b.",
-      "(eˣ)’ = eˣ ; e^(a+b) = eᵃeᵇ.",
+      "ln(ab) = ln a + ln b ; eᵃ⁺ᵇ = eᵃeᵇ.",
       "(ln u)’ = u’/u ; (eᵘ)’ = u’eᵘ.",
-      "aᵇ = e^(b ln a).",
-      "Croissances comparées : l’exponentielle l’emporte, le logarithme est dominé."
+      "lim ln x/x = 0 ; lim eˣ/x = +∞."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Dérivée de ln(x² + 1) ?",
-      "→ Réponse : 2x/(x² + 1).",
-      "Exemple 2 : Écrire 2^√3 avec l’exponentielle.",
-      "→ Réponse : 2^√3 = e^(√3 ln 2)."
+      "Résoudre : ln(x − 1) + ln(x + 1) = ln 3.",
+      "Solution : domaine x > 1 ; ln(x² − 1) = ln 3 ⇒ x² = 4 ⇒ x = 2 (x = −2 rejeté) : S = {2}."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Résoudre ln(2x − 1) = 0.",
-      "→ Solution : 2x − 1 = 1 ⇒ x = 1 (avec 2x − 1 > 0)."
+      "Résoudre : e²ˣ − 3eˣ + 2 = 0.",
+      "Solution : X = eˣ > 0 : X² − 3X + 2 = 0 ⇒ X = 1 ou X = 2 ⇒ x = 0 ou x = ln 2."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Une population double tous les 10 ans : P(t) = P₀ × 2^(t/10). Quand aura-t-elle été multipliée par 50 ?",
+      "Solution : 2^(t/10) = 50 ⇒ (t/10) ln 2 = ln 50 ⇒ t = 10 ln 50/ln 2 ≈ 56,4 ans."
      ]
     }
    ],
@@ -807,77 +756,66 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "On place de l’argent à intérêts composés : comment prévoir le capital dans 10 ans ?"
+      "Un capital de 100 000 MRU placé à 5 % par an : que devient-il au bout de 10 ans ? Les suites modélisent ces évolutions."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Généralités",
      "lines": [
-      "Une suite numérique est une application de ℕ (ou d’une partie de ℕ) dans ℝ ; elle est définie par une formule explicite Un = f(n) ou par une relation de récurrence U0 donné, Un+1 = f(Un).",
-      "Raisonnement par récurrence : si P(0) est vraie et si P(p) ⇒ P(p + 1), alors P(n) est vraie pour tout n.",
-      "(Un) est majorée s’il existe M tel que Un ≤ M, minorée s’il existe m tel que Un ≥ m, bornée si elle est les deux.",
-      "Sens de variation : étudier le signe de Un+1 − Un, ou comparer Un+1/Un à 1 (termes positifs), ou étudier f si Un = f(n).",
-      "Suite arithmétique de raison r : Un+1 = Un + r, Un = U0 + nr, U0 + … + Un−1 = n(U0 + Un−1)/2.",
-      "Suite géométrique de raison q : Un+1 = qUn, Un = U0qⁿ, U0 + … + Un−1 = U0(1 − qⁿ)/(1 − q) (q ≠ 1).",
-      "En particulier 1 + 2 + … + n = n(n + 1)/2."
+      "Une suite (uₙ) est définie de façon explicite uₙ = f(n) ou par récurrence uₙ₊₁ = f(uₙ) avec u₀ donné.",
+      "Croissante : uₙ₊₁ ≥ uₙ ; décroissante : uₙ₊₁ ≤ uₙ (étude du signe de uₙ₊₁ − uₙ, ou de uₙ₊₁/uₙ si uₙ > 0).",
+      "Majorée : uₙ ≤ M ; minorée : uₙ ≥ m ; bornée : les deux."
      ]
     },
     {
-     "h": "Arithmétique / géométrique",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "Arithmétique",
-       "Géométrique"
-      ],
-      [
-       "Récurrence",
-       "Un+1 = Un + r",
-       "Un+1 = qUn"
-      ],
-      [
-       "Explicite",
-       "Un = U0 + nr",
-       "Un = U0qⁿ"
-      ],
-      [
-       "Somme de n termes",
-       "n(U0 + Un−1)/2",
-       "U0(1 − qⁿ)/(1 − q)"
-      ]
-     ]
-    },
-    {
-     "h": "Exemple : suite bornée",
+     "h": "II. Raisonnement par récurrence",
      "lines": [
-      "Un = sin n / n² (n ≥ 1) : |Un| ≤ 1/n² ≤ 1 ⇒ −1 ≤ Un ≤ 1."
+      "Initialisation : la propriété P(n₀) est vraie.",
+      "Hérédité : si P(n) est vraie pour un n ≥ n₀, alors P(n + 1) est vraie.",
+      "Conclusion : P(n) est vraie pour tout n ≥ n₀."
+     ]
+    },
+    {
+     "h": "III. Suites arithmétiques",
+     "lines": [
+      "uₙ₊₁ = uₙ + r (r : raison) ; uₙ = u₀ + nr = uₚ + (n − p)r.",
+      "Somme de termes consécutifs : S = (nombre de termes) × (premier + dernier)/2 ; 1 + 2 + … + n = n(n + 1)/2."
+     ]
+    },
+    {
+     "h": "IV. Suites géométriques",
+     "lines": [
+      "uₙ₊₁ = q·uₙ (q : raison) ; uₙ = u₀ qⁿ = uₚ qⁿ⁻ᵖ.",
+      "Somme (q ≠ 1) : S = premier terme × (1 − q^(nombre de termes))/(1 − q) ; 1 + q + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q).",
+      "Suite périodique de période p : uₙ₊ₚ = uₙ."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Explicite ou par récurrence.",
-      "Récurrence : initialisation + hérédité.",
-      "Monotonie : signe de Un+1 − Un.",
-      "Arithmétique : Un = U0 + nr.",
-      "Géométrique : Un = U0qⁿ ; somme U0(1 − qⁿ)/(1 − q)."
+      "Arithmétique : uₙ = u₀ + nr ; géométrique : uₙ = u₀qⁿ.",
+      "Récurrence : initialisation + hérédité."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : V géométrique de raison −3 avec V4 = 81 : V0 ?",
-      "→ Réponse : V0 = 81/(−3)⁴ = 1.",
-      "Exemple 2 : U0 = 1, Un+1 = 1 + Un² : U1 et U2 ?",
-      "→ Réponse : U1 = 2 ; U2 = 5."
+      "Un capital de 100 000 MRU est placé à 5 % par an. Exprimer Cₙ et calculer C₁₀.",
+      "Solution : Cₙ₊₁ = 1,05 Cₙ : suite géométrique ; Cₙ = 100 000 × 1,05ⁿ ; C₁₀ ≈ 162 889 MRU."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "U arithmétique, U0 = 2, r = 6 : U29 et S30 = U0 + … + U29 ?",
-      "→ Solution : U29 = 2 + 29 × 6 = 176 ; S30 = 30 × (2 + 176)/2 = 2 670."
+      "Calculer S = 3 + 7 + 11 + … + 79.",
+      "Solution : arithmétique de raison 4 : 79 = 3 + 4(n − 1) ⇒ 20 termes ; S = 20 × (3 + 79)/2 = 820."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Montrer par récurrence que 1 + 2 + … + n = n(n + 1)/2.",
+      "Solution : n = 1 : 1 = 1 × 2/2. Si vrai au rang n : 1 + … + n + (n + 1) = n(n + 1)/2 + (n + 1) = (n + 1)(n + 2)/2 : vrai au rang n + 1."
      ]
     }
    ]
@@ -923,51 +861,67 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "La suite définie par V0 = 2 et Vn+1 = 2 + 1/Vn converge-t-elle ? Vers quoi ?"
+      "On ajoute 1/2 + 1/4 + 1/8 + … sans fin : la somme dépasse-t-elle toute valeur ? La notion de limite répond."
      ]
     },
     {
-     "h": "Exemples du manuel",
+     "h": "I. Suite convergente",
      "lines": [
-      "Un = 1/n! : 0 < 1/n! ≤ 1/n ⇒ Un → 0.",
-      "Wn = (2n² + n − 3)/(5n + 4) → +∞ (comme 2n/5).",
-      "Un = (3ⁿ − 2ⁿ)/(3ⁿ + 2ⁿ) = (1 − (2/3)ⁿ)/(1 + (2/3)ⁿ) → 1.",
-      "V0 = 2, Vn+1 = 2 + 1/Vn : Vn ≥ 2 ; g(x) = x ⇔ x² − 2x − 1 = 0 ⇒ limite 1 + √2.",
-      "Un+1 = Un + 1/Un : g(x) = x n’a pas de solution ⇒ (Un) diverge."
+      "(uₙ) converge vers l si tout intervalle ouvert contenant l contient tous les uₙ à partir d’un certain rang ; sinon elle diverge.",
+      "Si uₙ = f(n) et lim_{x→+∞} f(x) = l alors lim uₙ = l.",
+      "Opérations sur les limites comme pour les fonctions."
      ]
     },
     {
-     "h": "Suites adjacentes (exemple)",
+     "h": "II. Limites de référence",
      "lines": [
-      "Un+1 = (Un + 2Vn)/3, Vn+1 = (Un + 4Vn)/5, U0 = 1, V0 = 2.",
-      "Wn = Vn − Un est géométrique de raison 2/15 → 0 ; (Un) croît, (Vn) décroît : suites adjacentes.",
-      "Tn = 3Un + 10Vn est constante (= 23) ⇒ limite commune l = 23/13."
+      "qⁿ : si q > 1, qⁿ → +∞ ; si −1 < q < 1, qⁿ → 0 ; si q = 1, qⁿ = 1 ; si q ≤ −1, pas de limite.",
+      "Croissances comparées : pour a > 1 et α > 0 : aⁿ/n^α → +∞ ; (ln n)/n^α → 0."
+     ]
+    },
+    {
+     "h": "III. Théorèmes de convergence",
+     "lines": [
+      "Gendarmes : vₙ ≤ uₙ ≤ wₙ et lim vₙ = lim wₙ = l ⇒ lim uₙ = l.",
+      "Comparaison : uₙ ≥ vₙ et vₙ → +∞ ⇒ uₙ → +∞.",
+      "Convergence monotone : toute suite croissante et majorée converge ; toute suite décroissante et minorée converge.",
+      "Si uₙ₊₁ = f(uₙ), uₙ → l et f continue en l, alors l = f(l)."
+     ]
+    },
+    {
+     "h": "IV. Suites adjacentes",
+     "lines": [
+      "(uₙ) croissante, (vₙ) décroissante et lim (vₙ − uₙ) = 0 : suites adjacentes.",
+      "Théorème : deux suites adjacentes convergent vers la même limite l et uₙ ≤ l ≤ vₙ."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Convergente : limite finie.",
-      "Croissante majorée ⇒ convergente.",
-      "Gendarmes.",
-      "Un+1 = g(Un) : limite l avec g(l) = l.",
-      "Adjacentes : même limite."
+      "|q| < 1 ⇒ qⁿ → 0.",
+      "Croissante et majorée ⇒ convergente.",
+      "uₙ₊₁ = f(uₙ) : la limite vérifie l = f(l)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Limite de (0,5)ⁿ ?",
-      "→ Réponse : 0.",
-      "Exemple 2 : Une suite croissante et majorée par 5 converge-t-elle ?",
-      "→ Réponse : Oui (convergence monotone), vers une limite ≤ 5."
+      "Limite de uₙ = (2n + 1)/(n + 3) et de vₙ = 3 × (1/2)ⁿ + 1.",
+      "Solution : uₙ → 2 ; (1/2)ⁿ → 0 ⇒ vₙ → 1."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Limite de Un = (2n + 3)/(n + 1) ?",
-      "→ Solution : Un − 2 = 1/(n + 1) → 0 : Un → 2."
+      "Limite de uₙ = (sin n)/n.",
+      "Solution : −1/n ≤ uₙ ≤ 1/n et ±1/n → 0 ⇒ uₙ → 0 (gendarmes)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "u₀ = 1 et uₙ₊₁ = ½uₙ + 1. On admet que (uₙ) converge. Trouver sa limite ; puis montrer que vₙ = uₙ − 2 est géométrique.",
+      "Solution : l = l/2 + 1 ⇒ l = 2. vₙ₊₁ = ½uₙ + 1 − 2 = ½(uₙ − 2) = ½vₙ : géométrique de raison ½, v₀ = −1 ⇒ uₙ = 2 − (½)ⁿ → 2."
      ]
     }
    ],
@@ -1051,85 +1005,70 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment calculer l’aire sous la courbe de eˣ entre 0 et 1 ?"
+      "Connaissant la vitesse d’un mobile à chaque instant, comment retrouver la distance parcourue ? Il faut « remonter » de la dérivée à la fonction : c’est la primitive."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Primitives",
      "lines": [
-      "F est une primitive de f sur I si F’ = f.",
-      "Toute fonction continue sur un intervalle a des primitives ; elles diffèrent d’une constante ; une seule vérifie F(x0) = y0.",
-      "Primitives de composées : U’Uⁿ → Uⁿ⁺¹/(n + 1) ; U’/Uⁿ → −1/((n − 1)Uⁿ⁻¹) ; U’/√U → 2√U ; U’/U → ln|U| ; U’eᵁ → eᵁ ; U’cos U → sin U ; U’sin U → −cos U ; U’(1 + tan² U) → tan U.",
-      "L’intégrale ∫ₐᵇ f(t)dt = F(b) − F(a) ; relation de Chasles, linéarité ; si f ≥ 0 elle mesure l’aire entre la courbe, l’axe (Ox) et les droites x = a, x = b.",
-      "Positivité, comparaison, |∫f| ≤ ∫|f|.",
-      "Inégalité de la moyenne : si m ≤ f ≤ M sur [a ; b], m ≤ (1/(b − a))∫ₐᵇ f ≤ M ; la valeur moyenne est (1/(b − a))∫ₐᵇ f.",
-      "F(x) = ∫_{u(x)}^{v(x)} f(t)dt a pour dérivée v’(x)f(v(x)) − u’(x)f(u(x))."
+      "F est une primitive de f sur I si F’ = f sur I.",
+      "Toute fonction continue sur un intervalle admet des primitives ; elles diffèrent d’une constante : F + k.",
+      "Il existe une seule primitive prenant une valeur donnée en un point donné."
      ]
     },
     {
-     "h": "Primitives des composées",
-     "lines": [],
-     "table": [
-      [
-       "f",
-       "F"
-      ],
-      [
-       "U’Uⁿ (n ≠ −1)",
-       "Uⁿ⁺¹/(n + 1)"
-      ],
-      [
-       "U’/U",
-       "ln|U|"
-      ],
-      [
-       "U’/√U",
-       "2√U"
-      ],
-      [
-       "U’eᵁ",
-       "eᵁ"
-      ],
-      [
-       "U’cos U",
-       "sin U"
-      ],
-      [
-       "U’sin U",
-       "−cos U"
-      ]
-     ]
-    },
-    {
-     "h": "Exemple : dérivée d’une intégrale",
+     "h": "II. Primitives usuelles",
      "lines": [
-      "F(x) = ∫_{cos x}^{sin x} √(1 − t²) dt ⇒ F’(x) = cos x·|cos x| + sin x·|sin x| ; sur [0 ; π/2], F’(x) = cos² x + sin² x = 1."
+      "xⁿ → xⁿ⁺¹/(n + 1) (n ≠ −1) ; 1/x → ln|x| ; 1/x² → −1/x ; 1/√x → 2√x.",
+      "eˣ → eˣ ; cos x → sin x ; sin x → −cos x ; 1 + tan²x → tan x.",
+      "Composées : u’uⁿ → uⁿ⁺¹/(n + 1) ; u’/u → ln|u| ; u’/√u → 2√u ; u’eᵘ → eᵘ ; u’cos u → sin u ; u’ sin u → −cos u."
+     ]
+    },
+    {
+     "h": "III. Intégrale",
+     "lines": [
+      "Si F est une primitive de f continue sur [a ; b] : ∫ₐᵇ f(x) dx = F(b) − F(a) = [F(x)]ₐᵇ.",
+      "Pour f ≥ 0 : ∫ₐᵇ f(x) dx est l’aire (en unités d’aire) du domaine entre la courbe, l’axe des abscisses et les droites x = a, x = b.",
+      "x ↦ ∫ₐˣ f(t) dt est la primitive de f qui s’annule en a."
+     ]
+    },
+    {
+     "h": "IV. Propriétés",
+     "lines": [
+      "Linéarité : ∫(αf + βg) = α∫f + β∫g.",
+      "Chasles : ∫ₐᶜ f = ∫ₐᵇ f + ∫ᵦᶜ f ; ∫ᵦᵃ f = −∫ₐᵇ f.",
+      "Positivité : f ≥ 0 sur [a ; b] (a ≤ b) ⇒ ∫ₐᵇ f ≥ 0 ; f ≤ g ⇒ ∫f ≤ ∫g ; |∫f| ≤ ∫|f|.",
+      "Inégalité de la moyenne : m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a) ; valeur moyenne μ = (1/(b − a)) ∫ₐᵇ f.",
+      "f paire : ∫₋ₐᵃ f = 2∫₀ᵃ f ; f impaire : ∫₋ₐᵃ f = 0 ; f de période T : ∫ₐ^(a+T) f = ∫₀ᵀ f."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "F’ = f ; primitives à une constante près.",
-      "U’Uⁿ → Uⁿ⁺¹/(n + 1) ; U’/U → ln|U|.",
-      "∫ₐᵇ f = F(b) − F(a).",
-      "f ≥ 0 : intégrale = aire.",
-      "Valeur moyenne : (1/(b − a))∫ₐᵇ f."
+      "F’ = f ; ∫ₐᵇ f = F(b) − F(a).",
+      "u’uⁿ → uⁿ⁺¹/(n + 1) ; u’/u → ln|u| ; u’eᵘ → eᵘ.",
+      "Aire = ∫ f si f ≥ 0."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : ∫₀¹ eˣ dx ?",
-      "→ Réponse : e − 1.",
-      "Exemple 2 : Valeur moyenne de x² sur [0 ; 3] ?",
-      "→ Réponse : (1/3) × 9 = 3."
+      "Déterminer la primitive F de f(x) = 3x² − 4x + 1 telle que F(1) = 2.",
+      "Solution : F(x) = x³ − 2x² + x + k ; F(1) = 0 + k = 2 ⇒ F(x) = x³ − 2x² + x + 2."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Primitive F de f(x) = (2x − 1)(x² − x + 1)⁴ telle que F(1) = 2.",
-      "→ Solution : f = U’U⁴ avec U = x² − x + 1 ⇒ F = U⁵/5 + k ; F(1) = 1/5 + k = 2 ⇒ k = 9/5."
+      "Calculer I = ∫₀¹ 2x/(x² + 1) dx.",
+      "Solution : de la forme u’/u : I = [ln(x² + 1)]₀¹ = ln 2."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calculer l’aire du domaine limité par la courbe de f(x) = x², l’axe (Ox) et les droites x = 0 et x = 3.",
+      "Solution : A = ∫₀³ x² dx = [x³/3]₀³ = 9 unités d’aire."
      ]
     }
    ]
@@ -1172,46 +1111,57 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment calculer ∫₀^π x sin x dx alors qu’on ne connaît pas de primitive évidente ?"
+      "Comment calculer ∫ x eˣ dx, alors que x eˣ n’est la dérivée d’aucune fonction usuelle évidente ? Et comment calculer l’aire comprise entre deux courbes ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Intégration par parties",
      "lines": [
-      "Si F est une primitive de f, x ↦ F(λx + μ)/λ est une primitive de x ↦ f(λx + μ) (λ ≠ 0).",
-      "Intégration par parties : ∫ₐᵇ f(t)g’(t)dt = [f(t)g(t)]ₐᵇ − ∫ₐᵇ f’(t)g(t)dt (f, g dérivables à dérivées continues).",
-      "Aire entre deux courbes : si f ≤ g sur [a ; b], l’aire du domaine limité par les deux courbes et les droites x = a, x = b est ∫ₐᵇ (g − f)(x)dx (en unités d’aire)."
+      "Si u et v sont dérivables à dérivées continues sur [a ; b] : ∫ₐᵇ u(x)v’(x) dx = [u(x)v(x)]ₐᵇ − ∫ₐᵇ u’(x)v(x) dx.",
+      "On choisit u qui se simplifie en dérivant (polynôme, ln) et v’ facile à intégrer (eˣ, cos, sin)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "II. Changement de variable",
      "lines": [
-      "J = ∫₁² x ln x dx = [x²/2 · ln x]₁² − ∫₁² x/2 dx = 2 ln 2 − 3/4.",
-      "Aire entre y = x² − 2x + 2 et y = −x² + 6 sur [−1 ; 2] : ∫₋₁² (−2x² + 2x + 4)dx = 9 u.a."
+      "∫ₐᵇ f(u(x)) u’(x) dx = ∫_{u(a)}^{u(b)} f(t) dt.",
+      "Linéarisation : cos²x = (1 + cos 2x)/2 ; sin²x = (1 − cos 2x)/2 (ou formules d’Euler)."
+     ]
+    },
+    {
+     "h": "III. Calcul d’aires",
+     "lines": [
+      "Aire entre la courbe de f, l’axe (Ox) et x = a, x = b : A = ∫ₐᵇ |f(x)| dx.",
+      "Aire entre deux courbes (f ≥ g sur [a ; b]) : A = ∫ₐᵇ (f(x) − g(x)) dx.",
+      "Unité d’aire : u.a = ‖i⃗‖ × ‖j⃗‖ (en cm²)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Changement de variable affine.",
-      "Par parties : ∫fg’ = [fg] − ∫f’g.",
-      "Aire entre courbes : ∫(g − f)."
+      "IPP : ∫uv’ = [uv] − ∫u’v.",
+      "Aire entre deux courbes : ∫(f − g)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : ∫₀¹ xeˣ dx ?",
-      "→ Réponse : Par parties : [xeˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1.",
-      "Exemple 2 : Aire entre y = x et y = x² sur [0 ; 1] ?",
-      "→ Réponse : ∫₀¹ (x − x²)dx = 1/2 − 1/3 = 1/6."
+      "Calculer I = ∫₀¹ x eˣ dx.",
+      "Solution : u = x, v’ = eˣ ⇒ u’ = 1, v = eˣ : I = [x eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Calculer I = ∫₀^π x sin x dx.",
-      "→ Solution : f = x, g’ = sin x : I = [−x cos x]₀^π + ∫₀^π cos x dx = π."
+      "Calculer J = ∫₁ᵉ ln x dx.",
+      "Solution : u = ln x, v’ = 1 ⇒ u’ = 1/x, v = x : J = [x ln x]₁ᵉ − ∫₁ᵉ 1 dx = e − (e − 1) = 1."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calculer l’aire du domaine limité par les courbes y = x et y = x² entre x = 0 et x = 1.",
+      "Solution : sur [0 ; 1], x ≥ x² ; A = ∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6 u.a."
      ]
     }
    ],
@@ -1301,72 +1251,67 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Quelle fonction est égale à sa propre dérivée et vaut 1 en 0 ?"
+      "Une tasse de thé refroidit d’autant plus vite qu’elle est chaude. Ce phénomène se traduit par une équation reliant une fonction à sa dérivée."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Équation y’ = ay",
      "lines": [
-      "Une équation différentielle lie une fonction inconnue y à ses dérivées ; son ordre est celui de la dérivée la plus élevée.",
-      "Les solutions de y’ + ay = 0 sont x ↦ Ae^(−ax) ; la solution telle que y(x0) = y0 est y0e^(−a(x − x0)).",
-      "Pour y’’ + ay’ + by = 0, on résout l’équation caractéristique r² + ar + b = 0 : deux racines réelles r1, r2 : y = Ae^(r1x) + Be^(r2x) ; racine double r : y = (Ax + B)e^(rx) ; racines complexes α ± iβ : y = e^(αx)(A cos βx + B sin βx).",
-      "Il existe une unique solution vérifiant y(x0) = y0 et y’(x0) = y’0.",
-      "Avec un second membre : si g est une solution particulière, f est solution si et seulement si f − g est solution de l’équation sans second membre."
+      "Les solutions de y’ = ay (a réel) sont les fonctions y(x) = C e^(ax), C ∈ ℝ.",
+      "Avec la condition y(x₀) = y₀ il existe une solution unique : y(x) = y₀ e^(a(x − x₀))."
      ]
     },
     {
-     "h": "Solutions de y’’ + ay’ + by = 0",
-     "lines": [],
-     "table": [
-      [
-       "Racines de r² + ar + b = 0",
-       "Solutions"
-      ],
-      [
-       "r1 ≠ r2 réelles",
-       "Ae^(r1x) + Be^(r2x)"
-      ],
-      [
-       "r double",
-       "(Ax + B)e^(rx)"
-      ],
-      [
-       "α ± iβ",
-       "e^(αx)(A cos βx + B sin βx)"
-      ]
-     ]
-    },
-    {
-     "h": "Exemple du manuel : y’ − 2y = eˣ",
+     "h": "II. Équation y’ = ay + b",
      "lines": [
-      "g(x) = −eˣ est solution particulière : g’ − 2g = −eˣ + 2eˣ = eˣ.",
-      "Solutions : y = Ae^(2x) − eˣ."
+      "Solution particulière constante (a ≠ 0) : y₀ = −b/a.",
+      "Solutions générales : y(x) = C e^(ax) − b/a.",
+      "Plus généralement y’ = ay + f(x) : solution = solution générale de y’ = ay + une solution particulière."
+     ]
+    },
+    {
+     "h": "III. Équation y’’ + ω²y = 0",
+     "lines": [
+      "Solutions : y(x) = A cos ωx + B sin ωx (= R cos(ωx + φ)).",
+      "Les conditions initiales y(0) et y’(0) déterminent A et B (oscillations harmoniques)."
+     ]
+    },
+    {
+     "h": "IV. Équation ay’’ + by’ + cy = 0",
+     "lines": [
+      "Équation caractéristique : ar² + br + c = 0 ; Δ = b² − 4ac.",
+      "Δ > 0 (racines r₁, r₂) : y = A e^(r₁x) + B e^(r₂x).",
+      "Δ = 0 (racine double r) : y = (Ax + B) e^(rx).",
+      "Δ < 0 (racines α ± iβ) : y = e^(αx)(A cos βx + B sin βx)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "y’ + ay = 0 ⇒ y = Ae^(−ax).",
-      "Équation caractéristique r² + ar + b = 0.",
-      "Δ > 0, Δ = 0, Δ < 0 : trois formes.",
-      "Conditions initiales : solution unique.",
-      "Second membre : solution particulière + solutions homogènes."
+      "y’ = ay ⇒ y = Ce^(ax) ; y’ = ay + b ⇒ y = Ce^(ax) − b/a.",
+      "y’’ + ω²y = 0 ⇒ y = A cos ωx + B sin ωx.",
+      "ay’’ + by’ + cy = 0 : équation caractéristique."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Résoudre y’’ + 4y = 0.",
-      "→ Réponse : r = ±2i ⇒ y = A cos 2x + B sin 2x.",
-      "Exemple 2 : Solution de y’ + 3y = 0 avec y(0) = 2 ?",
-      "→ Réponse : y = 2e^(−3x)."
+      "Résoudre y’ = −2y + 6 avec y(0) = 1.",
+      "Solution : y = C e^(−2x) + 3 ; y(0) = C + 3 = 1 ⇒ C = −2 : y = 3 − 2e^(−2x)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Résoudre y’’ − y’ − 6y = −6x − 1.",
-      "→ Solution : Solution particulière g(x) = x ; r² − r − 6 = 0 ⇒ r = 3 ou −2 ; y = Ae^(3x) + Be^(−2x) + x."
+      "Résoudre y’’ + 4y = 0 avec y(0) = 1 et y’(0) = 2.",
+      "Solution : y = A cos 2x + B sin 2x ; y(0) = A = 1 ; y’(0) = 2B = 2 ⇒ B = 1 : y = cos 2x + sin 2x."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Résoudre y’’ − 3y’ + 2y = 0.",
+      "Solution : r² − 3r + 2 = 0 ⇒ r = 1 ou r = 2 : y = A eˣ + B e²ˣ (A, B réels)."
      ]
     }
    ],
@@ -1450,69 +1395,72 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Un candidat répond au hasard à 4 questions à 3 choix. Quelle chance a-t-il d’avoir au moins 3 bonnes réponses ?"
+      "On tire au hasard 3 élèves dans une classe de 30 pour former un comité. Combien de comités possibles ? Quelle est la chance qu’un élève donné en fasse partie ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Dénombrement",
      "lines": [
-      "Card(E × F) = np ; nombre de p-listes : nᵖ ; d’arrangements : Aₙᵖ = n!/(n − p)! ; de permutations : n! ; de combinaisons : Cₙᵖ = n!/(p!(n − p)!) ; triangle de Pascal ; binôme de Newton (a + b)ⁿ = Σ Cₙᵖ aⁿ⁻ᵖbᵖ ; un ensemble à n éléments a 2ⁿ parties.",
-      "En situation d’équiprobabilité, P(A) = card A / card Ω.",
-      "Une variable aléatoire X associe un nombre à chaque issue ; sa loi donne P(X = xi) ; sa fonction de répartition F(x) = P(X ≤ x) ; E(X) = Σ xi pi ; V(X) = E(X²) − E(X)² ; σ = √V.",
-      "Schéma de Bernoulli de paramètres (n ; p) : X, nombre de succès, suit la loi binomiale : P(X = k) = Cₙᵏ pᵏ qⁿ⁻ᵏ, E(X) = np, V(X) = npq (q = 1 − p)."
+      "Cardinal d’un produit cartésien : card(A × B) = card A × card B.",
+      "p-listes d’un ensemble à n éléments : nᵖ.",
+      "Arrangements (p éléments distincts ordonnés) : Aₙᵖ = n!/(n − p)! ; permutations : n!.",
+      "Combinaisons (parties à p éléments) : Cₙᵖ = n!/(p!(n − p)!).",
+      "Cₙᵖ = Cₙⁿ⁻ᵖ ; Cₙᵖ = Cₙ₋₁ᵖ⁻¹ + Cₙ₋₁ᵖ (triangle de Pascal).",
+      "Binôme de Newton : (a + b)ⁿ = Σₖ Cₙᵏ aᵏ bⁿ⁻ᵏ."
      ]
     },
     {
-     "h": "Exemple : trois pièces, X = nombre de « pile »",
-     "lines": [],
-     "table": [
-      [
-       "k",
-       "0",
-       "1",
-       "2",
-       "3"
-      ],
-      [
-       "P(X = k)",
-       "1/8",
-       "3/8",
-       "3/8",
-       "1/8"
-      ]
-     ]
-    },
-    {
-     "h": "Résultats",
+     "h": "II. Probabilités",
      "lines": [
-      "E(X) = 0 + 3/8 + 6/8 + 3/8 = 3/2.",
-      "Au moins 3 bonnes réponses sur 4 (p = 1/3) : 8/81 + 1/81 = 9/81 = 1/9."
+      "Univers Ω, événements, événement contraire Ā : P(Ā) = 1 − P(A).",
+      "P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+      "Équiprobabilité : P(A) = card A / card Ω."
+     ]
+    },
+    {
+     "h": "III. Probabilité conditionnelle et indépendance",
+     "lines": [
+      "P_B(A) = P(A ∩ B)/P(B) (P(B) ≠ 0) ; P(A ∩ B) = P(B) × P_B(A).",
+      "Formule des probabilités totales : si B₁, …, Bₙ forment une partition : P(A) = Σ P(Bᵢ) P_{Bᵢ}(A) (arbre pondéré).",
+      "A et B indépendants ⇔ P(A ∩ B) = P(A) × P(B)."
+     ]
+    },
+    {
+     "h": "IV. Variable aléatoire et loi binomiale",
+     "lines": [
+      "Loi d’une variable X : les valeurs xᵢ et les probabilités pᵢ ; E(X) = Σ xᵢpᵢ ; V(X) = Σ pᵢ(xᵢ − E)² ; σ = √V.",
+      "Épreuve de Bernoulli : succès (probabilité p) ou échec.",
+      "n épreuves identiques et indépendantes : X = nombre de succès suit B(n ; p) : P(X = k) = Cₙᵏ pᵏ (1 − p)ⁿ⁻ᵏ.",
+      "E(X) = np ; V(X) = np(1 − p)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Aₙᵖ = n!/(n − p)! ; Cₙᵖ = n!/(p!(n − p)!).",
-      "Binôme de Newton ; 2ⁿ parties.",
-      "P(A) = card A / card Ω.",
-      "E(X) = Σxipi ; V = E(X²) − E(X)².",
-      "Binomiale : P(X = k) = Cₙᵏpᵏqⁿ⁻ᵏ ; E = np ; V = npq."
+      "Cₙᵖ = n!/(p!(n − p)!) ; Aₙᵖ = n!/(n − p)!.",
+      "P_B(A) = P(A ∩ B)/P(B).",
+      "Binomiale : P(X = k) = Cₙᵏ pᵏ(1 − p)ⁿ⁻ᵏ ; E = np."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : C₅² ?",
-      "→ Réponse : 10.",
-      "Exemple 2 : Dé non truqué : probabilité d’obtenir un multiple de 3 ?",
-      "→ Réponse : 2/6 = 1/3."
+      "Combien de comités de 3 élèves dans une classe de 30 ? Probabilité qu’un élève donné en fasse partie ?",
+      "Solution : C₃₀³ = 4 060 ; comités le contenant : C₂₉² = 406 ; P = 406/4 060 = 1/10."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "4 questions, p = 1/3 : probabilité d’exactement 3 bonnes réponses ?",
-      "→ Solution : C₄³ (1/3)³ (2/3) = 8/81."
+      "Une urne contient 4 boules rouges et 6 noires. On tire successivement sans remise deux boules. Probabilité d’avoir deux rouges ?",
+      "Solution : P = (4/10) × (3/9) = 12/90 = 2/15."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On lance 5 fois un dé équilibré. X = nombre de 6 obtenus. Calculer P(X = 2) et E(X).",
+      "Solution : X suit B(5 ; 1/6) ; P(X = 2) = C₅² (1/6)²(5/6)³ = 10 × 125/7 776 ≈ 0,161 ; E(X) = 5/6."
      ]
     }
    ]
@@ -1558,50 +1506,75 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Une enquête annonce 30 % de clients sinistrés ; un expert en trouve 19 sur 100. L’annonce est-elle crédible ?"
+      "La durée de vie d’une ampoule peut prendre n’importe quelle valeur positive. Comment calculer la probabilité qu’elle dure plus de 1 000 heures ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Loi à densité",
      "lines": [
-      "Une densité de probabilité sur I est une fonction f continue, positive, d’intégrale 1 sur I ; alors P(a ≤ X ≤ b) = ∫ₐᵇ f(t)dt.",
-      "La loi uniforme sur [a ; b] a pour densité 1/(b − a) : la probabilité d’un intervalle est proportionnelle à sa longueur ; E(X) = (a + b)/2.",
-      "Fluctuation : si Xn suit la loi B(n ; p), la fréquence Xn/n appartient, avec une probabilité tendant vers 1 − α, à l’intervalle In = [p − uα√(p(1 − p)/n) ; p + uα√(p(1 − p)/n)] (uα = 1,96 au seuil 95 %).",
-      "Décision : si la fréquence observée f est dans In, on accepte l’hypothèse sur p ; sinon on la rejette (au risque α).",
-      "Estimation : l’intervalle de confiance [f − 1/√n ; f + 1/√n] contient la proportion p avec une probabilité d’au moins 0,95."
+      "X continue sur I a pour densité f (f ≥ 0, ∫_I f = 1) si P(a ≤ X ≤ b) = ∫ₐᵇ f(t) dt.",
+      "P(X = a) = 0 ; les inégalités larges ou strictes donnent la même probabilité.",
+      "Espérance : E(X) = ∫_I t f(t) dt."
      ]
     },
     {
-     "h": "Calcul de l’intervalle de fluctuation",
+     "h": "II. Loi uniforme sur [a ; b]",
      "lines": [
-      "√(0,3 × 0,7/100) ≈ 0,0458 ; 1,96 × 0,0458 ≈ 0,0898.",
-      "In ≈ [0,210 ; 0,390]."
+      "Densité f(t) = 1/(b − a) sur [a ; b].",
+      "P(c ≤ X ≤ d) = (d − c)/(b − a) ; E(X) = (a + b)/2."
+     ]
+    },
+    {
+     "h": "III. Loi exponentielle de paramètre λ > 0",
+     "lines": [
+      "Densité f(t) = λe^(−λt) sur [0 ; +∞[.",
+      "P(X ≤ t) = 1 − e^(−λt) ; P(X > t) = e^(−λt) ; E(X) = 1/λ.",
+      "Absence de mémoire : P_{X>t}(X > t + h) = P(X > h)."
+     ]
+    },
+    {
+     "h": "IV. Loi normale",
+     "lines": [
+      "Loi normale centrée réduite N(0 ; 1) : densité (1/√(2π)) e^(−t²/2), courbe en cloche symétrique ; P(−1,96 ≤ Z ≤ 1,96) ≈ 0,95.",
+      "X suit N(μ ; σ²) ⇔ Z = (X − μ)/σ suit N(0 ; 1).",
+      "P(μ − σ ≤ X ≤ μ + σ) ≈ 0,68 ; P(μ − 2σ ≤ X ≤ μ + 2σ) ≈ 0,95."
+     ]
+    },
+    {
+     "h": "V. Fluctuation et estimation",
+     "lines": [
+      "Intervalle de fluctuation au seuil 95 % d’une fréquence (n ≥ 30, np ≥ 5, n(1 − p) ≥ 5) : [p − 1,96√(p(1 − p)/n) ; p + 1,96√(p(1 − p)/n)].",
+      "Prise de décision : si la fréquence observée f est hors de cet intervalle, on rejette l’hypothèse sur p (risque 5 %).",
+      "Intervalle de confiance au niveau 95 % : [f − 1/√n ; f + 1/√n]."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Densité : ∫ f = 1 ; P(a ≤ X ≤ b) = ∫ₐᵇ f.",
-      "Loi uniforme : 1/(b − a) ; E = (a + b)/2.",
-      "In = p ± 1,96√(p(1 − p)/n).",
-      "f ∈ In : accepter ; sinon rejeter.",
-      "Confiance : f ± 1/√n."
+      "P(a ≤ X ≤ b) = ∫ₐᵇ f.",
+      "Exponentielle : P(X > t) = e^(−λt), E = 1/λ.",
+      "Confiance : [f − 1/√n ; f + 1/√n]."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : X uniforme sur [0 ; 4] : P(X < 1) ?",
-      "→ Réponse : 1/4.",
-      "Exemple 2 : Intervalle de confiance pour f = 0,4 et n = 400 ?",
-      "→ Réponse : [0,4 − 0,05 ; 0,4 + 0,05] = [0,35 ; 0,45]."
+      "La durée de vie X (heures) d’une ampoule suit une loi exponentielle d’espérance 2 000 h. Calculer P(X > 1 000).",
+      "Solution : λ = 1/2 000 ; P(X > 1 000) = e^(−0,5) ≈ 0,61."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "n = 100, p = 0,3, f = 0,19 : décision au seuil 95 % ?",
-      "→ Solution : In ≈ [0,21 ; 0,39] ; 0,19 ∉ In : on rejette l’affirmation des 30 %."
+      "X suit la loi uniforme sur [0 ; 10]. Calculer P(2 ≤ X ≤ 5) et E(X).",
+      "Solution : P = 3/10 = 0,3 ; E(X) = 5."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Sur 400 personnes interrogées, 220 préfèrent un produit. Donner un intervalle de confiance à 95 % de la proportion p.",
+      "Solution : f = 0,55 ; 1/√400 = 0,05 ⇒ p ∈ [0,50 ; 0,60]."
      ]
     }
    ],
