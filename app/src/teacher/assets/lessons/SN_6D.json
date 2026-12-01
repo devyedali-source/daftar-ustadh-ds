@@ -43,75 +43,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Un fragment de cellule sans noyau peut-il survivre et se reproduire ?"
+      "Un enfant ressemble à ses parents. Dans quelle partie de la cellule se trouve l’information qui détermine les caractères héréditaires ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Expériences de mérotomie (amibe)",
      "lines": [
-      "Chez l’amibe, un fragment qui garde le noyau régénère la partie manquante et se divise ; un fragment anucléé meurt en quelques jours sans se régénérer.",
-      "La greffe d’un noyau dans une amibe énucléée de la même espèce assure sa survie ; si le noyau vient d’une autre espèce, la cellule survit peu et ne se divise pas.",
-      "Chez l’acétabulaire (algue unicellulaire), seul le rhizoïde, qui contient le noyau, survit et régénère l’algue.",
-      "Après greffe croisée de noyaux entre Acetabularia mediterranea (chapeau lisse) et A. crenulata (chapeau crénelé), le chapeau régénéré a la forme de l’espèce qui a fourni le noyau.",
-      "Gurdon (1960) transplante des noyaux de cellules intestinales de têtard de xénope albinos dans des ovules irradiés de xénope sauvage : les xénopes obtenus sont albinos.",
-      "Bilan : l’information génétique qui détermine les caractères héréditaires est localisée dans le noyau chez les eucaryotes."
+      "On coupe une amibe en deux : le fragment nucléé régénère la partie manquante, se nourrit et se divise ; le fragment anucléé survit quelques jours puis meurt.",
+      "Greffe d’un noyau de la même espèce dans une amibe énucléée : survie et division ; noyau d’une autre espèce : survie courte, pas de division.",
+      "Conclusion : le noyau est indispensable à la vie et à la reproduction de la cellule."
      ]
     },
     {
-     "h": "Expériences",
-     "lines": [],
-     "table": [
-      [
-       "Expérience",
-       "Résultat",
-       "Conclusion"
-      ],
-      [
-       "Mérotomie de l’amibe",
-       "seul le fragment nucléé survit et se divise",
-       "le noyau est indispensable"
-      ],
-      [
-       "Section de l’acétabulaire",
-       "le rhizoïde (avec noyau) régénère l’algue",
-       "le noyau dirige la régénération"
-      ],
-      [
-       "Greffe croisée de noyaux",
-       "chapeau de l’espèce donneuse du noyau",
-       "le noyau porte les caractères"
-      ],
-      [
-       "Gurdon (xénopes)",
-       "xénopes albinos comme le donneur",
-       "l’information est dans le noyau"
-      ]
+     "h": "II. Expériences sur l’acétabulaire",
+     "lines": [
+      "Algue unicellulaire géante : rhizoïde (avec le noyau), pied, chapeau.",
+      "Seul le fragment contenant le rhizoïde (noyau) survit et régénère l’algue entière.",
+      "Greffe croisée : un noyau d’A. mediterranea (chapeau lisse) placé dans A. crenulata (chapeau crénelé) donne, après régénération, un chapeau lisse.",
+      "La forme du chapeau dépend de l’espèce qui a fourni le noyau."
+     ]
+    },
+    {
+     "h": "III. Transfert de noyau (Gurdon)",
+     "lines": [
+      "Un noyau de cellule intestinale de têtard (grenouille albinos) est transplanté dans un ovule énucléé (grenouille sauvage) : on obtient une grenouille albinos, identique au donneur du noyau.",
+      "Le noyau d’une cellule différenciée contient toute l’information génétique de l’individu (principe du clonage)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Fragment sans noyau : ni régénération ni division.",
-      "Greffe de noyau : seulement entre cellules de même espèce.",
-      "Acétabulaire : le chapeau suit l’espèce du noyau.",
-      "Gurdon : le xénope ressemble au donneur du noyau.",
-      "Le noyau contient l’information génétique."
+      "L’information génétique est localisée dans le noyau.",
+      "Le noyau commande la vie, la division et les caractères de la cellule."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi Gurdon irradie-t-il les ovules aux ultraviolets ?",
-      "→ Réponse : Pour détruire leur noyau.",
-      "Exemple 2 : Que devient une amibe recevant le noyau d’une autre espèce ?",
-      "→ Réponse : Elle survit peu de temps et ne se divise pas."
+      "Un fragment d’amibe sans noyau meurt après quelques jours. Pourquoi ne meurt-il pas immédiatement ?",
+      "Solution : son cytoplasme contient encore des réserves et des molécules (ARN, enzymes) fabriquées sous le contrôle du noyau, qui s’épuisent."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "On greffe le noyau d’A. mediterranea dans le rhizoïde énucléé d’A. crenulata. Quel chapeau se forme ?",
-      "→ Solution : Un chapeau lisse (type mediterranea) : le caractère dépend du noyau."
+      "On greffe un noyau d’A. crenulata dans un rhizoïde énucléé d’A. mediterranea. Quel chapeau se forme ? Que montre l’expérience ?",
+      "Solution : un chapeau crénelé ; la forme du chapeau est commandée par le noyau."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Dans l’expérience de Gurdon, pourquoi utiliser deux grenouilles de couleurs différentes ?",
+      "Solution : la couleur sert de marqueur : elle prouve que la grenouille obtenue a les caractères du donneur du noyau et non de la donneuse de l’ovule."
      ]
     }
    ]
@@ -157,85 +141,69 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment deux mètres d’ADN tiennent-ils dans un noyau de quelques micromètres ?"
+      "Le noyau contient l’information génétique. Quelle molécule la porte et comment est-elle organisée ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Chromosomes et caryotype",
      "lines": [
-      "Le caryotype est la représentation (photographie ou dessin) de l’ensemble des chromosomes d’une cellule, classés par paires selon leur taille et la position du centromère.",
-      "L’Homme possède 46 chromosomes (23 paires) : 22 paires d’autosomes et une paire de chromosomes sexuels (XX ou XY) ; chaque paire comprend un chromosome paternel et un maternel.",
-      "Le vert de méthyle colore l’ADN du noyau.",
-      "L’expérience de transformation bactérienne (bactéries R et S) montre, grâce aux enzymes (protéase, ribonucléase, ADNase), que seul l’ADN transmet le caractère « capsule ».",
-      "L’ADN est formé de deux brins antiparallèles enroulés en double hélice (Watson et Crick, 1953) ; chaque brin est une suite de nucléotides (phosphate + désoxyribose C₅H₁₀O₄ + base azotée A, T, G ou C).",
-      "Les bases sont complémentaires (A–T, C–G) et liées par des liaisons hydrogène.",
-      "Un tour d’hélice contient environ 10,5 paires de bases (3,4 nm).",
-      "La réplication est semi-conservative (Meselson et Stahl, 1958) : chaque brin sert de matrice ; l’ADN polymérase assemble un brin complémentaire."
+      "Pendant la division, la chromatine se condense en chromosomes visibles (deux chromatides réunies par un centromère).",
+      "Caryotype : photographie ou dessin des chromosomes d’une cellule classés par paires selon la taille et la position du centromère.",
+      "Homme : 46 chromosomes = 22 paires d’autosomes + 1 paire de chromosomes sexuels (XX femme, XY homme).",
+      "Cellule diploïde : 2n chromosomes (paires d’homologues) ; gamète haploïde : n chromosomes."
      ]
     },
     {
-     "h": "Meselson et Stahl (azote ¹⁵N puis ¹⁴N)",
-     "lines": [],
-     "table": [
-      [
-       "Génération",
-       "ADN obtenu",
-       "Interprétation"
-      ],
-      [
-       "0",
-       "100 % lourd (¹⁵N)",
-       "départ"
-      ],
-      [
-       "1",
-       "100 % hybride",
-       "élimine le modèle conservatif"
-      ],
-      [
-       "2",
-       "50 % hybride, 50 % léger",
-       "valide le modèle semi-conservatif"
-      ]
-     ]
-    },
-    {
-     "h": "Extraction de l’ADN (oignon ou kiwi)",
+     "h": "II. L’ADN, support de l’information",
      "lines": [
-      "Broyer avec du sel (éclate les membranes), filtrer, verser doucement de l’alcool froid : l’ADN apparaît en filaments blancs."
+      "Le vert de méthyle colore l’ADN : il est localisé dans le noyau.",
+      "Transformation bactérienne (Griffith, Avery) : des pneumocoques R (non virulents) vivants + S tués deviennent S virulents ; seul l’ADN des S (pas les protéines, pas l’ARN) transmet ce caractère.",
+      "L’ADN est le support de l’information génétique."
      ]
     },
     {
-     "h": "Gène et allèles",
+     "h": "III. Structure de l’ADN",
      "lines": [
-      "Gène : fragment d’ADN situé à un locus précis, codant une protéine (environ 20 000 gènes chez l’Homme).",
-      "Allèles : versions d’un même gène, l’une d’origine paternelle, l’autre maternelle."
+      "Polymère de nucléotides : phosphate + désoxyribose + base azotée (A, T, G, C).",
+      "Double hélice (Watson et Crick, 1953) : deux brins antiparallèles complémentaires reliés par leurs bases : A–T (2 liaisons H), G–C (3 liaisons H).",
+      "Chargaff : A = T et G = C ; (A + G)/(T + C) = 1.",
+      "La séquence des bases constitue le message génétique ; un gène est un segment d’ADN."
+     ]
+    },
+    {
+     "h": "IV. Réplication de l’ADN",
+     "lines": [
+      "En phase S de l’interphase, l’ADN se duplique : les deux brins se séparent et chacun sert de modèle (ADN polymérase).",
+      "Réplication semi-conservative (Meselson et Stahl) : chaque molécule fille contient un brin ancien et un brin nouveau."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Caryotype humain : 46 chromosomes (2n).",
-      "Nucléotide : phosphate + désoxyribose + base.",
-      "A–T et C–G ; brins antiparallèles.",
-      "Transformation bactérienne : l’ADN porte l’information.",
-      "Réplication semi-conservative."
+      "Homme : 2n = 46 (44 autosomes + XX ou XY).",
+      "ADN : double hélice, A–T et G–C.",
+      "Réplication semi-conservative en phase S."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Combien de chromosomes dans un gamète humain ?",
-      "→ Réponse : 23 (n).",
-      "Exemple 2 : Pourquoi l’ADNase empêche-t-elle la transformation des bactéries R en S ?",
-      "→ Réponse : Elle détruit l’ADN, qui est la substance responsable de la transformation."
+      "Un brin d’ADN a la séquence ATGCCGTA. Écrire le brin complémentaire.",
+      "Solution : TACGGCAT."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un brin d’ADN a la séquence ATG CCA TGA. Brin complémentaire ?",
-      "→ Solution : TAC GGT ACT."
+      "Un ADN contient 30 % d’adénine. Calculer les pourcentages de T, G et C.",
+      "Solution : T = 30 % ; G + C = 40 % ⇒ G = C = 20 %."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Des bactéries R reçoivent l’extrait de S tuées traité par une ADNase : elles restent R. Conclusion ?",
+      "Solution : l’ADN détruit ne transforme plus : c’est l’ADN qui porte l’information du caractère « capsule »."
      ]
     }
    ]
@@ -280,84 +248,62 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment une suite de 4 bases peut-elle commander l’ordre de 20 acides aminés ?"
+      "L’ADN reste dans le noyau, mais les protéines sont fabriquées dans le cytoplasme. Comment l’information passe-t-elle de l’un à l’autre ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Gène, protéine et phénotype",
      "lines": [
-      "Le phénotype dépend des protéines, dont la séquence d’acides aminés est codée par les gènes.",
-      "L’expression passe par l’ARN.",
-      "Les ARN sont formés de nucléotides comme l’ADN, mais leur sucre est le ribose (C₅H₁₀O₅), l’uracile (U) remplace la thymine, ils n’ont qu’un seul brin, sont plus courts et surtout localisés dans le cytoplasme.",
-      "Trois types : ARN messager (copie d’un gène), ARN de transfert (porte un acide aminé et un anticodon), ARN ribosomique (constituant des ribosomes).",
-      "Le code génétique est la correspondance entre les codons (triplets de nucléotides de l’ARNm) et les acides aminés : 4³ = 64 codons pour 20 acides aminés.",
-      "Il est redondant (dégénéré), univoque (un codon → un seul acide aminé), ponctué (AUG = codon d’initiation, méthionine ; UAA, UAG, UGA = codons stop) et universel."
+      "Le phénotype dépend des protéines (enzymes, hormones, protéines de structure).",
+      "Une protéine est une chaîne d’acides aminés dont l’ordre est codé par un gène.",
+      "Ex : drépanocytose : un acide aminé changé dans l’hémoglobine → globules rouges en faucille."
      ]
     },
     {
-     "h": "ADN et ARN",
-     "lines": [],
-     "table": [
-      [
-       "Caractère",
-       "ADN",
-       "ARN"
-      ],
-      [
-       "Sucre",
-       "désoxyribose",
-       "ribose"
-      ],
-      [
-       "Bases",
-       "A, T, G, C",
-       "A, U, G, C"
-      ],
-      [
-       "Brins",
-       "deux (double hélice)",
-       "un seul"
-      ],
-      [
-       "Localisation",
-       "noyau",
-       "surtout cytoplasme"
-      ]
-     ]
-    },
-    {
-     "h": "Propriétés du code",
+     "h": "II. Les ARN",
      "lines": [
-      "Redondant : plusieurs codons pour un même acide aminé.",
-      "Univoque : un codon → un seul acide aminé.",
-      "Ponctué : codon initiateur AUG et 3 codons stop.",
-      "Universel : le même chez tous les êtres vivants."
+      "Nucléotides à ribose ; base U (uracile) à la place de T ; un seul brin ; plus courts ; surtout dans le cytoplasme.",
+      "ARN messager (ARNm) : copie d’un gène, porte l’information vers les ribosomes.",
+      "ARN de transfert (ARNt) : porte un acide aminé et un anticodon.",
+      "ARN ribosomique (ARNr) : constituant des ribosomes."
+     ]
+    },
+    {
+     "h": "III. Le code génétique",
+     "lines": [
+      "Correspondance entre un codon (triplet de nucléotides de l’ARNm) et un acide aminé.",
+      "4³ = 64 codons pour 20 acides aminés : le code est redondant (plusieurs codons pour un même acide aminé).",
+      "AUG : codon initiateur (méthionine) ; UAA, UAG, UGA : codons stop (non-sens).",
+      "Le code est universel (le même chez presque tous les êtres vivants) et non chevauchant."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "ARN : ribose, uracile, un seul brin.",
-      "ARNm, ARNt, ARNr.",
-      "Codon = 3 nucléotides ; 64 codons.",
-      "Code : redondant, univoque, ponctué, universel.",
-      "AUG : initiation ; UAA, UAG, UGA : stop."
+      "Gène (ADN) → ARNm → protéine → phénotype.",
+      "Codon = 3 nucléotides = 1 acide aminé.",
+      "Code redondant, universel ; AUG début, UAA/UAG/UGA stop."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Combien de combinaisons de 3 bases avec 4 bases ?",
-      "→ Réponse : 4³ = 64 codons.",
-      "Exemple 2 : Quel ARN porte l’anticodon ?",
-      "→ Réponse : L’ARN de transfert (ARNt)."
+      "Comparer ADN et ARN (sucre, bases, nombre de brins, localisation).",
+      "Solution : ADN : désoxyribose, A T G C, deux brins, noyau ; ARN : ribose, A U G C, un brin, noyau et cytoplasme."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi le code génétique est-il dit « universel » ?",
-      "→ Solution : Parce qu’un même codon correspond au même acide aminé chez tous les êtres vivants ; une cellule peut lire un gène d’une autre espèce."
+      "Un ARNm compte 300 nucléotides entre AUG et le codon stop (exclu). Combien d’acides aminés dans la protéine ?",
+      "Solution : 300/3 = 100 codons ⇒ 100 acides aminés (dont la méthionine initiale)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi un gène humain peut-il être exprimé par une bactérie ?",
+      "Solution : le code génétique est universel : la bactérie lit les codons de la même façon."
      ]
     }
    ]
@@ -403,76 +349,54 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Où et comment la cellule fabrique-t-elle l’insuline à partir de son gène ?"
+      "Une cellule du pancréas fabrique de l’insuline à partir de l’information d’un gène. Quelles sont les étapes de cette fabrication ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. La transcription (noyau)",
      "lines": [
-      "La transcription a lieu dans le noyau : l’ARN polymérase se fixe au promoteur, ouvre la double hélice sur une courte portion et assemble des ribonucléotides complémentaires d’un seul brin de l’ADN (brin transcrit) ; on obtient un pré-ARNm qui subit une maturation (coiffe, épissage : excision des introns et assemblage des exons) puis l’ARNm sort par les pores nucléaires.",
-      "La traduction a lieu dans le cytoplasme, au niveau des ribosomes, et nécessite ARNm, ARNt, acides aminés, enzymes et énergie.",
-      "Initiation : les sous-unités du ribosome s’assemblent sur l’ARNm au codon AUG (méthionine).",
-      "Élongation : chaque ARNt, dont l’anticodon est complémentaire du codon lu, apporte son acide aminé ; des liaisons peptidiques s’établissent.",
-      "Terminaison : au codon stop (UAA, UAG, UGA), le ribosome se dissocie et la protéine est libérée.",
-      "Plusieurs ribosomes peuvent lire le même ARNm (polysome)."
+      "L’ARN polymérase se fixe au promoteur du gène et ouvre la double hélice.",
+      "Elle assemble des ribonucléotides complémentaires du brin transcrit (A→U, T→A, G→C, C→G).",
+      "Le pré-ARNm subit une maturation : épissage (élimination des introns, assemblage des exons).",
+      "L’ARNm mature sort du noyau par les pores nucléaires."
      ]
     },
     {
-     "h": "Deux étapes",
-     "lines": [],
-     "table": [
-      [
-       "Étape",
-       "Lieu",
-       "Matrice",
-       "Produit"
-      ],
-      [
-       "Transcription",
-       "noyau",
-       "un brin d’ADN",
-       "ARNm"
-      ],
-      [
-       "Traduction",
-       "cytoplasme (ribosomes)",
-       "ARNm",
-       "chaîne polypeptidique"
-      ]
-     ]
-    },
-    {
-     "h": "Étapes de la traduction",
+     "h": "II. La traduction (cytoplasme)",
      "lines": [
-      "1) Initiation : ribosome + ARNm + ARNt-méthionine au codon AUG.",
-      "2) Élongation : lecture codon par codon, liaison peptidique.",
-      "3) Terminaison : codon stop, libération de la protéine."
+      "Lieu : ribosomes (souvent groupés en polysomes) ; nécessite ARNm, ARNt chargés, acides aminés, enzymes, ATP.",
+      "Initiation : le ribosome s’assemble sur l’ARNm au codon AUG ; l’ARNt-méthionine s’y fixe.",
+      "Élongation : un ARNt dont l’anticodon est complémentaire du codon suivant apporte son acide aminé ; une liaison peptidique se forme ; le ribosome avance d’un codon.",
+      "Terminaison : au codon stop, la chaîne est libérée et le ribosome se dissocie."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Transcription : noyau, ARN polymérase, brin transcrit.",
-      "Maturation : épissage des introns.",
-      "Traduction : ribosome, ARNt, anticodon.",
-      "Initiation (AUG), élongation, terminaison (stop).",
-      "Liaison peptidique entre acides aminés."
+      "Transcription : ADN → ARNm (noyau, ARN polymérase).",
+      "Traduction : ARNm → protéine (ribosomes, ARNt).",
+      "Anticodon de l’ARNt complémentaire du codon de l’ARNm."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quel est l’anticodon de l’ARNt correspondant au codon GCU ?",
-      "→ Réponse : CGA.",
-      "Exemple 2 : Pourquoi un même ARNm peut-il donner 10 à 20 protéines ?",
-      "→ Réponse : Parce qu’il est lu simultanément ou successivement par plusieurs ribosomes avant d’être détruit."
+      "Brin transcrit de l’ADN : TAC CAA GGT ATT. Écrire l’ARNm.",
+      "Solution : AUG GUU CCA UAA."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Brin transcrit de l’ADN : TAC AAA CCG ATT. ARNm ?",
-      "→ Solution : AUG UUU GGC UAA → Met – Phe – Gly – stop."
+      "Traduire cet ARNm (AUG = Met, GUU = Val, CCA = Pro, UAA = stop).",
+      "Solution : Met – Val – Pro (UAA arrête la traduction)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Donner les anticodons des ARNt qui lisent les codons GUU et CCA.",
+      "Solution : CAA et GGU."
      ]
     }
    ]
@@ -517,73 +441,62 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment un nouvel allèle peut-il apparaître ?"
+      "Chez un drépanocytaire, un seul nucléotide est différent dans le gène de l’hémoglobine. Comment un si petit changement peut-il provoquer une maladie ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Définition",
      "lines": [
-      "Une mutation est une modification accidentelle et irréversible de la séquence des nucléotides de l’ADN ; elle crée un nouvel allèle et peut modifier la structure primaire, donc la forme et les propriétés, de la protéine.",
-      "Les mutations ponctuelles se produisent au hasard : substitution (un nucléotide remplacé par un autre), délétion ou insertion (décalage du cadre de lecture), inversion d’une séquence.",
-      "Conséquences : mutation silencieuse (même acide aminé grâce à la redondance du code), faux-sens (un acide aminé différent), non-sens (apparition d’un codon stop : chaîne raccourcie), neutre (acide aminé changé sans effet sur l’activité).",
-      "La variabilité de l’information génétique est due aux mutations."
+      "Mutation : modification accidentelle, rare et héréditaire de la séquence des nucléotides de l’ADN.",
+      "Elle crée un nouvel allèle et peut modifier la protéine (structure, forme, fonction).",
+      "Agents mutagènes : rayons UV, X, radioactivité, certaines substances chimiques."
      ]
     },
     {
-     "h": "Conséquences d’une substitution",
-     "lines": [],
-     "table": [
-      [
-       "Type",
-       "Effet sur la protéine"
-      ],
-      [
-       "Silencieuse",
-       "même acide aminé"
-      ],
-      [
-       "Faux-sens",
-       "un acide aminé remplacé"
-      ],
-      [
-       "Non-sens",
-       "codon stop : chaîne plus courte"
-      ],
-      [
-       "Neutre",
-       "acide aminé changé, activité conservée"
-      ]
-     ]
-    },
-    {
-     "h": "Correction",
+     "h": "II. Types de mutations ponctuelles",
      "lines": [
-      "(Correction : p. 30, une mutation non-sens ne change pas « un seul acide aminé » : elle fait apparaître un codon stop et raccourcit la chaîne.)"
+      "Substitution : un nucléotide est remplacé par un autre.",
+      "Délétion : perte d’un nucléotide ; insertion (addition) : ajout d’un nucléotide : décalage du cadre de lecture.",
+      "Inversion : retournement d’une séquence."
+     ]
+    },
+    {
+     "h": "III. Conséquences",
+     "lines": [
+      "Silencieuse : le nouveau codon code le même acide aminé (redondance du code).",
+      "Faux-sens : un acide aminé différent (ex. drépanocytose : Glu → Val).",
+      "Non-sens : apparition d’un codon stop : protéine raccourcie.",
+      "Décalage du cadre : tous les acides aminés suivants changent.",
+      "Les mutations des cellules germinales sont transmises à la descendance."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Mutation : modification accidentelle et irréversible de l’ADN.",
-      "Substitution, délétion, insertion, inversion.",
-      "Silencieuse, faux-sens, non-sens, neutre.",
-      "Délétion/insertion : décalage du cadre de lecture."
+      "Mutation : changement de séquence d’ADN → nouvel allèle.",
+      "Substitution, délétion, insertion.",
+      "Silencieuse, faux-sens, non-sens, décalage."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi une délétion d’un nucléotide est-elle souvent grave ?",
-      "→ Réponse : Elle décale le cadre de lecture : tous les codons suivants changent.",
-      "Exemple 2 : UAC (Tyr) devient UAA. Type de mutation ?",
-      "→ Réponse : Non-sens : UAA est un codon stop."
+      "ARNm normal : GAG (Glu) ; ARNm muté : GUG (Val). Type de mutation et conséquence ?",
+      "Solution : substitution A → U (faux-sens) : Glu remplacé par Val : hémoglobine S (drépanocytose)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Le codon GAA (Glu) devient GAG. Conséquence ?",
-      "→ Solution : GAG code aussi Glu : mutation silencieuse."
+      "Le codon UAC (Tyr) devient UAA. Conséquence ?",
+      "Solution : mutation non-sens : UAA est un codon stop : protéine raccourcie, souvent non fonctionnelle."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Le codon CUU (Leu) devient CUC (Leu). Conséquence ?",
+      "Solution : mutation silencieuse : même acide aminé grâce à la redondance du code."
      ]
     }
    ]
@@ -629,84 +542,68 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment fait-on fabriquer de l’insuline humaine par une bactérie ?"
+      "Les diabétiques sont traités avec de l’insuline humaine fabriquée par des bactéries. Comment fait-on produire une protéine humaine à une bactérie ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Principe",
      "lines": [
-      "Le génie génétique est l’ensemble des techniques de biologie moléculaire permettant d’identifier, d’isoler, de modifier, de cloner et de transférer de façon contrôlée des gènes.",
-      "Comme l’ADN et le code génétique sont universels, un gène d’une espèce peut s’exprimer dans une autre : c’est la transgénèse, qui produit des organismes génétiquement modifiés (OGM).",
-      "Outils : enzymes de restriction (coupent l’ADN à des séquences précises, ex.",
-      "EcoRI entre G et A de GAATTC, donnant des extrémités cohésives ou franches) ; ADN ligase (soude les fragments, consomme de l’ATP) ; ADN polymérases ; transcriptase inverse (ARN → ADNc) ; plasmides (petits ADN circulaires bactériens, vecteurs de clonage) ; virus modifiés ; sondes moléculaires marquées.",
-      "Étapes (insuline) : extraire le gène humain, ouvrir un plasmide d’Escherichia coli avec la même enzyme de restriction, insérer le gène (ligase), réintroduire le plasmide recombiné dans la bactérie, cultiver (clonage) puis récolter l’insuline.",
-      "Applications : médecine (insuline, hormone de croissance, vaccins), agriculture, environnement, recherche."
+      "Génie génétique : techniques permettant d’isoler, couper, coller, cloner et transférer des gènes.",
+      "Possible car l’ADN et le code génétique sont universels.",
+      "Transgénèse : introduction d’un gène étranger ; on obtient un OGM (organisme génétiquement modifié)."
      ]
     },
     {
-     "h": "Étapes du transfert d’un gène",
+     "h": "II. Les outils",
      "lines": [
-      "1) Isoler le gène d’intérêt (enzyme de restriction).",
-      "2) Ouvrir le plasmide vecteur avec la même enzyme.",
-      "3) Recombiner : insérer le gène, souder par la ligase.",
-      "4) Transformer la bactérie hôte et la cultiver (clonage).",
-      "5) Sélectionner et récupérer la protéine produite."
+      "Enzymes de restriction : coupent l’ADN au niveau de séquences précises (EcoRI : G^AATTC) en donnant des extrémités cohésives.",
+      "ADN ligase : soude les fragments d’ADN (consomme de l’ATP).",
+      "Transcriptase inverse : fabrique un ADN complémentaire (ADNc) à partir d’un ARNm (gène sans introns).",
+      "Vecteurs : plasmides (petits ADN circulaires bactériens) ou virus."
      ]
     },
     {
-     "h": "Outils",
-     "lines": [],
-     "table": [
-      [
-       "Outil",
-       "Rôle"
-      ],
-      [
-       "Enzyme de restriction",
-       "couper l’ADN à un site précis"
-      ],
-      [
-       "ADN ligase",
-       "souder deux fragments"
-      ],
-      [
-       "Transcriptase inverse",
-       "ARN → ADN complémentaire"
-      ],
-      [
-       "Plasmide / virus",
-       "vecteur du gène"
-      ],
-      [
-       "Sonde",
-       "repérer une séquence"
-      ]
+     "h": "III. Étapes du transfert",
+     "lines": [
+      "1) Isoler le gène (enzyme de restriction ou ADNc).",
+      "2) Couper le plasmide par la même enzyme et y insérer le gène avec la ligase : plasmide recombiné.",
+      "3) Introduire le plasmide dans la bactérie (transformation).",
+      "4) Sélectionner les bactéries transformées (gène de résistance à un antibiotique) et les cultiver : elles produisent la protéine."
+     ]
+    },
+    {
+     "h": "IV. Applications et risques",
+     "lines": [
+      "Médicaments (insuline, hormone de croissance, vaccins), plantes résistantes (maïs Bt), thérapie génique.",
+      "Risques : dissémination de gènes, effets sur la santé et l’environnement : nécessité d’une réglementation."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Génie génétique : isoler, couper, coller, transférer des gènes.",
-      "Enzymes de restriction et ligase.",
-      "Plasmide = vecteur.",
-      "Transgénèse → OGM.",
-      "Insuline produite par E. coli."
+      "Enzyme de restriction (couper), ligase (coller), plasmide (vecteur).",
+      "Transgénèse → OGM."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce qu’un OGM ?",
-      "→ Réponse : Un organisme dont le patrimoine génétique a été modifié par l’introduction d’un gène étranger (transgène).",
-      "Exemple 2 : Citer deux applications médicales du génie génétique.",
-      "→ Réponse : Production d’insuline et d’hormone de croissance (ou de vaccins)."
+      "Pourquoi utilise-t-on la même enzyme de restriction pour couper le gène et le plasmide ?",
+      "Solution : pour obtenir des extrémités cohésives complémentaires qui s’assemblent."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi utilise-t-on la même enzyme de restriction pour le gène et le plasmide ?",
-      "→ Solution : Pour obtenir des extrémités cohésives complémentaires qui s’assemblent ; la ligase les soude."
+      "Pourquoi insère-t-on dans une bactérie l’ADNc de l’insuline plutôt que le gène humain ?",
+      "Solution : la bactérie ne sait pas éliminer les introns ; l’ADNc, obtenu à partir de l’ARNm mature, n’en contient pas."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Le plasmide porte un gène de résistance à l’ampicilline. À quoi sert-il ?",
+      "Solution : sur un milieu avec ampicilline, seules les bactéries ayant reçu le plasmide survivent : sélection des bactéries transformées."
      ]
     }
    ]
@@ -751,77 +648,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment une cellule-œuf devient-elle un organisme de milliards de cellules identiques ?"
+      "Nous provenons d’une seule cellule, l’œuf, et notre corps contient des milliards de cellules ayant les mêmes chromosomes. Comment ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Les phases de la mitose",
      "lines": [
-      "La mitose est une division conforme : une cellule mère donne deux cellules filles génétiquement identiques.",
-      "Prophase : la chromatine se condense en chromosomes à deux chromatides réunies par le centromère ; l’enveloppe nucléaire et le nucléole disparaissent ; le fuseau se forme.",
-      "Métaphase : chromosomes condensés au maximum, alignés sur la plaque équatoriale.",
-      "Anaphase : clivage des centromères, les chromatides sœurs migrent vers les pôles opposés (ascension polaire).",
-      "Télophase : décondensation, réapparition de l’enveloppe nucléaire et du nucléole, disparition du fuseau, division du cytoplasme.",
-      "Le cycle cellulaire = interphase (G1, S, G2) + mitose.",
-      "En phase S, l’ADN se réplique : la quantité d’ADN passe de q à 2q (chromosomes à deux chromatides) ; elle revient à q à la fin de la mitose."
+      "Prophase : la chromatine se condense en chromosomes à deux chromatides ; l’enveloppe nucléaire et le nucléole disparaissent ; le fuseau se forme.",
+      "Métaphase : chromosomes très condensés alignés sur la plaque équatoriale (moment idéal pour le caryotype).",
+      "Anaphase : les centromères se clivent ; les chromatides sœurs migrent vers les pôles opposés.",
+      "Télophase : décondensation, réapparition des noyaux, disparition du fuseau, division du cytoplasme (cytodiérèse).",
+      "Cellule animale : étranglement ; cellule végétale : formation d’une paroi (phragmoplaste)."
      ]
     },
     {
-     "h": "Phases de la mitose",
-     "lines": [],
-     "table": [
-      [
-       "Phase",
-       "Événements"
-      ],
-      [
-       "Prophase",
-       "condensation, disparition de l’enveloppe nucléaire, fuseau"
-      ],
-      [
-       "Métaphase",
-       "plaque équatoriale"
-      ],
-      [
-       "Anaphase",
-       "séparation et migration des chromatides"
-      ],
-      [
-       "Télophase",
-       "décondensation, deux noyaux, cytodiérèse"
-      ]
-     ]
-    },
-    {
-     "h": "Quantité d’ADN",
+     "h": "II. Le cycle cellulaire",
      "lines": [
-      "G1 : q ; phase S : q → 2q ; G2 et mitose : 2q ; fin de télophase : q dans chaque cellule fille."
+      "Cycle = interphase + mitose.",
+      "Interphase : G1 (croissance), S (réplication de l’ADN), G2 (préparation de la division).",
+      "Quantité d’ADN : q en G1 → 2q après S → q dans chaque cellule fille."
+     ]
+    },
+    {
+     "h": "III. Rôle",
+     "lines": [
+      "Division conforme : deux cellules filles identiques entre elles et à la cellule mère (même nombre de chromosomes, même information).",
+      "Assure la croissance, le renouvellement des tissus et la réparation."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Mitose : 1 cellule → 2 cellules identiques.",
       "Prophase, métaphase, anaphase, télophase.",
-      "Anaphase : séparation des chromatides.",
-      "Phase S : réplication (q → 2q).",
-      "Cycle = interphase + mitose."
+      "Phase S : réplication ; ADN q → 2q → q.",
+      "Mitose : conservation de l’information génétique."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : À quelle phase les chromosomes sont-ils le mieux visibles ?",
-      "→ Réponse : En métaphase.",
-      "Exemple 2 : Que se passe-t-il pendant la phase S ?",
-      "→ Réponse : La réplication de l’ADN : chaque chromosome passe à deux chromatides."
+      "Une cellule à 2n = 8 entre en mitose. Nombre de chromosomes et de chromatides en métaphase et dans chaque cellule fille ?",
+      "Solution : métaphase : 8 chromosomes, 16 chromatides ; cellule fille : 8 chromosomes à une chromatide."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Une cellule à 2n = 46 entre en mitose. Nombre de chromosomes de chaque cellule fille ?",
-      "→ Solution : 46 chromosomes (à une chromatide) : la mitose conserve le nombre."
+      "La quantité d’ADN d’une cellule passe de 6 pg à 12 pg puis revient à 6 pg. Expliquer.",
+      "Solution : doublement en phase S (réplication), puis partage égal entre les deux cellules filles lors de la mitose."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Dans une racine d’oignon, on observe des chromosomes alignés au centre de la cellule. Quelle phase ?",
+      "Solution : la métaphase."
      ]
     }
    ]
@@ -867,74 +748,58 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment deux gamètes à 23 chromosomes donnent-ils un individu à 46 chromosomes ?"
+      "Les cellules du corps ont 46 chromosomes, l’œuf aussi. Comment les gamètes n’en ont-ils que 23, et pourquoi frères et sœurs sont-ils différents ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. La méiose",
      "lines": [
-      "La méiose est une succession de deux divisions qui transforme une cellule diploïde (2n) en quatre cellules haploïdes (n) : les gamètes.",
-      "Division I (réductionnelle) : en prophase I, les homologues s’apparient en n bivalents (tétrades) et forment des chiasmas ; en métaphase I, les bivalents se placent de part et d’autre du plan équatorial ; en anaphase I, les chromosomes homologues se séparent (2n → n).",
-      "Division II (équationnelle) : comme une mitose, les chromatides sœurs se séparent.",
-      "Brassage intrachromosomique : au niveau des chiasmas, le crossing-over échange des morceaux de chromatides entre homologues (prophase I).",
-      "Brassage interchromosomique : en anaphase I, chaque paire se sépare au hasard indépendamment des autres : un humain peut produire plus de 8 millions (2²³) de gamètes différents."
+      "Deux divisions successives précédées d’une seule réplication : une cellule 2n → quatre cellules n.",
+      "Division I (réductionnelle) : prophase I : appariement des homologues en bivalents (tétrades), chiasmas ; métaphase I : bivalents de part et d’autre de la plaque équatoriale ; anaphase I : séparation des homologues ; télophase I : deux cellules à n chromosomes à deux chromatides.",
+      "Division II (équationnelle) : comme une mitose : séparation des chromatides : quatre cellules à n chromosomes à une chromatide."
      ]
     },
     {
-     "h": "Méiose I et II",
-     "lines": [],
-     "table": [
-      [
-       "Phase",
-       "Division I",
-       "Division II"
-      ],
-      [
-       "Prophase",
-       "appariement, bivalents, chiasmas",
-       "brève"
-      ],
-      [
-       "Métaphase",
-       "bivalents de part et d’autre de l’équateur",
-       "chromosomes sur la plaque équatoriale"
-      ],
-      [
-       "Anaphase",
-       "séparation des homologues (2n → n)",
-       "séparation des chromatides"
-      ],
-      [
-       "Résultat",
-       "2 cellules n (2 chromatides)",
-       "4 cellules n (1 chromatide)"
-      ]
+     "h": "II. Le brassage génétique",
+     "lines": [
+      "Brassage interchromosomique (anaphase I) : répartition au hasard des chromosomes homologues : 2ⁿ combinaisons (2²³ chez l’Homme).",
+      "Brassage intrachromosomique (prophase I) : crossing-over au niveau des chiasmas : échange de portions de chromatides entre homologues.",
+      "Résultat : gamètes génétiquement différents."
+     ]
+    },
+    {
+     "h": "III. Comparaison mitose / méiose",
+     "lines": [
+      "Mitose : 1 division, 2 cellules 2n identiques, pas d’appariement.",
+      "Méiose : 2 divisions, 4 cellules n différentes, appariement et crossing-over."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Méiose : 2n → 4 cellules n.",
-      "Division I réductionnelle : séparation des homologues.",
-      "Division II équationnelle : séparation des chromatides.",
-      "Crossing-over : brassage intrachromosomique.",
-      "Anaphase I : brassage interchromosomique (2ⁿ combinaisons)."
+      "Méiose : 2n → n ; division I réductionnelle, II équationnelle.",
+      "Brassages inter- et intrachromosomique ⇒ diversité des gamètes."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi la méiose est-elle une division non conforme ?",
-      "→ Réponse : Les cellules filles sont haploïdes et génétiquement différentes de la cellule mère.",
-      "Exemple 2 : Quand a lieu le crossing-over ?",
-      "→ Réponse : En prophase I, au niveau des chiasmas."
+      "Combien de types de gamètes une cellule à 2n = 6 peut-elle produire par le seul brassage interchromosomique ?",
+      "Solution : 2³ = 8."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Combien de gamètes différents (sans crossing-over) pour 2n = 6 ?",
-      "→ Solution : 2³ = 8 combinaisons."
+      "Pour 2n = 4, donner le nombre de chromosomes et de chromatides en métaphase I et en fin de méiose.",
+      "Solution : métaphase I : 4 chromosomes (2 bivalents), 8 chromatides ; fin : 2 chromosomes à une chromatide par cellule."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle phase de la méiose rend la division « réductionnelle » ? Pourquoi ?",
+      "Solution : l’anaphase I, car les chromosomes homologues se séparent : chaque cellule n’en reçoit qu’un de chaque paire."
      ]
     }
    ]
@@ -980,49 +845,54 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi deux frères n’ont-ils pas le même patrimoine génétique ?"
+      "Chez l’oursin, des millions de spermatozoïdes entourent l’ovule, mais un seul y pénètre. Comment la fécondation se déroule-t-elle ?"
      ]
     },
     {
-     "h": "Étapes chez l’oursin",
+     "h": "I. Les étapes (oursin, fécondation externe)",
      "lines": [
-      "1) Attraction des spermatozoïdes (fertilisines).",
-      "2) Réaction acrosomique et cône de fécondation.",
-      "3) Activation de l’ovule : membrane de fécondation.",
-      "4) Rapprochement et fusion des pronucléi : zygote 2n.",
-      "5) Première mitose de segmentation."
+      "Attraction : l’ovule libère des substances (fertilisines) : chimiotactisme positif.",
+      "Réaction acrosomique : l’acrosome libère des enzymes qui digèrent les enveloppes de l’ovule.",
+      "Pénétration d’un seul spermatozoïde (cône de fécondation).",
+      "Activation de l’ovule : formation de la membrane de fécondation qui empêche la polyspermie.",
+      "Caryogamie : fusion des pronucléi mâle et femelle → cellule-œuf (zygote)."
      ]
     },
     {
-     "h": "Rôles de la fécondation",
+     "h": "II. Conséquences",
      "lines": [
-      "Rétablir la diploïdie ; transmettre les caractères des deux parents ; activer l’œuf ; augmenter la diversité génétique."
+      "Rétablissement de la diploïdie : n + n = 2n (n chromosomes paternels, n maternels).",
+      "Détermination du sexe : spermatozoïde X → XX (fille) ; spermatozoïde Y → XY (garçon).",
+      "Brassage : union au hasard des gamètes ⇒ œuf unique."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Chimiotactisme, réaction acrosomique, pénétration.",
-      "Membrane de fécondation : un seul spermatozoïde.",
-      "Caryogamie : n + n = 2n.",
-      "X + X → fille ; X + Y → garçon.",
-      "Fécondation au hasard : diversité."
+      "Fécondation : union d’un gamète mâle et d’un gamète femelle → zygote 2n.",
+      "Membrane de fécondation : empêche la polyspermie.",
+      "Le spermatozoïde détermine le sexe."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce que la caryogamie ?",
-      "→ Réponse : La fusion des noyaux (pronucléi) mâle et femelle.",
-      "Exemple 2 : Qui détermine le sexe chez l’Homme ?",
-      "→ Réponse : Le spermatozoïde (X ou Y)."
+      "Pourquoi la fécondation est-elle dite « externe » chez l’oursin ?",
+      "Solution : les gamètes sont libérés dans l’eau de mer où se fait la rencontre."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un ovule humain (n = 23) est fécondé par un spermatozoïde Y. Formule de l’œuf ?",
-      "→ Solution : 2n = 46, XY : un garçon."
+      "Quelle est la probabilité qu’un enfant soit un garçon ? Justifier.",
+      "Solution : 1/2 : l’homme produit autant de spermatozoïdes X que Y ; l’ovule porte toujours X."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un ovule de chromosomes n = 23 est fécondé. Combien de chromosomes a le zygote ? D’où viennent-ils ?",
+      "Solution : 46 : 23 du père (spermatozoïde) et 23 de la mère (ovule)."
      ]
     }
    ]
@@ -1067,69 +937,56 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Chez une fougère, la plante que l’on voit est-elle haploïde ou diploïde ?"
+      "Chez l’Homme, l’individu est diploïde ; chez certaines algues, il est haploïde. Comment représenter ces différences ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Alternance méiose – fécondation",
      "lines": [
-      "L’alternance méiose–fécondation assure la stabilité du nombre de chromosomes d’une espèce : la méiose fait passer de 2n à n, la fécondation rétablit 2n.",
-      "Elle définit deux phases : l’haplophase (n) et la diplophase (2n).",
-      "Cycle diplophasique : l’individu est diploïde, seuls les gamètes sont haploïdes (Homme, animaux, Fucus).",
-      "Cycle haplophasique : l’individu est haploïde, seul le zygote est diploïde ; la méiose suit immédiatement la fécondation (Spirogyre, algue verte qui se reproduit par conjugaison quand les conditions deviennent défavorables).",
-      "Cycle haplo-diplophasique : alternance de deux générations, un sporophyte diploïde et un gamétophyte haploïde (Polypode : la fougère est le sporophyte ; ses spores germent en un prothalle haploïde portant anthéridies et archégones)."
+      "La méiose fait passer de 2n à n ; la fécondation rétablit 2n : le nombre de chromosomes de l’espèce reste constant.",
+      "Haplophase : phase à n chromosomes ; diplophase : phase à 2n."
      ]
     },
     {
-     "h": "Trois cycles",
-     "lines": [],
-     "table": [
-      [
-       "Cycle",
-       "Phase dominante",
-       "Exemple"
-      ],
-      [
-       "Diplophasique",
-       "diploïde (2n)",
-       "Homme, Fucus"
-      ],
-      [
-       "Haplophasique",
-       "haploïde (n)",
-       "Spirogyre"
-      ],
-      [
-       "Haplo-diplophasique",
-       "alternance sporophyte 2n / gamétophyte n",
-       "Polypode"
-      ]
+     "h": "II. Les trois types de cycles",
+     "lines": [
+      "Cycle diplophasique : l’individu est diploïde, seuls les gamètes sont haploïdes ; méiose juste avant la fécondation (Homme, animaux, Fucus).",
+      "Cycle haplophasique : l’individu est haploïde, seul le zygote est diploïde ; méiose juste après la fécondation (Spirogyre, conjugaison).",
+      "Cycle haplo-diplophasique : alternance d’un sporophyte (2n) et d’un gamétophyte (n) (fougère, mousses, plantes à fleurs)."
+     ]
+    },
+    {
+     "h": "III. Représentation",
+     "lines": [
+      "On dessine un cycle avec deux arcs : haplophase (n) et diplophase (2n), séparés par la fécondation et la méiose."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "Méiose : 2n → n ; fécondation : n → 2n.",
-      "Haplophase / diplophase.",
-      "Diplophasique : Homme, Fucus.",
-      "Haplophasique : Spirogyre.",
-      "Haplo-diplophasique : Polypode (fougère)."
+      "Diplophasique (Homme), haplophasique (Spirogyre), haplo-diplophasique (fougère)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Le prothalle du Polypode est-il haploïde ou diploïde ?",
-      "→ Réponse : Haploïde (n) : c’est le gamétophyte.",
-      "Exemple 2 : Quel est le rôle de l’alternance méiose–fécondation ?",
-      "→ Réponse : Maintenir constant le nombre de chromosomes de l’espèce."
+      "Chez la Spirogyre, la méiose suit immédiatement la formation du zygote. Type de cycle ?",
+      "Solution : cycle haplophasique (seul le zygote est diploïde)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Dans quel cycle la méiose suit-elle immédiatement la fécondation ?",
-      "→ Solution : Dans le cycle haplophasique (ex. la Spirogyre)."
+      "Chez la fougère, la plante feuillée est 2n et le prothalle est n. Type de cycle ?",
+      "Solution : cycle haplo-diplophasique (deux générations : sporophyte 2n, gamétophyte n)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Représenter le cycle de l’Homme en indiquant méiose, fécondation, haplophase et diplophase.",
+      "Solution : individu 2n → méiose → gamètes n (haplophase courte) → fécondation → zygote 2n → individu 2n (diplophase longue)."
      ]
     }
    ],
@@ -1219,93 +1076,53 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi la glycémie reste-t-elle proche de 1 g/L même après un repas ou une nuit de jeûne ?"
+      "Nous mangeons quelques fois par jour, mais nos cellules consomment du glucose en permanence. Pourquoi le taux de glucose du sang reste-t-il presque constant ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. La glycémie",
      "lines": [
-      "La glycémie est le taux de glucose dans le plasma ; chez le sujet normal elle est voisine de 1 g/L (5,5 mmol/L) : à jeun ≤ 1,1 g/L, deux heures après un repas < 1,40 g/L, sans glycosurie (glucose dans l’urine).",
-      "Elle varie peu (0,65 à 1,2 g/L) malgré les apports et la consommation permanente : il existe donc un système de régulation.",
-      "Expérience du foie lavé (Claude Bernard, 1855) : un foie lavé à l’eau froide ne contient plus de sucre, mais quelques heures après, il en contient de nouveau : le foie contient une réserve, le glycogène, qu’il transforme en glucose.",
-      "Après ablation du foie, la glycémie d’un chien à jeun chute de 1 à 0,5 g/L en 90 min (coma puis mort) ; une perfusion de glucose le ranime temporairement.",
-      "Le foie stocke le glucose en glycogène (glycogénogenèse), le libère (glycogénolyse) et en fabrique à partir d’acides aminés ou de glycérol (néoglucogenèse)."
+      "Glycémie : taux de glucose dans le plasma ; normale ≈ 1 g/L (5,5 mmol/L).",
+      "À jeun ≤ 1,1 g/L ; 2 h après un repas < 1,4 g/L ; pas de glucose dans l’urine (glycosurie nulle).",
+      "Elle varie peu (0,65 à 1,2 g/L) : elle est régulée.",
+      "Hyperglycémie : glycémie trop élevée ; hypoglycémie : trop basse (malaise, coma)."
      ]
     },
     {
-     "h": "Valeurs de référence",
-     "lines": [],
-     "table": [
-      [
-       "Statut",
-       "Glycémie à jeun",
-       "2 h après le repas",
-       "Glycosurie"
-      ],
-      [
-       "Normal",
-       "≤ 1,1 g/L",
-       "< 1,40 g/L",
-       "0"
-      ],
-      [
-       "Intolérance au glucose",
-       "1,1 à 1,26 g/L",
-       "1,40 à 2,00 g/L",
-       "possible"
-      ]
-     ]
-    },
-    {
-     "h": "Hépatectomie (chien à jeun)",
-     "lines": [],
-     "table": [
-      [
-       "Temps (min)",
-       "0",
-       "15",
-       "30",
-       "45",
-       "60",
-       "75",
-       "90"
-      ],
-      [
-       "Glycémie (g/L)",
-       "1",
-       "0,88",
-       "0,76",
-       "0,70",
-       "0,60",
-       "0,55",
-       "0,50"
-      ]
+     "h": "II. Rôle du foie",
+     "lines": [
+      "Expérience du foie lavé (Claude Bernard) : un foie lavé ne contient plus de sucre, mais quelques heures plus tard il en contient de nouveau : il a transformé une réserve, le glycogène, en glucose.",
+      "Après ablation du foie, la glycémie d’un chien à jeun chute (coma puis mort) ; une perfusion de glucose le maintient en vie.",
+      "Le sang de la veine sus-hépatique est plus riche en glucose que celui de la veine porte pendant le jeûne : le foie libère du glucose.",
+      "Glycogénogenèse : glucose → glycogène (après un repas) ; glycogénolyse : glycogène → glucose (jeûne) ; néoglucogenèse : fabrication de glucose à partir d’acides aminés, glycérol, lactate."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "Glycémie normale ≈ 1 g/L.",
-      "Hyperglycémie > 1,1 g/L à jeun ; hypoglycémie : déficit.",
-      "Glycosurie : glucose dans l’urine.",
-      "Foie : glycogénogenèse, glycogénolyse, néoglucogenèse.",
-      "Sans foie : hypoglycémie mortelle."
+      "Le foie stocke le glucose (glycogène) et le libère à la demande."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce que la glycogénolyse ?",
-      "→ Réponse : L’hydrolyse du glycogène en glucose, qui libère du glucose dans le sang.",
-      "Exemple 2 : Que montre l’hépatectomie ?",
-      "→ Réponse : Que le foie est indispensable au maintien de la glycémie."
+      "Convertir 0,9 g/L de glucose en mmol/L (M = 180 g/mol).",
+      "Solution : 0,9/180 = 0,005 mol/L = 5 mmol/L."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi le foie lavé contient-il de nouveau du glucose quelques heures plus tard ?",
-      "→ Solution : Le glycogène, non soluble, est resté dans le foie et s’est hydrolysé en glucose (glycogénolyse)."
+      "Pourquoi le foie lavé contient-il de nouveau du sucre quelques heures plus tard ?",
+      "Solution : le glycogène qu’il contenait a été hydrolysé en glucose (glycogénolyse)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Chez un chien à jeun, comparer la glycémie de la veine porte et celle de la veine sus-hépatique. Conclusion ?",
+      "Solution : plus élevée dans la veine sus-hépatique : le foie libère du glucose dans le sang."
      ]
     }
    ]
@@ -1351,86 +1168,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi un chien sans pancréas devient-il diabétique ?"
+      "En 1889, on retire le pancréas d’un chien pour étudier la digestion ; on découvre par hasard qu’il devient diabétique. Pourquoi ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Double fonction du pancréas",
      "lines": [
-      "L’ablation totale du pancréas (Minkowski et von Mering, 1889) provoque des troubles digestifs et une hyperglycémie avec glycosurie (diabète).",
-      "La ligature du canal pancréatique donne seulement des troubles digestifs : les acini dégénèrent mais les îlots restent intacts et il n’y a pas de diabète.",
-      "L’alloxane détruit les îlots de Langerhans et donne un diabète sans troubles digestifs.",
-      "La greffe d’un pancréas au cou d’un chien dépancréaté corrige sa glycémie : le pancréas agit par voie sanguine.",
-      "Banting et Best (1921) font chuter la glycémie de chiens diabétiques avec des extraits pancréatiques.",
-      "Le pancréas a donc une double fonction : exocrine (acini, suc pancréatique) et endocrine (îlots de Langerhans : cellules β → insuline, cellules α → glucagon).",
-      "L’insuline est hypoglycémiante : elle favorise l’entrée et le stockage du glucose (foie, muscles, tissu adipeux).",
-      "Le glucagon est hyperglycémiant : il stimule la glycogénolyse hépatique.",
-      "Ce sont des hormones antagonistes.",
-      "Une hormone est une substance sécrétée par une glande endocrine, transportée par le sang, qui agit sur des cellules cibles munies de récepteurs.",
-      "Le rein participe aussi (néoglucogenèse, réabsorption du glucose).",
-      "Autres hormones hyperglycémiantes : adrénaline, cortisol, hormone de croissance."
+      "Ablation totale : troubles digestifs + hyperglycémie et glycosurie (diabète).",
+      "Ligature du canal pancréatique : seulement troubles digestifs (les acini dégénèrent, les îlots restent) : pas de diabète.",
+      "Greffe de pancréas sous la peau du cou d’un chien sans pancréas : glycémie normale : le pancréas agit par voie sanguine.",
+      "Fonction exocrine : acini → suc pancréatique (digestion) ; fonction endocrine : îlots de Langerhans → hormones dans le sang."
      ]
     },
     {
-     "h": "Expériences sur le pancréas",
-     "lines": [],
-     "table": [
-      [
-       "Expérience",
-       "Résultat",
-       "Conclusion"
-      ],
-      [
-       "Pancréatectomie",
-       "troubles digestifs + diabète",
-       "le pancréas régule la glycémie"
-      ],
-      [
-       "Ligature du canal",
-       "troubles digestifs, pas de diabète",
-       "rôle des îlots, non des acini"
-      ],
-      [
-       "Alloxane",
-       "diabète sans troubles digestifs",
-       "les îlots sont indispensables"
-      ],
-      [
-       "Greffe au cou",
-       "glycémie corrigée",
-       "action par voie sanguine (hormone)"
-      ],
-      [
-       "Extraits (Banting et Best)",
-       "baisse de la glycémie",
-       "l’insuline est hypoglycémiante"
-      ]
+     "h": "II. Les hormones pancréatiques",
+     "lines": [
+      "Cellules β → insuline : hormone hypoglycémiante (stockage du glucose en glycogène, entrée du glucose dans les cellules, lipogenèse).",
+      "Cellules α → glucagon : hormone hyperglycémiante (glycogénolyse hépatique, néoglucogenèse).",
+      "Autres hormones hyperglycémiantes : adrénaline, cortisol."
+     ]
+    },
+    {
+     "h": "III. Rôle du rein",
+     "lines": [
+      "Le glucose filtré est réabsorbé en totalité tant que la glycémie est inférieure au seuil rénal (≈ 1,8 g/L).",
+      "Au-delà, le glucose passe dans l’urine (glycosurie), avec une grande quantité d’eau (polyurie)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Pancréas exocrine (acini) et endocrine (îlots).",
-      "Insuline (cellules β) : hypoglycémiante.",
-      "Glucagon (cellules α) : hyperglycémiant.",
-      "Hormone : glande endocrine → sang → cellules cibles.",
-      "Rein : néoglucogenèse et réabsorption."
+      "Pancréas exocrine (acini) et endocrine (îlots de Langerhans).",
+      "Insuline (β) hypoglycémiante ; glucagon (α) hyperglycémiant.",
+      "Seuil rénal du glucose ≈ 1,8 g/L."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelles cellules sécrètent l’insuline ?",
-      "→ Réponse : Les cellules β des îlots de Langerhans.",
-      "Exemple 2 : Pourquoi dit-on que l’insuline et le glucagon sont antagonistes ?",
-      "→ Réponse : L’une fait baisser la glycémie, l’autre la fait monter."
+      "Pourquoi la ligature du canal pancréatique ne provoque-t-elle pas de diabète ?",
+      "Solution : les îlots de Langerhans restent intacts et déversent toujours l’insuline dans le sang."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "La ligature du canal pancréatique provoque-t-elle un diabète ? Pourquoi ?",
-      "→ Solution : Non : seuls les acini dégénèrent ; les îlots de Langerhans continuent de sécréter l’insuline dans le sang."
+      "Une personne a une glycémie de 2,5 g/L. Y aura-t-il du glucose dans ses urines ?",
+      "Solution : oui, la glycémie dépasse le seuil rénal (≈ 1,8 g/L)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que montre l’expérience de la greffe de pancréas au cou ?",
+      "Solution : le pancréas agit par une substance transportée par le sang (hormone), sans connexion nerveuse ni canal."
      ]
     }
    ]
@@ -1476,76 +1267,69 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Un test montre une glycémie à jeun de 1,8 g/L. Que conclure ?"
+      "Après un repas sucré, la glycémie monte puis revient à 1 g/L en moins de 3 heures. Quel système assure ce retour ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Système de régulation",
      "lines": [
-      "Après un repas, l’hyperglycémie est détectée par les îlots de Langerhans : l’insuline augmente, le glucagon diminue ; le glucose est stocké en glycogène (foie, muscles) et en triglycérides (tissu adipeux, lipogenèse).",
-      "Au cours du jeûne, l’hypoglycémie provoque la baisse de l’insuline et l’augmentation du glucagon : glycogénolyse hépatique, lipolyse, puis néoglucogenèse.",
-      "La glycémie est ainsi maintenue autour de la valeur de consigne (1 g/L).",
-      "Le diabète sucré est une hyperglycémie chronique (glycémie à jeun ≥ 1,26 g/L à deux reprises).",
-      "Type 1 (insulino-dépendant, DID) : destruction des cellules β, survient tôt ; polyurie, glycosurie, soif intense, amaigrissement ; traitement par l’insuline.",
-      "Type 2 (non insulino-dépendant) : insulino-résistance, longtemps silencieux, adultes, obésité, sédentarité.",
-      "L’hémoglobine glyquée (HbA1c) reflète la glycémie moyenne des 3 à 4 derniers mois."
+      "Valeur de consigne : ≈ 1 g/L.",
+      "Capteurs : cellules α et β des îlots de Langerhans qui détectent les variations de la glycémie.",
+      "Messagers : insuline et glucagon (hormones).",
+      "Effecteurs : foie, muscles, tissu adipeux."
      ]
     },
     {
-     "h": "Test d’hyperglycémie provoquée",
-     "lines": [],
-     "table": [
-      [
-       "Sujet",
-       "Glycémie à t = 0",
-       "Maximum",
-       "Évolution"
-      ],
-      [
-       "A",
-       "1 g/L",
-       "≈ 1,5 g/L",
-       "retour à la normale en 1 h 30 : sain"
-      ],
-      [
-       "B",
-       "1,8 g/L",
-       "≈ 3,5 g/L",
-       "reste élevée : diabétique"
-      ]
-     ]
-    },
-    {
-     "h": "Corrections",
+     "h": "II. Correction d’une hyperglycémie (après repas)",
      "lines": [
-      "(Correction : p. 84, l’activité 6 porte sur un dysfonctionnement du système de régulation de la glycémie, et non « du système immunitaire ».)",
-      "(Correction : p. 87, une HbA1c normale est inférieure à environ 6 % ; 7 % est l’objectif fixé chez le diabétique.)"
+      "Sécrétion d’insuline ↑, glucagon ↓.",
+      "Foie et muscles : glucose → glycogène ; tissu adipeux : glucose → triglycérides (lipogenèse) ; utilisation accrue du glucose par les cellules.",
+      "La glycémie revient à 1 g/L."
+     ]
+    },
+    {
+     "h": "III. Correction d’une hypoglycémie (jeûne, effort)",
+     "lines": [
+      "Sécrétion de glucagon ↑, insuline ↓.",
+      "Glycogénolyse hépatique, lipolyse, néoglucogenèse.",
+      "La glycémie remonte à 1 g/L."
+     ]
+    },
+    {
+     "h": "IV. Le diabète sucré",
+     "lines": [
+      "Hyperglycémie chronique : glycémie à jeun ≥ 1,26 g/L à deux reprises.",
+      "Type 1 (insulino-dépendant) : destruction des cellules β (maladie auto-immune), jeune âge ; soif, polyurie, glycosurie, amaigrissement ; traitement : injections d’insuline.",
+      "Type 2 (non insulino-dépendant) : cellules cibles peu sensibles à l’insuline, adulte souvent en surpoids ; traitement : régime, activité physique, médicaments.",
+      "Complications : reins, yeux, nerfs, cœur et vaisseaux."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Repas : insuline ↑, stockage.",
-      "Jeûne : glucagon ↑, déstockage.",
-      "Valeur de consigne ≈ 1 g/L.",
-      "Type 1 : manque d’insuline.",
-      "Type 2 : insulino-résistance."
+      "Hyperglycémie → insuline → stockage ; hypoglycémie → glucagon → libération.",
+      "Diabète type 1 : manque d’insuline ; type 2 : résistance à l’insuline."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Citer trois signes du diabète de type 1.",
-      "→ Réponse : Polyurie, glycosurie, soif intense (et amaigrissement).",
-      "Exemple 2 : Que deviennent l’insuline et le glucagon pendant un jeûne ?",
-      "→ Réponse : L’insuline baisse, le glucagon augmente."
+      "Après un repas, l’insulinémie augmente. Expliquer son effet sur le foie.",
+      "Solution : l’insuline stimule la glycogénogenèse : le foie stocke le glucose en glycogène, la glycémie baisse."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Sujet B : glycémie 1,8 g/L à jeun, 3,5 g/L après la prise de glucose, insuline élevée. Diagnostic ?",
-      "→ Solution : Diabétique (type 2 probable : l’insuline est présente mais n’agit pas suffisamment)."
+      "Un sportif en effort prolongé : comment sa glycémie est-elle maintenue ?",
+      "Solution : le glucagon (et l’adrénaline) augmente : glycogénolyse hépatique, puis lipolyse et néoglucogenèse."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un patient a une glycémie à jeun de 1,8 g/L et une insulinémie très basse. Type de diabète et traitement ?",
+      "Solution : diabète de type 1 (manque d’insuline) ; traitement par injections d’insuline."
      ]
     }
    ],
@@ -1629,75 +1413,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi une greffe de rein peut-elle être rejetée ?"
+      "Une greffe de peau entre deux personnes non apparentées est rejetée, mais pas entre vrais jumeaux. Comment l’organisme reconnaît-il ce qui lui appartient ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Soi et non-soi",
      "lines": [
-      "L’immunologie étudie le système immunitaire, qui distingue le soi (constituants de l’organisme, marqués par le CMH) du non-soi (antigènes : virus, bactéries, champignons, protozoaires, cellules greffées).",
-      "Ce qui est reconnu comme non-soi est détruit.",
-      "Les effecteurs sont les leucocytes, produits dans la moelle osseuse rouge.",
-      "On distingue l’immunité innée (non spécifique : barrières, phagocytes, complément, cellules NK) et l’immunité acquise (spécifique : lymphocytes).",
-      "Les anticorps (immunoglobulines) sont des protéines en forme de Y formées de deux chaînes lourdes et deux chaînes légères, avec des régions constantes et des régions variables qui reconnaissent spécifiquement l’antigène.",
-      "Cinq classes : IgM (premiers produits), IgG (les plus nombreux, traversent le placenta), IgA (sécrétions), IgE (allergies), IgD (récepteurs des lymphocytes B).",
-      "Ils neutralisent et agglutinent les antigènes, facilitent la phagocytose (opsonisation) et activent le complément."
+      "Soi : ensemble des molécules propres à l’individu, en particulier les marqueurs du CMH (HLA chez l’Homme) présents sur ses cellules, et les marqueurs des groupes sanguins (A, B, Rh).",
+      "Non-soi : tout ce qui est étranger : virus, bactéries, champignons, parasites, cellules greffées, cellules cancéreuses.",
+      "Antigène : molécule reconnue comme non-soi, qui déclenche une réponse immunitaire."
      ]
     },
     {
-     "h": "Classes d’anticorps",
-     "lines": [],
-     "table": [
-      [
-       "Classe",
-       "Rôle"
-      ],
-      [
-       "IgM",
-       "premiers produits, activent le complément"
-      ],
-      [
-       "IgG",
-       "les plus abondants, traversent le placenta"
-      ],
-      [
-       "IgA",
-       "protègent les muqueuses (sécrétions)"
-      ],
-      [
-       "IgE",
-       "réactions allergiques"
-      ],
-      [
-       "IgD",
-       "récepteurs des lymphocytes B"
-      ]
+     "h": "II. Deux types d’immunité",
+     "lines": [
+      "Immunité innée (non spécifique) : barrières naturelles, inflammation, phagocytose ; immédiate.",
+      "Immunité acquise (spécifique) : lymphocytes B et T ; dirigée contre un antigène précis, plus lente, avec mémoire."
+     ]
+    },
+    {
+     "h": "III. Les anticorps",
+     "lines": [
+      "Immunoglobulines (Ig) produites par les plasmocytes (issus des lymphocytes B).",
+      "Forme de Y : deux chaînes lourdes et deux chaînes légères reliées par des ponts disulfure.",
+      "Région constante + régions variables (deux sites de fixation de l’antigène) : spécificité.",
+      "Formation de complexes immuns antigène-anticorps, ensuite éliminés par phagocytose.",
+      "Cinq classes : IgG, IgM, IgA, IgD, IgE."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Soi (CMH) / non-soi (antigène).",
-      "Immunité innée et acquise.",
-      "Anticorps : 2 chaînes lourdes + 2 légères, en Y.",
-      "5 classes : IgM, IgG, IgA, IgE, IgD.",
-      "Neutralisation, agglutination, opsonisation."
+      "Soi : marqueurs CMH ; non-soi : antigènes.",
+      "Anticorps en Y ; sites variables spécifiques de l’antigène."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce qu’un antigène ?",
-      "→ Réponse : Une substance du non-soi capable de déclencher une réponse immunitaire.",
-      "Exemple 2 : Quelle partie de l’anticorps reconnaît l’antigène ?",
-      "→ Réponse : Les régions variables (extrémités des bras du Y)."
+      "Pourquoi la greffe entre vrais jumeaux n’est-elle pas rejetée ?",
+      "Solution : ils ont les mêmes gènes, donc les mêmes marqueurs du CMH : le greffon est reconnu comme soi."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Quelle classe d’anticorps protège le fœtus ?",
-      "→ Solution : Les IgG, qui traversent le placenta."
+      "Combien de sites de fixation de l’antigène possède un anticorps de type IgG ? Où sont-ils ?",
+      "Solution : deux, aux extrémités des bras du Y (régions variables des chaînes lourdes et légères)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un sérum contenant des anticorps anti-A agglutine les hématies d’une personne. Que peut-on conclure ?",
+      "Solution : ses hématies portent l’antigène A (groupe A ou AB)."
      ]
     }
    ]
@@ -1742,97 +1511,52 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi les ganglions du cou gonflent-ils pendant une angine ?"
+      "Lors d’une angine, les ganglions du cou gonflent. Quel est le rôle de ces organes dans la défense de l’organisme ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Organes lymphoïdes",
      "lines": [
-      "Les organes lymphoïdes primaires (centraux) produisent les cellules immunitaires et assurent leur maturation : la moelle osseuse rouge (lymphocytes B) et le thymus (lymphocytes T).",
-      "Les organes lymphoïdes secondaires (périphériques) sont les lieux de rencontre avec les antigènes et de l’activation des lymphocytes : rate, ganglions lymphatiques, amygdales, plaques de Peyer.",
-      "Toutes les cellules immunitaires dérivent d’une cellule souche de la moelle : lignée myéloïde (granulocytes neutrophiles, éosinophiles, basophiles ; monocytes → macrophages ; mastocytes ; cellules dendritiques) pour l’immunité non spécifique, et lignée lymphoïde (lymphocytes B → plasmocytes sécréteurs d’anticorps ; lymphocytes T4 auxiliaires et T8 cytotoxiques ; cellules NK).",
-      "Les cellules présentatrices d’antigène (macrophages, cellules dendritiques) présentent l’antigène aux LT4 grâce au CMH II."
+      "Primaires (centraux) : production et maturation des lymphocytes : moelle osseuse rouge (lymphocytes B) et thymus (lymphocytes T).",
+      "Secondaires (périphériques) : rencontre avec les antigènes et activation des lymphocytes : rate, ganglions lymphatiques, amygdales, plaques de Peyer.",
+      "Ces organes sont reliés par le sang et la lymphe."
      ]
     },
     {
-     "h": "Organes lymphoïdes",
-     "lines": [],
-     "table": [
-      [
-       "Type",
-       "Organes",
-       "Rôle"
-      ],
-      [
-       "Primaires",
-       "moelle osseuse rouge, thymus",
-       "production et maturation"
-      ],
-      [
-       "Secondaires",
-       "rate, ganglions, amygdales, plaques de Peyer",
-       "rencontre avec l’antigène, activation"
-      ]
-     ]
-    },
-    {
-     "h": "Cellules",
-     "lines": [],
-     "table": [
-      [
-       "Cellule",
-       "Rôle"
-      ],
-      [
-       "Granulocyte neutrophile",
-       "phagocytose"
-      ],
-      [
-       "Macrophage",
-       "phagocytose, présentation de l’antigène"
-      ],
-      [
-       "Lymphocyte B / plasmocyte",
-       "anticorps"
-      ],
-      [
-       "LT4",
-       "auxiliaire (cytokines)"
-      ],
-      [
-       "LT8",
-       "cytotoxique"
-      ],
-      [
-       "Cellule NK",
-       "détruit cellules infectées ou tumorales"
-      ]
+     "h": "II. Cellules immunitaires",
+     "lines": [
+      "Toutes dérivent d’une cellule souche de la moelle osseuse.",
+      "Lignée myéloïde : granulocytes (polynucléaires) neutrophiles, éosinophiles, basophiles ; monocytes → macrophages ; mastocytes ; cellules dendritiques : immunité non spécifique et présentation de l’antigène.",
+      "Lignée lymphoïde : lymphocytes B (→ plasmocytes sécréteurs d’anticorps), lymphocytes T4 (auxiliaires), T8 (cytotoxiques), cellules NK."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Primaires : moelle osseuse, thymus.",
-      "Secondaires : rate, ganglions, amygdales, plaques de Peyer.",
-      "Lignée myéloïde : phagocytes, granulocytes.",
-      "Lignée lymphoïde : LB, LT4, LT8, NK.",
-      "Plasmocyte : sécrète les anticorps."
+      "Moelle osseuse (B) et thymus (T) : organes primaires.",
+      "Rate, ganglions, amygdales : organes secondaires.",
+      "Phagocytes (non spécifiques) ; lymphocytes (spécifiques)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle cellule sécrète les anticorps ?",
-      "→ Réponse : Le plasmocyte (issu d’un lymphocyte B).",
-      "Exemple 2 : Citer deux organes lymphoïdes secondaires.",
-      "→ Réponse : La rate et les ganglions lymphatiques."
+      "Pourquoi les ganglions gonflent-ils lors d’une infection ?",
+      "Solution : les lymphocytes y rencontrent l’antigène, s’activent et se multiplient."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Où les lymphocytes T acquièrent-ils leur maturité ?",
-      "→ Solution : Dans le thymus."
+      "Une souris sans thymus dès la naissance : quelles cellules lui manquent ? Conséquence ?",
+      "Solution : les lymphocytes T ; elle ne peut pas rejeter une greffe et se défend mal contre les virus."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Classer : thymus, rate, moelle osseuse, ganglion, amygdale.",
+      "Solution : primaires : thymus, moelle osseuse ; secondaires : rate, ganglion, amygdale."
      ]
     }
    ]
@@ -1878,76 +1602,62 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Une écharde dans la main : pourquoi la zone devient-elle rouge, chaude, gonflée et douloureuse ?"
+      "Une épine plantée dans le doigt : quelques heures après, la zone devient rouge, chaude, gonflée et douloureuse. Que se passe-t-il ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Les barrières naturelles",
      "lines": [
-      "Les barrières naturelles empêchent l’entrée des microbes : la peau (couches kératinisées, sébum antibactérien), les muqueuses (mucus, cils), les sécrétions (larmes, salive, sueur, acidité gastrique) et la flore normale.",
-      "Si elles sont franchies (blessure), l’inflammation se déclenche : réaction locale rapide avec rougeur, chaleur, gonflement (œdème) et douleur.",
-      "Phase vasculaire : vasodilatation et augmentation de la perméabilité des capillaires.",
-      "Phase cellulaire : les leucocytes sortent des vaisseaux par diapédèse et gagnent le foyer.",
-      "La phagocytose, découverte par Metchnikoff, comporte : adhésion, ingestion (pseudopodes, phagosome), digestion par les enzymes des lysosomes, rejet des déchets par exocytose ; des fragments d’antigène sont présentés aux lymphocytes.",
-      "Le complément (cascade de protéines plasmatiques) lyse les cellules étrangères ; les interférons protègent les cellules contre les virus.",
-      "La fièvre ralentit la multiplication des microbes."
+      "Peau : couche cornée kératinisée, sébum et sueur antibactériens.",
+      "Muqueuses : mucus, cils vibratiles des voies respiratoires.",
+      "Sécrétions : larmes et salive (lysozyme), acidité gastrique.",
+      "Flore normale (bactéries non pathogènes) qui gêne les microbes."
      ]
     },
     {
-     "h": "Étapes de la phagocytose",
+     "h": "II. La réaction inflammatoire",
      "lines": [
-      "1) Adhésion du microbe au phagocyte.",
-      "2) Ingestion par des pseudopodes : phagosome.",
-      "3) Digestion par les enzymes des lysosomes.",
-      "4) Rejet des déchets (exocytose) ; présentation de fragments antigéniques."
+      "Signes : rougeur, chaleur, gonflement (œdème), douleur.",
+      "Phase vasculaire : vasodilatation et augmentation de la perméabilité des capillaires (histamine des mastocytes).",
+      "Phase cellulaire : les leucocytes traversent la paroi des capillaires (diapédèse) et gagnent le foyer infectieux (chimiotactisme).",
+      "Pus : leucocytes morts, débris, microbes."
      ]
     },
     {
-     "h": "Signes de l’inflammation",
-     "lines": [],
-     "table": [
-      [
-       "Signe",
-       "Cause"
-      ],
-      [
-       "Rougeur, chaleur",
-       "vasodilatation"
-      ],
-      [
-       "Gonflement (œdème)",
-       "sortie de plasma"
-      ],
-      [
-       "Douleur",
-       "compression, médiateurs chimiques"
-      ]
+     "h": "III. La phagocytose",
+     "lines": [
+      "Réalisée par les granulocytes neutrophiles et les macrophages (Metchnikoff).",
+      "Étapes : adhésion, ingestion (pseudopodes → phagosome), digestion (enzymes des lysosomes), rejet des déchets (exocytose).",
+      "Le macrophage présente ensuite des fragments de l’antigène aux lymphocytes : lien avec l’immunité spécifique."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "Barrières : peau, muqueuses, sécrétions.",
-      "Inflammation : rougeur, chaleur, œdème, douleur.",
-      "Diapédèse des leucocytes.",
-      "Phagocytose : adhésion, ingestion, digestion, rejet.",
-      "Complément et interférons."
+      "Inflammation : rougeur, chaleur, gonflement, douleur ; diapédèse.",
+      "Phagocytose : adhésion, ingestion, digestion, rejet."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce que la diapédèse ?",
-      "→ Réponse : Le passage des leucocytes à travers la paroi des capillaires vers les tissus.",
-      "Exemple 2 : Quel savant a découvert la phagocytose ?",
-      "→ Réponse : Élie Metchnikoff."
+      "Expliquer la rougeur et le gonflement au niveau d’une blessure.",
+      "Solution : vasodilatation (rougeur, chaleur) et sortie de plasma par les capillaires plus perméables (œdème)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi les grands brûlés sont-ils placés en chambre stérile ?",
-      "→ Solution : Ils ont perdu la barrière cutanée et risquent des infections graves."
+      "Ordonner les étapes de la phagocytose : digestion, adhésion, rejet, ingestion.",
+      "Solution : adhésion → ingestion → digestion → rejet."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi les grands brûlés sont-ils exposés aux infections ?",
+      "Solution : la peau, première barrière contre les microbes, est détruite."
      ]
     }
    ],
@@ -2025,81 +1735,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Que reste-t-il d’un morceau de viande chauffé fortement ?"
+      "Un morceau de viande oublié sur le feu noircit puis devient cendre. Que nous apprend cette combustion sur la composition de la matière vivante ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Les éléments chimiques",
      "lines": [
-      "Un fragment d’organe chauffé à sec noircit (carbone) ; brûlé, il donne du CO₂ qui trouble l’eau de chaux.",
-      "Desséché puis chauffé avec de l’oxyde de cuivre, il produit des gouttelettes d’eau : il contient de l’hydrogène (et de l’oxygène).",
-      "Chauffé avec de la chaux sodée, il dégage de l’ammoniac qui bleuit le tournesol rouge et donne des fumées blanches avec HCl : il contient de l’azote.",
-      "La matière vivante est surtout formée de C, H, O, N.",
-      "L’eau est le constituant le plus abondant (environ 65 à 70 % du corps) : solvant, réactif (hydrolyses), régulateur thermique (forte capacité thermique, sueur), rôle protecteur.",
-      "Les sels minéraux (moins de 5 % du poids frais) sont mis en évidence dans les cendres : chlorures (nitrate d’argent, précipité blanc qui noircit à la lumière), sulfates (chlorure de baryum), phosphates (réactif nitromolybdique, précipité jaune), calcium (oxalate d’ammonium), potassium (acide picrique).",
-      "On distingue macroéléments (Ca, P, K, Na, S, Cl, Mg) et oligoéléments."
+      "Chauffé à sec, un organe noircit : présence de carbone (C) ; brûlé, il donne du CO₂ qui trouble l’eau de chaux.",
+      "Desséché puis chauffé avec l’oxyde de cuivre : gouttelettes d’eau : présence d’hydrogène (H).",
+      "Chauffé avec la chaux sodée : ammoniac (bleuit le tournesol, fumées blanches avec HCl) : présence d’azote (N).",
+      "La matière vivante est surtout formée de C, H, O, N (+ S, P…)."
      ]
     },
     {
-     "h": "Mise en évidence des sels minéraux",
-     "lines": [],
-     "table": [
-      [
-       "Sel",
-       "Réactif",
-       "Résultat"
-      ],
-      [
-       "Chlorures",
-       "nitrate d’argent",
-       "précipité blanc noircissant à la lumière"
-      ],
-      [
-       "Sulfates",
-       "chlorure de baryum",
-       "précipité blanc"
-      ],
-      [
-       "Phosphates",
-       "réactif nitromolybdique",
-       "précipité jaune serin"
-      ],
-      [
-       "Calcium",
-       "oxalate d’ammonium",
-       "précipité blanc"
-      ],
-      [
-       "Potassium",
-       "acide picrique",
-       "aiguilles jaunes"
-      ]
+     "h": "II. L’eau",
+     "lines": [
+      "Constituant le plus abondant : 65 à 70 % de la masse du corps.",
+      "Rôles : solvant, milieu des réactions et réactif (hydrolyses), transport, régulation thermique (sueur), protection.",
+      "Eau libre (évaporable) et eau liée aux molécules."
+     ]
+    },
+    {
+     "h": "III. Les sels minéraux",
+     "lines": [
+      "Mis en évidence dans les cendres (moins de 5 % du poids frais).",
+      "Rôles : constructeur (Ca, P dans les os), fonctionnel (Fe de l’hémoglobine, I de la thyroïde, Na⁺ et K⁺ pour l’influx nerveux), équilibre osmotique."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "C, H, O, N : éléments majeurs.",
-      "Eau : 65 à 70 % du corps.",
-      "Rôles de l’eau : solvant, réactif, thermorégulation.",
-      "Sels : chlorures, sulfates, phosphates, Ca, K.",
-      "Macroéléments et oligoéléments."
+      "Matière vivante : C, H, O, N.",
+      "Eau : 65 à 70 % ; solvant et régulateur.",
+      "Sels minéraux : constructeurs et fonctionnels."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quel élément montre l’eau de chaux troublée ?",
-      "→ Réponse : Le carbone (sous forme de CO₂).",
-      "Exemple 2 : Citer deux rôles de l’eau.",
-      "→ Réponse : Solvant des réactions et régulateur de la température (sueur)."
+      "Comment montrer que la matière vivante contient du carbone ?",
+      "Solution : on la brûle : le CO₂ dégagé trouble l’eau de chaux (ou elle noircit par chauffage)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Comment montrer la présence d’azote dans le blanc d’œuf ?",
-      "→ Solution : Le chauffer avec de la chaux sodée : l’ammoniac dégagé bleuit le papier de tournesol rouge humide."
+      "Un fragment frais de 50 g pèse 15 g après dessiccation. Pourcentage d’eau ?",
+      "Solution : (50 − 15)/50 × 100 = 70 %."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Citer deux sels minéraux et leur rôle.",
+      "Solution : calcium (solidité des os) ; fer (fixation de l’O₂ par l’hémoglobine)."
      ]
     }
    ]
@@ -2145,77 +1834,62 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi le pain devient-il sucré quand on le mâche longtemps ?"
+      "Le sucre de table, l’amidon du riz et le glucose du sang sont tous des glucides. Qu’ont-ils en commun et en quoi diffèrent-ils ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Les oses (sucres simples)",
      "lines": [
-      "Les glucides sont des corps ternaires (C, H, O).",
-      "Les oses (sucres simples) ont pour formule Cₙ(H₂O)ₙ : pentoses (ribose, désoxyribose), hexoses (glucose, fructose, galactose).",
-      "Le glucose (C₆H₁₂O₆) réduit la liqueur de Fehling à chaud (précipité rouge brique de Cu₂O) : c’est un sucre réducteur ; il est fermenté par les levures.",
-      "Les diholosides sont formés de deux oses : maltose (glucose + glucose) et lactose (glucose + galactose) sont réducteurs ; le saccharose (glucose + fructose) ne l’est pas, mais après hydrolyse acide à chaud il réduit la liqueur de Fehling.",
-      "Les polyholosides sont des polymères de glucose (C₆H₁₀O₅)ₙ : amidon (réserve végétale, coloré en bleu par l’eau iodée), glycogène (réserve animale, foie et muscles), cellulose.",
-      "L’hydrolyse acide ou par l’amylase transforme l’amidon en maltose puis glucose."
+      "Corps ternaires (C, H, O) ; formule Cₙ(H₂O)ₙ.",
+      "Pentoses (C₅) : ribose, désoxyribose ; hexoses (C₆) : glucose, fructose, galactose.",
+      "Glucose C₆H₁₂O₆ : réduit la liqueur de Fehling à chaud (précipité rouge brique) : sucre réducteur ; fermentescible."
      ]
     },
     {
-     "h": "Classification",
-     "lines": [],
-     "table": [
-      [
-       "Groupe",
-       "Exemples",
-       "Hydrolyse"
-      ],
-      [
-       "Oses",
-       "glucose, fructose, galactose, ribose",
-       "non hydrolysables"
-      ],
-      [
-       "Diholosides",
-       "maltose, lactose, saccharose",
-       "2 oses"
-      ],
-      [
-       "Polyholosides",
-       "amidon, glycogène, cellulose",
-       "nombreux glucoses"
-      ]
-     ]
-    },
-    {
-     "h": "Hydrolyse de l’amidon par l’amylase (37 °C)",
+     "h": "II. Les diholosides",
      "lines": [
-      "Tube A (empois + eau) : bleu avec l’eau iodée.",
-      "Tube B (empois + amylase) : pas de coloration bleue, Fehling positif : l’amidon a été hydrolysé."
+      "Formés de deux oses unis par une liaison osidique (perte d’une molécule d’eau).",
+      "Maltose = glucose + glucose ; lactose = glucose + galactose : réducteurs.",
+      "Saccharose = glucose + fructose : non réducteur ; après hydrolyse acide à chaud, il réduit la liqueur de Fehling.",
+      "C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆."
+     ]
+    },
+    {
+     "h": "III. Les polyholosides",
+     "lines": [
+      "Polymères de glucose (C₆H₁₀O₅)ₙ.",
+      "Amidon : réserve des végétaux, bleu avec l’eau iodée.",
+      "Glycogène : réserve des animaux (foie, muscles), brun-acajou avec l’eau iodée.",
+      "Cellulose : paroi des cellules végétales.",
+      "Hydrolyse : amidon → dextrines → maltose → glucose."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Oses : Cₙ(H₂O)ₙ ; glucose réducteur.",
-      "Liqueur de Fehling : précipité rouge brique.",
-      "Saccharose non réducteur.",
-      "Amidon : bleu avec l’eau iodée.",
-      "Hydrolyse : amidon → maltose → glucose."
+      "Oses (glucose), diholosides (maltose, saccharose), polyholosides (amidon, glycogène).",
+      "Fehling à chaud : sucres réducteurs ; eau iodée : amidon."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quels oses donne l’hydrolyse du lactose ?",
-      "→ Réponse : Glucose et galactose.",
-      "Exemple 2 : Où l’Homme stocke-t-il le glycogène ?",
-      "→ Réponse : Surtout dans le foie (et les muscles)."
+      "Une solution ne réduit pas la liqueur de Fehling, mais la réduit après hydrolyse acide. De quel sucre peut-il s’agir ?",
+      "Solution : saccharose (non réducteur, hydrolysé en glucose et fructose réducteurs)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Le saccharose réduit-il la liqueur de Fehling ? Et après hydrolyse ?",
-      "→ Solution : Non ; après hydrolyse acide, il donne glucose + fructose, réducteurs : précipité rouge brique."
+      "Écrire l’équation de l’hydrolyse du maltose.",
+      "Solution : C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆ (deux glucoses)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment distinguer de l’empois d’amidon d’une solution de glucose ?",
+      "Solution : eau iodée : bleu pour l’amidon ; Fehling à chaud : rouge brique pour le glucose."
      ]
     }
    ]
@@ -2261,80 +1935,62 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi la moutarde stabilise-t-elle la vinaigrette ?"
+      "Pourquoi l’huile ne se mélange-t-elle pas à l’eau, et comment le savon enlève-t-il les taches de graisse ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Propriétés",
      "lines": [
-      "Les lipides (C, H, O) laissent une tache translucide indélébile sur le papier et se colorent en rouge orangé par le Soudan III.",
-      "Insolubles dans l’eau, ils forment avec elle une émulsion instable ; un émulsifiant (savon, phospholipides de la moutarde, bile) la stabilise.",
-      "Chauffés avec de la soude (saponification), ils donnent du savon et du glycérol.",
-      "Les glycérides résultent de l’estérification du glycérol (CH₂OH–CHOH–CH₂OH) par des acides gras ; les triglycérides (trois acides gras) sont la principale réserve d’énergie (tissu adipeux) et protègent du froid et des chocs.",
-      "Les acides gras sont saturés (palmitique, stéarique) ou insaturés (oléique, linoléique).",
-      "Les phospholipides forment les membranes cellulaires ; le cholestérol est un stéroïde."
+      "Corps ternaires (C, H, O), riches en C et H.",
+      "Tache translucide indélébile sur le papier ; coloration rouge orangé par le Soudan III.",
+      "Insolubles dans l’eau (émulsion instable), solubles dans les solvants organiques.",
+      "Un émulsifiant (savon, bile, jaune d’œuf) stabilise l’émulsion."
      ]
     },
     {
-     "h": "Expériences",
-     "lines": [],
-     "table": [
-      [
-       "Test",
-       "Résultat"
-      ],
-      [
-       "Papier",
-       "tache translucide indélébile"
-      ],
-      [
-       "Soudan III",
-       "coloration rouge orangé"
-      ],
-      [
-       "Huile + eau agitées",
-       "émulsion instable"
-      ],
-      [
-       "+ moutarde ou savon",
-       "émulsion stable"
-      ],
-      [
-       "+ soude à chaud",
-       "savon (saponification)"
-      ]
-     ]
-    },
-    {
-     "h": "Correction",
+     "h": "II. Structure",
      "lines": [
-      "(Correction : p. 170, on écrit « acide stéarique » et non « stérique ».)"
+      "Glycérides : esters du glycérol (CH₂OH–CHOH–CH₂OH) et d’acides gras ; triglycéride = glycérol + 3 acides gras (+ 3 H₂O libérées).",
+      "Acides gras saturés (palmitique, stéarique : graisses solides) ou insaturés (oléique, linoléique : huiles).",
+      "Saponification : lipide + soude → savon + glycérol.",
+      "Phospholipides : constituants des membranes ; stérols (cholestérol)."
+     ]
+    },
+    {
+     "h": "III. Rôles",
+     "lines": [
+      "Réserve d’énergie (38 kJ/g ; tissu adipeux).",
+      "Isolant thermique, protection contre les chocs.",
+      "Constituants des membranes ; précurseurs d’hormones."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "Tache translucide ; Soudan III.",
-      "Émulsion instable / stabilisée.",
-      "Saponification : savon + glycérol.",
       "Triglycéride = glycérol + 3 acides gras.",
-      "Phospholipides : membranes."
+      "Saponification : savon + glycérol."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Citer un acide gras insaturé.",
-      "→ Réponse : L’acide oléique (ou linoléique).",
-      "Exemple 2 : Quel est le rôle principal des triglycérides ?",
-      "→ Réponse : Réserve d’énergie (et protection contre le froid et les chocs)."
+      "Comment montrer la présence de lipides dans une graine d’arachide ?",
+      "Solution : on l’écrase sur du papier : tache translucide qui ne disparaît pas en séchant (ou coloration au Soudan III)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Comment mettre en évidence les lipides d’une noix ?",
-      "→ Solution : La frotter sur du papier : une tache translucide persistante apparaît ; ou colorer au Soudan III."
+      "Écrire le bilan de la formation d’un triglycéride.",
+      "Solution : glycérol + 3 acides gras → triglycéride + 3 H₂O."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi l’huile et l’eau agitées se séparent-elles, mais pas si on ajoute du savon ?",
+      "Solution : les lipides sont insolubles dans l’eau ; le savon est un émulsifiant qui stabilise les gouttelettes."
      ]
     }
    ]
@@ -2380,83 +2036,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi le blanc d’œuf devient-il blanc et solide à la cuisson ?"
+      "Le blanc d’œuf devient blanc et dur à la cuisson et le lait caille avec le citron. Quelles molécules sont responsables de ces changements ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Propriétés des protéines",
      "lines": [
-      "Les protides sont des corps quaternaires (C, H, O, N, souvent S).",
-      "Les protéines coagulent à la chaleur (blanc d’œuf, frangipane du lait à 70 °C) ou par les acides (caillage du lait).",
-      "Réaction du biuret (sulfate de cuivre en milieu alcalin) : coloration violette, qui révèle au moins deux liaisons peptidiques (au minimum un tripeptide).",
-      "Réaction xanthoprotéique (acide nitrique) : jaune, puis orangée avec l’ammoniaque.",
-      "Les acides aminés (environ 20, avec une fonction amine et une fonction acide) s’unissent par des liaisons peptidiques : dipeptide, tripeptide, polypeptide ; une protéine contient plus d’une cinquantaine d’acides aminés.",
-      "Holoprotéines (seulement des acides aminés, ex. ovalbumine) et hétéroprotéines (avec un groupement non protidique, ex. hémoglobine).",
-      "Le suc gastrique à 37 °C hydrolyse le blanc d’œuf en peptides solubles."
+      "Corps quaternaires : C, H, O, N (souvent S, parfois P).",
+      "Coagulation par la chaleur (blanc d’œuf) ou par les acides (caillage du lait).",
+      "Réaction du biuret (CuSO₄ en milieu basique) : coloration violette (liaisons peptidiques).",
+      "Réaction xanthoprotéique (acide nitrique) : jaune, puis orangé avec l’ammoniaque."
      ]
     },
     {
-     "h": "Classification",
-     "lines": [],
-     "table": [
-      [
-       "Groupe",
-       "Exemple",
-       "Masse molaire"
-      ],
-      [
-       "Acide aminé",
-       "alanine",
-       "≈ 100"
-      ],
-      [
-       "Polypeptide",
-       "sécrétine",
-       "≈ 5 000"
-      ],
-      [
-       "Holoprotéine",
-       "ovalbumine",
-       "≈ 44 000"
-      ],
-      [
-       "Hétéroprotéine",
-       "hémoglobine",
-       "≈ 68 000"
-      ]
-     ]
-    },
-    {
-     "h": "Hydrolyse enzymatique (37 °C, 1 h)",
+     "h": "II. Structure",
      "lines": [
-      "Tube A : blanc d’œuf cuit + eau : inchangé.",
-      "Tube B : blanc d’œuf + suc gastrique : le liquide s’éclaircit (protides solubilisés)."
+      "Acides aminés (environ 20) : une fonction amine (–NH₂) et une fonction acide (–COOH) ; formule générale R–CH(NH₂)–COOH.",
+      "Liaison peptidique : –CO–NH– entre la fonction acide d’un acide aminé et la fonction amine du suivant (+ H₂O libérée).",
+      "Dipeptide, tripeptide, polypeptide ; protéine : plus de 50 acides aminés.",
+      "Holoprotéines (que des acides aminés : ovalbumine) ; hétéroprotéines (+ partie non protéique : hémoglobine)."
+     ]
+    },
+    {
+     "h": "III. Rôles",
+     "lines": [
+      "Structure (kératine, collagène), enzymes, hormones (insuline), transport (hémoglobine), défense (anticorps), contraction (actine, myosine)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "Protides : C, H, O, N.",
-      "Coagulation par la chaleur ou les acides.",
-      "Biuret : violet ; xanthoprotéique : jaune.",
-      "Liaison peptidique entre acides aminés.",
-      "Holoprotéines / hétéroprotéines."
+      "Biuret (violet) ; xanthoprotéique (jaune → orangé).",
+      "Acides aminés unis par liaisons peptidiques."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce qu’une liaison peptidique ?",
-      "→ Réponse : La liaison entre la fonction acide d’un acide aminé et la fonction amine du suivant.",
-      "Exemple 2 : Citer une hétéroprotéine.",
-      "→ Réponse : L’hémoglobine."
+      "Combien de liaisons peptidiques et de molécules d’eau libérées pour former un pentapeptide ?",
+      "Solution : 4 liaisons peptidiques, 4 molécules d’eau."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi le test du biuret est-il négatif avec un dipeptide ?",
-      "→ Solution : Il faut au moins deux liaisons peptidiques, donc au minimum un tripeptide."
+      "Un aliment donne une coloration violette avec le réactif du biuret. Conclusion ?",
+      "Solution : il contient des protéines (ou des peptides d’au moins 3 acides aminés)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Avec 3 acides aminés différents utilisés une seule fois chacun, combien de tripeptides différents peut-on former ?",
+      "Solution : 3! = 6 (l’ordre des acides aminés change la molécule)."
      ]
     }
    ],
@@ -2533,79 +2166,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi le muscle de la cuisse et le cœur paraissent-ils striés au microscope ?"
+      "Au microscope, le muscle squelettique présente des stries transversales. À quoi correspondent ces stries et comment expliquent-elles la contraction ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. La fibre musculaire",
      "lines": [
-      "La fibre musculaire squelettique est une cellule géante plurinucléée (syncytium) à noyaux périphériques ; son cytoplasme (sarcoplasme) est occupé par des myofibrilles parallèles qui montrent une alternance de bandes sombres (A) et claires (I).",
-      "Les myofibrilles sont formées de myofilaments épais de myosine et fins d’actine ; l’unité contractile est le sarcomère, compris entre deux stries Z.",
-      "La membrane (sarcolemme) forme des tubules T en contact avec le réticulum sarcoplasmique très développé (triades) ; les mitochondries sont nombreuses.",
-      "La cellule cardiaque (cardiomyocyte) est striée mais a un seul noyau central ; les cellules sont reliées par des disques intercalaires (desmosomes et jonctions communicantes) ; le cœur se contracte de façon rythmique et spontanée."
+      "Cellule géante (plusieurs cm), plurinucléée (syncytium), noyaux en périphérie.",
+      "Membrane : sarcolemme ; cytoplasme : sarcoplasme rempli de myofibrilles parallèles.",
+      "Nombreuses mitochondries ; réserves de glycogène."
      ]
     },
     {
-     "h": "Comparaison",
-     "lines": [],
-     "table": [
-      [
-       "Caractère",
-       "Fibre squelettique",
-       "Fibre cardiaque"
-      ],
-      [
-       "Striation",
-       "oui (actine/myosine)",
-       "oui"
-      ],
-      [
-       "Noyaux",
-       "nombreux, périphériques",
-       "un seul, central"
-      ],
-      [
-       "Jonctions",
-       "—",
-       "disques intercalaires"
-      ],
-      [
-       "Contraction",
-       "volontaire",
-       "rythmique, spontanée"
-      ]
-     ]
-    },
-    {
-     "h": "Correction",
+     "h": "II. La myofibrille et le sarcomère",
      "lines": [
-      "(Correction : p. 211, le diamètre d’une fibre est de 10 à 100 µm, et non 10 à 100 nm.)"
+      "Alternance de bandes sombres (A) et claires (I) ; la bande I est coupée par la strie Z ; la bande A contient une zone H plus claire.",
+      "Sarcomère : unité contractile comprise entre deux stries Z.",
+      "Myofilaments épais : myosine (bande A) ; myofilaments fins : actine (fixés aux stries Z).",
+      "Bande I : actine seule ; zone H : myosine seule ; reste de la bande A : actine + myosine."
+     ]
+    },
+    {
+     "h": "III. Réticulum et tubules T",
+     "lines": [
+      "Le sarcolemme s’enfonce en tubules transverses (T) au contact du réticulum sarcoplasmique (riche en Ca²⁺) : triades.",
+      "Fibre cardiaque : striée, un seul noyau central, cellules reliées par des disques intercalaires."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Fibre squelettique : plurinucléée, noyaux périphériques.",
-      "Cardiomyocyte : un noyau central, disques intercalaires.",
-      "Myofibrilles : actine (fins) et myosine (épais).",
       "Sarcomère : entre deux stries Z.",
-      "Réticulum sarcoplasmique, tubules T, mitochondries."
+      "Actine (fins) et myosine (épais).",
+      "Réticulum sarcoplasmique : réserve de Ca²⁺."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce qu’un sarcomère ?",
-      "→ Réponse : L’unité contractile de la myofibrille, entre deux stries Z.",
-      "Exemple 2 : Rôle des jonctions communicantes du cœur ?",
-      "→ Réponse : Transmettre les potentiels d’action d’une cellule à l’autre."
+      "Au cours de la contraction, quelles bandes raccourcissent ? Laquelle garde sa longueur ?",
+      "Solution : la bande I et la zone H raccourcissent ; la bande A garde sa longueur."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Citer deux différences entre fibre squelettique et cardiomyocyte.",
-      "→ Solution : La fibre squelettique est plurinucléée à noyaux périphériques ; le cardiomyocyte a un noyau central et des disques intercalaires."
+      "Une myofibrille de 10 µm de long contient des sarcomères de 2,5 µm. Combien de sarcomères ?",
+      "Solution : 10/2,5 = 4 sarcomères."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi la fibre musculaire contient-elle beaucoup de mitochondries ?",
+      "Solution : la contraction demande beaucoup d’énergie (ATP) produite par la respiration dans les mitochondries."
      ]
     }
    ]
@@ -2651,76 +2265,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "D’où vient l’énergie que le muscle utilise pendant une course ?"
+      "Pour courir, le muscle a besoin d’énergie. Comment la cellule récupère-t-elle l’énergie contenue dans le glucose ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. La glycolyse (hyaloplasme)",
      "lines": [
-      "La glycolyse se déroule dans le hyaloplasme (cytoplasme) : le glucose (C₆) est oxydé en deux pyruvates (C₃), avec formation de 2 ATP et réduction de 2 transporteurs (NAD⁺ → NADH,H⁺) ; elle ne nécessite pas d’O₂.",
-      "En aérobiose, le pyruvate entre dans la mitochondrie : dans la matrice, il est décarboxylé et oxydé en acétyl-CoA (C₂) qui entre dans le cycle de Krebs (décarboxylations et déshydrogénations : CO₂, transporteurs réduits, 1 ATP par tour).",
-      "Dans la membrane interne (crêtes), la chaîne respiratoire réoxyde les transporteurs ; l’O₂ est l’accepteur final des électrons et des protons (formation d’eau) ; le gradient de protons permet la synthèse d’ATP (phosphorylation oxydative).",
-      "Bilan : C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + 38 ATP (2 de la glycolyse + 36 dans la mitochondrie).",
-      "Le CO₂ vient de la matière organique dégradée, l’eau formée de l’O₂ respiré."
+      "Glucose (C₆) → 2 acides pyruviques (C₃).",
+      "Produit 2 ATP et 2 NADH,H⁺ ; ne nécessite pas d’O₂."
      ]
     },
     {
-     "h": "Étapes de la respiration",
-     "lines": [],
-     "table": [
-      [
-       "Étape",
-       "Lieu",
-       "Bilan"
-      ],
-      [
-       "Glycolyse",
-       "hyaloplasme",
-       "2 pyruvates, 2 ATP, 2 NADH,H⁺"
-      ],
-      [
-       "Cycle de Krebs",
-       "matrice mitochondriale",
-       "CO₂, transporteurs réduits, ATP"
-      ],
-      [
-       "Phosphorylation oxydative",
-       "membrane interne (crêtes)",
-       "H₂O, environ 36 ATP"
-      ]
-     ]
-    },
-    {
-     "h": "Expérience (levure + glucose marqué au ¹⁴C)",
+     "h": "II. La respiration (mitochondrie)",
      "lines": [
-      "Après ajout de glucose, la consommation d’O₂ et le rejet de CO₂ augmentent : la respiration dégrade le glucose.",
-      "Le ¹⁴C se retrouve dans le pyruvate (hyaloplasme), puis dans les acides du cycle de Krebs et le CO₂ (mitochondrie)."
+      "En présence d’O₂, le pyruvate entre dans la matrice mitochondriale.",
+      "Décarboxylation oxydative : pyruvate → acétyl-CoA (C₂) + CO₂.",
+      "Cycle de Krebs (matrice) : l’acétyl-CoA est complètement oxydé : CO₂, transporteurs réduits (NADH,H⁺, FADH₂), 1 ATP par tour.",
+      "Chaîne respiratoire (crêtes de la membrane interne) : les transporteurs sont réoxydés ; O₂ accepteur final → H₂O ; synthèse d’ATP (phosphorylation oxydative)."
+     ]
+    },
+    {
+     "h": "III. Bilan",
+     "lines": [
+      "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + énergie.",
+      "Environ 36 (à 38) ATP par molécule de glucose.",
+      "Rendement ≈ 40 % ; le reste est dissipé en chaleur."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Glycolyse : hyaloplasme ; glucose → 2 pyruvates + 2 ATP.",
-      "Cycle de Krebs : matrice ; CO₂ + transporteurs réduits.",
-      "Chaîne respiratoire : crêtes ; O₂ accepteur final.",
-      "Respiration : 36 ATP mitochondriaux + 2.",
-      "L’ATP est la source d’énergie directe de la cellule."
+      "Glycolyse : cytoplasme, 2 ATP, sans O₂.",
+      "Krebs : matrice ; chaîne respiratoire : crêtes, O₂ → H₂O.",
+      "Respiration : ≈ 36 ATP/glucose."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Où se déroule le cycle de Krebs ?",
-      "→ Réponse : Dans la matrice mitochondriale.",
-      "Exemple 2 : Quel est l’accepteur final des électrons dans la chaîne respiratoire ?",
-      "→ Réponse : Le dioxygène (O₂)."
+      "Où se déroulent la glycolyse, le cycle de Krebs et la chaîne respiratoire ?",
+      "Solution : hyaloplasme ; matrice mitochondriale ; membrane interne (crêtes) de la mitochondrie."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Bilan global de la respiration d’une molécule de glucose ?",
-      "→ Solution : C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O ; 38 ATP au total."
+      "Des mitochondries isolées sont placées avec du glucose, puis avec du pyruvate. Dans quel cas consomment-elles de l’O₂ ? Pourquoi ?",
+      "Solution : avec le pyruvate : le glucose doit d’abord être dégradé par la glycolyse dans le cytoplasme."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Une cellule dégrade 10 molécules de glucose par respiration. Combien d’ATP et de molécules de CO₂ ?",
+      "Solution : environ 360 ATP et 60 CO₂."
      ]
     }
    ]
@@ -2765,75 +2363,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi le lait caillé est-il acide et la pâte du pain gonfle-t-elle ?"
+      "La levure fait gonfler la pâte à pain et le lait devient aigre en yaourt. Comment ces êtres vivants obtiennent-ils de l’énergie sans oxygène ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Définition",
      "lines": [
-      "La fermentation est une dégradation incomplète du glucose en l’absence d’O₂ (anaérobiose), dans le cytoplasme.",
-      "Elle commence par la glycolyse (glucose → 2 pyruvates + 2 ATP + 2 NADH,H⁺) ; le pyruvate est ensuite réduit pour régénérer les transporteurs.",
-      "Fermentation lactique (bactéries du lait, muscle en effort intense) : pyruvate → acide lactique ; dans le lait à 40 °C, le pH baisse, il se forme de l’acide lactique sans CO₂.",
-      "Fermentation alcoolique (levures) : pyruvate → éthanal + CO₂ puis éthanol : C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ ; le bichromate de potassium vire au vert en présence d’éthanol.",
-      "Fermentation butyrique (bactéries de la litière) : acides acétique et butyrique, CO₂, H₂.",
-      "Bilan : seulement 2 ATP par glucose, contre 38 pour la respiration ; les produits (éthanol, acide lactique) restent riches en énergie."
+      "Fermentation : dégradation incomplète du glucose en l’absence d’O₂ (anaérobiose), dans le cytoplasme.",
+      "Commence par la glycolyse : glucose → 2 pyruvates + 2 ATP + 2 NADH,H⁺.",
+      "Le pyruvate est ensuite réduit pour régénérer le NAD⁺."
      ]
     },
     {
-     "h": "Respiration et fermentation",
-     "lines": [],
-     "table": [
-      [
-       "Critère",
-       "Respiration",
-       "Fermentation"
-      ],
-      [
-       "O₂",
-       "nécessaire",
-       "absent"
-      ],
-      [
-       "Lieu",
-       "cytoplasme + mitochondrie",
-       "cytoplasme"
-      ],
-      [
-       "Dégradation",
-       "complète (CO₂ + H₂O)",
-       "incomplète (éthanol, acide lactique)"
-      ],
-      [
-       "ATP par glucose",
-       "38",
-       "2"
-      ]
+     "h": "II. Types de fermentations",
+     "lines": [
+      "Lactique (bactéries du lait, muscle en effort intense) : pyruvate → acide lactique ; C₆H₁₂O₆ → 2 CH₃–CHOH–COOH.",
+      "Alcoolique (levures) : pyruvate → éthanal + CO₂ → éthanol ; C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂.",
+      "Mise en évidence de l’éthanol : bichromate de potassium (orange → vert) ; CO₂ : eau de chaux troublée."
+     ]
+    },
+    {
+     "h": "III. Comparaison avec la respiration",
+     "lines": [
+      "Fermentation : 2 ATP par glucose, déchets organiques encore riches en énergie.",
+      "Respiration : environ 36 ATP, déchets minéraux (CO₂, H₂O).",
+      "La levure respire en présence d’O₂ et fermente en son absence."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Fermentation : anaérobie, cytoplasme.",
-      "Lactique : acide lactique (lait, muscle).",
-      "Alcoolique : éthanol + CO₂ (levures).",
-      "Butyrique : acides acétique et butyrique.",
-      "2 ATP seulement par glucose."
+      "Fermentation : sans O₂, cytoplasme, 2 ATP.",
+      "Lactique : acide lactique ; alcoolique : éthanol + CO₂."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quel test met en évidence l’éthanol ?",
-      "→ Réponse : Le bichromate de potassium, qui vire à la couleur verte.",
-      "Exemple 2 : Pourquoi la cellule musculaire préfère-t-elle la respiration en aérobiose ?",
-      "→ Réponse : Elle produit 38 ATP contre 2 pour la fermentation."
+      "Pourquoi la pâte à pain gonfle-t-elle ?",
+      "Solution : les levures font une fermentation alcoolique qui dégage du CO₂."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Écrire le bilan de la fermentation alcoolique.",
-      "→ Solution : C₆H₁₂O₆ → 2 CH₃CH₂OH + 2 CO₂ + 2 ATP."
+      "Des levures sont cultivées avec et sans O₂. Dans quel cas se multiplient-elles le plus ? Pourquoi ?",
+      "Solution : avec O₂ : la respiration fournit environ 18 fois plus d’ATP que la fermentation."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Après un sprint, le sang d’un athlète contient beaucoup d’acide lactique. Expliquer.",
+      "Solution : l’apport d’O₂ ne suffit plus ; les muscles font une fermentation lactique."
      ]
     }
    ]
@@ -2879,77 +2461,63 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Un muscle dont la glycolyse est bloquée peut-il encore se contracter ?"
+      "Un muscle qui travaille consomme du glucose et de l’O₂, mais sa quantité d’ATP reste constante. Quelle est la source directe d’énergie de la contraction ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. L’ATP, source directe d’énergie",
      "lines": [
-      "Un muscle intact qui se contracte consomme du glycogène, mais sa teneur en ATP reste constante (2) ; traité par l’acide monoiodoacétique (glycolyse bloquée), il se contracte encore et consomme de la phosphocréatine (1,5 → 0,4) ; si l’on bloque aussi l’utilisation de la phosphocréatine, la contraction s’arrête vite et l’ATP diminue.",
-      "L’ATP, hydrolysé par l’ATPase de la myosine (ATP + H₂O → ADP + Pi + énergie), est la source directe d’énergie.",
-      "Régénération rapide : phosphocréatine + ADP → ATP + créatine ; ADP + ADP → ATP + AMP.",
-      "Régénération lente : glycolyse, respiration (exercice modéré) ou fermentation lactique (exercice intense).",
-      "Contraction : le potentiel d’action libère le Ca²⁺ du réticulum sarcoplasmique ; le Ca²⁺ se fixe sur la troponine, la tropomyosine libère les sites de l’actine, les têtes de myosine s’y fixent, pivotent grâce à l’énergie de l’ATP et font glisser les filaments d’actine vers le centre du sarcomère : les bandes I et H raccourcissent, la bande A garde sa longueur.",
-      "Une nouvelle molécule d’ATP détache la myosine ; le Ca²⁺ est repompé et le muscle se relâche."
+      "Muscle intact : consomme du glycogène, l’ATP reste constant.",
+      "Glycolyse bloquée (acide monoiodoacétique) : la contraction continue en consommant la phosphocréatine.",
+      "Si l’utilisation de la phosphocréatine est aussi bloquée : l’ATP diminue et la contraction s’arrête vite.",
+      "ATP + H₂O → ADP + Pi + énergie (ATPase de la myosine)."
      ]
     },
     {
-     "h": "Expériences sur le muscle",
-     "lines": [],
-     "table": [
-      [
-       "Muscle",
-       "Glycogène",
-       "ATP",
-       "Phosphocréatine"
-      ],
-      [
-       "Intact",
-       "1,62 → 1,21",
-       "2 → 2",
-       "1,5 → 1,5"
-      ],
-      [
-       "Glycolyse bloquée",
-       "1,62 → 1,62",
-       "2 → 2",
-       "1,5 → 0,4"
-      ]
-     ]
-    },
-    {
-     "h": "Régénération de l’ATP",
+     "h": "II. Régénération de l’ATP",
      "lines": [
-      "PC + ADP → ATP + C (rapide).",
-      "Exercice modéré : glucose → 6 CO₂ + 6 H₂O + 38 ATP.",
-      "Exercice intense : glucose → 2 acides lactiques + 2 ATP.",
-      "(Correction : p. 204, la respiration produit 6 H₂O et non « H₂O ».)"
+      "Voies rapides : phosphocréatine + ADP → ATP + créatine ; 2 ADP → ATP + AMP.",
+      "Voies lentes : respiration (effort modéré et prolongé), fermentation lactique (effort intense et court)."
+     ]
+    },
+    {
+     "h": "III. Mécanisme de la contraction",
+     "lines": [
+      "Le potentiel d’action se propage le long du sarcolemme et des tubules T.",
+      "Le réticulum sarcoplasmique libère des ions Ca²⁺.",
+      "Le Ca²⁺ démasque les sites de fixation de l’actine ; les têtes de myosine s’y fixent (ponts d’union).",
+      "L’hydrolyse de l’ATP provoque le pivotement des têtes : les filaments d’actine glissent vers le centre du sarcomère.",
+      "Un nouvel ATP détache la myosine ; le cycle recommence tant que le Ca²⁺ est présent.",
+      "Relâchement : le Ca²⁺ est repompé dans le réticulum (transport actif)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "ATP : source directe d’énergie.",
-      "Phosphocréatine : régénération rapide.",
-      "Ca²⁺ libéré par le réticulum.",
-      "Glissement de l’actine sur la myosine.",
-      "Bandes I et H raccourcissent ; A constante."
+      "ATP : seule source directe d’énergie.",
+      "Ca²⁺ → fixation actine-myosine → glissement des filaments.",
+      "Phosphocréatine : régénération rapide de l’ATP."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quel ion déclenche la contraction ?",
-      "→ Réponse : Le calcium Ca²⁺, libéré par le réticulum sarcoplasmique.",
-      "Exemple 2 : Que devient la bande A lors de la contraction ?",
-      "→ Réponse : Sa longueur reste constante ; seules les bandes I et H raccourcissent."
+      "Pourquoi la quantité d’ATP d’un muscle reste-t-elle constante pendant l’effort ?",
+      "Solution : l’ATP est régénéré au fur et à mesure qu’il est utilisé (phosphocréatine, respiration, fermentation)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi la teneur en ATP reste-t-elle constante pendant la contraction ?",
-      "→ Solution : L’ATP consommé est aussitôt régénéré (phosphocréatine, glycolyse, respiration)."
+      "Après la mort, les muscles deviennent raides (rigidité cadavérique). Expliquer.",
+      "Solution : sans ATP, les têtes de myosine restent fixées à l’actine : le muscle ne peut plus se relâcher."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que se passe-t-il si on injecte du Ca²⁺ dans une fibre musculaire au repos contenant de l’ATP ?",
+      "Solution : elle se contracte : le Ca²⁺ permet la fixation de la myosine sur l’actine."
      ]
     }
    ]
@@ -2993,62 +2561,51 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi a-t-on chaud et transpire-t-on pendant l’effort ?"
+      "Pourquoi a-t-on chaud et transpire-t-on pendant et après un exercice physique ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Deux types de chaleur",
      "lines": [
-      "Toute contraction s’accompagne d’un dégagement de chaleur en deux parties.",
-      "La chaleur initiale, libérée pendant la secousse en une fraction de seconde, est de grande amplitude ; elle comprend la chaleur de contraction, de maintien et de relâchement ; elle provient de réactions anaérobies (hydrolyse de l’ATP et de la phosphocréatine).",
-      "La chaleur retardée, plus faible mais plus durable (plusieurs minutes), suit la secousse ; elle accompagne la régénération des réserves par des réactions surtout aérobies (respiration).",
-      "Le rendement du muscle est faible : environ 20 % de l’énergie devient énergie mécanique et 80 % chaleur, éliminée en partie par la sueur."
+      "Chaleur initiale : libérée pendant la secousse (fraction de seconde), de grande amplitude ; chaleur de contraction, de maintien et de relâchement ; due à des réactions anaérobies (hydrolyse de l’ATP et de la phosphocréatine).",
+      "Chaleur retardée : plus faible mais durable (plusieurs minutes) après la secousse ; due à des réactions surtout aérobies (respiration) qui régénèrent les réserves.",
+      "En absence d’O₂, la chaleur retardée diminue fortement."
      ]
     },
     {
-     "h": "Deux types de chaleur",
-     "lines": [],
-     "table": [
-      [
-       "Chaleur",
-       "Moment",
-       "Origine"
-      ],
-      [
-       "Initiale",
-       "pendant la secousse",
-       "hydrolyse de l’ATP et de la phosphocréatine (anaérobie)"
-      ],
-      [
-       "Retardée",
-       "après la secousse, plusieurs minutes",
-       "régénération par la respiration (aérobie)"
-      ]
+     "h": "II. Rendement du muscle",
+     "lines": [
+      "Seulement environ 20 % de l’énergie chimique devient travail mécanique ; 80 % devient chaleur.",
+      "Cette chaleur est éliminée en partie par la sueur et la circulation sanguine ; elle participe au maintien de la température du corps (frisson)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Chaleur initiale : brève, anaérobie.",
-      "Chaleur retardée : durable, aérobie.",
-      "Rendement ≈ 20 % mécanique.",
-      "80 % de chaleur, évacuée par la sueur."
+      "Chaleur initiale : anaérobie, pendant la contraction.",
+      "Chaleur retardée : aérobie, après la contraction.",
+      "Rendement ≈ 20 %."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi le rendement du muscle est-il faible ?",
-      "→ Réponse : Parce que 80 % de l’énergie est perdue sous forme de chaleur.",
-      "Exemple 2 : Quelle chaleur dépend de l’O₂ ?",
-      "→ Réponse : La chaleur retardée."
+      "Un muscle fournit un travail de 40 J avec un rendement de 20 %. Quelle énergie chimique a-t-il dépensée ? Quelle quantité de chaleur ?",
+      "Solution : 40/0,2 = 200 J dépensés ; 200 − 40 = 160 J de chaleur."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un muscle libère 1000 J. Quelle part devient travail mécanique ?",
-      "→ Solution : Environ 20 %, soit 200 J ; 800 J sont dégagés en chaleur."
+      "Pourquoi la chaleur retardée diminue-t-elle dans une atmosphère d’azote ?",
+      "Solution : elle provient de la respiration, qui a besoin d’O₂."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Expliquer le frisson quand on a froid.",
+      "Solution : de petites contractions musculaires involontaires produisent de la chaleur."
      ]
     }
    ],
