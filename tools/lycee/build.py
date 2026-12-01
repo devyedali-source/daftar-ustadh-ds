@@ -148,7 +148,7 @@ def build(name):
         p = os.path.join(OUT, f"{b['subject']}_{lv}.json")
         prev = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
         d = dict(data, level=lv)
-        if prev and prev.get("book") != b["asset"]:
+        if prev and any((x.get("book") or prev["book"]) != b["asset"] for x in prev["lessons"]):
             # مادة بكتابين في الشعبة (الفيزياء والكيمياء، التاريخ والجغرافيا): تُجمع الدروس مع كتاب كل درس
             keep = [dict(x, book=x.get("book") or prev["book"], bookTitle=x.get("bookTitle") or prev["bookTitle"])
                     for x in prev["lessons"] if (x.get("book") or prev["book"]) != b["asset"]]
