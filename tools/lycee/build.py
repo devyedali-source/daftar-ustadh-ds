@@ -105,6 +105,32 @@ def full_board(subject, lesson):
     return out
 
 
+def load_boards(name, lessons, pages):
+    """سبورة كاملة مكتوبة من صفحات الكتاب: tools/lycee/boards/<الكتاب>.py يعرّف BOARDS = {عنوان الدرس: [أقسام]}.
+    كل قسم: h (العنوان)، lines (الأسطر)، و fig (رسم من الكتاب) أو table اختياريان؛ والتطبيقات أقسام بحلولها.
+    السبورة المكتوبة تحل محل السبورة المبنية آليًا من عناصر الدرس."""
+    p = os.path.join(HERE, "boards", name + ".py")
+    if not os.path.exists(p):
+        return {}
+    spec = importlib.util.spec_from_file_location("boards_" + name, p)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    titles = {l["title"] for l in lessons}
+    for t, secs in m.BOARDS.items():
+        assert t in titles, f"{name}: سبورة لدرس غير موجود {t}"
+        apps = 0
+        for s in secs:
+            assert s.get("h") and (s.get("lines") or s.get("fig") or s.get("table")), f"{name}: قسم ناقص في {t}"
+            assert not any(x.lstrip().startswith(("–", "-")) for x in s.get("lines", [])), f"{name}: سطر يبدأ بشرطة في {t}"
+            f = s.get("fig")
+            if f:
+                r = f["rect"]
+                assert 1 <= f["page"] <= pages and 0 <= r[0] < r[2] <= 1 and 0 <= r[1] < r[3] <= 1, f"{name}: رسم خاطئ في سبورة {t}"
+            apps += s["h"].startswith(("Application", "تطبيق", "Exercice d’application"))
+        assert apps >= 2, f"{name}: أقل من تطبيقين في سبورة {t}"
+    return m.BOARDS
+
+
 def build(name):
     m = load(name)
     b = BOOKS[m.BOOK]
@@ -114,7 +140,9 @@ def build(name):
     check(m.BOOK, m.LESSONS, pages)
     m.LESSONS = load_series(name, m.LESSONS, pages)
     # السبورة الكاملة المنظمة (تُبنى من عناصر الدرس، وتبقى أقسام السبورة الخاصة في وسطها)
-    m.LESSONS = [dict(l, board=full_board(b["subject"], l)) for l in m.LESSONS]
+    boards = load_boards(name, m.LESSONS, pages)
+    m.LESSONS = [dict(l, board=boards[l["title"]]) if l["title"] in boards else dict(l, board=full_board(b["subject"], l))
+                 for l in m.LESSONS]
     data = {"subject": b["subject"], "book": b["asset"], "bookTitle": b["title"], "lessons": m.LESSONS}
     for lv in b["levels"]:
         p = os.path.join(OUT, f"{b['subject']}_{lv}.json")
