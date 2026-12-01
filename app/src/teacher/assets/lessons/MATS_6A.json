@@ -44,92 +44,52 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Une entreprise emploie 320 personnes, avec trois fois plus d’hommes que de femmes. Combien de femmes ? Comment trouver la réponse sans tâtonner ?"
+      "Un terrain rectangulaire a une longueur qui dépasse sa largeur de 5 m et une aire de 84 m². Quelles sont ses dimensions ?"
      ]
     },
     {
-     "h": "I. Équations du premier degré",
+     "h": "I. Premier degré",
      "lines": [
-      "5x + 7 = −3 + 2x ⇔ 3x = −10 ⇔ x = −10/3.",
-      "(x − 3)/5 = (4 + 5x)/3 ⇔ 3(x − 3) = 5(4 + 5x) ⇔ −22x = 29 ⇔ x = −29/22.",
-      "(x + 2)(2x − 9) = 0 ⇔ x = −2 ou x = 9/2."
+      "ax + b = 0 (a ≠ 0) ⇔ x = −b/a : changer un terme de membre = changer son signe.",
+      "Équation-produit : A × B = 0 ⇔ A = 0 ou B = 0."
      ]
     },
     {
-     "h": "Problème",
+     "h": "II. Second degré : ax² + bx + c = 0 (a ≠ 0)",
      "lines": [
-      "x femmes, 3x hommes : x + 3x = 320 ⇔ x = 80 : 80 femmes et 240 hommes."
-     ]
-    },
-    {
-     "h": "II. Équations du second degré",
-     "lines": [],
-     "table": [
-      [
-       "Δ = b² − 4ac",
-       "Solutions de ax² + bx + c = 0"
-      ],
-      [
-       "Δ < 0",
-       "aucune solution réelle : S = ∅"
-      ],
-      [
-       "Δ = 0",
-       "une solution x₀ = −b/2a"
-      ],
-      [
-       "Δ > 0",
-       "x₁ = (−b − √Δ)/2a et x₂ = (−b + √Δ)/2a"
-      ]
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "x² + 6x + 9 = 0 : Δ = 0, x₀ = −3.",
-      "x² + 3x + 10 = 0 : Δ = −31 < 0, S = ∅.",
-      "−3x² − 2x + 5 = 0 : a + b + c = 0 ⇒ S = {1 ; −5/3}.",
-      "x² − 4x − 5 = 0 : a − b + c = 0 ⇒ S = {−1 ; 5}."
-     ]
-    },
-    {
-     "h": "Somme et produit",
-     "lines": [
-      "Deux nombres de somme 3 et de produit −10 : X² − 3X − 10 = 0, Δ = 49 ⇒ −2 et 5."
-     ]
-    },
-    {
-     "h": "Problème du rectangle",
-     "lines": [
-      "Longueur = 4/5 de la largeur + 7 ; aire 785 cm² : x(4x/5 + 7) = 785 ⇔ 4x² + 35x − 3925 = 0.",
-      "Δ = 64 025 ; x ≈ 27,25 (la racine −36 est rejetée) ; longueur ≈ 4/5 × 27,25 + 7 = 28,8 cm.",
-      "(Correction : le manuel écrit « 4/5 × 27,5 » ; il faut lire 27,25.)"
+      "Discriminant Δ = b² − 4ac.",
+      "Δ > 0 : deux solutions x = (−b − √Δ)/2a et x = (−b + √Δ)/2a.",
+      "Δ = 0 : une solution double x = −b/2a.",
+      "Δ < 0 : pas de solution réelle.",
+      "Racines évidentes : a + b + c = 0 ⇒ 1 et c/a ; a − b + c = 0 ⇒ −1 et −c/a."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Premier degré : isoler x (changer de membre = changer de signe).",
-      "Équation-produit : A × B = 0 ⇔ A = 0 ou B = 0.",
       "Δ = b² − 4ac ; x = (−b ± √Δ)/2a.",
-      "a + b + c = 0 ⇒ racines 1 et c/a ; a − b + c = 0 ⇒ racines −1 et −c/a.",
-      "S = −b/a ; P = c/a ; X² − SX + P = 0."
+      "a + b + c = 0 ⇒ racines 1 et c/a."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Trouver deux nombres dont la somme est 7 et le produit 12.",
-      "→ Réponse : X² − 7X + 12 = 0 : Δ = 1 ; X = 3 ou X = 4.",
-      "Exemple 2 : Résoudre x² − 5x + 4 = 0 sans calculer Δ.",
-      "→ Réponse : a + b + c = 1 − 5 + 4 = 0 ⇒ racines 1 et c/a = 4."
+      "Résoudre la situation de départ.",
+      "Solution : x(x + 5) = 84 ⇒ x² + 5x − 84 = 0 ; Δ = 25 + 336 = 361 ; x = (−5 + 19)/2 = 7 : 7 m sur 12 m."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Résoudre 2x² − x − 6 = 0.",
-      "→ Solution : Δ = (−1)² − 4 × 2 × (−6) = 49 > 0 ; x₁ = (1 − 7)/4 = −3/2 ; x₂ = (1 + 7)/4 = 2. S = {−3/2 ; 2}."
+      "Résoudre 2x² − 7x + 5 = 0.",
+      "Solution : a + b + c = 0 ⇒ x = 1 ou x = 5/2."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Résoudre x² + x + 1 = 0.",
+      "Solution : Δ = 1 − 4 = −3 < 0 : pas de solution."
      ]
     }
    ]
@@ -175,101 +135,52 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Le périmètre d’un rectangle de largeur 5,3 cm ne doit pas dépasser 37 cm. Quelles longueurs sont possibles ? Ici la réponse n’est pas un nombre mais un intervalle."
+      "Pour quelles quantités x le bénéfice B(x) = −x² + 12x − 20 est-il positif ?"
      ]
     },
     {
-     "h": "I. Premier degré",
+     "h": "I. Inéquations du premier degré",
      "lines": [
-      "2x + 3 < 4 − 5x ⇔ 7x < 1 ⇔ x < 1/7 ; S = ]−∞ ; 1/7[.",
-      "−2x + 12 > 0 ⇔ x < 6 ; S = ]−∞ ; 6[.",
-      "5x − 15 ≤ 0 ⇔ x ≤ 3 ; S = ]−∞ ; 3]."
-     ]
-    },
-    {
-     "h": "Signe de ax + b",
-     "lines": [],
-     "table": [
-      [
-       "x",
-       "−∞",
-       "−b/a",
-       "+∞"
-      ],
-      [
-       "ax + b",
-       "signe de −a",
-       "0",
-       "signe de a"
-      ],
-      [
-       "2x + 6",
-       "−",
-       "0 (en −3)",
-       "+"
-      ],
-      [
-       "−2x + 10",
-       "+",
-       "0 (en 5)",
-       "−"
-      ]
+      "On isole x ; diviser par un nombre négatif change le sens.",
+      "Signe de ax + b : signe de −a à gauche de −b/a, 0 en −b/a, signe de a à droite.",
+      "Intervalles : a ≤ x ≤ b ⇔ x ∈ [a ; b] ; a < x < b ⇔ x ∈ ]a ; b[."
      ]
     },
     {
      "h": "II. Signe du trinôme ax² + bx + c",
-     "lines": [],
-     "table": [
-      [
-       "Δ",
-       "Signe"
-      ],
-      [
-       "Δ > 0",
-       "signe de a à l’extérieur de [x₁ ; x₂], signe contraire entre x₁ et x₂"
-      ],
-      [
-       "Δ = 0",
-       "signe de a, nul en x₀"
-      ],
-      [
-       "Δ < 0",
-       "signe de a pour tout x"
-      ]
-     ]
-    },
-    {
-     "h": "Exemples",
      "lines": [
-      "x² + 3x − 5 < −x + 2 ⇔ x² + 4x − 7 < 0 ; Δ = 44 ; racines −2 ± √11 ; S = ]−2 − √11 ; −2 + √11[.",
-      "3x² + 6x + 5 > 0 : Δ = −24 < 0, a > 0 ⇒ S = ℝ.",
-      "3x² + 6x − 9 > 0 : Δ = 144 ; racines −3 et 1 ⇒ S = ]−∞ ; −3[ ∪ ]1 ; +∞[."
+      "Δ < 0 : signe de a pour tout x.",
+      "Δ = 0 : signe de a, nul en −b/2a.",
+      "Δ > 0 : signe de a « à l’extérieur » des racines, signe contraire entre les racines.",
+      "Résoudre une inéquation : tableau de signes puis choix des intervalles."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Diviser par un négatif ⇒ changer le sens.",
-      "a ≤ x ≤ b ⇔ x ∈ [a ; b] ; a < x < b ⇔ x ∈ ]a ; b[.",
-      "ax + b : signe de −a puis 0 en −b/a puis signe de a.",
-      "Trinôme : signe de a « à l’extérieur » des racines.",
-      "Δ < 0 : trinôme toujours du signe de a."
+      "Diviser par un négatif : changer le sens.",
+      "Trinôme : signe de a à l’extérieur des racines."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Étudier le signe de 3x + 6.",
-      "→ Réponse : Nul en −2 ; négatif pour x < −2 ; positif pour x > −2.",
-      "Exemple 2 : Résoudre x² − 4 ≤ 0.",
-      "→ Réponse : Racines −2 et 2, a > 0 : négatif entre les racines ; S = [−2 ; 2]."
+      "Résoudre la situation de départ.",
+      "Solution : racines 2 et 10 ; a < 0 : B(x) ≥ 0 pour x ∈ [2 ; 10]."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Résoudre 2(x − 4) ≤ 4x − 5.",
-      "→ Solution : 2x − 8 ≤ 4x − 5 ⇔ −2x ≤ 3 ⇔ x ≥ −3/2 (on a divisé par −2) ; S = [−3/2 ; +∞[."
+      "Résoudre −3x + 6 > 0.",
+      "Solution : x < 2 : S = ]−∞ ; 2[."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Résoudre x² − 5x + 6 ≤ 0.",
+      "Solution : racines 2 et 3 ; S = [2 ; 3]."
      ]
     }
    ]
@@ -315,81 +226,51 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Fatima paie 1060 UM pour 3 kg de bananes et 2 kg de pommes. Peut-on trouver le prix d’un kilo de chaque fruit avec une seule équation ?"
+      "Au marché, 2 kg de tomates et 3 kg d’oignons coûtent 260 MRU ; 1 kg de tomates et 2 kg d’oignons coûtent 150 MRU. Quel est le prix au kilo ?"
      ]
     },
     {
-     "h": "Combinaison",
+     "h": "I. Systèmes de deux équations",
      "lines": [
-      "{5x − 4y = 8 ; 2x + 5y = 1} : on multiplie par 2 et par −5 : 10x − 8y = 16 et −10x − 25y = −5.",
-      "En additionnant : −33y = 11 ⇒ y = −1/3 ; puis 2x = 1 + 5/3 = 8/3 ⇒ x = 4/3. S = {(4/3 ; −1/3)}."
+      "Substitution : isoler une inconnue et la remplacer dans l’autre équation.",
+      "Combinaison : rendre les coefficients d’une inconnue opposés puis additionner.",
+      "Cramer : Δ = ab’ − a’b ; x = Δx/Δ ; y = Δy/Δ (Δ ≠ 0).",
+      "Graphique : intersection de deux droites."
      ]
     },
     {
-     "h": "Cramer",
+     "h": "II. Systèmes d’inéquations",
      "lines": [
-      "{2x + 3y = 8 ; 7x − 4y = −1} : Δ = 2 × (−4) − 7 × 3 = −29 ; Δx = 8 × (−4) − (−1) × 3 = −29 ; Δy = 2 × (−1) − 7 × 8 = −58.",
-      "x = −29/−29 = 1 ; y = −58/−29 = 2. S = {(1 ; 2)}."
+      "Chaque inéquation ax + by + c ≥ 0 définit un demi-plan (tester un point, souvent O).",
+      "La région solution est l’intersection des demi-plans."
      ]
-    },
-    {
-     "h": "Résolution graphique",
-     "lines": [
-      "{4x − y = 2 ; 2x − y = −2} ⇔ {y = 4x − 2 ; y = 2x + 2} : les droites se coupent en M(2 ; 6). S = {(2 ; 6)}."
-     ],
-     "fig": {
-      "page": 20,
-      "rect": [
-       0.66,
-       0.06,
-       0.94,
-       0.44
-      ],
-      "caption": "Les droites D1 et D2"
-     }
-    },
-    {
-     "h": "Système d’inéquations",
-     "lines": [
-      "{2x + y > 5 ; x − 3y > 6} ⇔ {y > −2x + 5 ; y < x/3 − 2}.",
-      "d₁ : y = −2x + 5 passe par A(0 ; 5) et B(4 ; −3) ; d₂ : y = x/3 − 2 passe par C(0 ; −2) et D(6 ; 0).",
-      "On hachure ce qui ne convient pas : la région non hachurée est la solution."
-     ],
-     "fig": {
-      "page": 20,
-      "rect": [
-       0.28,
-       0.65,
-       0.88,
-       0.93
-      ],
-      "caption": "Région solution"
-     }
     },
     {
      "h": "À retenir",
      "lines": [
-      "Substitution : isoler, remplacer.",
-      "Combinaison : coefficients opposés puis addition.",
-      "Cramer : x = Δx/Δ ; y = Δy/Δ (Δ ≠ 0).",
-      "Graphique : intersection de deux droites.",
-      "Inéquations : demi-plans ; région solution."
+      "Δ = ab’ − a’b ; x = Δx/Δ ; y = Δy/Δ.",
+      "Inéquations : demi-plans, région commune."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Résoudre par combinaison {x + y = 10 ; x − y = 2}.",
-      "→ Réponse : En additionnant : 2x = 12 ⇒ x = 6 ; y = 4.",
-      "Exemple 2 : Que signifie Δ = 0 dans la méthode de Cramer ?",
-      "→ Réponse : Le système n’a pas une solution unique : les droites sont parallèles (aucune solution) ou confondues (une infinité)."
+      "Résoudre la situation de départ.",
+      "Solution : 2t + 3o = 260 ; t + 2o = 150 ⇒ t = 150 − 2o ; 300 − 4o + 3o = 260 ⇒ o = 40 ; t = 70 MRU."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Résoudre {−3x + y = 9 ; 4x − 3y = −17} par substitution.",
-      "→ Solution : y = 9 + 3x ; 4x − 3(9 + 3x) = −17 ⇔ −5x = 10 ⇔ x = −2 ; y = 3. S = {(−2 ; 3)}."
+      "Résoudre par Cramer : x + y = 5 ; 2x − y = 1.",
+      "Solution : Δ = −1 − 2 = −3 ; Δx = −5 − 1 = −6 ; Δy = 1 − 10 = −9 ⇒ x = 2 ; y = 3."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Le point (1 ; 1) est-il solution du système x + y ≤ 4 ; x − y ≥ 0 ?",
+      "Solution : 1 + 1 = 2 ≤ 4 et 0 ≥ 0 : oui."
      ]
     }
    ]
@@ -432,142 +313,33 @@
    ],
    "board": [
     {
-     "h": "Situation de départ",
+     "h": "Méthode",
      "lines": [
-      "Un éleveur remarque que le carré du nombre de têtes de ses chèvres est égal au triple du nombre de pattes plus le nombre de têtes. Combien a-t-il de chèvres ?"
+      "1) Choisir l’inconnue et l’écrire clairement.",
+      "2) Traduire l’énoncé en équation, inéquation ou système.",
+      "3) Résoudre ; rejeter les solutions sans sens (négatives…).",
+      "4) Vérifier et conclure par une phrase."
      ]
     },
     {
-     "h": "Cours",
+     "h": "Application 1",
      "lines": [
-      "Les exercices corrigés du manuel montrent la démarche : choix de l’inconnue, mise en équation, résolution, vérification et conclusion (en rejetant les solutions impossibles, comme une longueur négative).",
-      "Ils portent sur un rectangle (inéquation), les chèvres et le trapèze (second degré), un partage d’argent (premier degré) et l’achat de fruits (système).",
-      "Les exercices généraux entraînent à toutes les techniques du chapitre."
+      "La somme de deux nombres est 30 et leur produit 221. Quels sont ces nombres ?",
+      "Solution : x² − 30x + 221 = 0 ; Δ = 900 − 884 = 16 ⇒ 13 et 17."
      ]
     },
     {
-     "h": "Exercices corrigés",
-     "lines": [],
-     "table": [
-      [
-       "Exercice",
-       "Solution"
-      ],
-      [
-       "1. Rectangle : largeur 5,3 cm, périmètre ≤ 37 cm",
-       "2L + 10,6 ≤ 37 ⇔ L ≤ 13,2 ; avec L > 5,3 : L ∈ ]5,3 ; 13,2]"
-      ],
-      [
-       "3. Trapèze AB = 3, CD = 5, AH = 4 ; aire + 20 cm²",
-       "x² + 8x + 16 = 36 ⇔ x² + 8x − 20 = 0 ; Δ = 144 ; x = 2 (−10 rejeté)"
-      ],
-      [
-       "4. Partage de 1900 UM",
-       "x + (x + 70) + (2x − 150) = 1900 ⇔ x = 495 : 495, 565 et 840 UM"
-      ],
-      [
-       "5. Bananes et pommes",
-       "{3x + 2y = 1060 ; 4x + y = 980} ⇒ x = 180 UM, y = 260 UM"
-      ]
-     ]
-    },
-    {
-     "h": "Remarque (exercice 5)",
+     "h": "Application 2",
      "lines": [
-      "(Correction : le manuel résout avec 4x + y = 910 au lieu de 980 et trouve 152 et 302 UM ; avec 980 UM, l’énoncé donne 180 UM le kilo de bananes et 260 UM le kilo de pommes : 3 × 180 + 2 × 260 = 1060 et 4 × 180 + 260 = 980.)"
+      "Un commerçant vend un article 1 200 MRU et réalise un bénéfice d’au moins 20 % du prix d’achat. Prix d’achat maximal ?",
+      "Solution : 1,2a ≤ 1 200 ⇒ a ≤ 1 000 MRU."
      ]
     },
     {
-     "h": "Exercices généraux (réponses)",
-     "lines": [],
-     "table": [
-      [
-       "Exercice",
-       "Réponse"
-      ],
-      [
-       "2 a) 3x + 4 = 5x + 9",
-       "x = −5/2"
-      ],
-      [
-       "2 c) 6x − 8 = −3x − 1",
-       "x = 7/9"
-      ],
-      [
-       "2 e) 4(x − 1) − 3(2 − x) = x − 2",
-       "x = 4/3"
-      ],
-      [
-       "4. Quatre pairs consécutifs de somme 196",
-       "46, 48, 50, 52"
-      ],
-      [
-       "5. Bouteille et bouchon",
-       "bouchon 5 g, bouteille 105 g"
-      ],
-      [
-       "7. 2 racine de 2x² − 5x + 2 = 0",
-       "P = 1 ⇒ l’autre racine est 1/2"
-      ],
-      [
-       "8. Racines (3 ± √41)/4",
-       "S = 3/2, P = −2 : 2x² − 3x − 4 = 0"
-      ],
-      [
-       "10. 0,5x² + 5x + 1048 = 3700",
-       "x² + 10x − 5304 = 0 ; x = 68 objets"
-      ],
-      [
-       "13. 1) {x − 2y = 0 ; 2x − 7y = 12}",
-       "(−8 ; −4)"
-      ],
-      [
-       "14. a) {2x − y = 7 ; 3x + 4y = 6}",
-       "Δ = 11 : (34/11 ; −9/11)"
-      ],
-      [
-       "16. a) −x² − 4x + 5 ≥ 0",
-       "racines −5 et 1 ; S = [−5 ; 1]"
-      ],
-      [
-       "16. c) 5x² − 4x + 12 < 0",
-       "Δ < 0, a > 0 : S = ∅"
-      ],
-      [
-       "17. Triangle rectangle en A",
-       "(2x + 5)² = (x + 3)² + (3x + 4)² ⇔ 6x² + 10x = 0 ; x = 0 (triangle 3-4-5)"
-      ]
-     ]
-    },
-    {
-     "h": "Remarque (exercice 4)",
+     "h": "Application 3",
      "lines": [
-      "(Correction : 2006 n’est pas divisible par 3, donc il n’existe pas trois entiers consécutifs de somme 2006 : 3n + 3 = 2006 n’a pas de solution entière.)"
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Choisir l’inconnue et l’écrire clairement.",
-      "Traduire l’énoncé en équation, inéquation ou système.",
-      "Rejeter les solutions sans sens (négatives…).",
-      "Conclure par une phrase."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Une bouteille et son bouchon pèsent 110 g ; la bouteille pèse 100 g de plus. Poids du bouchon ?",
-      "→ Réponse : c + (c + 100) = 110 ⇔ c = 5 g ; la bouteille pèse 105 g.",
-      "Exemple 2 : Résoudre {2x − y = 2 ; x + y = 1}.",
-      "→ Réponse : En additionnant : 3x = 3 ⇒ x = 1 ; y = 0."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "Chèvres : x² = 3 × 4x + x.",
-      "→ Solution : x² − 13x = 0 ⇔ x(x − 13) = 0 ⇔ x = 0 (rejeté) ou x = 13 : 13 chèvres."
+      "Dans une classe de 35 élèves, il y a 5 filles de plus que de garçons. Combien de filles ?",
+      "Solution : g + (g + 5) = 35 ⇒ g = 15 ; 20 filles."
      ]
     }
    ]
@@ -613,84 +385,56 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Que devient 1/x quand x devient très grand ? Et quand x s’approche de 0 ?"
+      "Que devient f(x) = (2x + 1)/(x − 3) quand x devient très grand ou s’approche de 3 ?"
      ]
     },
     {
-     "h": "Domaines de définition",
+     "h": "I. Domaine de définition",
      "lines": [
-      "f(x) = 3x² − 4x + 5 : polynôme, Df = ℝ.",
-      "g(x) = (2x² − 3x + 1)/(x − 2) : x ≠ 2, Dg = ℝ \\ {2}.",
-      "h(x) = √(x + 5) : Dh = [−5 ; +∞[."
+      "Polynôme : ℝ ; fraction rationnelle : dénominateur ≠ 0 ; racine : radicande ≥ 0."
      ]
     },
     {
-     "h": "Limites de référence",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "x → +∞",
-       "x → −∞"
-      ],
-      [
-       "x, x², x³",
-       "+∞",
-       "−∞, +∞, −∞"
-      ],
-      [
-       "1/x, 1/x², 1/x³",
-       "0",
-       "0"
-      ],
-      [
-       "√x",
-       "+∞",
-       "—"
-      ]
-     ]
-    },
-    {
-     "h": "Exemples",
+     "h": "II. Limites",
      "lines": [
-      "lim (x² + 5x − 3) = lim x² = +∞ en ±∞.",
-      "f(x) = (x² − 3x + 1)/(x − 2) : en +∞, lim x²/x = +∞ ; en 2⁺ : −1/0⁺ = −∞ ; en 2⁻ : −1/0⁻ = +∞.",
-      "lim (x² − 7x + 12)/(x² − 6x + 8) en 4 = « 0/0 » ; = lim (x − 3)/(x − 2) = 1/2.",
-      "lim (x − 3√x) en +∞ = « ∞ − ∞ » ; = lim x(1 − 3/√x) = +∞."
+      "En ±∞, un polynôme (ou une fraction rationnelle) a la limite de son terme de plus haut degré (ou du quotient de ces termes).",
+      "l/0⁺ = ±∞ et l/0⁻ = ∓∞ selon le signe de l (l ≠ 0).",
+      "Formes indéterminées : ∞ − ∞ ; 0 × ∞ ; ∞/∞ ; 0/0 : factoriser ou simplifier."
      ]
     },
     {
-     "h": "Asymptotes : exemple",
+     "h": "III. Asymptotes",
      "lines": [
-      "f(x) = (3x² + x + 1)/(x² − 3x + 2) ; Df = ℝ \\ {1 ; 2}.",
-      "En ±∞ : lim 3x²/x² = 3 ⇒ y = 3 asymptote horizontale.",
-      "En 1 : 5/0 ⇒ x = 1 asymptote verticale ; en 2 : 15/0 ⇒ x = 2 asymptote verticale."
+      "lim (x→a) f(x) = ±∞ : asymptote verticale x = a.",
+      "lim (x→±∞) f(x) = b : asymptote horizontale y = b."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Df : polynôme ℝ ; rationnelle : dénominateur ≠ 0 ; racine : radicande ≥ 0.",
       "En ±∞ : terme de plus haut degré.",
-      "l/0⁺ = ±∞ selon le signe de l.",
-      "Formes indéterminées : ∞ − ∞, 0 × ∞, ∞/∞, 0/0.",
-      "Asymptotes : horizontale, verticale, oblique."
+      "Asymptote verticale x = a ; horizontale y = b."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Calculer lim (2x + 1)/(x² − x + 1) en −∞.",
-      "→ Réponse : lim 2x/x² = lim 2/x = 0.",
-      "Exemple 2 : Quelle asymptote pour f(x) = (2x + 1)/(x − 3) ?",
-      "→ Réponse : y = 2 (horizontale) et x = 3 (verticale)."
+      "Limites de f(x) = (2x + 1)/(x − 3) en +∞ et en 3⁺.",
+      "Solution : en +∞ : 2x/x = 2 ; en 3⁺ : 7/0⁺ = +∞ ; asymptotes y = 2 et x = 3."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Déterminer Df pour h(x) = √(x + 5).",
-      "→ Solution : x + 5 ≥ 0 ⇔ x ≥ −5 ; Dh = [−5 ; +∞[."
+      "Domaine de g(x) = √(4 − x) et de h(x) = 1/(x² − 1).",
+      "Solution : Dg = ]−∞ ; 4] ; Dh = ℝ \\ {−1 ; 1}."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calculer lim (x→1) (x² − 1)/(x − 1).",
+      "Solution : (x − 1)(x + 1)/(x − 1) = x + 1 → 2."
      ]
     }
    ]
@@ -735,100 +479,51 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Les courbes de x², de √x et de x + 1/x « partent » toutes vers l’infini. Partent-elles de la même façon ?"
+      "Quand x → +∞, la courbe de f(x) = x + 1/x se rapproche d’une droite. Laquelle, et comment le prouver ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Asymptote oblique",
      "lines": [
-      "Lorsque lim f(x) = ±∞ quand x → ±∞, on étudie lim f(x)/x.",
-      "1) Si lim f(x)/x = a ≠ 0 et lim [f(x) − ax] = b ∈ ℝ, la courbe admet une asymptote oblique y = ax + b (exemple f(x) = x + 1/x, asymptote y = x).",
-      "2) Si lim f(x)/x = 0, la courbe admet une branche parabolique de direction (Ox) (exemple √x).",
-      "3) Si lim f(x)/x = ±∞, la courbe admet une branche parabolique de direction (Oy) (exemple x²).",
-      "4) Si lim f(x)/x = a ≠ 0 et lim [f(x) − ax] = ±∞, la courbe admet une branche parabolique de direction la droite y = ax (exemple x + √x, direction y = x)."
+      "Si lim f(x)/x = a ≠ 0 et lim (f(x) − ax) = b (finis) : la droite y = ax + b est asymptote oblique.",
+      "Équivalent : lim [f(x) − (ax + b)] = 0.",
+      "Position : signe de f(x) − (ax + b)."
      ]
     },
     {
-     "h": "Les quatre possibilités",
-     "lines": [],
-     "table": [
-      [
-       "lim f(x)/x",
-       "lim [f(x) − ax]",
-       "Branche infinie",
-       "Exemple"
-      ],
-      [
-       "a ≠ 0",
-       "b réel",
-       "asymptote oblique y = ax + b",
-       "x + 1/x (y = x)"
-      ],
-      [
-       "0",
-       "—",
-       "branche parabolique de direction (Ox)",
-       "√x"
-      ],
-      [
-       "±∞",
-       "—",
-       "branche parabolique de direction (Oy)",
-       "x²"
-      ],
-      [
-       "a ≠ 0",
-       "±∞",
-       "branche parabolique de direction y = ax",
-       "x + √x (y = x)"
-      ]
-     ]
-    },
-    {
-     "h": "Exemple : f(x) = x + 1/x",
+     "h": "II. Branches paraboliques",
      "lines": [
-      "lim f(x)/x = lim (x² + 1)/x² = 1 ; lim [f(x) − x] = lim 1/x = 0 ⇒ y = x est asymptote oblique."
-     ],
-     "fig": {
-      "page": 32,
-      "rect": [
-       0.1,
-       0.53,
-       0.76,
-       0.93
-      ],
-      "caption": "f(x) = x + 1/x et son asymptote y = x"
-     }
-    },
-    {
-     "h": "Exemple : f(x) = x + √x",
-     "lines": [
-      "lim f(x)/x = lim (1 + 1/√x) = 1 ; lim [f(x) − x] = lim √x = +∞ ⇒ branche parabolique de direction y = x."
+      "lim f(x)/x = 0 : branche parabolique de direction (Ox) (ex. √x).",
+      "lim f(x)/x = ±∞ : branche parabolique de direction (Oy) (ex. x²).",
+      "lim f(x)/x = a et lim (f(x) − ax) = ±∞ : branche parabolique de direction y = ax."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "lim f(x)/x = a ≠ 0 et lim (f(x) − ax) = b : asymptote oblique y = ax + b.",
-      "lim f(x)/x = 0 : branche parabolique de direction (Ox).",
-      "lim f(x)/x = ±∞ : branche parabolique de direction (Oy).",
-      "lim f(x)/x = a, lim (f(x) − ax) = ±∞ : direction y = ax."
+      "Oblique : f(x) − (ax + b) → 0.",
+      "f(x)/x → 0 : direction (Ox) ; → ±∞ : direction (Oy)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Nature de la branche infinie de √x en +∞ ?",
-      "→ Réponse : lim √x/x = lim 1/√x = 0 : branche parabolique de direction (Ox).",
-      "Exemple 2 : Montrer que y = 2x est asymptote de f(x) = 2x + 3/x en +∞.",
-      "→ Réponse : lim [f(x) − 2x] = lim 3/x = 0."
+      "Montrer que y = x est asymptote à f(x) = x + 1/x en +∞ ; position ?",
+      "Solution : f(x) − x = 1/x → 0 ; 1/x > 0 : courbe au-dessus pour x > 0."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Nature de la branche infinie de f(x) = x² en +∞ ?",
-      "→ Solution : lim f(x) = +∞ et lim x²/x = lim x = +∞ : branche parabolique de direction (Oy)."
+      "Nature de la branche infinie de f(x) = x² + 1 en +∞.",
+      "Solution : f(x)/x = x + 1/x → +∞ : branche parabolique de direction (Oy)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "f(x) = (x² + 2x)/(x + 1). Trouver l’asymptote oblique.",
+      "Solution : f(x) = x + 1 − 1/(x + 1) ⇒ y = x + 1."
      ]
     }
    ]
@@ -873,120 +568,56 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment savoir, sans tracer la courbe, si une fonction monte ou descend ?"
+      "Comment savoir, sans tracer la courbe, où une fonction croît et où elle décroît ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Dérivées usuelles",
      "lines": [
-      "Formules : (k)’ = 0 ; (x)’ = 1 ; (ax + b)’ = a ; (xⁿ)’ = nxⁿ⁻¹ ; (1/x)’ = −1/x² ; (1/xⁿ)’ = −n/xⁿ⁺¹ ; (√x)’ = 1/(2√x) sur ]0 ; +∞[.",
-      "Opérations : (u + v)’ = u’ + v’ ; (ku)’ = ku’ ; (uv)’ = u’v + uv’ ; (1/u)’ = −u’/u² ; (u/v)’ = (u’v − uv’)/v².",
-      "Si f’(x) > 0 sur I, f est croissante sur I ; si f’(x) < 0, décroissante ; si f’(x) = 0, constante.",
-      "La tangente à la courbe au point d’abscisse x₀ a pour équation y = f’(x₀)(x − x₀) + f(x₀)."
+      "(k)’ = 0 ; (x)’ = 1 ; (xⁿ)’ = nxⁿ⁻¹ ; (1/x)’ = −1/x² ; (√x)’ = 1/(2√x)."
      ]
     },
     {
-     "h": "Formules de dérivation",
-     "lines": [],
-     "table": [
-      [
-       "Fonction",
-       "Dérivée",
-       "Domaine"
-      ],
-      [
-       "k",
-       "0",
-       "ℝ"
-      ],
-      [
-       "ax + b",
-       "a",
-       "ℝ"
-      ],
-      [
-       "xⁿ",
-       "nxⁿ⁻¹",
-       "ℝ"
-      ],
-      [
-       "1/x",
-       "−1/x²",
-       "ℝ*"
-      ],
-      [
-       "1/xⁿ",
-       "−n/xⁿ⁺¹",
-       "ℝ*"
-      ],
-      [
-       "√x",
-       "1/(2√x)",
-       "]0 ; +∞["
-      ]
-     ]
-    },
-    {
-     "h": "Opérations",
-     "lines": [],
-     "table": [
-      [
-       "Fonction",
-       "Dérivée"
-      ],
-      [
-       "u + v",
-       "u’ + v’"
-      ],
-      [
-       "ku",
-       "ku’"
-      ],
-      [
-       "uv",
-       "u’v + uv’"
-      ],
-      [
-       "1/u",
-       "−u’/u²"
-      ],
-      [
-       "u/v",
-       "(u’v − uv’)/v²"
-      ]
-     ]
-    },
-    {
-     "h": "Exemples",
+     "h": "II. Opérations",
      "lines": [
-      "f(x) = 3x − 1 ⇒ f’(x) = 3.",
-      "g(x) = (x² − 2x + 3)/(x − 2) ⇒ g’(x) = [(2x − 2)(x − 2) − (x² − 2x + 3)]/(x − 2)² = (x² − 4x + 1)/(x − 2)².",
-      "h(x) = √(2x + 1) ⇒ h’(x) = 2/(2√(2x + 1)) = 1/√(2x + 1) sur ]−1/2 ; +∞[."
+      "(u + v)’ = u’ + v’ ; (ku)’ = ku’ ; (uv)’ = u’v + uv’ ; (u/v)’ = (u’v − uv’)/v²."
+     ]
+    },
+    {
+     "h": "III. Applications",
+     "lines": [
+      "f’ > 0 sur I ⇒ f croissante ; f’ < 0 ⇒ f décroissante.",
+      "f’ s’annule en changeant de signe : extremum.",
+      "Tangente en x₀ : y = f’(x₀)(x − x₀) + f(x₀)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "(xⁿ)’ = nxⁿ⁻¹ ; (1/x)’ = −1/x² ; (√x)’ = 1/(2√x).",
-      "(uv)’ = u’v + uv’ ; (u/v)’ = (u’v − uv’)/v².",
-      "f’ > 0 ⇒ f croissante ; f’ < 0 ⇒ f décroissante.",
+      "(xⁿ)’ = nxⁿ⁻¹ ; (u/v)’ = (u’v − uv’)/v².",
+      "Signe de f’ ⇒ variations.",
       "Tangente : y = f’(x₀)(x − x₀) + f(x₀)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Dériver f(x) = 5x² + 3x − 5.",
-      "→ Réponse : f’(x) = 10x + 3.",
-      "Exemple 2 : Dériver f(x) = (2x + 1)/(x − 2).",
-      "→ Réponse : f’(x) = [2(x − 2) − (2x + 1)]/(x − 2)² = −5/(x − 2)²."
+      "Dériver f(x) = 2x³ − 3x² + 5.",
+      "Solution : f’(x) = 6x² − 6x = 6x(x − 1)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Équation de la tangente à f(x) = x³ − 3x² + 3x + 4 au point d’abscisse 2.",
-      "→ Solution : f’(x) = 3x² − 6x + 3 ; f’(2) = 3 ; f(2) = 6 ; y = 3(x − 2) + 6 = 3x."
+      "Variations de f précédente.",
+      "Solution : f’ > 0 sur ]−∞ ; 0[ et ]1 ; +∞[, < 0 sur ]0 ; 1[ : maximum f(0) = 5, minimum f(1) = 4."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Tangente à g(x) = x² au point d’abscisse 2.",
+      "Solution : g(2) = 4 ; g’(2) = 4 : y = 4(x − 2) + 4 = 4x − 4."
      ]
     }
    ]
@@ -1032,78 +663,58 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Que se passe-t-il pour f(x) = (2x − 3)/(x + 1) quand x s’approche de −1 ?"
+      "Le coût moyen de fabrication de x objets est C(x) = (2x + 100)/x. Comment évolue-t-il quand on produit beaucoup ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Définition",
      "lines": [
-      "Une fonction homographique s’écrit f(x) = (ax + b)/(cx + d) avec c ≠ 0 et ad − bc ≠ 0.",
-      "Elle est définie sur ℝ \\ {−d/c}.",
-      "Elle peut se mettre sous la forme réduite f(x) = A + B/(x − α) avec A = a/c, α = −d/c et B = (bc − ad)/c² ≠ 0.",
-      "Sa courbe est une hyperbole qui admet une asymptote verticale x = α et une asymptote horizontale y = A ; leur point d’intersection Ω(α ; A) est centre de symétrie.",
-      "Si B < 0, f est croissante sur chaque intervalle de son domaine ; si B > 0, elle est décroissante."
+      "f(x) = (ax + b)/(cx + d) avec c ≠ 0 et ad − bc ≠ 0.",
+      "Df = ℝ \\ {−d/c}."
      ]
     },
     {
-     "h": "Représentations",
+     "h": "II. Forme réduite et asymptotes",
      "lines": [
-      "Hyperboles selon le signe de B."
-     ],
-     "fig": {
-      "page": 38,
-      "rect": [
-       0.05,
-       0.14,
-       0.88,
-       0.43
-      ],
-      "caption": "B < 0 et B > 0"
-     }
+      "On écrit f(x) = A + B/(x − α) (division ou identification), α = −d/c, A = a/c.",
+      "Asymptotes : x = α (verticale) et y = A (horizontale) ; centre de symétrie Ω(α ; A)."
+     ]
     },
     {
-     "h": "Exemple : f(x) = (2x − 3)/(x + 1)",
+     "h": "III. Variations",
      "lines": [
-      "Df = ℝ \\ {−1} (Correction : le manuel écrit ℝ \\ {1}).",
-      "Forme réduite : A = 2, B = −5 < 0, α = −1 ⇒ f est croissante sur ]−∞ ; −1[ et sur ]−1 ; +∞[.",
-      "Axe des ordonnées : f(0) = −3 ⇒ A(0 ; −3). Axe des abscisses : 2x − 3 = 0 ⇒ B(1,5 ; 0).",
-      "Asymptotes : x = −1 et y = 2 ; centre de symétrie G(−1 ; 2)."
-     ],
-     "fig": {
-      "page": 41,
-      "rect": [
-       0.12,
-       0.24,
-       0.86,
-       0.64
-      ],
-      "caption": "Courbe de f et ses asymptotes"
-     }
+      "f’(x) = (ad − bc)/(cx + d)².",
+      "ad − bc > 0 (B < 0) : croissante sur chaque intervalle ; ad − bc < 0 (B > 0) : décroissante.",
+      "Courbe : hyperbole."
+     ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "f(x) = (ax + b)/(cx + d), c ≠ 0, ad − bc ≠ 0.",
-      "Df = ℝ \\ {−d/c}.",
-      "Forme réduite : A + B/(x − α).",
+      "f(x) = A + B/(x − α).",
       "Asymptotes x = α et y = A ; centre Ω(α ; A).",
-      "B < 0 : croissante ; B > 0 : décroissante (sur chaque intervalle)."
+      "Signe de ad − bc ⇒ variations."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Domaine et asymptotes de f(x) = (x + 2)/(x − 3) ?",
-      "→ Réponse : Df = ℝ \\ {3} ; x = 3 et y = 1 ; centre Ω(3 ; 1).",
-      "Exemple 2 : f(x) = 1 + 4/(x − 2) est-elle croissante ou décroissante ?",
-      "→ Réponse : B = 4 > 0 : décroissante sur ]−∞ ; 2[ et sur ]2 ; +∞[."
+      "Étudier C(x) = (2x + 100)/x pour x > 0.",
+      "Solution : C(x) = 2 + 100/x : décroissante ; tend vers 2 quand x → +∞ (asymptote y = 2)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pour f(x) = (2x − 3)/(x + 1), montrer que f(x) = 2 − 5/(x + 1).",
-      "→ Solution : 2 − 5/(x + 1) = [2(x + 1) − 5]/(x + 1) = (2x − 3)/(x + 1)."
+      "Forme réduite de f(x) = (3x − 1)/(x − 2).",
+      "Solution : f(x) = 3 + 5/(x − 2) ; asymptotes x = 2 et y = 3."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Sens de variation de f précédente.",
+      "Solution : ad − bc = −6 + 1 = −5 < 0 : décroissante sur ]−∞ ; 2[ et sur ]2 ; +∞[."
      ]
     }
    ]
@@ -1145,114 +756,32 @@
    ],
    "board": [
     {
-     "h": "Situation de départ",
+     "h": "Méthode d’étude",
      "lines": [
-      "Un champ rapporte 480 poires par arbre avec 60 poiriers, mais 5 de moins par arbre pour chaque poirier en plus. Faut-il planter davantage ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Les exercices corrigés utilisent la dérivée pour trouver un minimum ou un maximum : le produit de deux nombres de différence 12, le coût minimal d’une entreprise, le rendement maximal d’un verger ; puis l’étude d’une fonction homographique et celle d’un trinôme (dérivée, signe, tableau de variations, tangente).",
-      "Les exercices généraux portent sur les domaines, images et antécédents, limites, dérivées, tangentes et études de fonctions."
-     ]
-    },
-    {
-     "h": "Exercices corrigés",
-     "lines": [],
-     "table": [
-      [
-       "Exercice",
-       "Solution"
-      ],
-      [
-       "2. Coût C(x) = x² − 6x + 20 (x en dizaines)",
-       "C’(x) = 2x − 6 = 0 ⇔ x = 3, soit 3 dizaines (30 articles)"
-      ],
-      [
-       "3. Verger",
-       "R(x) = (60 + x)(480 − 5x) = −5x² + 180x + 28 800 ; R’(x) = 0 ⇔ x = 18 : planter 78 poiriers"
-      ],
-      [
-       "5. f(x) = x² − 7x + 5",
-       "f’(x) = 2x − 7 ; f décroissante sur ]−∞ ; 7/2], croissante sur [7/2 ; +∞[ ; tangente en 2 : y = −3x + 1"
-      ]
-     ]
-    },
-    {
-     "h": "Remarque (exercice 3)",
-     "lines": [
-      "(Correction : 60 × 480 = 28 800 et non 40 800 ; le résultat x = 18 ne change pas : il faut planter 60 + 18 = 78 poiriers.)"
-     ]
-    },
-    {
-     "h": "Exercices généraux (réponses)",
-     "lines": [],
-     "table": [
-      [
-       "Exercice",
-       "Réponse"
-      ],
-      [
-       "4. f(x) = −x² + 2x + 3 : images de −2, 1, 1/2",
-       "−5 ; 4 ; 15/4"
-      ],
-      [
-       "4. Antécédents de 0",
-       "−1 et 3"
-      ],
-      [
-       "7. Dérivées : x² + x − 1 ; −2x³ − x + 6 ; x⁷",
-       "2x + 1 ; −6x² − 1 ; 7x⁶"
-      ],
-      [
-       "7. (2x + 1)/(x − 2)",
-       "−5/(x − 2)²"
-      ],
-      [
-       "8. Tangente à x² + 3x − 12 en 5",
-       "y = 13x − 37"
-      ],
-      [
-       "8. Tangente à x³ − 3x + 6 en 1",
-       "y = 4"
-      ],
-      [
-       "8. Tangente à (2x + 1)/(x − 2) en 3",
-       "y = −5x + 22"
-      ],
-      [
-       "9. g(x) = (x² + 4x + 5)/(x + 2)",
-       "g(x) = x + 2 + 1/(x + 2) : a = 1, b = 2, c = 1 ; y = x + 2 asymptote oblique"
-      ],
-      [
-       "10. f(x) = x³ − 3x + 2",
-       "f’(x) = 3(x − 1)(x + 1) ; croissante, décroissante sur [−1 ; 1], croissante ; f(−1) = 4, f(1) = 0 ; f(−x) + f(x) = 4 ⇒ A(0 ; 2) centre de symétrie"
-      ]
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Optimiser : f’(x) = 0 donne l’extremum.",
-      "Étude complète : Df, limites, f’, signe, tableau, courbe.",
+      "Domaine → limites et asymptotes → dérivée → signe → tableau de variations → courbe.",
+      "Optimisation : l’extremum est atteint là où f’ s’annule en changeant de signe.",
       "Vérifier la cohérence de la réponse avec le problème."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Résoudre f’(x) = 0 pour R(x) = −5x² + 180x + 28 800.",
-      "→ Réponse : R’(x) = −10x + 180 = 0 ⇔ x = 18.",
-      "Exemple 2 : Image de 1 par f(x) = −x² + 2x + 3 ?",
-      "→ Réponse : f(1) = −1 + 2 + 3 = 4."
+      "Avec 40 m de grillage, on clôture un enclos rectangulaire. Dimensions pour une aire maximale ?",
+      "Solution : A(x) = x(20 − x) ; A’(x) = 20 − 2x = 0 ⇒ x = 10 : carré de 10 m (100 m²)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Produit minimal de deux nombres dont la différence est 12 ?",
-      "→ Solution : f(x) = x(x − 12) = x² − 12x ; f’(x) = 2x − 12 = 0 ⇔ x = 6 ; minimum f(6) = −36 (nombres 6 et −6)."
+      "Étudier f(x) = x² − 4x + 3 : variations et extremum.",
+      "Solution : f’ = 2x − 4 ; décroissante sur ]−∞ ; 2], croissante après ; minimum f(2) = −1."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Le bénéfice est B(x) = −2x² + 80x − 600. Pour quelle production est-il maximal ?",
+      "Solution : B’ = −4x + 80 = 0 ⇒ x = 20 ; B(20) = 200."
      ]
     }
    ]
@@ -1297,62 +826,55 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Un élève économise 2 UM le premier jour, puis toujours 2 UM de plus que la veille. Comment décrire ses économies jour après jour ?"
+      "On empile des cubes : 1 au sommet, puis 3, puis 5… Combien de cubes à la 10ᵉ rangée ? On décrit cette liste par une suite."
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Définitions",
      "lines": [
-      "Une suite numérique est une application de ℕ (ou d’une partie de ℕ) vers ℝ.",
-      "Elle peut être définie explicitement (Un en fonction de n) ou par récurrence (premier(s) terme(s) et une relation entre termes consécutifs).",
-      "Une suite est majorée par M si Un ≤ M pour tout n, minorée par m si Un ≥ m, bornée si elle est majorée et minorée.",
-      "Elle est croissante si Un+1 ≥ Un pour tout n, décroissante si Un+1 ≤ Un, constante si Un+1 = Un.",
-      "En pratique on étudie le signe de Un+1 − Un, ou, si tous les termes sont positifs, on compare Un+1/Un à 1."
+      "Une suite (Uₙ) associe à chaque entier n un nombre Uₙ.",
+      "Explicite : Uₙ = f(n) ; par récurrence : U₀ donné et Uₙ₊₁ = g(Uₙ)."
      ]
     },
     {
-     "h": "Suites récurrentes",
+     "h": "II. Sens de variation",
      "lines": [
-      "U0 = 2, Un+1 = 5Un − 7 : U1 = 3, U2 = 8, U3 = 33.",
-      "V0 = 1, V1 = −1, Vn+2 = 2Vn+1 − 3Vn : V2 = −5, V3 = −7, V4 = 1."
+      "Croissante : Uₙ₊₁ − Uₙ ≥ 0 ; décroissante : Uₙ₊₁ − Uₙ ≤ 0.",
+      "Termes positifs : comparer Uₙ₊₁/Uₙ à 1."
      ]
     },
     {
-     "h": "Suite bornée",
+     "h": "III. Suites bornées",
      "lines": [
-      "Un = (n + 1)/(2n + 1) : 1 − Un = n/(2n + 1) ≥ 0 et Un − 1/2 = 1/(2(2n + 1)) > 0 ⇒ 1/2 < Un ≤ 1 : la suite est bornée."
-     ]
-    },
-    {
-     "h": "Sens de variation",
-     "lines": [
-      "Un = (3n − 2)/(n + 1) : Un+1 − Un = 5/[(n + 2)(n + 1)] > 0 ⇒ croissante.",
-      "Vn = 2³ⁿ/3²ⁿ = (8/9)ⁿ : Vn+1/Vn = 8/9 < 1 ⇒ décroissante."
+      "Majorée : Uₙ ≤ M ; minorée : Uₙ ≥ m ; bornée : les deux."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Explicite : Un = f(n) ; récurrente : U0 et Un+1 = g(Un).",
-      "Majorée / minorée / bornée.",
-      "Signe de Un+1 − Un ⇒ sens de variation.",
-      "Termes positifs : comparer Un+1/Un à 1."
+      "Explicite Uₙ = f(n) ; récurrente Uₙ₊₁ = g(Uₙ).",
+      "Signe de Uₙ₊₁ − Uₙ ⇒ variation."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Un = n² − 6n + 1 : calculer U0 à U4.",
-      "→ Réponse : 1 ; −4 ; −7 ; −8 ; −7.",
-      "Exemple 2 : Sens de variation de Un = 1/(n + 1) ?",
-      "→ Réponse : Un+1 − Un = −1/[(n + 1)(n + 2)] < 0 : décroissante."
+      "Uₙ = 2n + 1 (rangée n + 1). Nombre de cubes à la 10ᵉ rangée ?",
+      "Solution : U₉ = 19 cubes."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un = 2n + 3 : calculer U0, U1, U2, U3 et Un+1 − Un.",
-      "→ Solution : 3, 5, 7, 9 ; Un+1 − Un = 2."
+      "U₀ = 2 et Uₙ₊₁ = 3Uₙ − 1. Calculer U₁, U₂, U₃.",
+      "Solution : 5 ; 14 ; 41."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Étudier la variation de Uₙ = 1/(n + 1).",
+      "Solution : Uₙ₊₁ − Uₙ = −1/((n + 1)(n + 2)) < 0 : décroissante."
      ]
     }
    ]
@@ -1397,56 +919,51 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Calculez 1 + 2 + 3 + … + 100 en moins d’une minute. Comment faisait le jeune Gauss ?"
+      "Un employé gagne 30 000 MRU par mois la première année, puis son salaire augmente de 1 500 MRU chaque année. Quel salaire la 10ᵉ année ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Définition",
      "lines": [
-      "Une suite est arithmétique s’il existe un réel r (la raison) tel que Un+1 = Un + r pour tout n.",
-      "Alors Un = U0 + nr et, plus généralement, Un = Up + (n − p)r.",
-      "Si r > 0 la suite est croissante, si r < 0 décroissante, si r = 0 constante.",
-      "Somme : 1 + 2 + … + n = n(n + 1)/2 ; U0 + U1 + … + Un = (n + 1)(U0 + Un)/2 ; et en général S = nombre de termes × (premier terme + dernier terme)/2.",
-      "La somme des n premiers nombres impairs vaut n² (1 + 3 + … + 99 = 2500)."
+      "Uₙ₊₁ = Uₙ + r (r : raison constante).",
+      "Terme général : Uₙ = U₀ + nr = Uₚ + (n − p)r.",
+      "r > 0 : croissante ; r < 0 : décroissante.",
+      "a, b, c consécutifs : 2b = a + c."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "II. Somme de termes",
      "lines": [
-      "U0 = 2, r = 5 : U1 = 7, U2 = 12, U3 = 17, U4 = 22.",
-      "Un = 2n + 3 : Un+1 − Un = 2 ⇒ arithmétique de raison 2, U0 = 3."
-     ]
-    },
-    {
-     "h": "Sommes",
-     "lines": [
-      "1 + 3 + 5 + … + 99 : 50 termes ⇒ 50 × (1 + 99)/2 = 2500.",
-      "1 + 3 + … + (2n − 1) = n × (1 + 2n − 1)/2 = n²."
+      "S = (nombre de termes) × (premier + dernier)/2.",
+      "1 + 2 + … + n = n(n + 1)/2."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Un+1 = Un + r ; Un = U0 + nr ; Un = Up + (n − p)r.",
-      "r > 0 croissante ; r < 0 décroissante.",
-      "S = nombre de termes × (premier + dernier)/2.",
-      "1 + 2 + … + n = n(n + 1)/2."
+      "Uₙ = U₀ + nr.",
+      "S = N × (premier + dernier)/2."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Un arithmétique, U4 = 5 et U11 = 19 : r et U0 ?",
-      "→ Réponse : 7r = 14 ⇒ r = 2 ; U0 = 5 − 8 = −3.",
-      "Exemple 2 : Calculer 2 + 4 + … + 200.",
-      "→ Réponse : 100 termes : 100 × (2 + 200)/2 = 10 100."
+      "Résoudre la situation de départ (U₁ = 30 000).",
+      "Solution : U₁₀ = 30 000 + 9 × 1 500 = 43 500 MRU."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un arithmétique avec U17 = 24 et U40 = 70 : trouver r et U0.",
-      "→ Solution : U40 = U17 + 23r ⇒ 23r = 46 ⇒ r = 2 ; U0 = 24 − 17 × 2 = −10."
+      "Somme des salaires sur 10 ans.",
+      "Solution : S = 10 × (30 000 + 43 500)/2 = 367 500 MRU."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "U₄ = 11 et U₉ = 26. Calculer r et U₀.",
+      "Solution : 5r = 15 ⇒ r = 3 ; U₀ = 11 − 12 = −1."
      ]
     }
    ]
@@ -1491,49 +1008,57 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Une population augmente de 6 % par an. Que deviendra-t-elle dans 12 ans ? Ajoute-t-on chaque année la même quantité ?"
+      "On place 100 000 MRU à 6 % par an avec intérêts composés. Quel capital après 5 ans ?"
      ]
     },
     {
-     "h": "Exemples",
+     "h": "I. Définition",
      "lines": [
-      "U0 = 3, q = 2 : 6, 12, 24, 48.",
-      "Un = 5ⁿ⁺³ : Un+1/Un = 5 ⇒ géométrique de raison 5, U0 = 5³ = 125.",
-      "A = 3 + 9 + … + 3²⁰ = 3 × (1 − 3²⁰)/(1 − 3) = 3(3²⁰ − 1)/2."
+      "Uₙ₊₁ = q × Uₙ (q : raison).",
+      "Uₙ = U₀ × qⁿ = Uₚ × qⁿ⁻ᵖ.",
+      "U₀ > 0 : q > 1 croissante ; 0 < q < 1 décroissante.",
+      "Augmentation de t % : raison q = 1 + t/100."
      ]
     },
     {
-     "h": "Suite auxiliaire",
+     "h": "II. Somme de termes",
      "lines": [
-      "U0 = 6, Un+1 = Un/2 + 5 : U1 = 8, U2 = 9, U3 = 19/2.",
-      "Vn = Un − 10 : Vn+1 = Un/2 − 5 = (Un − 10)/2 = Vn/2 ⇒ géométrique, q = 1/2, V0 = −4.",
-      "Vn = −4(1/2)ⁿ ; Un = 10 − 4(1/2)ⁿ.",
-      "S10 = V0 + … + V10 = −4 × (1 − (1/2)¹¹)/(1/2) ≈ −7,996 ; S’10 = 110 + S10 ≈ 102,004."
+      "S = premier terme × (1 − q^(nombre de termes))/(1 − q) (q ≠ 1)."
+     ]
+    },
+    {
+     "h": "III. Suite auxiliaire",
+     "lines": [
+      "Pour Uₙ₊₁ = aUₙ + b, on pose Vₙ = Uₙ − l avec l = al + b : (Vₙ) est géométrique de raison a."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Un+1 = q × Un ; Un = U0 × qⁿ ; Un = Up × qⁿ⁻ᵖ.",
-      "U0 > 0 : q > 1 croissante ; 0 < q < 1 décroissante.",
-      "S = premier terme × (1 − q^nombre de termes)/(1 − q).",
-      "Suite auxiliaire Vn = Un − l géométrique."
+      "Uₙ = U₀qⁿ.",
+      "S = premier × (1 − q^N)/(1 − q).",
+      "+t % : q = 1 + t/100."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Un géométrique, U0 = 7, q = 3 : Un et U5 ?",
-      "→ Réponse : Un = 7 × 3ⁿ ; U5 = 7 × 243 = 1701.",
-      "Exemple 2 : Calculer 1 + 3 + 9 + … + 59 049.",
-      "→ Réponse : 59 049 = 3¹⁰ : 11 termes ; S = (3¹¹ − 1)/2 = 88 573."
+      "Résoudre la situation de départ.",
+      "Solution : C₅ = 100 000 × 1,06⁵ ≈ 133 823 MRU."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Vn géométrique, V7 = 4374, V5 = 486, q > 0 : q, V0, V10 ?",
-      "→ Solution : q² = 4374/486 = 9 ⇒ q = 3 ; V0 = 486/3⁵ = 2 ; V10 = 3³ × 4374 = 118 098."
+      "U₀ = 3, q = 2. Calculer U₅ et U₀ + … + U₅.",
+      "Solution : U₅ = 96 ; S = 3(1 − 2⁶)/(1 − 2) = 189."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Uₙ₊₁ = 0,5Uₙ + 4, U₀ = 2. Montrer que Vₙ = Uₙ − 8 est géométrique.",
+      "Solution : Vₙ₊₁ = 0,5Uₙ + 4 − 8 = 0,5(Uₙ − 8) = 0,5Vₙ : raison 0,5."
      ]
     }
    ]
@@ -1578,81 +1103,51 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "La suite 1/n devient-elle nulle ? Atteint-elle 0 ? Que signifie « tendre vers 0 » ?"
+      "Dans la suite précédente, Uₙ se rapproche-t-elle d’une valeur quand n devient très grand ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Limites de référence",
      "lines": [
-      "Une suite Un a pour limite +∞ si Un devient aussi grand que l’on veut à partir d’un certain rang (exemple n²).",
-      "Suites de référence : n, n², n³, √n tendent vers +∞ ; 1/n, 1/n², 1/n³, 1/√n tendent vers 0.",
-      "Les formes indéterminées « ∞ − ∞ », « 0 × ∞ », « ∞/∞ », « 0/0 » se lèvent en factorisant par le terme dominant.",
-      "Une suite est convergente si elle a une limite réelle l ; sinon (limite infinie ou pas de limite) elle est divergente.",
-      "Théorème des gendarmes : si à partir d’un certain rang Vn ≤ Un ≤ Wn et si Vn et Wn tendent vers l, alors Un tend vers l."
+      "nᵏ → +∞ ; √n → +∞ ; 1/nᵏ → 0 ; 1/√n → 0.",
+      "qⁿ : → 0 si −1 < q < 1 ; → +∞ si q > 1."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "II. Convergence",
      "lines": [
-      "lim (n² + n) = +∞ ; lim (1/√n + 1)(n² + 3) = 1 × (+∞) = +∞ ; lim 2/(−n² − 3) = 0.",
-      "lim (n − 3√n) = lim n(1 − 3/√n) = +∞."
-     ]
-    },
-    {
-     "h": "Convergence",
-     "lines": [],
-     "table": [
-      [
-       "Suite",
-       "Limite",
-       "Nature"
-      ],
-      [
-       "Un = 1/n + 2",
-       "2",
-       "convergente"
-      ],
-      [
-       "Vn = 1 − n",
-       "−∞",
-       "divergente"
-      ],
-      [
-       "Wn = (−1)ⁿ",
-       "pas de limite",
-       "divergente"
-      ]
-     ]
-    },
-    {
-     "h": "Théorème des gendarmes",
-     "lines": [
-      "Un = 1/(n + 1) : −1/n < 1/(n + 1) < 1/n et ces deux suites tendent vers 0 ⇒ lim Un = 0."
+      "Convergente : limite réelle ; divergente : sinon.",
+      "Forme indéterminée : factoriser par le terme dominant.",
+      "Gendarmes : Vₙ ≤ Uₙ ≤ Wₙ et Vₙ, Wₙ → l ⇒ Uₙ → l."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Référence : nᵏ → +∞ ; 1/nᵏ → 0 ; √n → +∞.",
-      "Forme indéterminée : factoriser par le terme dominant.",
-      "Convergente : limite réelle ; divergente : sinon.",
-      "Gendarmes : Vn ≤ Un ≤ Wn, Vn → l, Wn → l ⇒ Un → l."
+      "|q| < 1 ⇒ qⁿ → 0.",
+      "Factoriser par le terme dominant.",
+      "Théorème des gendarmes."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : La suite Un = (7n − 2)/(3n + 1) converge-t-elle ?",
-      "→ Réponse : Oui : lim = 7/3.",
-      "Exemple 2 : La suite (n² − 3n + 2)/(n² − 3) converge-t-elle ?",
-      "→ Réponse : Oui, vers 1."
+      "Limite de Uₙ = 8 − 6 × 0,5ⁿ.",
+      "Solution : 0,5ⁿ → 0 ⇒ Uₙ → 8."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Calculer lim (n² − 5n + 1).",
-      "→ Solution : Forme ∞ − ∞ : n²(1 − 5/n + 1/n²) → +∞ × 1 = +∞."
+      "Limite de Uₙ = (3n² + 1)/(n² + 2).",
+      "Solution : Uₙ → 3."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Limite de Uₙ = (−1)ⁿ/n.",
+      "Solution : −1/n ≤ Uₙ ≤ 1/n ⇒ Uₙ → 0 (gendarmes)."
      ]
     }
    ]
@@ -1694,131 +1189,32 @@
    ],
    "board": [
     {
-     "h": "Situation de départ",
+     "h": "Reconnaître le modèle",
      "lines": [
-      "Une prime annuelle de 4000 UM augmente de 600 UM chaque année. Combien touchera-t-on au total en 11 versements ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Les exercices corrigés modélisent des situations réelles : prime annuelle (suite arithmétique), croissance d’un ongle (arithmétique), population qui augmente de 6 % par an (géométrique), location de voitures (suite récurrente étudiée avec une suite auxiliaire).",
-      "D’autres portent sur les premiers termes, les suites bornées, la convergence et le sens de variation.",
-      "Les exercices généraux entraînent aux calculs de termes, de raisons et de sommes."
-     ]
-    },
-    {
-     "h": "Exercices corrigés",
-     "lines": [],
-     "table": [
-      [
-       "Exercice",
-       "Solution"
-      ],
-      [
-       "1. Prime",
-       "p1 = 4600, p2 = 5200 ; pn = 4000 + 600n ; total p0 + … + p10 = 11 × (4000 + 10 000)/2 = 77 000 UM"
-      ],
-      [
-       "2. Ongle (0,1 mm/jour)",
-       "Un = 0,1n ; U15 = 1,5 mm ; 14 mm atteints au bout de 140 jours"
-      ],
-      [
-       "3. Population +6 %/an",
-       "Un+1 = 1,06Un ; Un = 160 000 × 1,06ⁿ ; en 2022 : ≈ 341 269 habitants"
-      ],
-      [
-       "4. Location de voitures",
-       "U1 = 0,9 × 280 + 42 = 294 ; Vn = Un − 420 géométrique, q = 0,9, V0 = −140 ; Vn = −140 × 0,9ⁿ"
-      ],
-      [
-       "6. U0 = 3, Un+1 = 2Un",
-       "Un = 3 × 2ⁿ ; Un = 48 ⇔ n = 4 ; U0 + … + U6 = 381 ; U3 + … + U10 = 6120"
-      ],
-      [
-       "7. Un = 1/√n + 2",
-       "2 < Un ≤ 3 : bornée"
-      ],
-      [
-       "10. Un = n² − 6n + 1",
-       "Un+1 − Un = 2n − 5 > 0 pour n ≥ 3 : croissante à partir du rang 3"
-      ]
-     ]
-    },
-    {
-     "h": "Remarque (exercice 1)",
-     "lines": [
-      "(Correction : le manuel calcule le total avec 4600 et 5200 au lieu de p0 = 4000 et p10 = 10 000 et trouve 53 900 UM ; le bon total est 77 000 UM.)"
-     ]
-    },
-    {
-     "h": "Exercices généraux (réponses)",
-     "lines": [],
-     "table": [
-      [
-       "Exercice",
-       "Réponse"
-      ],
-      [
-       "3. U0 = 4, r = 1/2",
-       "Un = 4 + n/2 ; U10 = 9"
-      ],
-      [
-       "6. Un = 5 − 2n",
-       "r = −2 ; U100 = −195 ; S = 101 × (5 − 195)/2 = −9595"
-      ],
-      [
-       "7. Un = (n + 1)² − n² = 2n + 1",
-       "r = 2 ; U99 = 199 ; 1 + 3 + … + 199 = 10 000"
-      ],
-      [
-       "9. 1 + … + 2018 ; 2019 + … + 9999",
-       "2 037 171 ; 7981 × 6009 = 47 957 829"
-      ],
-      [
-       "10. U1 = 1, q = −2",
-       "U2 = −2, U3 = 4, U4 = −8 ; U20 = −524 288 ; S = −349 525"
-      ],
-      [
-       "12. V5 = 2, V9 = 14",
-       "r = 3 ; V0 = −13 ; Vn = 3n − 13"
-      ],
-      [
-       "14. 2) U3 = 5, U14 = −17",
-       "r = −2 ; Un = 11 − 2n ; S = 12 × (5 − 17)/2 = −72"
-      ],
-      [
-       "15. 25, x, 16 géométrique, q < 0",
-       "x² = 400 ⇒ x = −20"
-      ],
-      [
-       "18. U0 = 1/2, Un+1 = Un(1 − Un)",
-       "U1 = 1/4, U2 = 3/16, U3 = 39/256 ; Un+1 − Un = −Un² ≤ 0 : décroissante"
-      ]
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Augmentation fixe ⇒ suite arithmétique.",
+      "Augmentation d’une quantité fixe ⇒ suite arithmétique.",
       "Augmentation de t % ⇒ suite géométrique de raison 1 + t/100.",
-      "Un+1 = aUn + b ⇒ suite auxiliaire Vn = Un − l."
+      "Uₙ₊₁ = aUₙ + b ⇒ suite auxiliaire Vₙ = Uₙ − l."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Population de 160 000 habitants augmentant de 6 % par an : raison de la suite ?",
-      "→ Réponse : q = 1,06.",
-      "Exemple 2 : Un = 3 × 2ⁿ : pour quel n a-t-on Un = 48 ?",
-      "→ Réponse : 2ⁿ = 16 ⇔ n = 4."
+      "Une ville de 50 000 habitants augmente de 3 % par an. Population dans 10 ans ?",
+      "Solution : 50 000 × 1,03¹⁰ ≈ 67 196 habitants."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Prime : p0 = 4000, raison 600. Prime au bout de 10 ans ?",
-      "→ Solution : pn = 4000 + 600n ; p10 = 10 000 UM."
+      "Un loyer mensuel de 20 000 MRU augmente de 500 MRU chaque année. Total payé en 6 ans ?",
+      "Solution : loyers mensuels de 20 000 à 22 500 ; somme = 6 × (20 000 + 22 500)/2 = 127 500 ; × 12 mois = 1 530 000 MRU."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un lac contient 1 000 poissons ; chaque année 20 % disparaissent et on en ajoute 100. Écrire Uₙ₊₁ et trouver la limite.",
+      "Solution : Uₙ₊₁ = 0,8Uₙ + 100 ; l = 0,8l + 100 ⇒ l = 500."
      ]
     }
    ]
@@ -1864,89 +1260,52 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Quand on lance un dé, peut-on prévoir le résultat ? Peut-on au moins dire quels résultats sont possibles ?"
+      "On lance un dé. Comment décrire tous les résultats possibles et des événements comme « obtenir un nombre pair » ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Ensembles",
      "lines": [
-      "Le cardinal d’un ensemble est le nombre de ses éléments (card ∅ = 0).",
-      "A ∩ B contient les éléments communs à A et B ; A ∪ B ceux qui sont dans A ou dans B ; Ā (complémentaire) ceux de l’ensemble de référence qui ne sont pas dans A.",
-      "Une expérience aléatoire est une expérience dont le résultat est soumis au hasard (jeter un dé, une pièce, tirer une boule).",
-      "L’univers Ω est l’ensemble des résultats possibles ; chaque résultat est une issue.",
-      "Un événement est une partie de l’univers (élémentaire s’il n’a qu’un élément).",
-      "L’événement impossible est ∅, l’événement certain est Ω.",
-      "Deux événements sans élément commun sont incompatibles.",
-      "L’événement contraire Ā est formé des issues qui ne sont pas dans A."
+      "card(A) : nombre d’éléments de A.",
+      "A ∩ B : éléments communs (« et ») ; A ∪ B : éléments de A ou de B (« ou ») ; Ā : complémentaire (« non »).",
+      "card(A ∪ B) = card A + card B − card(A ∩ B)."
      ]
     },
     {
-     "h": "Ensembles : exemple",
+     "h": "II. Expérience aléatoire",
      "lines": [
-      "Ω = {0 ; 1 ; … ; 9}, A = {0 ; 1 ; 2 ; 5}, B = {0 ; 1 ; 2 ; 6 ; 8}.",
-      "A ∩ B = {0 ; 1 ; 2} ; A ∪ B = {0 ; 1 ; 2 ; 5 ; 6 ; 8} ; Ā = {3 ; 4 ; 6 ; 7 ; 8 ; 9} ; B̄ = {3 ; 4 ; 5 ; 7 ; 9}."
-     ]
-    },
-    {
-     "h": "Vocabulaire des probabilités",
-     "lines": [],
-     "table": [
-      [
-       "Mot",
-       "Sens",
-       "Exemple (dé)"
-      ],
-      [
-       "Univers Ω",
-       "tous les résultats possibles",
-       "{1 ; 2 ; 3 ; 4 ; 5 ; 6}"
-      ],
-      [
-       "Issue",
-       "un résultat possible",
-       "4"
-      ],
-      [
-       "Événement",
-       "partie de Ω",
-       "« pair » = {2 ; 4 ; 6}"
-      ],
-      [
-       "Incompatibles",
-       "aucune issue commune",
-       "pair / impair"
-      ],
-      [
-       "Contraire Ā",
-       "issues hors de A",
-       "A = {3} ⇒ Ā = {1 ; 2 ; 4 ; 5 ; 6}"
-      ]
+      "Univers Ω : ensemble des issues possibles.",
+      "Événement : partie de Ω ; élémentaire : une seule issue.",
+      "Impossible : ∅ ; certain : Ω.",
+      "Incompatibles : A ∩ B = ∅ ; contraire Ā."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "card(A) = nombre d’éléments.",
-      "A ∩ B (et), A ∪ B (ou), Ā (non).",
-      "Univers Ω ; issue ; événement = partie de Ω.",
-      "Impossible ∅ ; certain Ω.",
-      "Incompatibles : A ∩ B = ∅."
+      "Ω : toutes les issues ; événement : partie de Ω.",
+      "card(A ∪ B) = card A + card B − card(A ∩ B)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : « Nombre pair » et « nombre impair » sont-ils incompatibles ?",
-      "→ Réponse : Oui : {2 ; 4 ; 6} ∩ {1 ; 3 ; 5} = ∅ (et ils sont même contraires).",
-      "Exemple 2 : Univers du lancer d’une pièce ?",
-      "→ Réponse : Ω = {Arabe ; Français}."
+      "Lancer d’un dé : écrire Ω, A « pair », B « supérieur à 4 ».",
+      "Solution : Ω = {1, …, 6} ; A = {2 ; 4 ; 6} ; B = {5 ; 6}."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "On lance un dé : écrire A « nombre pair », B « obtenir 7 », C « nombre ≤ 6 ».",
-      "→ Solution : A = {2 ; 4 ; 6} ; B = ∅ (impossible) ; C = Ω (certain)."
+      "Écrire A ∩ B, A ∪ B, Ā.",
+      "Solution : A ∩ B = {6} ; A ∪ B = {2 ; 4 ; 5 ; 6} ; Ā = {1 ; 3 ; 5}."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Dans une classe de 30, 18 font du football, 12 du basket, 5 les deux. Combien ne font aucun des deux ?",
+      "Solution : card(F ∪ B) = 18 + 12 − 5 = 25 ⇒ 5 élèves."
      ]
     }
    ]
@@ -1992,74 +1351,51 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Avec un dé bien équilibré, a-t-on plus de chances d’obtenir 6 que 1 ?"
+      "Dans un sac il y a 3 boules rouges et 5 blanches. Quelle est la chance de tirer une rouge ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Probabilité",
      "lines": [
-      "En situation d’équiprobabilité (tous les événements élémentaires ont la même probabilité), la probabilité d’un événement A est P(A) = card(A)/card(Ω) = nombre de cas favorables / nombre de cas possibles ; on a 0 ≤ P(A) ≤ 1.",
-      "Propriétés : P(∅) = 0 ; P(Ω) = 1 ; P(A ∪ B) = P(A) + P(B) − P(A ∩ B) ; P(Ā) = 1 − P(A).",
-      "Si A et B sont incompatibles, P(A ∩ B) = 0 et P(A ∪ B) = P(A) + P(B).",
-      "Pour un dé équilibré, chaque face a la probabilité 1/6."
+      "0 ≤ P(A) ≤ 1 ; P(∅) = 0 ; P(Ω) = 1.",
+      "Équiprobabilité : P(A) = nombre de cas favorables / nombre de cas possibles."
      ]
     },
     {
-     "h": "Formules",
-     "lines": [],
-     "table": [
-      [
-       "Formule",
-       "Exemple"
-      ],
-      [
-       "P(A) = card A / card Ω",
-       "dé : P(pair) = 3/6 = 1/2"
-      ],
-      [
-       "P(Ā) = 1 − P(A)",
-       "P(pas de 6) = 1 − 1/6 = 5/6"
-      ],
-      [
-       "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)",
-       "0,7 + 0,5 − 0,3 = 0,9"
-      ],
-      [
-       "A, B incompatibles : P(A ∪ B) = P(A) + P(B)",
-       "0,4 + 0,22 = 0,62"
-      ]
-     ]
-    },
-    {
-     "h": "Équiprobabilité",
+     "h": "II. Propriétés",
      "lines": [
-      "Dé équilibré : P(1) = P(2) = … = P(6) = 1/6."
+      "P(Ā) = 1 − P(A).",
+      "P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+      "Incompatibles : P(A ∪ B) = P(A) + P(B)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "P(A) = cas favorables / cas possibles.",
-      "0 ≤ P(A) ≤ 1 ; P(∅) = 0 ; P(Ω) = 1.",
-      "P(A ∪ B) = P(A) + P(B) − P(A ∩ B).",
+      "P(A) = favorables / possibles.",
       "P(Ā) = 1 − P(A).",
-      "Incompatibles : P(A ∪ B) = P(A) + P(B)."
+      "P(A ∪ B) = P(A) + P(B) − P(A ∩ B)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Une classe a 14 filles et 11 garçons ; on choisit un élève au hasard. P(fille) ?",
-      "→ Réponse : 14/25.",
-      "Exemple 2 : A et B incompatibles, P(A) = 0,2, P(B) = 0,4 : P(A ∪ B) ?",
-      "→ Réponse : 0,6."
+      "Résoudre la situation de départ.",
+      "Solution : P(R) = 3/8."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "P(A) = 0,7, P(B) = 0,5, P(A ∩ B) = 0,3 : calculer P(A ∪ B) et P(Ā).",
-      "→ Solution : P(A ∪ B) = 0,7 + 0,5 − 0,3 = 0,9 ; P(Ā) = 0,3."
+      "Lancer d’un dé : P(A) et P(A ∪ B) avec A « pair », B « > 4 ».",
+      "Solution : P(A) = 1/2 ; P(A ∪ B) = 1/2 + 1/3 − 1/6 = 2/3."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "P(A) = 0,35. Calculer P(Ā).",
+      "Solution : 0,65."
      ]
     }
    ]
@@ -2101,132 +1437,32 @@
    ],
    "board": [
     {
-     "h": "Situation de départ",
+     "h": "Outils",
      "lines": [
-      "On lance trois fois une pièce. Combien de résultats possibles ? Comment être sûr de n’en oublier aucun ?"
+      "Arbre : on multiplie les nombres de choix à chaque étape.",
+      "Diagramme de Venn : partir de l’intersection.",
+      "Tableau à double entrée : lire les effectifs, diviser par le total."
      ]
     },
     {
-     "h": "Cours",
+     "h": "Application 1",
      "lines": [
-      "Les exercices corrigés utilisent un arbre (trois lancers de pièce : 8 issues ; tenues d’Ahmed : 2 × 3 × 2 = 12), un diagramme de Venn (lecteurs de trois revues), le tirage d’une boule et un tableau à double entrée (élèves portant des lunettes).",
-      "Les exercices généraux appliquent les mêmes outils : boules numérotées, nombres de frères et sœurs, bonbons, jetons, dés, questionnaire à choix multiples."
+      "On lance deux pièces. Probabilité d’obtenir au moins une face ?",
+      "Solution : Ω = {PP, PF, FP, FF} ; P = 3/4."
      ]
     },
     {
-     "h": "Arbre des trois lancers",
+     "h": "Application 2",
      "lines": [
-      ""
-     ],
-     "fig": {
-      "page": 70,
-      "rect": [
-       0.15,
-       0.37,
-       0.9,
-       0.84
-      ],
-      "caption": "8 issues équiprobables"
-     }
-    },
-    {
-     "h": "Exercices corrigés",
-     "lines": [],
-     "table": [
-      [
-       "Exercice",
-       "Solution"
-      ],
-      [
-       "2. Revues A, B, C (Venn)",
-       "seulement A : 23 %, seulement B : 16 %, seulement C : 17 % ; une seule revue : 0,56 ; aucune : 1 − 0,9 = 0,1"
-      ],
-      [
-       "3. Tenues d’Ahmed (12)",
-       "tout en bleu : 1/12 ; chemise et veste de couleurs différentes : 10/12 = 5/6 ; ni pantalon noir ni veste bleue : 3/12 = 1/4"
-      ],
-      [
-       "4. 6 boules (vertes 1, 2, 2, 3 ; jaunes 1, 2)",
-       "P(jaune) = 1/3 ; P(n° 2) = 1/2 ; P(verte n° 2) = 1/3"
-      ],
-      [
-       "5. P(A) = 0,7 ; P(B) = 0,5 ; P(A ∩ B) = 0,3",
-       "P(Ā) = 0,3 ; P(A ∪ B) = 0,9 ; P(Ā ∩ B) = 0,2 ; P(Ā ∩ B̄) = 0,1"
-      ],
-      [
-       "6. Lunettes (30 élèves)",
-       "fille à lunettes : 3/30 = 1/10 ; garçon : 12/30 = 2/5 ; collège : 10/0,125 = 80 élèves"
-      ]
+      "Un code de 3 chiffres (0 à 9). Combien de codes ? Probabilité de trouver le bon au hasard ?",
+      "Solution : 10³ = 1 000 ; P = 1/1 000."
      ]
     },
     {
-     "h": "Exercices généraux (réponses)",
-     "lines": [],
-     "table": [
-      [
-       "Exercice",
-       "Réponse"
-      ],
-      [
-       "1. 14 filles, 11 garçons",
-       "14/25 ; 11/25 ; somme 1 (événements contraires)"
-      ],
-      [
-       "2. Boules 1 à 20",
-       "1/20 ; 1/2 ; 6/20 = 3/10 ; 6 puis 17 sans remise : 1/380 (dans un ordre quelconque : 1/190)"
-      ],
-      [
-       "4. 300 élèves",
-       "P(E) = 120/300 = 2/5 ; P(F) = 168/300 = 14/25 ; P(G) = 285/300 = 19/20"
-      ],
-      [
-       "5. Bonbons 2, 3, 5",
-       "10 issues ; 1/5 ; 3/10 ; 1/2"
-      ],
-      [
-       "6. Billes 1 à 25",
-       "12 paires : 12/25 ; diviseurs de 24 : 8/25"
-      ],
-      [
-       "7. 9 boules",
-       "P(A) = 4/9 ; P(B) = 1/3 ; P(C) = 1/3"
-      ],
-      [
-       "8. Jetons 3, 4, 5",
-       "354 ; 6 nombres ; P(453) = 1/6 ; < 453 : 1/2 ; multiple de 3 : 1 (somme des chiffres 12) ; multiple de 2 : 1/3"
-      ],
-      [
-       "14. 10 rouges, 6 noires, 4 jaunes",
-       "1/2 ; 16/20 = 1 − 4/20 = 4/5 ; 2500 × 1/5 = 500 jaunes"
-      ],
-      [
-       "15. QCM (4 blanches, 2 noires)",
-       "blanche : 4/6 ; numéro 2 : 1/3 ; blanche n° 1 : 1/3"
-      ]
-     ]
-    },
-    {
-     "h": "À retenir",
+     "h": "Application 3",
      "lines": [
-      "Arbre : multiplier les choix à chaque étape.",
-      "Venn : partir de l’intersection des trois ensembles.",
-      "Tableau : lire les effectifs, diviser par le total."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Combien de tenues avec 2 pantalons, 3 chemises et 2 vestes ?",
-      "→ Réponse : 2 × 3 × 2 = 12.",
-      "Exemple 2 : Sac de 20 boules (10 rouges, 6 noires, 4 jaunes) : P(jaune) ?",
-      "→ Réponse : 4/20 = 1/5."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "Trois lancers d’une pièce : P(trois fois Arabe), P(exactement deux fois Arabe), P(au moins une fois Français) ?",
-      "→ Solution : 8 issues : 1/8 ; 3/8 ; 1 − 1/8 = 7/8."
+      "Tableau : 20 garçons (12 externes), 15 filles (9 externes). Probabilité qu’un élève choisi soit une fille externe ?",
+      "Solution : 9/35."
      ]
     }
    ]

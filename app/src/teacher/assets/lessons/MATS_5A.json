@@ -43,64 +43,56 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "J’écris au tableau 2 + 3 × 4 et je demande le résultat : certains trouvent 20, d’autres 14. Qui a raison ? Pourquoi ?"
+      "Deux élèves calculent 5 + 3 × 2 : l’un trouve 16, l’autre 11. Qui a raison ? Il faut connaître les règles de priorité."
      ]
     },
     {
-     "h": "I. Règles de signes",
+     "h": "I. Règles de signes et parenthèses",
      "lines": [
-      "Parenthèses précédées de + : on conserve les signes ; précédées de − : on change les signes.",
-      "A = 4 − (3x − 2) = 4 − 3x + 2 = −3x + 6 ; B = 2x − (−5 + 5x) = 2x + 5 − 5x = −3x + 5.",
-      "Le produit de 6 nombres négatifs est positif ; celui de 11 nombres négatifs est négatif."
+      "a − (b − c) = a − b + c ; a + (b − c) = a + b − c.",
+      "Produit ou quotient de deux nombres de même signe : positif ; de signes contraires : négatif."
      ]
     },
     {
-     "h": "II. Priorités de calcul",
+     "h": "II. Priorités",
      "lines": [
-      "1) Parenthèses (les plus intérieures d’abord) ; 2) puissances ; 3) multiplications et divisions ; 4) additions et soustractions.",
-      "A = 6 × (3 + 7) = 60 ; B = 23 − 4 × 5 = 3 ; E = 5 − [4 − (2 + 1)] = 5 − 1 = 4."
+      "1) Parenthèses (les plus intérieures d’abord) ; 2) puissances ; 3) multiplications et divisions (de gauche à droite) ; 4) additions et soustractions."
      ]
     },
     {
      "h": "III. Fractions",
      "lines": [
-      "a/d + b/d = (a + b)/d ; a/b + c/d = (ad + bc)/bd (b ≠ 0, d ≠ 0).",
-      "a/b × c/d = ac/bd ; a/b ÷ c/d = a/b × d/c ; l’inverse de a/b est b/a.",
-      "Exemples : 5/4 + 3/8 = 10/8 + 3/8 = 13/8 ; 5/3 + 2/7 = 35/21 + 6/21 = 41/21 ; 4/3 ÷ 7/5 = 4/3 × 5/7 = 20/21."
-     ]
-    },
-    {
-     "h": "Problème (application 3)",
-     "lines": [
-      "Un éleveur cède 2/5 de son troupeau à son cousin, 3/4 du reste au boucher, puis 9/10 du nouveau reste à son frère ; il lui reste 3 moutons.",
-      "Reste après le cousin : 3/5 ; boucher : 3/4 × 3/5 = 9/20 ; reste : 3/5 − 9/20 = 3/20.",
-      "Frère : 9/10 × 3/20 = 27/200 ; reste : 3/20 − 27/200 = 3/200 du troupeau = 3 moutons.",
-      "Le troupeau comptait 200 moutons."
+      "a/b + c/d = (ad + bc)/(bd) ; on peut prendre le plus petit dénominateur commun.",
+      "a/b × c/d = (ac)/(bd) ; a/b ÷ c/d = a/b × d/c.",
+      "Simplifier : diviser numérateur et dénominateur par un même nombre non nul."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "a − (b − c) = a − b + c ; a + (b − c) = a + b − c.",
-      "Même signe → produit positif ; signes contraires → produit négatif.",
-      "Ordre : parenthèses → puissances → × et ÷ → + et −.",
-      "a/b + c/d = (ad + bc)/bd ; a/b ÷ c/d = a/b × d/c."
+      "Ordre : parenthèses → puissances → × ÷ → + −.",
+      "Diviser par une fraction = multiplier par son inverse."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Calculer A = 132 − 11 × 10 + 4 × 2,5.",
-      "→ Réponse : A = 132 − 110 + 10 = 32.",
-      "Exemple 2 : Placer des parenthèses pour que 1 + 2 × 3 = 9.",
-      "→ Réponse : (1 + 2) × 3 = 9."
+      "Calculer A = 5 + 3 × 2 et B = (5 + 3) × 2.",
+      "Solution : A = 5 + 6 = 11 ; B = 8 × 2 = 16."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Calculer F = (3 + 5 × 7) ÷ 2 + 1.",
-      "→ Solution : F = (3 + 35) ÷ 2 + 1 = 38 ÷ 2 + 1 = 19 + 1 = 20."
+      "Calculer C = 2/3 + 5/4 − 1/6.",
+      "Solution : C = 8/12 + 15/12 − 2/12 = 21/12 = 7/4."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calculer D = (3/5) ÷ (9/10).",
+      "Solution : D = 3/5 × 10/9 = 30/45 = 2/3."
      ]
     }
    ]
@@ -145,80 +137,56 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Combien de grains de sable y a-t-il sur une plage ? On aura besoin des puissances de 10 pour écrire un tel nombre."
+      "Une bactérie se divise en deux toutes les heures. Combien de bactéries après 10 heures ? Les puissances permettent d’écrire ces grands nombres simplement."
      ]
     },
     {
      "h": "I. Définition",
      "lines": [
-      "aⁿ = a × a × … × a (n facteurs), n ≥ 1 ; a⁰ = 1 ; a⁻ⁿ = 1/aⁿ (a ≠ 0).",
-      "Ne pas confondre −2⁶ et (−2)⁶ ; 3 × 7⁴ et (3 × 7)⁴ ; 5 + 3² et (5 + 3)²."
+      "aⁿ = a × a × … × a (n facteurs) ; a⁰ = 1 (a ≠ 0) ; a⁻ⁿ = 1/aⁿ.",
+      "(−a)ⁿ = aⁿ si n est pair ; −aⁿ si n est impair."
      ]
     },
     {
      "h": "II. Règles de calcul",
-     "lines": [],
-     "table": [
-      [
-       "Règle",
-       "Exemple"
-      ],
-      [
-       "aⁿ × aᵐ = aⁿ⁺ᵐ",
-       "2⁻⁶ × 2⁵ = 2⁻¹"
-      ],
-      [
-       "aⁿ / aᵐ = aⁿ⁻ᵐ",
-       "7⁵ / 7² = 7³"
-      ],
-      [
-       "(aⁿ)ᵐ = aⁿᵐ",
-       "(2³)⁻² = 2⁻⁶"
-      ],
-      [
-       "(ab)ⁿ = aⁿbⁿ",
-       "(−a²b³)⁵ = −a¹⁰b¹⁵"
-      ]
+     "lines": [
+      "aⁿ × aᵐ = aⁿ⁺ᵐ ; aⁿ/aᵐ = aⁿ⁻ᵐ ; (aⁿ)ᵐ = aⁿᵐ.",
+      "(ab)ⁿ = aⁿbⁿ ; (a/b)ⁿ = aⁿ/bⁿ."
      ]
     },
     {
-     "h": "III. Exemples du manuel",
+     "h": "III. Puissances de 10 et écriture scientifique",
      "lines": [
-      "B = 2 × (−4)² + 6 × (−1)⁵ = 32 − 6 = 26.",
-      "C = 49 × 10³ × 6 × 10⁻¹⁰ / (14 × 10⁻²) = 21 × 10⁻⁵.",
-      "12² + 5² = 144 + 25 = 169 = 13² ; 20² + 7² = 449 n’est pas un carré (21² = 441, 22² = 484)."
-     ]
-    },
-    {
-     "h": "IV. Ordre de grandeur",
-     "lines": [
-      "Plage : 125 m × 2 000 m × 4 m = 10⁶ m³ = 10¹⁵ mm³.",
-      "10 grains par mm³ ⇒ environ 10¹⁶ grains de sable."
+      "10ⁿ = 1 suivi de n zéros ; 10⁻ⁿ = 0,0…01 (n chiffres après la virgule).",
+      "Écriture scientifique : a × 10ⁿ avec 1 ≤ a < 10."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "aⁿ × aᵐ = aⁿ⁺ᵐ ; aⁿ / aᵐ = aⁿ⁻ᵐ ; (aⁿ)ᵐ = aⁿˣᵐ.",
-      "(ab)ⁿ = aⁿbⁿ ; (a/b)ⁿ = aⁿ/bⁿ.",
-      "a⁰ = 1 ; a⁻ⁿ = 1/aⁿ.",
-      "(−a)ⁿ = aⁿ (n pair) ; −aⁿ (n impair)."
+      "aⁿ × aᵐ = aⁿ⁺ᵐ ; (aⁿ)ᵐ = aⁿᵐ ; a⁻ⁿ = 1/aⁿ.",
+      "Écriture scientifique : a × 10ⁿ, 1 ≤ a < 10."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Écrire 2⁴ + 2⁴ avec une seule puissance.",
-      "→ Réponse : 2⁴ + 2⁴ = 2 × 2⁴ = 2⁵.",
-      "Exemple 2 : Comparer (2³)⁵ et 2^(3⁵).",
-      "→ Réponse : (2³)⁵ = 2¹⁵ et 3⁵ = 243 > 15, donc 2^(3⁵) > (2³)⁵."
+      "Résoudre la situation de départ.",
+      "Solution : 2¹⁰ = 1 024 bactéries."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Calculer A = (−3)² + 5 × 2².",
-      "→ Solution : A = 9 + 5 × 4 = 9 + 20 = 29 (la puissance est prioritaire, puis la multiplication)."
+      "Simplifier E = (2³ × 2⁵)/2⁴ et F = (3²)³ × 3⁻⁴.",
+      "Solution : E = 2⁸/2⁴ = 2⁴ = 16 ; F = 3⁶ × 3⁻⁴ = 3² = 9."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Écrire en notation scientifique 0,00045 et 32 000 000.",
+      "Solution : 4,5 × 10⁻⁴ ; 3,2 × 10⁷."
      ]
     }
    ]
@@ -264,61 +232,58 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Quel nombre positif a pour carré 49 ? et 2 ? On ne peut pas écrire ce dernier sous forme décimale exacte : on note √2."
+      "Un carré a une aire de 50 m². Quelle est la longueur exacte de son côté ?"
      ]
     },
     {
-     "h": "I. Définition et propriétés",
+     "h": "I. Définition",
      "lines": [
-      "√a (a ≥ 0) : unique réel positif dont le carré est a.",
-      "√(a × b) = √a × √b ; √(a/b) = √a/√b ; √(a²) = |a| ; √(a²b) = a√b (a, b ≥ 0)."
+      "Pour a ≥ 0, √a est le nombre positif dont le carré est a : (√a)² = a.",
+      "√(a²) = |a|."
      ]
     },
     {
-     "h": "II. Équation x² = a",
+     "h": "II. Règles",
      "lines": [
-      "a < 0 : pas de solution ; a = 0 : x = 0 ; a > 0 : x = √a ou x = −√a."
+      "√(ab) = √a × √b (a, b ≥ 0) ; √(a/b) = √a/√b (b > 0).",
+      "Attention : √(a + b) ≠ √a + √b en général (√9 + √16 = 7 mais √25 = 5).",
+      "Simplifier : faire sortir les carrés parfaits : √45 = √(9 × 5) = 3√5."
      ]
     },
     {
-     "h": "III. Exemples",
+     "h": "III. Rendre rationnel un dénominateur",
      "lines": [
-      "D = (√3 + 5)² = 3 + 10√3 + 25 = 28 + 10√3.",
-      "E = √15 × √10 = 5√6 ; F = √500/√5 = √100 = 10.",
-      "C = 4√18 + √128 − 3√32 = 12√2 + 8√2 − 12√2 = 8√2."
-     ]
-    },
-    {
-     "h": "IV. Dénominateur rationnel",
-     "lines": [
-      "1/(√3 − 2) : on multiplie par √3 + 2 ⇒ (√3 + 2)/(3 − 4) = −√3 − 2.",
-      "2/(2√5 − 5√2) = 2(2√5 + 5√2)/(20 − 50) = −(2√5 + 5√2)/15."
+      "1/√a = √a/a.",
+      "Expression conjuguée de √a − √b : √a + √b ; (√a − √b)(√a + √b) = a − b."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "(√a)² = a ; √(a²) = |a|.",
-      "√(ab) = √a √b ; √(a/b) = √a / √b.",
-      "√(a + b) ≠ √a + √b en général.",
-      "a√b : on fait sortir les carrés parfaits (√45 = 3√5).",
-      "Conjuguée de √a − √b : √a + √b."
+      "√(ab) = √a√b ; √(a + b) ≠ √a + √b.",
+      "Multiplier par le conjugué."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Écrire √45, √12, √20 sous la forme a√b.",
-      "→ Réponse : 3√5 ; 2√3 ; 2√5.",
-      "Exemple 2 : Simplifier B = 4√7 + 2√63 − 5√28.",
-      "→ Réponse : B = 4√7 + 6√7 − 10√7 = 0."
+      "Résoudre la situation de départ.",
+      "Solution : côté = √50 = √(25 × 2) = 5√2 m ≈ 7,07 m."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Simplifier A = 5√27 − 2√75 + 3√3.",
-      "→ Solution : A = 15√3 − 10√3 + 3√3 = 8√3."
+      "Simplifier A = √12 + √27 − √48.",
+      "Solution : 2√3 + 3√3 − 4√3 = √3."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Écrire sans radical au dénominateur B = 2/(√5 − 1).",
+      "Solution : B = 2(√5 + 1)/(5 − 1) = (√5 + 1)/2."
      ]
     }
    ]
@@ -364,90 +329,58 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Si 2,3 ≤ x ≤ 2,4, que peut-on dire de 2x ? de −3x ? de 1/x ?"
+      "Une note est comprise entre 8 et 12. Comment écrire cette information de façon courte ? On utilise les intervalles et la valeur absolue."
      ]
     },
     {
      "h": "I. Ordre et opérations",
      "lines": [
-      "a ≤ b ⇔ a + c ≤ b + c ; a ≤ b et c ≤ d ⇒ a + c ≤ b + d.",
-      "k > 0 : a ≤ b ⇒ ka ≤ kb ; k < 0 : a ≤ b ⇒ ka ≥ kb.",
-      "0 < a ≤ x ≤ b ⇒ 1/b ≤ 1/x ≤ 1/a."
+      "a ≤ b ⇔ a + c ≤ b + c.",
+      "a ≤ b et k > 0 ⇒ ka ≤ kb ; k < 0 ⇒ ka ≥ kb (on change le sens).",
+      "0 < a ≤ b ⇒ 1/b ≤ 1/a."
      ]
     },
     {
-     "h": "Exemple : encadrements",
+     "h": "II. Intervalles",
      "lines": [
-      "2,3 ≤ x ≤ 2,4 et 0,5 ≤ y ≤ 1,2.",
-      "4,6 ≤ 2x ≤ 4,8 ; −3,6 ≤ −3y ≤ −1,5 ; 1 ≤ 2x − 3y ≤ 3,3.",
-      "1,15 ≤ xy ≤ 2,88 ; 0,83 ≤ 2/x ≤ 0,87."
+      "[a ; b] : a ≤ x ≤ b ; ]a ; b[ : a < x < b ; [a ; +∞[ : x ≥ a ; ]−∞ ; b[ : x < b.",
+      "Centre (a + b)/2 ; rayon (b − a)/2 ; amplitude b − a."
      ]
     },
     {
-     "h": "II. Valeur absolue",
+     "h": "III. Valeur absolue",
      "lines": [
-      "|x| = x si x ≥ 0 ; |x| = −x si x ≤ 0.",
-      "|ab| = |a| × |b| ; |a/b| = |a|/|b| ; |a + b| ≤ |a| + |b|.",
-      "|x| = 4 ⇔ x = ±4 ; |x| ≤ 4 ⇔ −4 ≤ x ≤ 4 ; |x| ≥ 4 ⇔ x ≤ −4 ou x ≥ 4."
-     ]
-    },
-    {
-     "h": "III. Intervalles",
-     "lines": [],
-     "table": [
-      [
-       "Intervalle",
-       "Inégalité"
-      ],
-      [
-       "[a ; b]",
-       "a ≤ x ≤ b"
-      ],
-      [
-       "[a ; b[",
-       "a ≤ x < b"
-      ],
-      [
-       "]a ; +∞[",
-       "x > a"
-      ],
-      [
-       "]−∞ ; b]",
-       "x ≤ b"
-      ]
-     ]
-    },
-    {
-     "h": "Centre et rayon",
-     "lines": [
-      "x ∈ [−2 ; 8] ⇔ |x − 3| ≤ 5 ⇔ d(x ; 3) ≤ 5.",
-      "x ∈ [−2 ; 6] ⇔ |x − 2| ≤ 4."
+      "|x| = x si x ≥ 0 ; |x| = −x si x < 0 ; |x − a| = distance entre x et a.",
+      "|x| ≤ r ⇔ −r ≤ x ≤ r.",
+      "|x − a| ≤ r ⇔ x ∈ [a − r ; a + r]."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "a ≤ b ⇔ a + c ≤ b + c.",
-      "a ≤ b et k > 0 ⇒ ka ≤ kb ; k < 0 ⇒ ka ≥ kb.",
-      "0 < a ≤ b ⇒ 1/b ≤ 1/a.",
-      "|x| ≤ r ⇔ −r ≤ x ≤ r ; |x − a| ≤ r ⇔ x ∈ [a − r ; a + r].",
-      "Centre (a + b)/2, rayon (b − a)/2."
+      "Multiplier par un négatif change le sens.",
+      "|x − a| ≤ r ⇔ x ∈ [a − r ; a + r]."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Résoudre |3x − 1| ≤ 11.",
-      "→ Réponse : −11 ≤ 3x − 1 ≤ 11 ⇔ −10 ≤ 3x ≤ 12 ⇔ x ∈ [−10/3 ; 4].",
-      "Exemple 2 : Traduire −1 ≥ x ≥ −4 sous forme d’intervalle.",
-      "→ Réponse : x ∈ [−4 ; −1]."
+      "Écrire 8 ≤ x ≤ 12 avec un intervalle puis avec une valeur absolue.",
+      "Solution : x ∈ [8 ; 12] ; centre 10, rayon 2 : |x − 10| ≤ 2."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Résoudre |x + 3| = 7.",
-      "→ Solution : x + 3 = 7 ou x + 3 = −7 ⇔ x = 4 ou x = −10 ; S = {−10 ; 4}."
+      "Sachant 2 ≤ x ≤ 5, encadrer −3x + 1.",
+      "Solution : −15 ≤ −3x ≤ −6 ⇒ −14 ≤ −3x + 1 ≤ −5."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Résoudre |x − 3| = 4.",
+      "Solution : x − 3 = 4 ou x − 3 = −4 ⇒ x = 7 ou x = −1."
      ]
     }
    ]
@@ -492,61 +425,58 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Calculer 99² de tête : est-ce possible ? Oui, avec (100 − 1)²."
+      "Comment calculer 101² de tête ? Avec une identité remarquable : (100 + 1)²."
      ]
     },
     {
-     "h": "I. Identités d’ordre 2",
+     "h": "I. Développer",
      "lines": [
-      "(2x + 3)² = 4x² + 12x + 9 ; (2x − 3)² = 4x² − 12x + 9.",
-      "16x² + 8x + 1 = (4x + 1)² ; 25x² − 20x + 4 = (5x − 2)².",
-      "99² = (100 − 1)² = 10 000 − 200 + 1 = 9 801."
+      "k(a + b) = ka + kb ; (a + b)(c + d) = ac + ad + bc + bd."
      ]
     },
     {
-     "h": "II. Exemple : développer, factoriser, calculer",
+     "h": "II. Identités remarquables",
      "lines": [
-      "A = (x − 3)(x + 7) − (2x − 7)(x − 3) = −x² + 17x − 42 = (x − 3)(−x + 14).",
-      "Pour x = 3 : A = 0 (avec les deux expressions)."
+      "(a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b².",
+      "(a + b)(a − b) = a² − b².",
+      "(a + b)³ = a³ + 3a²b + 3ab² + b³ ; (a − b)³ = a³ − 3a²b + 3ab² − b³.",
+      "a³ − b³ = (a − b)(a² + ab + b²) ; a³ + b³ = (a + b)(a² − ab + b²)."
      ]
     },
     {
-     "h": "III. Identités d’ordre 3",
+     "h": "III. Factoriser",
      "lines": [
-      "(x + 1)³ = x³ + 3x² + 3x + 1.",
-      "(3x + 2)³ = 27x³ + 54x² + 36x + 8.",
-      "8x³ + 60x² + 150x + 125 = (2x + 5)³."
-     ]
-    },
-    {
-     "h": "IV. Écriture scientifique",
-     "lines": [
-      "a × 10ⁿ avec 1 ≤ a < 10 : M = 5 × 10⁵ × 3 × 10⁷ = 1,5 × 10¹³."
+      "Mettre en facteur le facteur commun : ka + kb = k(a + b).",
+      "Reconnaître une identité remarquable."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "(a ± b)² = a² ± 2ab + b² ; (a + b)(a − b) = a² − b².",
-      "(a ± b)³ = a³ ± 3a²b + 3ab² ± b³.",
-      "a³ − b³ = (a − b)(a² + ab + b²) ; a³ + b³ = (a + b)(a² − ab + b²).",
-      "Factoriser : facteur commun ou identité remarquable."
+      "(a ± b)² = a² ± 2ab + b².",
+      "a² − b² = (a − b)(a + b).",
+      "Factoriser : facteur commun ou identité."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Développer (2x − 5)³.",
-      "→ Réponse : 8x³ − 60x² + 150x − 125.",
-      "Exemple 2 : Factoriser 16x² − 8x + 1.",
-      "→ Réponse : (4x − 1)²."
+      "Calculer 101² et 99 × 101 de tête.",
+      "Solution : 101² = 10 000 + 200 + 1 = 10 201 ; 99 × 101 = 100² − 1 = 9 999."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Développer puis factoriser A = (x − 3)(x + 7) − (2x − 7)(x − 3).",
-      "→ Solution : A = x² + 4x − 21 − (2x² − 13x + 21) = −x² + 17x − 42 ; A = (x − 3)[(x + 7) − (2x − 7)] = (x − 3)(−x + 14)."
+      "Développer A = (2x − 3)².",
+      "Solution : A = 4x² − 12x + 9."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Factoriser B = (x + 1)² − 9 et C = 3x² − 6x.",
+      "Solution : B = (x + 1 − 3)(x + 1 + 3) = (x − 2)(x + 4) ; C = 3x(x − 2)."
      ]
     }
    ]
@@ -591,61 +521,57 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Un père a 30 ans et son fils 7 ans. Dans combien d’années le père aura-t-il le double de l’âge de son fils ?"
+      "Un père a 40 ans et son fils 12 ans. Dans combien d’années l’âge du père sera-t-il le double de celui du fils ?"
      ]
     },
     {
-     "h": "I. Équations du 1er degré",
+     "h": "I. Équations",
      "lines": [
       "ax + b = 0 (a ≠ 0) ⇔ x = −b/a.",
-      "3x + 1 = −5 ⇔ 3x = −6 ⇔ x = −2.",
-      "5/x = 3/(x + 1) ⇔ 5(x + 1) = 3x ⇔ 2x = −5 ⇔ x = −5/2."
+      "On peut ajouter ou retrancher un même nombre aux deux membres, multiplier ou diviser par un même nombre non nul.",
+      "Équation-produit : A × B = 0 ⇔ A = 0 ou B = 0."
      ]
     },
     {
-     "h": "II. Équation produit",
+     "h": "II. Inéquations",
      "lines": [
-      "(5x + 4)(3 − 2x) = 0 ⇔ 5x + 4 = 0 ou 3 − 2x = 0 ⇔ x = −4/5 ou x = 3/2."
+      "Mêmes règles, mais multiplier ou diviser par un nombre négatif change le sens.",
+      "Solutions sous forme d’intervalle, représentées sur une droite graduée."
      ]
     },
     {
-     "h": "III. Problème",
+     "h": "III. Résoudre un problème",
      "lines": [
-      "Dans x années : père 30 + x, fils 7 + x.",
-      "30 + x = 2(7 + x) ⇔ 30 + x = 14 + 2x ⇔ x = 16 : dans 16 ans."
-     ]
-    },
-    {
-     "h": "IV. Inéquations du 1er degré",
-     "lines": [
-      "ax ≥ b : si a > 0, x ≥ b/a ; si a < 0, x ≤ b/a.",
-      "7x > 8x − 3 ⇔ x < 3 ; −3x + 1 > −5x − 2 ⇔ 2x > −3 ⇔ x > −3/2.",
-      "−4y ≥ −19 ⇔ y ≤ 19/4 : entiers naturels solutions 0, 1, 2, 3, 4."
+      "1) Choisir l’inconnue ; 2) mettre en équation ; 3) résoudre ; 4) vérifier ; 5) conclure par une phrase."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "ax + b = 0 ⇔ x = −b/a.",
-      "Produit nul : un des facteurs est nul.",
-      "Inéquation : multiplier par un négatif change le sens.",
-      "Étapes : inconnue → équation → résolution → vérification → conclusion."
+      "Produit nul : un facteur nul.",
+      "Diviser par un négatif : changer le sens."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Résoudre 5x − 10 ≥ 0.",
-      "→ Réponse : x ≥ 2 ; S = [2 ; +∞[.",
-      "Exemple 2 : Résoudre 12 − 6x < 0.",
-      "→ Réponse : −6x < −12 ⇔ x > 2 ; S = ]2 ; +∞[."
+      "Résoudre la situation de départ.",
+      "Solution : 40 + x = 2(12 + x) ⇒ 40 + x = 24 + 2x ⇒ x = 16 : dans 16 ans (56 et 28 ans)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Résoudre −2x + 3 = 0.",
-      "→ Solution : −2x = −3 ⇔ x = 3/2 ; S = {3/2}."
+      "Résoudre (2x − 1)(x + 3) = 0.",
+      "Solution : x = 1/2 ou x = −3."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Résoudre 3 − 2x ≥ 7.",
+      "Solution : −2x ≥ 4 ⇒ x ≤ −2 : S = ]−∞ ; −2]."
      ]
     }
    ]
@@ -690,67 +616,51 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "2 stylos et 3 cahiers coûtent 50 MRU ; 1 stylo et 2 cahiers coûtent 30 MRU. Combien coûte un stylo ? un cahier ?"
+      "Dans une ferme il y a des poules et des moutons : 20 têtes et 56 pattes. Combien de poules et de moutons ?"
      ]
     },
     {
-     "h": "I. Définition",
+     "h": "I. Méthodes de résolution",
      "lines": [
-      "Système : ax + by = c et a′x + b′y = c′ (a, b, c, a′, b′, c′ réels)."
+      "Substitution : exprimer une inconnue en fonction de l’autre et remplacer.",
+      "Combinaison : multiplier les équations pour obtenir des coefficients opposés, puis additionner.",
+      "Déterminant : Δ = ab’ − a’b ; si Δ ≠ 0 : x = (cb’ − c’b)/Δ et y = (ac’ − a’c)/Δ."
      ]
     },
     {
-     "h": "II. Méthodes",
+     "h": "II. Nombre de solutions et interprétation",
      "lines": [
-      "Substitution : exprimer x (ou y) dans une équation, remplacer dans l’autre.",
-      "Combinaison : rendre opposés les coefficients d’une inconnue et additionner.",
-      "Cramer : Δ = ab′ − a′b ; Δx = cb′ − c′b ; Δy = ac′ − a′c ; x = Δx/Δ ; y = Δy/Δ."
-     ]
-    },
-    {
-     "h": "Exemple",
-     "lines": [
-      "x + 3y = 10 et 3x + 5y = 18.",
-      "Δ = 1 × 5 − 3 × 3 = −4 ; Δx = 10 × 5 − 18 × 3 = −4 ; Δy = 1 × 18 − 3 × 10 = −12.",
-      "x = 1 ; y = 3."
-     ]
-    },
-    {
-     "h": "III. Interprétation graphique",
-     "lines": [
-      "Tracer les droites D₁ et D₂ ; lire les coordonnées de leur point d’intersection.",
-      "Droites sécantes : une solution ; parallèles : aucune ; confondues : une infinité."
-     ]
-    },
-    {
-     "h": "IV. Problème",
-     "lines": [
-      "Choisir les inconnues, écrire le système, le résoudre, vérifier et conclure."
+      "Δ ≠ 0 : une solution unique ; Δ = 0 : aucune solution ou une infinité.",
+      "Graphiquement : chaque équation est une droite ; la solution est le point d’intersection."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Substitution, combinaison, déterminants.",
-      "Δ = ab′ − a′b ≠ 0 ⇒ solution unique.",
-      "Δ = 0 : aucune solution ou une infinité.",
-      "Solution = coordonnées du point d’intersection des droites."
+      "Substitution, combinaison, déterminant.",
+      "Δ = ab’ − a’b ≠ 0 ⇒ solution unique.",
+      "Solution = point d’intersection des droites."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Résoudre par combinaison 2x + y = 7 ; x − y = 2.",
-      "→ Réponse : En additionnant : 3x = 9 ⇒ x = 3, y = 1.",
-      "Exemple 2 : Que dire si Δ = 0 et Δx ≠ 0 ?",
-      "→ Réponse : Le système n’a pas de solution (droites parallèles)."
+      "Résoudre la situation de départ.",
+      "Solution : x + y = 20 ; 2x + 4y = 56 ⇒ 2y = 16 ⇒ y = 8 moutons, x = 12 poules."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Résoudre par substitution x + 3y = 10 ; 3x + 5y = 18.",
-      "→ Solution : x = −3y + 10 ; 3(−3y + 10) + 5y = 18 ⇔ −4y = −12 ⇔ y = 3, x = 1 ; S = {(1 ; 3)}."
+      "Résoudre par combinaison : 3x + 2y = 7 ; 5x − 2y = 9.",
+      "Solution : addition : 8x = 16 ⇒ x = 2 ; y = 1/2."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Le système 2x + y = 3 ; 4x + 2y = 5 a-t-il des solutions ?",
+      "Solution : Δ = 4 − 4 = 0 ; la 2e équation donne 2x + y = 2,5 ≠ 3 : aucune solution (droites parallèles)."
      ]
     }
    ]
@@ -796,68 +706,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Le prix à payer dépend du nombre de baguettes achetées : c’est une fonction. Comment la représenter ?"
+      "Le prix à payer dépend du nombre de kilogrammes achetés : c’est une fonction. Comment la décrire ?"
      ]
     },
     {
-     "h": "I. Image, antécédent, ensemble de définition",
+     "h": "I. Vocabulaire",
      "lines": [
-      "f(x) = −x² + 2x − 1 : f(0) = −1 ; f(−2) = −4 − 4 − 1 = −9.",
-      "x ↦ 1/(x + 3) : Df = ℝ ∖ {−3} ; x ↦ √(x + 6) : Df = [−6 ; +∞[ ; un polynôme est défini sur ℝ."
+      "Une fonction f associe à chaque x de son domaine Df un unique nombre f(x) : l’image de x.",
+      "Antécédents de a : solutions de f(x) = a.",
+      "Domaine : dénominateur ≠ 0 ; nombre sous la racine ≥ 0."
      ]
     },
     {
-     "h": "II. Parité",
+     "h": "II. Parité et symétries",
      "lines": [
-      "f(x) = √(x² − 1)/x : Df = ]−∞ ; −1] ∪ [1 ; +∞[, symétrique ; f(−x) = −f(x) : f est impaire.",
-      "Courbe d’une fonction impaire : symétrique par rapport à l’origine (le manuel écrit par erreur « l’axe des ordonnées »).",
-      "f(x) = x² est paire : axe de symétrie (Oy)."
+      "f paire : f(−x) = f(x) : courbe symétrique par rapport à (Oy).",
+      "f impaire : f(−x) = −f(x) : symétrique par rapport à O.",
+      "Axe x = a : f(2a − x) = f(x)."
      ]
     },
     {
-     "h": "III. Périodicité",
+     "h": "III. Sens de variation",
      "lines": [
-      "f est périodique de période T > 0 si f(x + T) = f(x) ; ex. sin(x + 2π) = sin x."
-     ]
-    },
-    {
-     "h": "IV. Variations",
-     "lines": [
-      "f(x) = 3x + 5 : a ≤ b ⇒ f(a) ≤ f(b), f croissante.",
-      "f(x) = x² : taux = x₁ + x₂ ; décroissante sur ]−∞ ; 0], croissante sur [0 ; +∞[."
-     ]
-    },
-    {
-     "h": "V. Éléments de symétrie",
-     "lines": [
-      "f(x) = x² − 3x + 1 : f(3 − x) = f(x), la droite x = 3/2 est axe de symétrie.",
-      "f(x) = (3x + 1)/(x − 5) : f(10 − x) + f(x) = 6, le point Ω(5 ; 3) est centre de symétrie."
+      "Taux d’accroissement : (f(b) − f(a))/(b − a).",
+      "Positif sur I : f croissante ; négatif : f décroissante."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "Image f(x) ; antécédents : résoudre f(x) = a.",
-      "Df : dénominateur ≠ 0, radicande ≥ 0.",
-      "Paire : f(−x) = f(x) ; impaire : f(−x) = −f(x).",
-      "Taux d’accroissement ≥ 0 : croissante ; ≤ 0 : décroissante.",
-      "Axe x = a : f(2a − x) = f(x) ; centre (a ; b) : f(2a − x) + f(x) = 2b."
+      "Paire / impaire.",
+      "Taux positif ⇒ croissante."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Df de x ↦ (2x + 1)/(x − 3) ?",
-      "→ Réponse : ℝ ∖ {3}.",
-      "Exemple 2 : f(x) = x³ est-elle paire ou impaire ?",
-      "→ Réponse : f(−x) = −x³ = −f(x) : impaire."
+      "f(x) = x² − 4. Calculer f(3) et les antécédents de 0.",
+      "Solution : f(3) = 5 ; x² = 4 ⇒ x = 2 ou −2."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Soit f(x) = −x² + 2x − 1. Calculer f(0), f(−2) et chercher les antécédents de 1.",
-      "→ Solution : f(0) = −1 ; f(−2) = −9 ; f(x) = 1 ⇔ (x − 1)² = −1, impossible : 1 n’a pas d’antécédent."
+      "Domaine de g(x) = 1/(x − 3) et de h(x) = √(2x − 4).",
+      "Solution : Dg = ℝ \\ {3} ; Dh = [2 ; +∞[."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Étudier la parité de f(x) = x³ + x.",
+      "Solution : f(−x) = −x³ − x = −f(x) : impaire."
      ]
     }
    ]
@@ -902,60 +803,65 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Un artisan veut savoir pour quelle quantité produite son bénéfice est le plus grand : comment l’aider ?"
+      "Comment tracer avec précision la courbe d’une fonction et l’utiliser pour résoudre des équations ?"
      ]
     },
     {
-     "h": "I. Fonction affine",
+     "h": "I. Plan d’étude",
      "lines": [
-      "f(x) = ax + b : droite ; a = pente (coefficient directeur), b = ordonnée à l’origine.",
+      "Domaine → parité → variations → tableau de valeurs → courbe."
+     ]
+    },
+    {
+     "h": "II. Fonctions affines",
+     "lines": [
+      "f(x) = ax + b : droite ; a : coefficient directeur ; b : ordonnée à l’origine.",
       "a > 0 : croissante ; a < 0 : décroissante ; a = 0 : constante."
      ]
     },
     {
-     "h": "II. Fonction carré",
+     "h": "III. Fonctions de référence",
      "lines": [
-      "f(x) = x², Df = ℝ, paire.",
-      "Tableau de valeurs : f(−2) = 4, f(−1) = 1, f(0) = 0, f(1) = 1, f(2) = 4.",
-      "Décroissante sur ]−∞ ; 0], croissante sur [0 ; +∞[ ; minimum 0."
-     ]
-    },
-    {
-     "h": "III. Plan d’étude",
-     "lines": [
-      "1) ensemble de définition ; 2) parité ; 3) variations (taux d’accroissement) ; 4) tableau de variation ; 5) tableau de valeurs ; 6) courbe."
+      "x ↦ x² : parabole, décroissante sur ]−∞ ; 0], croissante sur [0 ; +∞[, minimum 0 en 0.",
+      "x ↦ 1/x : hyperbole, décroissante sur ]−∞ ; 0[ et sur ]0 ; +∞[.",
+      "x ↦ √x : croissante sur [0 ; +∞[."
      ]
     },
     {
      "h": "IV. Lecture graphique",
      "lines": [
-      "La courbe de f passe par A(3 ; −1) ⇔ f(3) = −1.",
-      "L’ordonnée du point d’abscisse 2 vaut 1 ⇔ g(2) = 1."
+      "Image : lire l’ordonnée du point d’abscisse x.",
+      "Résoudre f(x) = k : abscisses des points d’intersection avec la droite y = k.",
+      "Résoudre f(x) ≥ g(x) : abscisses où C_f est au-dessus de C_g."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Plan d’étude : Df → parité → variations → tableau de valeurs → courbe.",
-      "f(x) = ax + b : droite ; a coefficient directeur, b ordonnée à l’origine.",
-      "x² : parabole, minimum 0 en 0.",
-      "Lecture graphique : images, antécédents, extremums."
+      "Affine : droite y = ax + b.",
+      "x² : parabole ; 1/x : hyperbole.",
+      "Lecture graphique des solutions."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Tracer la droite de f(x) = 2x − 1.",
-      "→ Réponse : Elle passe par (0 ; −1) et (1 ; 1).",
-      "Exemple 2 : La courbe de k passe par l’origine : que vaut k(0) ?",
-      "→ Réponse : k(0) = 0."
+      "Tracer f(x) = 2x − 3 : deux points suffisent.",
+      "Solution : f(0) = −3 et f(2) = 1 : droite passant par (0 ; −3) et (2 ; 1)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "f(x) = −2x + 3 : sens de variation ? Image de 0 ?",
-      "→ Solution : a = −2 < 0 : f est décroissante ; f(0) = 3."
+      "Résoudre graphiquement x² = 4.",
+      "Solution : intersections de la parabole avec y = 4 : x = −2 et x = 2."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Tableau de variations de f(x) = x² − 2 sur [−2 ; 3].",
+      "Solution : décroissante sur [−2 ; 0] (de 2 à −2), croissante sur [0 ; 3] (de −2 à 7)."
      ]
     }
    ]
@@ -1001,70 +907,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "ABCD est un parallélogramme : comment le traduire par une égalité de vecteurs ?"
+      "Un bateau avance de 3 km vers l’est puis de 4 km vers le nord. Quel déplacement unique remplace ces deux trajets ?"
      ]
     },
     {
-     "h": "I. Notion de vecteur",
+     "h": "I. Vecteurs",
      "lines": [
-      "AB→ : direction (AB), sens de A vers B, norme AB.",
-      "Vecteur nul : AA→ = 0→ ; opposé : −AB→ = BA→."
+      "Un vecteur AB→ est défini par une direction, un sens, une norme (longueur AB).",
+      "AB→ = DC→ ⇔ ABCD est un parallélogramme.",
+      "Relation de Chasles : AB→ + BC→ = AC→."
      ]
     },
     {
-     "h": "II. Vecteurs et configurations",
+     "h": "II. Produit par un réel, colinéarité",
      "lines": [
-      "AB→ = DC→ ⇔ ABCD parallélogramme.",
-      "AI→ = IB→ ⇔ I milieu de [AB]."
+      "ku→ : même direction ; même sens si k > 0 ; norme |k| × ‖u→‖.",
+      "u→ et v→ colinéaires ⇔ u→ = kv→.",
+      "A, B, C alignés ⇔ AC→ = kAB→."
      ]
     },
     {
-     "h": "III. Opérations",
+     "h": "III. Coordonnées",
      "lines": [
-      "Chasles : AB→ + BC→ = AC→.",
-      "Parallélogramme : AD→ = AB→ + AC→ ⇔ ABDC parallélogramme.",
-      "k·u→ : même direction ; même sens si k > 0 ; norme |k|·‖u→‖."
-     ]
-    },
-    {
-     "h": "IV. Colinéarité",
-     "lines": [
-      "u→ et v→ colinéaires ⇔ u→ = k v→ (ou l’un est nul).",
-      "AB→, CD→ colinéaires non nuls ⇒ (AB) // (CD) ; AC→ = k AB→ ⇒ A, B, C alignés."
-     ]
-    },
-    {
-     "h": "V. Coordonnées (repère orthonormé)",
-     "lines": [
-      "AB→(x_B − x_A ; y_B − y_A) ; milieu I((x_A + x_B)/2 ; (y_A + y_B)/2).",
-      "AB = √((x_B − x_A)² + (y_B − y_A)²).",
-      "u→(x ; y) + v→(x′ ; y′) = (x + x′ ; y + y′) ; k u→ = (kx ; ky)."
+      "AB→(x_B − x_A ; y_B − y_A).",
+      "AB = √((x_B − x_A)² + (y_B − y_A)²) (repère orthonormé).",
+      "Milieu I((x_A + x_B)/2 ; (y_A + y_B)/2)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Vecteur : direction, sens, norme.",
       "Chasles : AB→ + BC→ = AC→.",
-      "AB→ = DC→ ⇔ ABCD parallélogramme.",
-      "Colinéaires : u→ = k v→ ; alignement : AC→ = k AB→.",
-      "AB→(x_B − x_A ; y_B − y_A) ; AB = √(…)."
+      "Colinéaires : u→ = kv→.",
+      "AB→(x_B − x_A ; y_B − y_A)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : A(2 ; −1), B(−6 ; −1) : coordonnées de AB→ et longueur AB.",
-      "→ Réponse : AB→(−8 ; 0) ; AB = 8.",
-      "Exemple 2 : Compléter : MN→ + … = MP→.",
-      "→ Réponse : NP→."
+      "Résoudre la situation de départ.",
+      "Solution : déplacement de longueur √(3² + 4²) = 5 km (vers le nord-est)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Vrai ou faux : si AB→ = CD→ alors ABCD est un parallélogramme.",
-      "→ Solution : Faux : c’est ABDC qui est un parallélogramme (AB→ = DC→ pour ABCD)."
+      "A(1 ; 2), B(4 ; 6). Calculer AB→, AB et le milieu I.",
+      "Solution : AB→(3 ; 4) ; AB = 5 ; I(2,5 ; 4)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "A(0 ; 1), B(2 ; 5), C(3 ; 7). Alignés ?",
+      "Solution : AB→(2 ; 4), AC→(3 ; 6) = 1,5 AB→ : alignés."
      ]
     }
    ]
@@ -1109,60 +1005,52 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Par deux points passe une seule droite : comment trouver son équation ?"
+      "Le tarif d’un taxi est 100 MRU + 50 MRU par km. Sa représentation est une droite : comment trouver son équation ?"
      ]
     },
     {
      "h": "I. Équations d’une droite",
      "lines": [
-      "Réduite : y = mx + p ; cartésienne : ax + by + c = 0.",
-      "3x − 4y + 5 = 0 : vecteur normal (3 ; −4), vecteur directeur (4 ; 3).",
-      "y = p : parallèle à (Ox) ; x = k : parallèle à (Oy)."
+      "Équation réduite : y = mx + p (m : coefficient directeur ; p : ordonnée à l’origine), ou x = k (droite verticale).",
+      "m = (y_B − y_A)/(x_B − x_A).",
+      "Équation cartésienne : ax + by + c = 0 ; vecteur directeur (−b ; a) ; vecteur normal (a ; b).",
+      "M ∈ (AB) ⇔ AM→ et AB→ colinéaires."
      ]
     },
     {
-     "h": "II. Parallélisme et orthogonalité",
+     "h": "II. Positions relatives",
      "lines": [
-      "y = mx + p et y = m′x + p′ : parallèles ⇔ m = m′ ; perpendiculaires ⇔ mm′ = −1.",
-      "ax + by + c = 0 et a′x + b′y + c′ = 0 : parallèles ⇔ ab′ − a′b = 0 ; perpendiculaires ⇔ aa′ + bb′ = 0."
-     ]
-    },
-    {
-     "h": "III. Trouver une équation",
-     "lines": [
-      "Deux points A(2 ; 1), B(−3 ; 5) : 4x + 5y − 13 = 0.",
-      "Un point A(−2 ; 3) et u→(2 ; 3) : 3(x + 2) − 2(y − 3) = 0 ⇔ 3x − 2y + 12 = 0."
-     ]
-    },
-    {
-     "h": "IV. Représentation graphique",
-     "lines": [
-      "Placer deux points de la droite et les joindre (ex. A(−1 ; 2) et B(3 ; 1))."
+      "Parallèles : m = m’.",
+      "Perpendiculaires (repère orthonormé) : m × m’ = −1.",
+      "Sécantes : point d’intersection = solution du système."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "y = mx + p ; ax + by + c = 0.",
-      "Vecteur directeur (−b ; a) ; vecteur normal (a ; b).",
-      "Parallèles : m = m′ ; perpendiculaires : mm′ = −1.",
-      "M ∈ (AB) ⇔ AM→, AB→ colinéaires."
+      "y = mx + p ; m = Δy/Δx.",
+      "Parallèles : m = m’ ; perpendiculaires : mm’ = −1."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Les droites y = 2x + 1 et y = −x/2 + 3 sont-elles perpendiculaires ?",
-      "→ Réponse : 2 × (−1/2) = −1 : oui.",
-      "Exemple 2 : Vecteur directeur de 2x − y + 4 = 0 ?",
-      "→ Réponse : u→(1 ; 2)."
+      "Équation de la droite du taxi.",
+      "Solution : y = 50x + 100 (x en km, y en MRU)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Équation de (AB) avec A(2 ; 1) et B(−3 ; 5).",
-      "→ Solution : AM→(x − 2 ; y − 1), AB→(−5 ; 4) : 4(x − 2) + 5(y − 1) = 0 ⇔ 4x + 5y − 13 = 0."
+      "Équation de (AB) avec A(1 ; 3) et B(3 ; 7).",
+      "Solution : m = 4/2 = 2 ; 3 = 2 + p ⇒ p = 1 : y = 2x + 1."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Équation de la perpendiculaire à y = 2x + 1 passant par O.",
+      "Solution : m’ = −1/2 : y = −x/2."
      ]
     }
    ]
@@ -1207,61 +1095,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Une baguette coûte 10 MRU : combien coûtent 12 baguettes ? Le prix est-il proportionnel au nombre de baguettes ?"
+      "Un commerçant augmente ses prix de 10 % puis les baisse de 10 %. Revient-il au prix de départ ?"
      ]
     },
     {
-     "h": "I. Situations de proportionnalité",
+     "h": "I. Proportionnalité",
      "lines": [
-      "Baguettes : 2 → 20 ; 5 → 50 ; 12 → 120 ; coefficient 10 (prix d’une baguette).",
-      "Fonction linéaire associée : f(x) = 10x ; p(2) + p(3) = p(5) = 50 ; 2 × p(3) = p(6) = 60."
+      "Deux grandeurs sont proportionnelles si on passe de l’une à l’autre en multipliant par un même nombre (coefficient de proportionnalité).",
+      "Produit en croix : a/b = c/d ⇔ a × d = b × c.",
+      "Fonction linéaire f(x) = px : représentée par une droite passant par l’origine."
      ]
     },
     {
-     "h": "II. Tableau de proportionnalité",
+     "h": "II. Pourcentages",
      "lines": [
-      "Transporteur : 83,6/100 = 125,4/150 = 167,2/200 = 209/250 = 0,836 : tableau de proportionnalité (0,836 MRU/km).",
-      "Produit en croix : 4/160 = 7/x ⇒ x = 160 × 7/4 = 280."
+      "t % de A : A × t/100.",
+      "Augmenter de t % : multiplier par (1 + t/100).",
+      "Diminuer de t % : multiplier par (1 − t/100).",
+      "Évolutions successives : on multiplie les coefficients.",
+      "Taux d’évolution : (valeur finale − valeur initiale)/valeur initiale × 100."
      ]
     },
     {
-     "h": "III. Représentation graphique",
+     "h": "III. Échelles",
      "lines": [
-      "Grandeurs proportionnelles ⇔ points alignés avec l’origine.",
-      "La courbe d’une fonction linéaire de coefficient a est une droite passant par l’origine de coefficient directeur a."
-     ]
-    },
-    {
-     "h": "IV. Pourcentages",
-     "lines": [
-      "80 % de 25 élèves : 0,80 × 25 = 20 élèves.",
-      "Augmenter de 36 % : × 1,36 ; diminuer de 3,5 % : × 0,965.",
-      "Augmenter de 4 % : × 1,04 (et non 1,4) ; diminuer de 25 % : × 0,75 (et non 0,25)."
+      "Échelle = distance sur le plan / distance réelle (même unité)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Coefficient de proportionnalité constant.",
-      "Fonction linéaire f(x) = px : droite passant par l’origine.",
-      "Produit en croix : a × d = b × c.",
-      "Augmenter de t % : × (1 + t/100) ; diminuer : × (1 − t/100)."
+      "a/b = c/d ⇔ ad = bc.",
+      "+t % : × (1 + t/100) ; −t % : × (1 − t/100)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Un article de 2 000 MRU augmente de 15 %. Nouveau prix ?",
-      "→ Réponse : 2 000 × 1,15 = 2 300 MRU.",
-      "Exemple 2 : Un prix de 500 MRU baisse de 20 %. Nouveau prix ?",
-      "→ Réponse : 500 × 0,8 = 400 MRU."
+      "Résoudre la situation de départ pour un prix de 1 000 MRU.",
+      "Solution : 1 000 × 1,1 × 0,9 = 990 MRU : il ne revient pas au prix de départ (baisse de 1 %)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Ramata achète 4 kg de sucre pour 160 MRU. Prix de 7 kg ?",
-      "→ Solution : 160 × 7 / 4 = 280 MRU."
+      "5 kg de riz coûtent 1 750 MRU. Prix de 8 kg ?",
+      "Solution : 8 × 1 750/5 = 2 800 MRU."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Sur une carte à l’échelle 1/200 000, deux villes sont à 6 cm. Distance réelle ?",
+      "Solution : 6 × 200 000 = 1 200 000 cm = 12 km."
      ]
     }
    ]
@@ -1306,109 +1192,51 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Le médecin a mesuré la taille de 26 élèves de 5MA : comment organiser ces données ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "La population est l’ensemble étudié ; un individu en est un élément ; le caractère est l’information étudiée (qualitatif ou quantitatif discret ou continu) ; une modalité est une valeur prise ; l’effectif d’une modalité est le nombre d’individus correspondants, l’effectif total N leur somme.",
-      "Pour un caractère continu, on regroupe en classes [a ; b[ d’amplitude b − a et de centre (a + b)/2.",
-      "La fréquence d’une modalité est son effectif divisé par N (somme des fréquences = 1 ou 100 %).",
-      "Les effectifs (fréquences) cumulés croissants additionnent les valeurs inférieures ou égales."
+      "On interroge les élèves d’une classe sur leur nombre de frères et sœurs. Comment organiser les réponses ?"
      ]
     },
     {
      "h": "I. Vocabulaire",
      "lines": [
-      "Population, individu, caractère (qualitatif ou quantitatif), modalité, effectif, effectif total N.",
-      "Discret : valeurs isolées (notes) ; continu : toute valeur d’un intervalle (taille, poids)."
+      "Population : ensemble étudié ; individu : chaque élément ; caractère : ce que l’on étudie ; modalités : valeurs possibles.",
+      "Caractère qualitatif (couleur, sport…) ou quantitatif discret (nombre d’enfants) ou continu (taille, regroupé en classes)."
      ]
     },
     {
-     "h": "II. Exemple : tailles de 26 élèves",
-     "lines": [],
-     "table": [
-      [
-       "Classe",
-       "[160;165[",
-       "[165;170[",
-       "[170;175[",
-       "[175;180[",
-       "[180;185["
-      ],
-      [
-       "Centre",
-       "162,5",
-       "167,5",
-       "172,5",
-       "177,5",
-       "182,5"
-      ],
-      [
-       "Effectif",
-       "2",
-       "4",
-       "10",
-       "8",
-       "2"
-      ],
-      [
-       "ECC",
-       "2",
-       "6",
-       "16",
-       "24",
-       "26"
-      ],
-      [
-       "Fréquence %",
-       "8",
-       "15",
-       "38",
-       "31",
-       "8"
-      ],
-      [
-       "FCC %",
-       "8",
-       "23",
-       "61",
-       "92",
-       "100"
-      ]
-     ]
-    },
-    {
-     "h": "III. Fréquences",
+     "h": "II. Effectifs et fréquences",
      "lines": [
-      "fᵢ = nᵢ / N ; f₁ + f₂ + … + fₚ = 1 (100 %).",
-      "Fréquence cumulée croissante : somme des fréquences des valeurs ≤ x."
+      "Effectif nᵢ : nombre d’individus ayant la modalité xᵢ ; effectif total N.",
+      "Fréquence fᵢ = nᵢ/N (souvent en %) ; somme des fréquences = 1.",
+      "Effectifs cumulés croissants.",
+      "Classe [a ; b[ : amplitude b − a ; centre (a + b)/2."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Population, individu, caractère, modalité, effectif.",
-      "Qualitatif / quantitatif discret / continu.",
-      "Classe [a ; b[ : amplitude b − a, centre (a + b)/2.",
-      "Fréquence = effectif / effectif total ; somme = 1."
+      "Fréquence = effectif / effectif total.",
+      "Classe [a ; b[ : centre (a + b)/2."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Amplitude et centre de [160 ; 165[ ?",
-      "→ Réponse : Amplitude 5 ; centre 162,5.",
-      "Exemple 2 : Somme des fréquences en % ?",
-      "→ Réponse : 100 %."
+      "Sur 40 élèves, 12 font du football. Fréquence en % ?",
+      "Solution : 12/40 = 0,3 = 30 %."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Fréquence de la classe [170 ; 175[ (effectif 10 sur 26) ?",
-      "→ Solution : 10/26 ≈ 0,38 soit 38 %."
+      "Donner l’amplitude et le centre de la classe [150 ; 160[.",
+      "Solution : amplitude 10 ; centre 155."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Nombre de frères : 0 (4), 1 (10), 2 (8), 3 (3). Effectifs cumulés ?",
+      "Solution : 4 ; 14 ; 22 ; 25."
      ]
     }
    ]
@@ -1454,68 +1282,57 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Un joueur de basket veut connaître sa moyenne de points par match : comment la calculer avec 22 matchs ?"
+      "Deux classes ont la même moyenne. Ont-elles pour autant des résultats semblables ?"
      ]
     },
     {
-     "h": "I. Mode",
+     "h": "I. Paramètres de position",
      "lines": [
-      "Tailles : classe modale [170 ; 175[ (effectif 10)."
+      "Mode : modalité (ou classe) de plus grand effectif.",
+      "Moyenne : x̄ = Σ nᵢxᵢ / N (pour des classes, xᵢ = centre).",
+      "Médiane : valeur qui partage la série ordonnée en deux moitiés de même effectif."
      ]
     },
     {
-     "h": "II. Moyenne",
-     "lines": [
-      "x̄ = (n₁x₁ + n₂x₂ + … + nₖxₖ)/N.",
-      "Basket (22 matchs) : somme des points = 242 ; x̄ = 242/22 = 11 points (le manuel écrit 225/22 ≈ 10,23 : la somme est fausse)."
-     ]
-    },
-    {
-     "h": "III. Médiane",
-     "lines": [
-      "N impair : valeur centrale ; N pair : demi-somme des deux valeurs centrales.",
-      "Classes : lecture sur le polygone des effectifs cumulés croissants (abscisse du point d’ordonnée N/2)."
-     ]
-    },
-    {
-     "h": "IV. Dispersion",
+     "h": "II. Paramètres de dispersion",
      "lines": [
       "Étendue = plus grande valeur − plus petite valeur.",
-      "V = Σ nᵢ(xᵢ − x̄)² / N ; σ = √V."
+      "Variance V = Σ nᵢ(xᵢ − x̄)²/N = Σ nᵢxᵢ²/N − x̄² ; écart-type σ = √V."
      ]
     },
     {
-     "h": "V. Représentations graphiques",
+     "h": "III. Diagrammes",
      "lines": [
-      "Bâtons ou barres : hauteur proportionnelle à l’effectif.",
-      "Circulaire : angle = (nᵢ/N) × 360°.",
-      "Histogramme : rectangles de base les classes."
+      "Diagramme en bâtons (discret), histogramme (classes), diagramme circulaire : angle = fréquence × 360°."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Mode : plus grand effectif.",
-      "x̄ = Σ nᵢxᵢ / N (centres des classes).",
+      "x̄ = Σ nᵢxᵢ / N.",
       "Médiane : partage en deux moitiés.",
-      "Étendue = max − min ; σ = √V.",
-      "Circulaire : angle = fréquence × 360°."
+      "σ = √V : mesure la dispersion."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Médiane de 5 ; 7 ; 8 ; 12 ; 15.",
-      "→ Réponse : N = 5 impair : Me = 8.",
-      "Exemple 2 : Médiane de 4 ; 6 ; 9 ; 11.",
-      "→ Réponse : (6 + 9)/2 = 7,5."
+      "Notes : 6, 8, 10, 10, 12, 14, 17. Moyenne, médiane, mode, étendue.",
+      "Solution : x̄ = 77/7 = 11 ; médiane 10 ; mode 10 ; étendue 11."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Taille moyenne : 155 (3), 163 (11), 167 (13), 171 (7), 175 (2).",
-      "→ Solution : x̄ = (465 + 1 793 + 2 171 + 1 197 + 350)/36 = 5 976/36 = 166 cm."
+      "Dans un diagramme circulaire, quel angle pour une fréquence de 25 % ?",
+      "Solution : 0,25 × 360° = 90°."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Série : 2 (3 fois), 4 (5 fois), 6 (2 fois). Calculer la variance.",
+      "Solution : x̄ = 38/10 = 3,8 ; Σnx² = 12 + 80 + 72 = 164 ; V = 16,4 − 14,44 = 1,96 ; σ = 1,4."
      ]
     }
    ]
