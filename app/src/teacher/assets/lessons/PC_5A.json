@@ -43,61 +43,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "On dirige une lampe vers un miroir, un verre d’eau, puis une feuille noire : que devient la lumière dans chaque cas ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Selon l’objet rencontré, la lumière est réfléchie (miroir), transmise (vitre, eau) ou absorbée (feuille noire, qui s’échauffe).",
-      "Dans un milieu homogène, elle se propage en ligne droite.",
-      "Réflexion : le rayon réfléchi est dans le plan d’incidence (contenant le rayon incident et la normale) et l’angle de réflexion est égal à l’angle d’incidence (i = r), angles mesurés par rapport à la normale.",
-      "L’image d’un objet dans un miroir plan est virtuelle, symétrique de l’objet par rapport au miroir, de même taille."
+      "Pourquoi voit-on son image dans un miroir mais pas dans un mur ?"
      ]
     },
     {
      "h": "I. Comportement de la lumière",
      "lines": [
-      "Miroir : lumière réfléchie ; verre d’eau : transmise ; feuille noire : absorbée (chaleur)."
+      "Sources primaires (Soleil, lampe) et objets diffusants (éclairés).",
+      "Un objet peut réfléchir, transmettre ou absorber la lumière (corps opaque, transparent, translucide).",
+      "Dans un milieu homogène et transparent, la lumière se propage en ligne droite : rayon lumineux, faisceau.",
+      "Vitesse dans le vide : c = 3 × 10⁸ m/s."
      ]
     },
     {
-     "h": "II. Réflexion de la lumière",
+     "h": "II. Lois de la réflexion",
      "lines": [
-      "Rayon incident, point d’incidence, normale, rayon réfléchi.",
-      "Loi 1 : le rayon réfléchi est dans le plan d’incidence.",
-      "Loi 2 : angle de réflexion = angle d’incidence (i = r)."
+      "Le rayon réfléchi est dans le plan d’incidence (formé par le rayon incident et la normale).",
+      "Angle de réflexion = angle d’incidence : r = i (angles mesurés par rapport à la normale)."
      ]
     },
     {
-     "h": "III. Image dans un miroir plan",
+     "h": "III. Miroir plan",
      "lines": [
-      "L’image est virtuelle, symétrique de l’objet par rapport au miroir, de même taille."
+      "L’image est virtuelle, droite, de même taille que l’objet.",
+      "Elle est symétrique de l’objet par rapport au plan du miroir."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Lumière réfléchie, transmise ou absorbée.",
-      "Propagation rectiligne dans un milieu homogène.",
-      "Réflexion : i = r, mesurés par rapport à la normale.",
-      "Miroir plan : image virtuelle, symétrique, même taille."
+      "Propagation rectiligne.",
+      "Réflexion : r = i (par rapport à la normale).",
+      "Miroir plan : image symétrique, virtuelle, même taille."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Citer trois objets qui réfléchissent la lumière.",
-      "→ Réponse : Miroir, eau calme, métal poli.",
-      "Exemple 2 : Une image dans un miroir est-elle réelle ou virtuelle ?",
-      "→ Réponse : Virtuelle."
+      "Un rayon arrive sur un miroir en faisant 30° avec la surface. Angle de réflexion ?",
+      "Solution : i = 90° − 30° = 60° ⇒ r = 60°."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un rayon arrive sur un miroir avec un angle d’incidence de 35° : angle de réflexion ?",
-      "→ Solution : r = i = 35°."
+      "Une personne est à 2 m d’un miroir plan. À quelle distance d’elle se trouve son image ?",
+      "Solution : l’image est à 2 m derrière le miroir : 4 m."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi voit-on un mur éclairé de partout ?",
+      "Solution : sa surface rugueuse diffuse la lumière dans toutes les directions."
      ]
     }
    ]
@@ -143,94 +141,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Une cuillère plongée dans un verre d’eau semble cassée : illusion ou phénomène physique ?"
+      "Une cuillère plongée dans un verre d’eau paraît brisée. Pourquoi ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Le phénomène",
      "lines": [
-      "La réfraction est le changement de direction de la lumière quand elle passe d’un milieu transparent à un autre de propriétés optiques différentes ; la surface de séparation est un dioptre.",
-      "Elle s’explique par le changement de vitesse de la lumière.",
-      "L’indice de réfraction n = c/v (c = 3·10⁸ m/s) : vide et air 1 ; eau 1,33 ; glace 1,31 ; verre 1,5 ; diamant 2,4.",
-      "Plus n est grand, plus la lumière est ralentie.",
-      "En passant dans un milieu plus réfringent, le rayon se rapproche de la normale (loi de Descartes : n₁ sin i₁ = n₂ sin i₂).",
-      "Quand la lumière passe d’un milieu plus réfringent à un milieu moins réfringent sous une incidence assez grande, elle est entièrement réfléchie : c’est la réflexion totale (fibres optiques)."
+      "Réfraction : changement de direction de la lumière quand elle passe d’un milieu transparent à un autre.",
+      "Indice de réfraction : n = c/v (v : vitesse dans le milieu) ; n ≥ 1.",
+      "n(air) ≈ 1 ; n(eau) = 1,33 ; n(verre) = 1,5 ; n(diamant) = 2,4."
      ]
     },
     {
-     "h": "I. Observation",
+     "h": "II. Lois de Descartes",
      "lines": [
-      "Cuillère dans l’eau : elle semble cassée car la lumière change de direction en passant de l’eau à l’air."
+      "Le rayon réfracté est dans le plan d’incidence.",
+      "n₁ sin i₁ = n₂ sin i₂.",
+      "Si n₂ > n₁ (passage vers un milieu plus réfringent), le rayon se rapproche de la normale."
      ]
     },
     {
-     "h": "II. Définitions",
+     "h": "III. Réflexion totale",
      "lines": [
-      "Réfraction : changement de direction de propagation entre deux milieux transparents.",
-      "Dioptre : surface séparant deux milieux transparents différents."
-     ]
-    },
-    {
-     "h": "III. Indice de réfraction",
-     "lines": [],
-     "table": [
-      [
-       "Milieu",
-       "Indice n"
-      ],
-      [
-       "Vide / air",
-       "1"
-      ],
-      [
-       "Eau",
-       "1,33"
-      ],
-      [
-       "Glace",
-       "1,31"
-      ],
-      [
-       "Verre",
-       "1,5"
-      ],
-      [
-       "Diamant",
-       "2,4"
-      ]
-     ]
-    },
-    {
-     "h": "IV. Lois et réflexion totale",
-     "lines": [
-      "n₁ sin i₁ = n₂ sin i₂ ; vers un milieu plus réfringent, le rayon se rapproche de la normale.",
-      "Réflexion totale : la lumière passe d’un milieu plus réfringent à un milieu moins réfringent avec une grande incidence."
+      "Du milieu le plus réfringent vers le moins réfringent, au-delà de l’angle limite (sin λ = n₂/n₁), toute la lumière est réfléchie.",
+      "Applications : fibre optique, prismes à réflexion totale, mirage."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Réfraction : changement de direction entre deux milieux.",
-      "n = c/v ; c = 3·10⁸ m/s.",
-      "n(eau) = 1,33 ; n(verre) = 1,5 ; n(diamant) = 2,4.",
+      "n = c/v.",
       "n₁ sin i₁ = n₂ sin i₂.",
-      "Réflexion totale : du milieu le plus réfringent vers le moins réfringent."
+      "Réflexion totale : du plus réfringent vers le moins réfringent, i > λ."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Vrai ou faux : un rayon qui passe de l’air au verre accélère.",
-      "→ Réponse : Faux : il ralentit (n plus grand).",
-      "Exemple 2 : Pourquoi un objet dans l’eau semble-t-il déplacé ?",
-      "→ Réponse : À cause de la réfraction de la lumière à la surface de l’eau."
+      "Vitesse de la lumière dans l’eau (n = 1,33) ?",
+      "Solution : v = c/n = 3 × 10⁸/1,33 ≈ 2,26 × 10⁸ m/s."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Vitesse de la lumière dans le verre (n = 1,5) ?",
-      "→ Solution : v = c/n = 3·10⁸/1,5 = 2·10⁸ m/s."
+      "Un rayon passe de l’air à l’eau avec i₁ = 45°. Angle de réfraction ?",
+      "Solution : sin i₂ = sin 45°/1,33 ≈ 0,53 ⇒ i₂ ≈ 32°."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Angle limite pour le passage verre (1,5) → air ?",
+      "Solution : sin λ = 1/1,5 ≈ 0,67 ⇒ λ ≈ 42°."
      ]
     }
    ]
@@ -276,89 +239,53 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "D’où viennent les couleurs de l’arc-en-ciel alors que le Soleil paraît blanc ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "La lumière blanche est polychromatique : elle contient toutes les couleurs du spectre visible.",
-      "Newton l’a décomposée avec un prisme en un spectre allant du rouge au violet (rouge, orangé, jaune, vert, bleu, indigo, violet) : c’est la dispersion.",
-      "Une lumière monochromatique n’a qu’une couleur (laser), une lumière polychromatique en a plusieurs (Soleil, lampe à incandescence).",
-      "L’arc-en-ciel résulte de la réfraction et de la réflexion de la lumière du Soleil dans les gouttes d’eau.",
-      "Au-delà du visible : les ultraviolets (bronzage, coups de soleil, stérilisation), les infrarouges (chaleur, télécommandes, caméras thermiques) et les rayons X (radiographie), dont il faut se protéger."
+      "Après la pluie, un arc-en-ciel apparaît. D’où viennent ses couleurs ?"
      ]
     },
     {
      "h": "I. Dispersion par un prisme",
      "lines": [
-      "Expérience de Newton : la lumière blanche donne un spectre continu du rouge au violet.",
-      "Ordre : rouge, orangé, jaune, vert, bleu, indigo, violet."
+      "La lumière blanche traversant un prisme donne un spectre continu : rouge, orangé, jaune, vert, bleu, indigo, violet.",
+      "Le violet est le plus dévié, le rouge le moins.",
+      "La lumière blanche est polychromatique (mélange de radiations) ; la lumière d’un laser est monochromatique.",
+      "Arc-en-ciel : réfraction + réflexion de la lumière solaire dans les gouttes d’eau."
      ]
     },
     {
-     "h": "II. Sources de lumière",
+     "h": "II. Rayonnements invisibles",
      "lines": [
-      "Monochromatique : une seule couleur (laser rouge).",
-      "Polychromatique : plusieurs couleurs (Soleil, lampe à incandescence)."
-     ]
-    },
-    {
-     "h": "III. Phénomènes naturels",
-     "lines": [
-      "Arc-en-ciel ; irisations des bulles de savon et des taches d’huile ; reflets colorés d’un CD."
-     ]
-    },
-    {
-     "h": "IV. Rayonnements invisibles",
-     "lines": [],
-     "table": [
-      [
-       "Rayonnement",
-       "Effets / usages",
-       "Précautions"
-      ],
-      [
-       "UV",
-       "bronzage, stérilisation, coups de soleil",
-       "crème, lunettes"
-      ],
-      [
-       "IR",
-       "chaleur, télécommandes, caméras thermiques",
-       "éviter l’exposition prolongée"
-      ],
-      [
-       "Rayons X",
-       "radiographie médicale",
-       "limiter les expositions, protection en plomb"
-      ]
+      "Infrarouge (IR) : au-delà du rouge ; effet thermique (télécommandes, caméras thermiques).",
+      "Ultraviolet (UV) : au-delà du violet ; bronzage, stérilisation, mais dangereux pour la peau et les yeux.",
+      "Rayons X : radiographie ; dangereux à forte dose : protection obligatoire."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Lumière blanche = mélange de couleurs (polychromatique).",
-      "Prisme : dispersion du rouge au violet.",
-      "Monochromatique (laser) / polychromatique (Soleil).",
-      "Arc-en-ciel : réfraction + réflexion dans les gouttes.",
-      "UV, IR, rayons X : effets et précautions."
+      "Lumière blanche = mélange de couleurs.",
+      "Prisme : violet le plus dévié.",
+      "UV et rayons X : se protéger."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Vrai ou faux : un prisme fabrique les couleurs.",
-      "→ Réponse : Faux : il sépare les couleurs déjà présentes dans la lumière blanche.",
-      "Exemple 2 : Citer une source monochromatique.",
-      "→ Réponse : Un laser."
+      "Pourquoi un laser ne donne-t-il qu’une seule raie à travers un prisme ?",
+      "Solution : sa lumière est monochromatique."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi dit-on que la lumière blanche est polychromatique ?",
-      "→ Solution : Parce qu’un prisme la décompose en plusieurs couleurs."
+      "Classer rouge, vert, violet selon leur déviation par un prisme.",
+      "Solution : rouge < vert < violet."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Citer une utilisation et un danger des UV.",
+      "Solution : stérilisation de l’eau ; coups de soleil et cancers de la peau."
      ]
     }
    ]
@@ -403,60 +330,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pour tirer un seau d’un puits, quelles forces agissent sur le seau ?"
+      "Un âne tire une charrette pendant qu’un homme la pousse. Comment représenter et additionner ces actions ?"
      ]
     },
     {
-     "h": "I. Effets d’une force",
+     "h": "I. Effets et caractéristiques",
      "lines": [
-      "Mettre en mouvement, modifier un mouvement, déformer."
+      "Une force peut mettre en mouvement, modifier un mouvement ou déformer un objet.",
+      "Caractéristiques : point d’application, direction (droite d’action), sens, valeur (newton N, mesurée au dynamomètre).",
+      "Représentation : un vecteur (flèche) à l’échelle."
      ]
     },
     {
-     "h": "II. Caractéristiques et mesure",
+     "h": "II. Le poids",
      "lines": [
-      "Point d’application, direction, sens, valeur (N).",
-      "Le dynamomètre mesure la valeur d’une force."
+      "Action à distance de la Terre ; direction verticale, vers le bas ; appliqué au centre de gravité.",
+      "P = m × g (g ≈ 9,8 N/kg)."
      ]
     },
     {
-     "h": "III. Forces usuelles",
+     "h": "III. Résultante de deux forces",
      "lines": [
-      "Poids : vertical, vers le bas, P = m·g.",
-      "Réaction du support ; tension d’un fil ou d’un ressort."
-     ]
-    },
-    {
-     "h": "IV. Résultante de deux forces",
-     "lines": [
-      "Même direction, même sens : R = F₁ + F₂.",
-      "Même direction, sens contraires : R = |F₁ − F₂|.",
-      "Perpendiculaires : R = √(F₁² + F₂²)."
+      "Même direction et même sens : R = F₁ + F₂.",
+      "Même direction et sens contraires : R = |F₁ − F₂|.",
+      "Perpendiculaires : R = √(F₁² + F₂²).",
+      "Cas général : règle du parallélogramme."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Effets : mouvement ou déformation.",
-      "Caractéristiques : point d’application, direction, sens, valeur (N).",
-      "Poids P = m·g.",
-      "Résultante : même sens F₁ + F₂ ; sens contraires |F₁ − F₂| ; perpendiculaires √(F₁² + F₂²)."
+      "Force : point d’application, direction, sens, valeur.",
+      "P = m g.",
+      "Résultante : F₁ + F₂ ; |F₁ − F₂| ; √(F₁² + F₂²)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Deux forces de 30 N et 40 N perpendiculaires : résultante ?",
-      "→ Réponse : R = √(900 + 1600) = 50 N.",
-      "Exemple 2 : Forces sur un seau suspendu à une corde ?",
-      "→ Réponse : Le poids (vers le bas) et la tension de la corde (vers le haut)."
+      "Poids d’un sac de riz de 50 kg (g = 9,8 N/kg).",
+      "Solution : P = 490 N."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Poids d’un sac de 5 kg (g = 10 N/kg) ?",
-      "→ Solution : P = m·g = 5 × 10 = 50 N."
+      "Forces de 300 N et 400 N perpendiculaires : résultante ?",
+      "Solution : √(90 000 + 160 000) = 500 N."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Deux enfants tirent une corde en sens contraires avec 120 N et 90 N. Résultante ?",
+      "Solution : 30 N dans le sens de la force de 120 N."
      ]
     }
    ]
@@ -501,67 +428,57 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Archimède s’écria « Eurêka ! » dans son bain : qu’avait-il découvert ?"
+      "Pourquoi un bateau en fer flotte-t-il alors qu’un clou coule ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Équilibre sous deux forces",
      "lines": [
-      "Un solide soumis à deux forces est en équilibre si elles ont même direction, des sens contraires et la même valeur.",
-      "Un solide suspendu à un ressort est en équilibre quand la tension T = k·Δl compense le poids : k·Δl = m·g.",
-      "Un solide soumis à trois forces est en équilibre si, placées bout à bout, elles forment un triangle fermé (somme nulle).",
-      "Un corps plongé dans un liquide subit une poussée verticale vers le haut égale au poids du liquide déplacé (principe d’Archimède) ; cela explique la flottaison et le poids apparent.",
-      "Pour un objet posé sur un plan : le poids (vertical, vers le bas) et la réaction du plan (perpendiculaire au plan, vers le haut s’il n’y a pas de frottement)."
+      "Un solide soumis à deux forces est en équilibre si elles ont même direction, sens contraires et même valeur.",
+      "Ressort : tension T = k × Δl (k : raideur en N/m) ; à l’équilibre k Δl = m g."
      ]
     },
     {
-     "h": "I. Condition d’équilibre (deux forces)",
+     "h": "II. Équilibre sous trois forces",
      "lines": [
-      "F₁→ + F₂→ = 0→ : même droite d’action, sens contraires, même valeur."
+      "Les trois forces sont dans un même plan, concourantes, et leur somme vectorielle est nulle : la ligne polygonale forme un triangle fermé."
      ]
     },
     {
-     "h": "II. Solide suspendu à un ressort",
+     "h": "III. Poussée d’Archimède",
      "lines": [
-      "T = k·Δl ; à l’équilibre T = P ⇒ k·Δl = m·g."
-     ]
-    },
-    {
-     "h": "III. Trois forces",
-     "lines": [
-      "Représenter les forces à l’échelle, les placer bout à bout : triangle fermé ⇒ équilibre."
-     ]
-    },
-    {
-     "h": "IV. Principe d’Archimède",
-     "lines": [
-      "Le roi Hiéron et la couronne : Archimède compare les volumes d’eau déplacés.",
-      "Tout corps plongé dans un liquide subit une poussée verticale, vers le haut, égale au poids du liquide déplacé."
+      "Tout corps plongé dans un liquide subit une force verticale vers le haut égale au poids du liquide déplacé.",
+      "Fₐ = ρ × V × g (ρ : masse volumique du liquide ; V : volume immergé).",
+      "Le corps flotte si Fₐ peut équilibrer son poids ; il coule si son poids est plus grand."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
       "Deux forces : même direction, sens contraires, même valeur.",
-      "Ressort : k·Δl = m·g.",
-      "Trois forces : triangle fermé.",
-      "Archimède : poussée = poids du liquide déplacé."
+      "Ressort : T = k Δl.",
+      "Archimède : Fₐ = ρ V g."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Deux forces de même direction, même sens et même valeur peuvent-elles équilibrer un solide ?",
-      "→ Réponse : Non : il faut des sens contraires.",
-      "Exemple 2 : Que signifie « Eurêka » ?",
-      "→ Réponse : « J’ai trouvé ! »"
+      "Un ressort (k = 50 N/m) s’allonge de 4 cm sous une masse m. Calculer m (g = 10 N/kg).",
+      "Solution : k Δl = m g ⇒ m = 50 × 0,04/10 = 0,2 kg."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un ressort (k = 50 N/m) porte une masse de 200 g (g = 10) : allongement ?",
-      "→ Solution : k·Δl = m·g ⇒ Δl = 0,2 × 10/50 = 0,04 m = 4 cm."
+      "Poussée d’Archimède sur un objet de 2 L totalement immergé dans l’eau (ρ = 1000 kg/m³, g = 10).",
+      "Solution : Fₐ = 1000 × 0,002 × 10 = 20 N."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un objet pèse 15 N et subit une poussée de 20 N quand il est entièrement immergé. Coule-t-il ?",
+      "Solution : non : la poussée est supérieure au poids, il remonte et flotte."
      ]
     }
    ]
@@ -606,53 +523,53 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment mesurer ce qui « circule » dans un fil électrique ?"
+      "Comment mesurer le courant qui traverse une lampe et la tension à ses bornes ?"
      ]
     },
     {
-     "h": "I. Intensité du courant",
+     "h": "I. L’intensité du courant",
      "lines": [
-      "Symbole I, unité ampère (A), mesure à l’ampèremètre branché en série.",
-      "I = Q/t ; N = Q/e."
+      "Le courant est un déplacement d’électrons ; sens conventionnel : de la borne + vers la borne − à l’extérieur du générateur.",
+      "Intensité I en ampères (A) ; mesurée avec un ampèremètre branché en série.",
+      "I = Q/t (Q : quantité d’électricité en coulombs) ; nombre d’électrons N = Q/e (e = 1,6 × 10⁻¹⁹ C).",
+      "Circuit en série : même intensité partout ; en dérivation : I = I₁ + I₂ (loi des nœuds)."
      ]
     },
     {
-     "h": "II. Tension électrique",
+     "h": "II. La tension",
      "lines": [
-      "Symbole U, unité volt (V), mesure au voltmètre branché en dérivation.",
-      "Vrai/faux : la tension se mesure avec un ampèremètre → faux."
-     ]
-    },
-    {
-     "h": "III. Lois",
-     "lines": [
-      "Série : même intensité en tout point.",
-      "Dérivation : même tension aux bornes des branches ; l’intensité principale est la somme des intensités des branches."
+      "Tension U en volts (V) ; mesurée avec un voltmètre branché en dérivation.",
+      "Tension aux bornes d’un fil de connexion ≈ 0.",
+      "En série : U = U₁ + U₂ ; en dérivation : même tension aux bornes des branches."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "I en ampères (A), ampèremètre en série.",
+      "Ampèremètre en série ; voltmètre en dérivation.",
       "I = Q/t ; N = Q/e.",
-      "U en volts (V), voltmètre en dérivation.",
-      "Tension ≈ 0 aux bornes d’un fil."
+      "Série : U = U₁ + U₂ ; dérivation : I = I₁ + I₂."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Unité de l’intensité ? Appareil ?",
-      "→ Réponse : L’ampère ; l’ampèremètre, branché en série.",
-      "Exemple 2 : Comment mesure-t-on une tension ?",
-      "→ Réponse : Avec un voltmètre branché en dérivation."
+      "Un courant de 0,5 A circule pendant 2 min. Quantité d’électricité et nombre d’électrons ?",
+      "Solution : Q = 0,5 × 120 = 60 C ; N = 60/1,6 × 10⁻¹⁹ = 3,75 × 10²⁰."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Une pile débite 0,5 A pendant 10 min : charge et nombre d’électrons ?",
-      "→ Solution : Q = I·t = 0,5 × 600 = 300 C ; N = 300/1,6·10⁻¹⁹ ≈ 1,9·10²¹ électrons."
+      "Deux lampes en série : U₁ = 4 V, U₂ = 8 V. Tension du générateur ?",
+      "Solution : 12 V."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Deux lampes en dérivation : I = 1,2 A et I₁ = 0,5 A. Calculer I₂.",
+      "Solution : 0,7 A."
      ]
     }
    ]
@@ -697,59 +614,63 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi un fusible « saute »-t-il ?"
+      "Un même courant peut chauffer un fer à repasser, faire tourner un ventilateur ou recouvrir un objet de métal. Comment ?"
      ]
     },
     {
      "h": "I. Effet thermique",
      "lines": [
-      "Expérience : fil de fer fin parcouru par le courant : il chauffe et peut rougir.",
-      "Applications : grille-pain, fer à repasser, radiateur ; fusible."
+      "Un conducteur traversé par un courant s’échauffe (effet Joule).",
+      "Applications : radiateur, fer à repasser, lampe à incandescence, fusible."
      ]
     },
     {
      "h": "II. Effet magnétique",
      "lines": [
-      "Expérience : une boussole près d’un fil parcouru par un courant est déviée.",
-      "Applications : électroaimants (grues), moteurs (ventilateurs, aspirateurs)."
+      "Un fil parcouru par un courant dévie une boussole (Oersted).",
+      "Applications : électroaimant, sonnette, moteur électrique, haut-parleur."
      ]
     },
     {
      "h": "III. Effet chimique",
      "lines": [
-      "Expérience : électrodes dans l’eau salée ou le sulfate de cuivre : bulles ou dépôts métalliques (électrolyse).",
-      "Applications : galvanoplastie (dorure, argenture), charge des batteries."
+      "Le courant provoque des réactions chimiques dans certaines solutions : électrolyse.",
+      "Applications : galvanoplastie (dépôt de métal), charge des batteries, production de métaux."
      ]
     },
     {
      "h": "IV. Sécurité",
      "lines": [
-      "Dangers pour le corps humain ; protection par fusibles, disjoncteurs, prises de terre ; ne jamais toucher un fil dénudé."
+      "Dangers : électrocution, incendies.",
+      "Protection : fusible et disjoncteur (coupent le courant en cas de surintensité), prise de terre, ne pas toucher les fils avec les mains mouillées."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Effet thermique : échauffement (radiateur, fusible).",
-      "Effet magnétique : boussole déviée (électroaimant, moteur).",
-      "Effet chimique : électrolyse (galvanoplastie, batteries).",
-      "Sécurité : fusible, disjoncteur, prise de terre."
+      "Effets thermique, magnétique, chimique.",
+      "Fusible et disjoncteur : contre les surintensités ; prise de terre : contre l’électrocution."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quel effet utilise un électroaimant ?",
-      "→ Réponse : L’effet magnétique.",
-      "Exemple 2 : Qu’est-ce que la galvanoplastie ?",
-      "→ Réponse : Le dépôt d’une fine couche de métal sur un objet par électrolyse."
+      "Quel effet du courant utilise un fusible ? Expliquer.",
+      "Solution : l’effet thermique : le fil fond si l’intensité est trop forte et ouvre le circuit."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "À quel effet est dû le fonctionnement d’un fer à repasser ?",
-      "→ Solution : À l’effet thermique du courant."
+      "Comment montrer l’effet magnétique d’un courant ?",
+      "Solution : on approche une boussole d’un fil parcouru par un courant : elle dévie."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi relier la carcasse métallique d’une machine à laver à la terre ?",
+      "Solution : en cas de défaut, le courant passe par la terre et non par l’utilisateur."
      ]
     }
    ]
@@ -795,61 +716,66 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "De quoi est faite la matière, à la plus petite échelle ?"
+      "Tout ce qui nous entoure est fait d’atomes. Comment un atome est-il constitué ?"
      ]
     },
     {
      "h": "I. L’atome",
      "lines": [
-      "Noyau : protons (+e) et neutrons (0) ; électrons (−e) autour.",
-      "mp ≈ mn ≈ 1,67·10⁻²⁷ kg ; me = 9,1·10⁻³¹ kg (négligeable)."
+      "Noyau (protons + neutrons = nucléons) et électrons en mouvement autour.",
+      "Charge élémentaire e = 1,6 × 10⁻¹⁹ C ; proton +e ; électron −e ; neutron 0.",
+      "Masse d’un nucléon ≈ 1,67 × 10⁻²⁷ kg ; la masse de l’atome est concentrée dans le noyau.",
+      "L’atome est électriquement neutre : autant d’électrons que de protons."
      ]
     },
     {
-     "h": "II. Z, A et isotopes",
+     "h": "II. Notation ᴬ_Z X",
      "lines": [
-      "Z protons, A nucléons, N = A − Z neutrons ; notation ᴬ_Z X.",
-      "Isotopes : ¹²C et ¹⁴C (même Z = 6)."
+      "Z : numéro atomique (nombre de protons) ; A : nombre de masse (nucléons) ; N = A − Z neutrons.",
+      "Isotopes : même Z, A différent (¹²C, ¹⁴C)."
      ]
     },
     {
-     "h": "III. Structure électronique",
+     "h": "III. Répartition des électrons",
      "lines": [
-      "K : 2 électrons ; L : 8 ; M : 8 (20 premiers éléments).",
-      "O (Z = 8) : (K)²(L)⁶ ; Cl (Z = 17) : (K)²(L)⁸(M)⁷."
+      "Couches K (2 électrons au maximum), L (8), M (8 pour les premiers éléments).",
+      "Ex : Na (Z = 11) : K² L⁸ M¹."
      ]
     },
     {
      "h": "IV. Molécules et ions",
      "lines": [
-      "Liaison covalente : doublet partagé ; H₂O : H–O–H.",
-      "Ions monoatomiques : Na⁺, Mg²⁺, Cl⁻, O²⁻."
+      "Molécule : atomes liés par des liaisons covalentes (mise en commun d’électrons).",
+      "Ion : atome ou groupe ayant gagné (anion) ou perdu (cation) des électrons : Na⁺, Cl⁻."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Noyau (protons + neutrons) ; électrons.",
-      "e = 1,6·10⁻¹⁹ C ; m(nucléon) ≈ 1,67·10⁻²⁷ kg.",
-      "Z, A, N = A − Z ; isotopes.",
-      "Couches K (2), L (8), M.",
-      "Molécules (liaisons covalentes) ; ions (cations, anions)."
+      "Z protons, A nucléons, N = A − Z.",
+      "K 2, L 8, M 8.",
+      "Cation : perte d’électrons ; anion : gain."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Combien de neutrons dans ³⁵₁₇Cl ?",
-      "→ Réponse : N = 35 − 17 = 18.",
-      "Exemple 2 : Quel ion forme le chlore ?",
-      "→ Réponse : Cl⁻ (il gagne un électron pour avoir l’octet)."
+      "Composition de ²³₁₁Na.",
+      "Solution : 11 protons, 12 neutrons, 11 électrons."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Structure électronique du sodium (Z = 11) et ion formé ?",
-      "→ Solution : (K)²(L)⁸(M)¹ ; il perd 1 électron : Na⁺."
+      "Structure électronique de Cl (Z = 17) et de l’ion Cl⁻.",
+      "Solution : Cl : K² L⁸ M⁷ ; Cl⁻ : K² L⁸ M⁸."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Charge du noyau de l’atome d’oxygène (Z = 8).",
+      "Solution : 8 × 1,6 × 10⁻¹⁹ = 1,28 × 10⁻¹⁸ C."
      ]
     }
    ]
@@ -895,65 +821,64 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Combien de molécules dans une gorgée d’eau ? Trop pour les compter : on utilise la mole."
+      "Un verre d’eau contient des milliards de milliards de molécules. Comment compter des particules aussi nombreuses ?"
      ]
     },
     {
      "h": "I. La mole",
      "lines": [
-      "1 mol = 6,02·10²³ entités ; NA = 6,02·10²³."
+      "1 mol = 6,02 × 10²³ particules (nombre d’Avogadro N_A).",
+      "N = n × N_A."
      ]
     },
     {
      "h": "II. Masse molaire",
      "lines": [
-      "Atomique : H 1 ; C 12 ; N 14 ; O 16 (g/mol).",
-      "Moléculaire : H₂O = 18 g/mol ; CO₂ = 44 g/mol."
+      "Masse d’une mole (g/mol) : M(H) = 1 ; M(C) = 12 ; M(O) = 16.",
+      "Masse molaire moléculaire : somme des masses molaires atomiques : M(H₂O) = 2 × 1 + 16 = 18 g/mol.",
+      "n = m/M."
      ]
     },
     {
-     "h": "III. Quantité de matière",
+     "h": "III. Volume molaire des gaz",
      "lines": [
-      "n = m/M ; m = n × M."
+      "Vm = 22,4 L/mol (0 °C) ; 24 L/mol (20 °C).",
+      "n = V/Vm."
      ]
     },
     {
-     "h": "IV. Volume molaire",
+     "h": "IV. Équation chimique",
      "lines": [
-      "Vm = 22,4 L/mol à 0 °C et 1 atm ; 24 L/mol à 20 °C.",
-      "2 mol de O₂ occupent 2 × 22,4 = 44,8 L (0 °C)."
-     ]
-    },
-    {
-     "h": "V. Calcul de prévision",
-     "lines": [
-      "CH₄ + 2O₂ → CO₂ + 2H₂O : 1 mol de méthane consomme 2 mol de dioxygène."
+      "Équation équilibrée : conservation des atomes.",
+      "Les quantités de matière qui réagissent sont proportionnelles aux coefficients."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "1 mol = 6,02·10²³ particules.",
-      "M(H₂O) = 2 × 1 + 16 = 18 g/mol.",
-      "n = m/M.",
-      "Vm = 22,4 L/mol (0 °C) ; 24 L/mol (20 °C).",
-      "Proportionnalité aux coefficients."
+      "n = m/M = V/Vm = N/N_A.",
+      "1 mol = 6,02 × 10²³ particules."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Masse de 0,5 mol de CO₂ ?",
-      "→ Réponse : m = 0,5 × 44 = 22 g.",
-      "Exemple 2 : Volume de 3 mol de gaz à 0 °C ?",
-      "→ Réponse : V = 3 × 22,4 = 67,2 L."
+      "Quantité de matière dans 36 g d’eau.",
+      "Solution : n = 36/18 = 2 mol."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Quantité de matière dans 36 g d’eau ?",
-      "→ Solution : n = 36/18 = 2 mol."
+      "Nombre de molécules dans 0,5 mol de CO₂.",
+      "Solution : 0,5 × 6,02 × 10²³ = 3,01 × 10²³."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Volume occupé par 0,25 mol de dioxygène à 0 °C.",
+      "Solution : 0,25 × 22,4 = 5,6 L."
      ]
     }
    ]
