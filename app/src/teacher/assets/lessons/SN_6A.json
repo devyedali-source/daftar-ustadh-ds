@@ -63,6 +63,42 @@
      ]
     },
     {
+     "h": "Organes et rôles",
+     "lines": [],
+     "table": [
+      [
+       "Appareil",
+       "Organes",
+       "Rôle"
+      ],
+      [
+       "Masculin",
+       "testicules",
+       "spermatozoïdes et testostérone"
+      ],
+      [
+       "",
+       "épididymes, canaux déférents, urètre",
+       "conduire le sperme"
+      ],
+      [
+       "",
+       "vésicules séminales, prostate, Cowper",
+       "liquide séminal"
+      ],
+      [
+       "Féminin",
+       "ovaires",
+       "ovocytes et hormones"
+      ],
+      [
+       "",
+       "trompes, utérus, vagin",
+       "fécondation, gestation, accouplement"
+      ]
+     ]
+    },
+    {
      "h": "III. Appareil génital féminin",
      "lines": [
       "Ovaires, trompes (pavillons), utérus, vagin, vulve."
@@ -162,6 +198,37 @@
       "Tubes séminifères (lieu de la spermatogenèse) entourés de tissu conjonctif.",
       "Entre les tubes : cellules de Leydig (sécrètent la testostérone) et capillaires.",
       "Dans la paroi des tubes : cellules de Sertoli (nourrissent et protègent les cellules germinales)."
+     ]
+    },
+    {
+     "h": "Phases de la spermatogenèse",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Cellules",
+       "Chromosomes"
+      ],
+      [
+       "Multiplication",
+       "spermatogonies",
+       "2n"
+      ],
+      [
+       "Accroissement",
+       "spermatocytes I",
+       "2n"
+      ],
+      [
+       "Maturation (méiose)",
+       "spermatocytes II puis spermatides",
+       "n"
+      ],
+      [
+       "Différenciation",
+       "spermatozoïdes",
+       "n"
+      ]
      ]
     },
     {
@@ -275,6 +342,37 @@
      ]
     },
     {
+     "h": "Expériences",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Castration de l’impubère",
+       "pas de puberté, stérilité",
+       "les testicules déclenchent la puberté"
+      ],
+      [
+       "Castration de l’adulte",
+       "régression des caractères sexuels",
+       "les testicules les maintiennent"
+      ],
+      [
+       "Greffe / injection de testostérone",
+       "restauration",
+       "action hormonale par le sang"
+      ],
+      [
+       "Lésion de l’hypothalamus",
+       "atrophie des testicules",
+       "contrôle hypothalamo-hypophysaire"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Leydig → testostérone ; Sertoli → inhibine, AMH.",
@@ -374,6 +472,32 @@
      ]
     },
     {
+     "h": "Spermatogenèse et ovogenèse",
+     "lines": [],
+     "table": [
+      [
+       "Critère",
+       "Spermatogenèse",
+       "Ovogenèse"
+      ],
+      [
+       "Début",
+       "puberté",
+       "vie embryonnaire"
+      ],
+      [
+       "Durée",
+       "continue jusqu’à la fin de la vie",
+       "cyclique jusqu’à la ménopause"
+      ],
+      [
+       "Produit d’une cellule mère",
+       "4 spermatozoïdes",
+       "1 ovocyte"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Ovaire : follicules → ovocyte ; corps jaune.",
@@ -454,6 +578,42 @@
       "Phase folliculaire (J1 à J14) : croissance des follicules ; un seul devient mûr, les autres dégénèrent.",
       "Ovulation (vers J14) : le follicule mûr éclate et libère l’ovocyte II ; elle a lieu 14 jours avant la fin du cycle.",
       "Phase lutéinique (J14 à J28) : le follicule rompu devient corps jaune (maximum vers J21) puis régresse en l’absence de fécondation."
+     ]
+    },
+    {
+     "h": "Cycles de la femme (28 jours)",
+     "lines": [],
+     "table": [
+      [
+       "Cycle",
+       "Phase folliculaire (J1–J14)",
+       "Phase lutéale (J15–J28)"
+      ],
+      [
+       "Ovarien",
+       "croissance d’un follicule",
+       "corps jaune"
+      ],
+      [
+       "Utérin",
+       "règles puis épaississement",
+       "épaisseur maximale, glandes"
+      ],
+      [
+       "Glaire",
+       "dense puis filante (ovulation)",
+       "dense"
+      ],
+      [
+       "Température",
+       "< 37 °C",
+       "> 37 °C"
+      ],
+      [
+       "Hormones",
+       "œstrogènes",
+       "progestérone + œstrogènes"
+      ]
      ]
     },
     {
@@ -555,6 +715,53 @@
       "Antéhypophyse : FSH et LH ; posthypophyse : ocytocine et ADH.",
       "Hypophysectomie d’une ratte : atrophie des ovaires et de l’utérus ; greffe d’hypophyse : restauration.",
       "L’hypophyse agit sur l’utérus par l’intermédiaire des ovaires."
+     ]
+    },
+    {
+     "h": "Expériences sur l’hypophyse",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Adolescente",
+       "Adulte"
+      ],
+      [
+       "Hypophysectomie",
+       "ovaires non développés",
+       "atrophie, plus de cycles"
+      ],
+      [
+       "Hypophysectomie + extraits",
+       "croissance des ovaires",
+       "reprise des cycles"
+      ]
+     ]
+    },
+    {
+     "h": "Rétrocontrôles",
+     "lines": [],
+     "table": [
+      [
+       "Injection dans l’hypothalamus",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Faibles doses d’œstrogènes",
+       "pas d’ovulation",
+       "rétrocontrôle négatif"
+      ],
+      [
+       "Fortes doses d’œstrogènes",
+       "pic de LH, ovulation",
+       "rétrocontrôle positif"
+      ],
+      [
+       "Progestérone + œstrogènes",
+       "arrêt des cycles",
+       "freinage de l’axe"
+      ]
      ]
     },
     {
@@ -672,6 +879,28 @@
      ]
     },
     {
+     "h": "Rôles du placenta",
+     "lines": [],
+     "table": [
+      [
+       "Rôle",
+       "Exemple"
+      ],
+      [
+       "Trophique",
+       "nutriments et O₂ vers le fœtus ; CO₂ et déchets vers la mère"
+      ],
+      [
+       "Protecteur",
+       "filtre contre de nombreux microbes"
+      ],
+      [
+       "Endocrine",
+       "HCG, œstrogènes, progestérone"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Fécondation : trompe ; zygote 2n.",
@@ -770,6 +999,32 @@
      ]
     },
     {
+     "h": "Hormones de la naissance",
+     "lines": [],
+     "table": [
+      [
+       "Hormone",
+       "Origine",
+       "Rôle"
+      ],
+      [
+       "Cortisol",
+       "corticosurrénales du fœtus",
+       "modifie la sécrétion du placenta"
+      ],
+      [
+       "Ocytocine",
+       "posthypophyse",
+       "contractions utérines, éjection du lait"
+      ],
+      [
+       "Prolactine",
+       "hypophyse",
+       "production du lait"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Cortisol fœtal → baisse de progestérone → contractions (ocytocine).",
@@ -851,6 +1106,32 @@
       "Diaphragme + spermicide.",
       "Pilule combinée (œstrogène + progestatif) : rétrocontrôle négatif permanent → FSH et LH basses, pas de pic de LH, pas d’ovulation ; glaire épaisse, endomètre peu favorable.",
       "Dispositif intra-utérin (stérilet) : empêche la nidation."
+     ]
+    },
+    {
+     "h": "Méthodes contraceptives",
+     "lines": [],
+     "table": [
+      [
+       "Méthode",
+       "Mode d’action"
+      ],
+      [
+       "Préservatif",
+       "empêche la rencontre des gamètes"
+      ],
+      [
+       "Stérilet",
+       "empêche la nidation"
+      ],
+      [
+       "Pilule",
+       "bloque l’ovulation"
+      ],
+      [
+       "Ligature des trompes / vasectomie",
+       "définitives"
+      ]
      ]
     },
     {
@@ -959,6 +1240,36 @@
      ]
     },
     {
+     "h": "Formules chromosomiques",
+     "lines": [],
+     "table": [
+      [
+       "Espèce",
+       "2n"
+      ],
+      [
+       "Homme",
+       "46"
+      ],
+      [
+       "Chien",
+       "78"
+      ],
+      [
+       "Cheval",
+       "64"
+      ],
+      [
+       "Âne",
+       "66"
+      ],
+      [
+       "Palmier dattier",
+       "36"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Gène, allèle, locus.",
@@ -1049,6 +1360,27 @@
       "Croisement de deux lignées pures : F1 uniforme (1re loi : uniformité des hybrides).",
       "F1 × F1 → F2 : 3/4 dominant, 1/4 récessif (2e loi : pureté des gamètes, chaque gamète reçoit un seul allèle).",
       "Échiquier de croisement pour prévoir les résultats."
+     ]
+    },
+    {
+     "h": "Échiquier de la F2 (Lr × Lr)",
+     "lines": [],
+     "table": [
+      [
+       "♂ \\ ♀",
+       "L",
+       "r"
+      ],
+      [
+       "L",
+       "LL [L]",
+       "Lr [L]"
+      ],
+      [
+       "r",
+       "Lr [L]",
+       "rr [r]"
+      ]
      ]
     },
     {
@@ -1148,6 +1480,32 @@
      ]
     },
     {
+     "h": "Exemple des bovins",
+     "lines": [],
+     "table": [
+      [
+       "Génération",
+       "Génotypes",
+       "Phénotypes"
+      ],
+      [
+       "Parents",
+       "RR × BB",
+       "rouge × blanc"
+      ],
+      [
+       "F1",
+       "RB",
+       "100 % tachetés"
+      ],
+      [
+       "F2",
+       "1/4 RR, 2/4 RB, 1/4 BB",
+       "1/4 rouges, 2/4 tachetés, 1/4 blancs"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Codominance : F1 intermédiaire.",
@@ -1234,6 +1592,27 @@
       "Croisement réciproque : femelle blanche X^b X^b × mâle rouge X^R Y → femelles rouges (X^R X^b), mâles blancs (X^b Y).",
       "Résultats différents des croisements réciproques ⇒ gène lié au sexe, porté par le segment propre de X.",
       "Le mâle n’a qu’un allèle : il exprime toujours celui de son X, reçu de sa mère."
+     ]
+    },
+    {
+     "h": "Drosophile (gène porté par X)",
+     "lines": [],
+     "table": [
+      [
+       "Croisement",
+       "Femelles F1",
+       "Mâles F1"
+      ],
+      [
+       "♀ Xᵇ Xᵇ × ♂ Xᴿ Y",
+       "Xᴿ Xᵇ [rouge]",
+       "Xᵇ Y [blanc]"
+      ],
+      [
+       "♀ Xᴿ Xᴿ × ♂ Xᵇ Y",
+       "Xᴿ Xᵇ [rouge]",
+       "Xᴿ Y [rouge]"
+      ]
      ]
     },
     {
@@ -1339,6 +1718,36 @@
      ]
     },
     {
+     "h": "Bilan des proportions",
+     "lines": [],
+     "table": [
+      [
+       "Proportions",
+       "Cas"
+      ],
+      [
+       "100 % homogène en F1",
+       "parents de lignées pures"
+      ],
+      [
+       "3/4 – 1/4",
+       "dominance"
+      ],
+      [
+       "1/4 – 2/4 – 1/4",
+       "codominance"
+      ],
+      [
+       "2/3 – 1/3",
+       "gène létal"
+      ],
+      [
+       "différent selon le sexe (croisements réciproques)",
+       "gène gonosomique"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Gène létal : 2/3 – 1/3.",
@@ -1425,6 +1834,28 @@
       "1ʳᵉ loi : uniformité des hybrides de F1.",
       "2ᵉ loi : pureté des gamètes (disjonction des allèles) : chaque gamète ne porte qu’un allèle de chaque gène.",
       "3ᵉ loi : indépendance des caractères (pour des gènes sur des chromosomes différents) : F2 9/3/3/1."
+     ]
+    },
+    {
+     "h": "Les trois lois de Mendel",
+     "lines": [],
+     "table": [
+      [
+       "Loi",
+       "Énoncé"
+      ],
+      [
+       "1ʳᵉ",
+       "uniformité des hybrides F1"
+      ],
+      [
+       "2ᵉ",
+       "pureté des gamètes (disjonction des allèles)"
+      ],
+      [
+       "3ᵉ",
+       "ségrégation indépendante des caractères"
+      ]
      ]
     },
     {

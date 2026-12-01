@@ -57,11 +57,73 @@
      ]
     },
     {
+     "h": "Appareil génital de l’homme",
+     "lines": [],
+     "table": [
+      [
+       "Partie",
+       "Organes",
+       "Rôle"
+      ],
+      [
+       "Gonades",
+       "2 testicules dans les bourses",
+       "spermatozoïdes et testostérone"
+      ],
+      [
+       "Voies génitales",
+       "épididymes, canaux déférents, urètre",
+       "maturation, stockage, conduction"
+      ],
+      [
+       "Glandes annexes",
+       "vésicules séminales, prostate, Cowper",
+       "liquide séminal (fructose, pH)"
+      ],
+      [
+       "Organe copulateur",
+       "pénis (2 corps caverneux, 1 corps spongieux)",
+       "dépôt du sperme"
+      ]
+     ]
+    },
+    {
      "h": "II. Structure du testicule",
      "lines": [
       "Tubes séminifères (lieu de la spermatogenèse) entourés de tissu conjonctif.",
       "Entre les tubes : cellules de Leydig (sécrètent la testostérone) et capillaires.",
       "Dans la paroi des tubes : cellules de Sertoli (nourrissent et protègent les cellules germinales)."
+     ]
+    },
+    {
+     "h": "Étapes de la spermatogenèse",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Cellules",
+       "Division"
+      ],
+      [
+       "Multiplication",
+       "spermatogonies (2n)",
+       "mitoses"
+      ],
+      [
+       "Accroissement",
+       "spermatocytes I (2n)",
+       "—"
+      ],
+      [
+       "Maturation",
+       "spermatocytes II (n) → spermatides (n)",
+       "méiose"
+      ],
+      [
+       "Différenciation",
+       "spermatides → spermatozoïdes",
+       "spermiogenèse"
+      ]
      ]
     },
     {
@@ -159,6 +221,32 @@
      ]
     },
     {
+     "h": "Action du CHH sur le testicule",
+     "lines": [],
+     "table": [
+      [
+       "Hormone",
+       "Origine",
+       "Rôle"
+      ],
+      [
+       "GnRH",
+       "hypothalamus",
+       "stimule la sécrétion de FSH et LH"
+      ],
+      [
+       "FSH",
+       "antéhypophyse",
+       "multiplication des gonies, sécrétion d’ABP"
+      ],
+      [
+       "LH (ICSH)",
+       "antéhypophyse",
+       "stimule la sécrétion de testostérone"
+      ]
+     ]
+    },
+    {
      "h": "II. Contrôle par le complexe hypothalamo-hypophysaire",
      "lines": [
       "Hypothalamus : GnRH (pulsatile) → antéhypophyse : FSH et LH.",
@@ -172,6 +260,32 @@
      "lines": [
       "La testostérone freine la sécrétion de GnRH et de LH ; l’inhibine freine la FSH.",
       "Ce rétrocontrôle maintient un taux de testostérone à peu près constant."
+     ]
+    },
+    {
+     "h": "Expériences",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Castration",
+       "régression des CSII, stérilité, FSH et LH ↑",
+       "le testicule maintient les CSII et freine le CHH"
+      ],
+      [
+       "Ablation de l’antéhypophyse",
+       "atrophie des testicules, FSH et LH ↓",
+       "l’hypophyse commande le testicule"
+      ],
+      [
+       "Lésion de l’hypothalamus",
+       "mêmes troubles ; extraits hypothalamiques : correction",
+       "l’hypothalamus commande l’hypophyse (GnRH)"
+      ]
      ]
     },
     {
@@ -275,6 +389,37 @@
      ]
     },
     {
+     "h": "Comparaison",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Spermatogenèse",
+       "Ovogenèse"
+      ],
+      [
+       "Multiplication",
+       "mitoses",
+       "mitoses"
+      ],
+      [
+       "Accroissement",
+       "faible",
+       "important"
+      ],
+      [
+       "Maturation",
+       "méiose continue (4 spermatides)",
+       "méiose bloquée en métaphase II"
+      ],
+      [
+       "Différenciation",
+       "importante",
+       "absente"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Ovaire : follicules → ovocyte ; corps jaune.",
@@ -355,6 +500,42 @@
       "Phase folliculaire (J1 à J14) : croissance des follicules ; un seul devient mûr, les autres dégénèrent.",
       "Ovulation (vers J14) : le follicule mûr éclate et libère l’ovocyte II ; elle a lieu 14 jours avant la fin du cycle.",
       "Phase lutéinique (J14 à J28) : le follicule rompu devient corps jaune (maximum vers J21) puis régresse en l’absence de fécondation."
+     ]
+    },
+    {
+     "h": "Les cycles",
+     "lines": [],
+     "table": [
+      [
+       "Organe",
+       "Phase folliculaire",
+       "Phase lutéale"
+      ],
+      [
+       "Ovaire",
+       "croissance d’un follicule",
+       "corps jaune"
+      ],
+      [
+       "Hormones",
+       "œstrogènes ↑ (pic avant J14)",
+       "progestérone + œstrogènes"
+      ],
+      [
+       "Endomètre",
+       "prolifération",
+       "dentelle utérine (sécrétion)"
+      ],
+      [
+       "Glaire",
+       "abondante, filante à l’ovulation",
+       "épaisse, peu abondante"
+      ],
+      [
+       "Température",
+       "< 37 °C",
+       "> 37 °C"
+      ]
      ]
     },
     {
@@ -476,6 +657,42 @@
      ]
     },
     {
+     "h": "Synthèse des expériences",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Interprétation"
+      ],
+      [
+       "Ablation de l’utérus",
+       "cycle ovarien normal",
+       "l’utérus ne contrôle pas l’ovaire"
+      ],
+      [
+       "Ablation des ovaires",
+       "arrêt du cycle utérin",
+       "l’ovaire contrôle l’utérus"
+      ],
+      [
+       "Greffe sous-cutanée d’un fragment d’utérus",
+       "il suit le cycle de l’utérus en place",
+       "contrôle à distance par voie sanguine"
+      ],
+      [
+       "Œstradiol à faible dose",
+       "FSH et LH ↓",
+       "rétrocontrôle négatif"
+      ],
+      [
+       "Forte dose d’œstradiol",
+       "pic de LH",
+       "rétrocontrôle positif"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "GnRH → FSH, LH → ovaire → œstrogènes, progestérone → utérus.",
@@ -567,6 +784,32 @@
       "Réaction corticale : exocytose des granules corticaux → durcissement de la zone pellucide : blocage de la polyspermie.",
       "Activation de l’ovocyte II : fin de la méiose (2e globule polaire).",
       "Formation des pronucléi mâle et femelle, réplication, puis caryogamie : zygote 2n."
+     ]
+    },
+    {
+     "h": "Quantité d’ADN",
+     "lines": [],
+     "table": [
+      [
+       "Étape",
+       "Contenu nucléaire"
+      ],
+      [
+       "Ovocyte II",
+       "n chromosomes dupliqués"
+      ],
+      [
+       "Entrée du spermatozoïde",
+       "+ n chromosomes simples"
+      ],
+      [
+       "Expulsion du GP II",
+       "– n chromosomes simples"
+      ],
+      [
+       "Zygote",
+       "2n simples puis 2n dupliqués"
+      ]
      ]
     },
     {
@@ -668,6 +911,37 @@
      ]
     },
     {
+     "h": "De l’œuf à l’embryon",
+     "lines": [],
+     "table": [
+      [
+       "Jour",
+       "Stade",
+       "Lieu"
+      ],
+      [
+       "0",
+       "zygote",
+       "tiers supérieur de la trompe"
+      ],
+      [
+       "≈ 4",
+       "morula",
+       "entrée de l’utérus"
+      ],
+      [
+       "5-6",
+       "blastocyste",
+       "cavité utérine"
+      ],
+      [
+       "≈ 7",
+       "nidation",
+       "endomètre"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "HCG → maintien du corps jaune ; test de grossesse.",
@@ -750,6 +1024,32 @@
       "Diaphragme + spermicide.",
       "Pilule combinée (œstrogène + progestatif) : rétrocontrôle négatif permanent → FSH et LH basses, pas de pic de LH, pas d’ovulation ; glaire épaisse, endomètre peu favorable.",
       "Dispositif intra-utérin (stérilet) : empêche la nidation."
+     ]
+    },
+    {
+     "h": "Méthodes",
+     "lines": [],
+     "table": [
+      [
+       "Méthode",
+       "Niveau d’action"
+      ],
+      [
+       "Pilule combinée",
+       "CHH (pas d’ovulation), glaire, endomètre"
+      ],
+      [
+       "Préservatif, diaphragme",
+       "empêchent la rencontre des gamètes"
+      ],
+      [
+       "Stérilet",
+       "empêche la nidation"
+      ],
+      [
+       "RU486 + prostaglandines",
+       "contragestion (élimination de l’embryon)"
+      ]
      ]
     },
     {
@@ -894,6 +1194,37 @@
      ]
     },
     {
+     "h": "Organisation de la fleur",
+     "lines": [],
+     "table": [
+      [
+       "Verticille",
+       "Pièces",
+       "Rôle"
+      ],
+      [
+       "Calice",
+       "sépales",
+       "protection"
+      ],
+      [
+       "Corolle",
+       "pétales",
+       "protection, attraction"
+      ],
+      [
+       "Androcée",
+       "étamines (filet, anthère)",
+       "pollen"
+      ],
+      [
+       "Gynécée (pistil)",
+       "carpelles (stigmate, style, ovaire)",
+       "ovules"
+      ]
+     ]
+    },
+    {
      "h": "II. Formation des grains de pollen",
      "lines": [
       "Anthère : 4 sacs polliniques ; cellules-mères (2n) → méiose → tétrades de microspores (n).",
@@ -907,6 +1238,37 @@
       "Ovule : téguments, micropyle, nucelle.",
       "Cellule-mère (2n) → méiose → 4 cellules dont 1 seule survit (macrospore n).",
       "3 mitoses → sac embryonnaire à 7 cellules et 8 noyaux : oosphère (gamète femelle) + 2 synergides, 2 noyaux polaires (cellule centrale), 3 antipodes."
+     ]
+    },
+    {
+     "h": "Formation des gamétophytes",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Mâle",
+       "Femelle"
+      ],
+      [
+       "Lieu",
+       "sac pollinique",
+       "nucelle de l’ovule"
+      ],
+      [
+       "Méiose",
+       "4 microspores fertiles",
+       "1 macrospore fertile sur 4"
+      ],
+      [
+       "Mitoses",
+       "1 (+1 pour les gamètes)",
+       "3"
+      ],
+      [
+       "Gamétophyte",
+       "grain de pollen",
+       "sac embryonnaire"
+      ]
      ]
     },
     {
@@ -1000,6 +1362,27 @@
       "1er gamète + oosphère (n) → zygote principal (2n) → embryon.",
       "2e gamète + 2 noyaux polaires → zygote accessoire (3n) → albumen (réserves).",
       "Double fécondation : caractéristique des Angiospermes."
+     ]
+    },
+    {
+     "h": "Double fécondation",
+     "lines": [],
+     "table": [
+      [
+       "Union",
+       "Produit",
+       "Devenir"
+      ],
+      [
+       "gamète mâle + oosphère (n + n)",
+       "œuf principal (2n)",
+       "embryon"
+      ],
+      [
+       "gamète mâle + 2 noyaux polaires (n + 2n)",
+       "œuf accessoire (3n)",
+       "albumen"
+      ]
      ]
     },
     {
@@ -1106,6 +1489,32 @@
      "lines": [
       "Plante 2n (sporophyte) → fleur → méiose → pollen et sac embryonnaire (gamétophytes n réduits) → double fécondation → graine → germination → nouvelle plante.",
       "Cycle haplo-diplophasique à haplophase très réduite."
+     ]
+    },
+    {
+     "h": "Expériences",
+     "lines": [],
+     "table": [
+      [
+       "Condition",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Sans arrosage",
+       "pas de germination",
+       "l’eau est nécessaire"
+      ],
+      [
+       "Froid (coton humide)",
+       "pas de germination",
+       "température convenable nécessaire"
+      ],
+      [
+       "Obscurité",
+       "germination",
+       "la lumière n’est pas indispensable"
+      ]
      ]
     },
     {
@@ -1246,10 +1655,49 @@
      ]
     },
     {
+     "h": "Croisement F1 × F1 (souris)",
+     "lines": [],
+     "table": [
+      [
+       "Gamètes",
+       "1/2 G",
+       "1/2 b"
+      ],
+      [
+       "1/2 G",
+       "G//G [G] 1/4",
+       "G//b [G] 1/4"
+      ],
+      [
+       "1/2 b",
+       "G//b [G] 1/4",
+       "b//b [b] 1/4"
+      ]
+     ]
+    },
+    {
      "h": "III. Le test-cross",
      "lines": [
       "Croisement d’un individu de phénotype dominant avec un homozygote récessif.",
       "100 % dominant → l’individu est homozygote ; 50 % / 50 % → il est hétérozygote."
+     ]
+    },
+    {
+     "h": "Test-cross",
+     "lines": [],
+     "table": [
+      [
+       "Individu testé",
+       "Descendance"
+      ],
+      [
+       "G//G × b//b",
+       "100 % [G]"
+      ],
+      [
+       "G//b × b//b",
+       "50 % [G], 50 % [b]"
+      ]
      ]
     },
     {
@@ -1336,6 +1784,27 @@
      ]
     },
     {
+     "h": "Muflier : codominance",
+     "lines": [],
+     "table": [
+      [
+       "Gamètes",
+       "1/2 R",
+       "1/2 B"
+      ],
+      [
+       "1/2 R",
+       "R//R rouge",
+       "R//B rose"
+      ],
+      [
+       "1/2 B",
+       "R//B rose",
+       "B//B blanc"
+      ]
+     ]
+    },
+    {
      "h": "II. Gène létal",
      "lines": [
       "Souris jaune × jaune → 2/3 jaunes, 1/3 noires (au lieu de 3/4 – 1/4).",
@@ -1349,6 +1818,28 @@
       "Un gène possède plus de deux allèles dans la population (chaque individu n’en porte que deux).",
       "Lapin : C (sauvage) > ch (chinchilla) > h (himalayen) > c (albinos).",
       "Groupes sanguins ABO : A = B > O : 6 génotypes, 4 phénotypes."
+     ]
+    },
+    {
+     "h": "Cas particuliers",
+     "lines": [],
+     "table": [
+      [
+       "Cas",
+       "Caractéristique"
+      ],
+      [
+       "Polyallélie (lapin)",
+       "C > ch > c (chinchilla, himalayan, albinos)"
+      ],
+      [
+       "Abeilles",
+       "♂ haploïdes, ♀ diploïdes"
+      ],
+      [
+       "Cornes des ovins",
+       "dominant chez le mâle, récessif chez la femelle"
+      ]
      ]
     },
     {
@@ -1440,6 +1931,24 @@
       "Croisement réciproque : femelle blanche X^b X^b × mâle rouge X^R Y → femelles rouges (X^R X^b), mâles blancs (X^b Y).",
       "Résultats différents des croisements réciproques ⇒ gène lié au sexe, porté par le segment propre de X.",
       "Le mâle n’a qu’un allèle : il exprime toujours celui de son X, reçu de sa mère."
+     ]
+    },
+    {
+     "h": "Drosophile (gène porté par X)",
+     "lines": [],
+     "table": [
+      [
+       "Croisement",
+       "F1"
+      ],
+      [
+       "♀ X^R//X^R × ♂ X^b//Y",
+       "♀ X^R//X^b [R], ♂ X^R//Y [R]"
+      ],
+      [
+       "♀ X^b//X^b × ♂ X^R//Y",
+       "♀ X^R//X^b [R], ♂ X^b//Y [b]"
+      ]
      ]
     },
     {
@@ -1547,6 +2056,28 @@
      ]
     },
     {
+     "h": "Résultats",
+     "lines": [],
+     "table": [
+      [
+       "Croisement",
+       "Proportions"
+      ],
+      [
+       "F1 × F1",
+       "9/16 [LJ], 3/16 [Lv], 3/16 [rJ], 1/16 [rv]"
+      ],
+      [
+       "F1 × double récessif",
+       "1/4 de chacun des 4 phénotypes"
+      ],
+      [
+       "Lapin (codominance + dominance)",
+       "6/16, 3/16, 3/16, 2/16, 1/16, 1/16"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Gènes indépendants : F2 9/3/3/1 ; test-cross 1/4 × 4.",
@@ -1627,6 +2158,32 @@
       "Gris-longues × noir-vestigiales (lignées pures) → F1 gris-longues.",
       "Test-cross mâle F1 × femelle double récessive : seulement 2 phénotypes parentaux (50 % / 50 %).",
       "Les gènes sont sur le même chromosome ; chez le mâle drosophile il n’y a pas de crossing-over."
+     ]
+    },
+    {
+     "h": "Comparer les test-cross",
+     "lines": [],
+     "table": [
+      [
+       "Situation",
+       "Gamètes de l’hybride",
+       "Descendance"
+      ],
+      [
+       "Gènes indépendants",
+       "4 types à 1/4",
+       "4 × 25 %"
+      ],
+      [
+       "Liaison absolue",
+       "2 types parentaux à 1/2",
+       "2 × 50 %"
+      ],
+      [
+       "Liaison partielle",
+       "2 parentaux (1–P)/2, 2 recombinés P/2",
+       "parentaux majoritaires"
+      ]
      ]
     },
     {
@@ -1728,6 +2285,36 @@
      ]
     },
     {
+     "h": "Lire un pedigree",
+     "lines": [],
+     "table": [
+      [
+       "Observation",
+       "Conclusion"
+      ],
+      [
+       "Parents sains, enfant atteint",
+       "allèle récessif"
+      ],
+      [
+       "Tout atteint a un parent atteint",
+       "allèle dominant"
+      ],
+      [
+       "Fille atteinte, père sain (récessif)",
+       "pas lié à X → autosomique"
+      ],
+      [
+       "Garçons atteints seulement, pères sains",
+       "lié à X probable"
+      ],
+      [
+       "Les deux sexes atteints",
+       "pas lié à Y"
+      ]
+     ]
+    },
+    {
      "h": "II. Analyse d’un arbre généalogique",
      "lines": [
       "Maladie récessive : deux parents sains ont un enfant atteint (saut de génération) ; parents hétérozygotes.",
@@ -1743,6 +2330,37 @@
       "Liées à X récessives : hémophilie, daltonisme, myopathie de Duchenne.",
       "Autosomique dominante : polydactylie, chorée de Huntington.",
       "Conseil génétique et diagnostic prénatal."
+     ]
+    },
+    {
+     "h": "Groupes sanguins ABO",
+     "lines": [],
+     "table": [
+      [
+       "Groupe",
+       "Génotypes",
+       "Agglutinines du sérum"
+      ],
+      [
+       "A",
+       "A//A, A//O",
+       "anti-B"
+      ],
+      [
+       "B",
+       "B//B, B//O",
+       "anti-A"
+      ],
+      [
+       "AB",
+       "A//B",
+       "aucune"
+      ],
+      [
+       "O",
+       "O//O",
+       "anti-A et anti-B"
+      ]
      ]
     },
     {
@@ -1828,6 +2446,32 @@
       "Trisomies 13 et 18 : mort rapide de l’enfant.",
       "Syndrome de Turner (45, X0) : femme de petite taille, stérile.",
       "Syndrome de Klinefelter (47, XXY) : homme stérile, grand."
+     ]
+    },
+    {
+     "h": "Anomalies de nombre",
+     "lines": [],
+     "table": [
+      [
+       "Anomalie",
+       "Formule",
+       "Sexe"
+      ],
+      [
+       "Trisomie 21",
+       "45 A + XX ou XY (47)",
+       "les deux sexes"
+      ],
+      [
+       "Turner",
+       "44 A + X (45)",
+       "féminin"
+      ],
+      [
+       "Klinefelter",
+       "44 A + XXY (47)",
+       "masculin"
+      ]
      ]
     },
     {
@@ -1986,6 +2630,32 @@
      ]
     },
     {
+     "h": "Organisation",
+     "lines": [],
+     "table": [
+      [
+       "Système",
+       "Composition",
+       "Rôle"
+      ],
+      [
+       "Central",
+       "encéphale + moelle épinière",
+       "intégration et commande"
+      ],
+      [
+       "Périphérique",
+       "nerfs crâniens et rachidiens, ganglions",
+       "conduction"
+      ],
+      [
+       "Autonome",
+       "sympathique, parasympathique",
+       "milieu intérieur"
+      ]
+     ]
+    },
+    {
      "h": "II. La moelle épinière",
      "lines": [
       "Substance grise centrale en papillon (cornes dorsales sensitives, ventrales motrices) ; substance blanche périphérique (fibres).",
@@ -1998,6 +2668,32 @@
       "Neurone : corps cellulaire (noyau), dendrites (reçoivent), axone (conduit) terminé par des arborisations ; gaine de myéline (cellules de Schwann, nœuds de Ranvier).",
       "Le neurone ne se divise pas.",
       "Nerf : faisceaux de fibres nerveuses (axones) entourés de tissu conjonctif ; nerf mixte (fibres sensitives et motrices)."
+     ]
+    },
+    {
+     "h": "Expériences de section",
+     "lines": [],
+     "table": [
+      [
+       "Section",
+       "Fibres dégénérées",
+       "Corps cellulaires"
+      ],
+      [
+       "Nerf rachidien",
+       "portion séparée du centre",
+       "du côté central"
+      ],
+      [
+       "Racine postérieure, au-delà du ganglion",
+       "côté moelle",
+       "dans le ganglion spinal (sensitifs)"
+      ],
+      [
+       "Racine antérieure",
+       "côté périphérique",
+       "corne antérieure (moteurs)"
+      ]
      ]
     },
     {
@@ -2093,6 +2789,28 @@
      ]
     },
     {
+     "h": "Facteurs de la vitesse",
+     "lines": [],
+     "table": [
+      [
+       "Facteur",
+       "Effet"
+      ],
+      [
+       "Diamètre de la fibre ↑",
+       "vitesse ↑"
+      ],
+      [
+       "Gaine de myéline",
+       "vitesse ↑ (conduction saltatoire)"
+      ],
+      [
+       "Température ↑",
+       "vitesse ↑"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Excitant efficace : intensité ≥ seuil, durée suffisante.",
@@ -2176,6 +2894,37 @@
      ]
     },
     {
+     "h": "Phases du PA et ions",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Canaux",
+       "Mouvement d’ions"
+      ],
+      [
+       "Dépolarisation",
+       "Na⁺ voltage-dépendants ouverts",
+       "entrée de Na⁺"
+      ],
+      [
+       "Repolarisation",
+       "Na⁺ inactivés, K⁺ ouverts",
+       "sortie de K⁺"
+      ],
+      [
+       "Hyperpolarisation",
+       "K⁺ encore ouverts",
+       "sortie de K⁺"
+      ],
+      [
+       "Repos",
+       "pompe Na⁺/K⁺, canaux de fuite",
+       "3 Na⁺ sortent, 2 K⁺ entrent"
+      ]
+     ]
+    },
+    {
      "h": "II. Potentiel d’action",
      "lines": [
       "Naît si la stimulation atteint le seuil ; réponse en « tout ou rien », d’amplitude constante (≈ +30 mV au sommet).",
@@ -2183,6 +2932,27 @@
       "Repolarisation : fermeture des canaux Na⁺, ouverture des canaux K⁺, sortie de K⁺.",
       "Hyperpolarisation brève, puis retour au repos.",
       "Période réfractaire : la fibre est momentanément inexcitable."
+     ]
+    },
+    {
+     "h": "Fibre et nerf",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Fibre isolée",
+       "Nerf"
+      ],
+      [
+       "Réponse",
+       "tout ou rien",
+       "amplitude graduée"
+      ],
+      [
+       "Explication",
+       "PA d’amplitude constante",
+       "recrutement de fibres"
+      ]
      ]
     },
     {
@@ -2287,6 +3057,32 @@
      ]
     },
     {
+     "h": "Synapses excitatrice et inhibitrice",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Excitatrice",
+       "Inhibitrice"
+      ],
+      [
+       "Exemple de médiateur",
+       "acétylcholine",
+       "GABA"
+      ],
+      [
+       "Ions",
+       "entrée de Na⁺",
+       "entrée de Cl⁻ ou sortie de K⁺"
+      ],
+      [
+       "Potentiel",
+       "PPSE (dépolarisation)",
+       "PPSI (hyperpolarisation)"
+      ]
+     ]
+    },
+    {
      "h": "III. Intégration",
      "lines": [
       "Le neurone postsynaptique additionne les PPSE et PPSI : sommation spatiale (plusieurs synapses en même temps) et temporelle (stimulations rapprochées d’une même synapse).",
@@ -2376,10 +3172,72 @@
      ]
     },
     {
+     "h": "Comparaison",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Myotatique",
+       "De flexion"
+      ],
+      [
+       "Stimulus",
+       "étirement du muscle",
+       "stimulus nociceptif"
+      ],
+      [
+       "Récepteur",
+       "fuseau neuromusculaire",
+       "nocicepteurs cutanés"
+      ],
+      [
+       "Synapses",
+       "monosynaptique (+ interneurone inhibiteur)",
+       "polysynaptique"
+      ]
+     ]
+    },
+    {
      "h": "II. L’arc réflexe",
      "lines": [
       "Récepteur (peau, fuseau neuromusculaire) → conducteur sensitif (fibre afférente) → centre nerveux (moelle épinière) → conducteur moteur (fibre efférente) → effecteur (muscle).",
       "Le réflexe disparaît si l’on supprime l’un de ces éléments."
+     ]
+    },
+    {
+     "h": "Éléments de l’arc réflexe",
+     "lines": [],
+     "table": [
+      [
+       "Élément",
+       "Exemple",
+       "Expérience de vérification"
+      ],
+      [
+       "Récepteur",
+       "peau, fuseau neuromusculaire",
+       "anesthésie de la peau"
+      ],
+      [
+       "Conducteur sensitif",
+       "racine postérieure",
+       "section du nerf"
+      ],
+      [
+       "Centre",
+       "moelle épinière",
+       "destruction de la moelle"
+      ],
+      [
+       "Conducteur moteur",
+       "racine antérieure",
+       "section du nerf"
+      ],
+      [
+       "Effecteur",
+       "muscle",
+       "section du muscle"
+      ]
      ]
     },
     {
@@ -2494,6 +3352,28 @@
      "h": "III. Prévention",
      "lines": [
       "Information, refus de la première prise, aide médicale et psychologique aux personnes dépendantes."
+     ]
+    },
+    {
+     "h": "Notions",
+     "lines": [],
+     "table": [
+      [
+       "Notion",
+       "Définition"
+      ],
+      [
+       "Tolérance",
+       "il faut augmenter la dose pour le même effet"
+      ],
+      [
+       "Dépendance",
+       "besoin psychique ou physique de la drogue"
+      ],
+      [
+       "Manque",
+       "troubles à l’arrêt de la consommation"
+      ]
      ]
     },
     {
@@ -2635,6 +3515,49 @@
      ]
     },
     {
+     "h": "Ligatures de Stannius (grenouille)",
+     "lines": [],
+     "table": [
+      [
+       "Ligature",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Sinus / oreillettes",
+       "le sinus bat, le reste s’arrête puis reprend lentement",
+       "le sinus est le centre principal"
+      ],
+      [
+       "Oreillettes / ventricule",
+       "le ventricule reprend un rythme propre lent",
+       "centre secondaire à la jonction"
+      ]
+     ]
+    },
+    {
+     "h": "Hiérarchie des centres (Homme)",
+     "lines": [],
+     "table": [
+      [
+       "Centre",
+       "Rythme propre (battements/min)"
+      ],
+      [
+       "Nœud sinusal",
+       "120 à 130 (cœur énervé)"
+      ],
+      [
+       "Nœud septal",
+       "40 à 60"
+      ],
+      [
+       "Ventricules (idio-ventriculaire)",
+       "25 à 35"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Cœur automatique : tissu nodal.",
@@ -2715,6 +3638,44 @@
       "Parasympathique : centre cardiomodérateur bulbaire, nerfs pneumogastriques (X) ; stimulation → ralentissement (bradycardie) ; section → accélération (tonus modérateur permanent).",
       "Sympathique : centre cardioaccélérateur médullaire, nerfs sympathiques ; stimulation → accélération (tachycardie) et contractions plus fortes.",
       "Neurotransmetteurs : acétylcholine (X), noradrénaline (sympathique)."
+     ]
+    },
+    {
+     "h": "Systèmes régulateurs",
+     "lines": [],
+     "table": [
+      [
+       "Système",
+       "Récepteurs",
+       "Voie sensitive",
+       "Centre",
+       "Voie motrice",
+       "Effet"
+      ],
+      [
+       "Parasympathique",
+       "sinus carotidien, crosse aortique",
+       "nerfs de Héring et de Cyon",
+       "bulbaire",
+       "nerf X",
+       "bradycardie"
+      ],
+      [
+       "Orthosympathique",
+       "—",
+       "—",
+       "médullaire",
+       "nerfs cardiaques",
+       "tachycardie"
+      ],
+      [
+       "Hormonal",
+       "—",
+       "—",
+       "médullosurrénale",
+       "adrénaline (sang)",
+       "tachycardie"
+      ]
      ]
     },
     {
@@ -2831,6 +3792,37 @@
      ]
     },
     {
+     "h": "Expériences",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Ligature des carotides sous le sinus",
+       "tachycardie, PA ↑",
+       "la baisse de pression sinusale déclenche une hausse"
+      ],
+      [
+       "Pression augmentée dans le sinus",
+       "bradycardie, PA ↓",
+       "le sinus contient des barorécepteurs"
+      ],
+      [
+       "Stimulation du bulbe",
+       "bradycardie, hypotension",
+       "centre cardiomodérateur"
+      ],
+      [
+       "Stimulation de la moelle",
+       "tachycardie, hypertension",
+       "centre accélérateur et vasoconstricteur"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "PA = DC × R.",
@@ -2912,6 +3904,30 @@
       "Rénine : angiotensinogène (foie) → angiotensine.",
       "Angiotensine : vasoconstriction, stimulation des centres cardioaccélérateur et vasoconstricteur, sécrétion d’aldostérone.",
       "Aldostérone (corticosurrénales) : réabsorption du Na⁺ par le rein → rétention d’eau → hausse de volémie et de PA."
+     ]
+    },
+    {
+     "h": "Données du malade (rénine, unités arbitraires)",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Rein droit",
+       "Rein gauche (artère obstruée)",
+       "Rein normal"
+      ],
+      [
+       "Artère",
+       "6",
+       "6",
+       "4"
+      ],
+      [
+       "Veine",
+       "6",
+       "12",
+       "5"
+      ]
      ]
     },
     {
@@ -3050,6 +4066,37 @@
      ]
     },
     {
+     "h": "Deux types de réponse",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "RIMH",
+       "RIMC"
+      ],
+      [
+       "Agresseur",
+       "extracellulaire (bactérie, toxine)",
+       "cellule infectée, cancéreuse, greffon"
+      ],
+      [
+       "Cellules",
+       "lymphocytes B → plasmocytes",
+       "lymphocytes T8 → LTc"
+      ],
+      [
+       "Effecteurs",
+       "anticorps circulants",
+       "lymphocytes cytotoxiques"
+      ],
+      [
+       "Transfert",
+       "par le sérum",
+       "par les lymphocytes"
+      ]
+     ]
+    },
+    {
      "h": "II. RIMH",
      "lines": [
       "Contre les antigènes extracellulaires (bactéries, toxines, virus libres).",
@@ -3149,6 +4196,28 @@
      ]
     },
     {
+     "h": "Les trois phases",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Événements"
+      ],
+      [
+       "Induction",
+       "présentation par les CPA ; reconnaissance par LB, LT4 (CMH II), LT8 (CMH I)"
+      ],
+      [
+       "Amplification-différenciation",
+       "multiplication clonale ; plasmocytes, LTa, LTc, cellules mémoires"
+      ],
+      [
+       "Effectrice",
+       "anticorps (neutralisation, complément, opsonisation) ; LTc (perforines)"
+      ]
+     ]
+    },
+    {
      "h": "II. Amplification et différenciation",
      "lines": [
       "Les LT4 activés sécrètent des interleukines (IL2) qui stimulent la multiplication des LB et des LT8 (coopération cellulaire).",
@@ -3162,6 +4231,37 @@
       "Anticorps : complexes immuns éliminés par phagocytose ; LTc : lyse des cellules infectées.",
       "Réponse primaire (1er contact) : lente, faible.",
       "Réponse secondaire (2e contact) : plus rapide, plus forte, plus durable grâce aux cellules mémoires (base de la vaccination)."
+     ]
+    },
+    {
+     "h": "Réponses primaire et secondaire",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Primaire",
+       "Secondaire"
+      ],
+      [
+       "Délai",
+       "long",
+       "court"
+      ],
+      [
+       "Intensité",
+       "faible",
+       "forte"
+      ],
+      [
+       "Durée",
+       "brève",
+       "longue"
+      ],
+      [
+       "Anticorps",
+       "surtout IgM",
+       "surtout IgG, plus affins"
+      ]
      ]
     },
     {
@@ -3256,6 +4356,37 @@
      ]
     },
     {
+     "h": "Dysfonctionnements",
+     "lines": [],
+     "table": [
+      [
+       "Type",
+       "Exemple",
+       "Mécanisme"
+      ],
+      [
+       "Hyperfonctionnement",
+       "allergie",
+       "IgE, histamine des mastocytes"
+      ],
+      [
+       "Auto-immunité",
+       "diabète insulino-dépendant",
+       "destruction des cellules β"
+      ],
+      [
+       "Déficit congénital",
+       "enfants « bulles »",
+       "absence de lignées immunitaires"
+      ],
+      [
+       "Déficit acquis",
+       "SIDA",
+       "destruction des LT4 par le VIH"
+      ]
+     ]
+    },
+    {
      "h": "III. Les déficits immunitaires : le SIDA",
      "lines": [
       "VIH : rétrovirus qui infecte les LT4 (et macrophages).",
@@ -3347,6 +4478,42 @@
      ]
     },
     {
+     "h": "Vaccination et sérothérapie",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Vaccination",
+       "Sérothérapie"
+      ],
+      [
+       "Produit injecté",
+       "antigène inoffensif",
+       "anticorps"
+      ],
+      [
+       "Immunité",
+       "active",
+       "passive"
+      ],
+      [
+       "Délai",
+       "quelques semaines",
+       "immédiat"
+      ],
+      [
+       "Durée",
+       "longue (mémoire)",
+       "courte"
+      ],
+      [
+       "Usage",
+       "prévention",
+       "urgence"
+      ]
+     ]
+    },
+    {
      "h": "II. La sérothérapie (immunité passive)",
      "lines": [
       "Injection d’anticorps tout faits (sérum animal ou humain).",
@@ -3359,6 +4526,37 @@
      "lines": [
       "Greffe de moelle osseuse (déficits immunitaires) ; compatibilité HLA ; immunosuppresseurs contre le rejet.",
       "Antibiotiques (bactéries) et antiviraux."
+     ]
+    },
+    {
+     "h": "Types de greffes",
+     "lines": [],
+     "table": [
+      [
+       "Greffe",
+       "Donneur",
+       "Résultat"
+      ],
+      [
+       "Autogreffe",
+       "le même individu",
+       "acceptée"
+      ],
+      [
+       "Isogreffe",
+       "même génotype (vrais jumeaux)",
+       "acceptée"
+      ],
+      [
+       "Allogreffe",
+       "même espèce, génotype différent",
+       "rejetée sans traitement"
+      ],
+      [
+       "Xénogreffe",
+       "autre espèce",
+       "rejetée"
+      ]
      ]
     },
     {

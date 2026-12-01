@@ -55,6 +55,37 @@
      ]
     },
     {
+     "h": "Expériences",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Mérotomie de l’amibe",
+       "seul le fragment nucléé survit et se divise",
+       "le noyau est indispensable"
+      ],
+      [
+       "Section de l’acétabulaire",
+       "le rhizoïde (avec noyau) régénère l’algue",
+       "le noyau dirige la régénération"
+      ],
+      [
+       "Greffe croisée de noyaux",
+       "chapeau de l’espèce donneuse du noyau",
+       "le noyau porte les caractères"
+      ],
+      [
+       "Gurdon (xénopes)",
+       "xénopes albinos comme le donneur",
+       "l’information est dans le noyau"
+      ]
+     ]
+    },
+    {
      "h": "II. Expériences sur l’acétabulaire",
      "lines": [
       "Algue unicellulaire géante : rhizoïde (avec le noyau), pied, chapeau.",
@@ -178,6 +209,32 @@
      ]
     },
     {
+     "h": "Meselson et Stahl (azote ¹⁵N puis ¹⁴N)",
+     "lines": [],
+     "table": [
+      [
+       "Génération",
+       "ADN obtenu",
+       "Interprétation"
+      ],
+      [
+       "0",
+       "100 % lourd (¹⁵N)",
+       "départ"
+      ],
+      [
+       "1",
+       "100 % hybride",
+       "élimine le modèle conservatif"
+      ],
+      [
+       "2",
+       "50 % hybride, 50 % léger",
+       "valide le modèle semi-conservatif"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Homme : 2n = 46 (44 autosomes + XX ou XY).",
@@ -278,6 +335,37 @@
      ]
     },
     {
+     "h": "ADN et ARN",
+     "lines": [],
+     "table": [
+      [
+       "Caractère",
+       "ADN",
+       "ARN"
+      ],
+      [
+       "Sucre",
+       "désoxyribose",
+       "ribose"
+      ],
+      [
+       "Bases",
+       "A, T, G, C",
+       "A, U, G, C"
+      ],
+      [
+       "Brins",
+       "deux (double hélice)",
+       "un seul"
+      ],
+      [
+       "Localisation",
+       "noyau",
+       "surtout cytoplasme"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Gène (ADN) → ARNm → protéine → phénotype.",
@@ -368,6 +456,30 @@
       "Initiation : le ribosome s’assemble sur l’ARNm au codon AUG ; l’ARNt-méthionine s’y fixe.",
       "Élongation : un ARNt dont l’anticodon est complémentaire du codon suivant apporte son acide aminé ; une liaison peptidique se forme ; le ribosome avance d’un codon.",
       "Terminaison : au codon stop, la chaîne est libérée et le ribosome se dissocie."
+     ]
+    },
+    {
+     "h": "Deux étapes",
+     "lines": [],
+     "table": [
+      [
+       "Étape",
+       "Lieu",
+       "Matrice",
+       "Produit"
+      ],
+      [
+       "Transcription",
+       "noyau",
+       "un brin d’ADN",
+       "ARNm"
+      ],
+      [
+       "Traduction",
+       "cytoplasme (ribosomes)",
+       "ARNm",
+       "chaîne polypeptidique"
+      ]
      ]
     },
     {
@@ -471,6 +583,32 @@
      ]
     },
     {
+     "h": "Conséquences d’une substitution",
+     "lines": [],
+     "table": [
+      [
+       "Type",
+       "Effet sur la protéine"
+      ],
+      [
+       "Silencieuse",
+       "même acide aminé"
+      ],
+      [
+       "Faux-sens",
+       "un acide aminé remplacé"
+      ],
+      [
+       "Non-sens",
+       "codon stop : chaîne plus courte"
+      ],
+      [
+       "Neutre",
+       "acide aminé changé, activité conservée"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Mutation : changement de séquence d’ADN → nouvel allèle.",
@@ -560,6 +698,36 @@
       "ADN ligase : soude les fragments d’ADN (consomme de l’ATP).",
       "Transcriptase inverse : fabrique un ADN complémentaire (ADNc) à partir d’un ARNm (gène sans introns).",
       "Vecteurs : plasmides (petits ADN circulaires bactériens) ou virus."
+     ]
+    },
+    {
+     "h": "Outils",
+     "lines": [],
+     "table": [
+      [
+       "Outil",
+       "Rôle"
+      ],
+      [
+       "Enzyme de restriction",
+       "couper l’ADN à un site précis"
+      ],
+      [
+       "ADN ligase",
+       "souder deux fragments"
+      ],
+      [
+       "Transcriptase inverse",
+       "ARN → ADN complémentaire"
+      ],
+      [
+       "Plasmide / virus",
+       "vecteur du gène"
+      ],
+      [
+       "Sonde",
+       "repérer une séquence"
+      ]
      ]
     },
     {
@@ -662,6 +830,32 @@
      ]
     },
     {
+     "h": "Phases de la mitose",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Événements"
+      ],
+      [
+       "Prophase",
+       "condensation, disparition de l’enveloppe nucléaire, fuseau"
+      ],
+      [
+       "Métaphase",
+       "plaque équatoriale"
+      ],
+      [
+       "Anaphase",
+       "séparation et migration des chromatides"
+      ],
+      [
+       "Télophase",
+       "décondensation, deux noyaux, cytodiérèse"
+      ]
+     ]
+    },
+    {
      "h": "II. Le cycle cellulaire",
      "lines": [
       "Cycle = interphase + mitose.",
@@ -757,6 +951,37 @@
       "Deux divisions successives précédées d’une seule réplication : une cellule 2n → quatre cellules n.",
       "Division I (réductionnelle) : prophase I : appariement des homologues en bivalents (tétrades), chiasmas ; métaphase I : bivalents de part et d’autre de la plaque équatoriale ; anaphase I : séparation des homologues ; télophase I : deux cellules à n chromosomes à deux chromatides.",
       "Division II (équationnelle) : comme une mitose : séparation des chromatides : quatre cellules à n chromosomes à une chromatide."
+     ]
+    },
+    {
+     "h": "Méiose I et II",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Division I",
+       "Division II"
+      ],
+      [
+       "Prophase",
+       "appariement, bivalents, chiasmas",
+       "brève"
+      ],
+      [
+       "Métaphase",
+       "bivalents de part et d’autre de l’équateur",
+       "chromosomes sur la plaque équatoriale"
+      ],
+      [
+       "Anaphase",
+       "séparation des homologues (2n → n)",
+       "séparation des chromatides"
+      ],
+      [
+       "Résultat",
+       "2 cellules n (2 chromatides)",
+       "4 cellules n (1 chromatide)"
+      ]
      ]
     },
     {
@@ -956,6 +1181,32 @@
      ]
     },
     {
+     "h": "Trois cycles",
+     "lines": [],
+     "table": [
+      [
+       "Cycle",
+       "Phase dominante",
+       "Exemple"
+      ],
+      [
+       "Diplophasique",
+       "diploïde (2n)",
+       "Homme, Fucus"
+      ],
+      [
+       "Haplophasique",
+       "haploïde (n)",
+       "Spirogyre"
+      ],
+      [
+       "Haplo-diplophasique",
+       "alternance sporophyte 2n / gamétophyte n",
+       "Polypode"
+      ]
+     ]
+    },
+    {
      "h": "III. Représentation",
      "lines": [
       "On dessine un cycle avec deux arcs : haplophase (n) et diplophase (2n), séparés par la fécondation et la méiose."
@@ -1089,12 +1340,62 @@
      ]
     },
     {
+     "h": "Valeurs de référence",
+     "lines": [],
+     "table": [
+      [
+       "Statut",
+       "Glycémie à jeun",
+       "2 h après le repas",
+       "Glycosurie"
+      ],
+      [
+       "Normal",
+       "≤ 1,1 g/L",
+       "< 1,40 g/L",
+       "0"
+      ],
+      [
+       "Intolérance au glucose",
+       "1,1 à 1,26 g/L",
+       "1,40 à 2,00 g/L",
+       "possible"
+      ]
+     ]
+    },
+    {
      "h": "II. Rôle du foie",
      "lines": [
       "Expérience du foie lavé (Claude Bernard) : un foie lavé ne contient plus de sucre, mais quelques heures plus tard il en contient de nouveau : il a transformé une réserve, le glycogène, en glucose.",
       "Après ablation du foie, la glycémie d’un chien à jeun chute (coma puis mort) ; une perfusion de glucose le maintient en vie.",
       "Le sang de la veine sus-hépatique est plus riche en glucose que celui de la veine porte pendant le jeûne : le foie libère du glucose.",
       "Glycogénogenèse : glucose → glycogène (après un repas) ; glycogénolyse : glycogène → glucose (jeûne) ; néoglucogenèse : fabrication de glucose à partir d’acides aminés, glycérol, lactate."
+     ]
+    },
+    {
+     "h": "Hépatectomie (chien à jeun)",
+     "lines": [],
+     "table": [
+      [
+       "Temps (min)",
+       "0",
+       "15",
+       "30",
+       "45",
+       "60",
+       "75",
+       "90"
+      ],
+      [
+       "Glycémie (g/L)",
+       "1",
+       "0,88",
+       "0,76",
+       "0,70",
+       "0,60",
+       "0,55",
+       "0,50"
+      ]
      ]
     },
     {
@@ -1178,6 +1479,42 @@
       "Ligature du canal pancréatique : seulement troubles digestifs (les acini dégénèrent, les îlots restent) : pas de diabète.",
       "Greffe de pancréas sous la peau du cou d’un chien sans pancréas : glycémie normale : le pancréas agit par voie sanguine.",
       "Fonction exocrine : acini → suc pancréatique (digestion) ; fonction endocrine : îlots de Langerhans → hormones dans le sang."
+     ]
+    },
+    {
+     "h": "Expériences sur le pancréas",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Pancréatectomie",
+       "troubles digestifs + diabète",
+       "le pancréas régule la glycémie"
+      ],
+      [
+       "Ligature du canal",
+       "troubles digestifs, pas de diabète",
+       "rôle des îlots, non des acini"
+      ],
+      [
+       "Alloxane",
+       "diabète sans troubles digestifs",
+       "les îlots sont indispensables"
+      ],
+      [
+       "Greffe au cou",
+       "glycémie corrigée",
+       "action par voie sanguine (hormone)"
+      ],
+      [
+       "Extraits (Banting et Best)",
+       "baisse de la glycémie",
+       "l’insuline est hypoglycémiante"
+      ]
      ]
     },
     {
@@ -1285,6 +1622,30 @@
       "Sécrétion d’insuline ↑, glucagon ↓.",
       "Foie et muscles : glucose → glycogène ; tissu adipeux : glucose → triglycérides (lipogenèse) ; utilisation accrue du glucose par les cellules.",
       "La glycémie revient à 1 g/L."
+     ]
+    },
+    {
+     "h": "Test d’hyperglycémie provoquée",
+     "lines": [],
+     "table": [
+      [
+       "Sujet",
+       "Glycémie à t = 0",
+       "Maximum",
+       "Évolution"
+      ],
+      [
+       "A",
+       "1 g/L",
+       "≈ 1,5 g/L",
+       "retour à la normale en 1 h 30 : sain"
+      ],
+      [
+       "B",
+       "1,8 g/L",
+       "≈ 3,5 g/L",
+       "reste élevée : diabétique"
+      ]
      ]
     },
     {
@@ -1442,6 +1803,36 @@
      ]
     },
     {
+     "h": "Classes d’anticorps",
+     "lines": [],
+     "table": [
+      [
+       "Classe",
+       "Rôle"
+      ],
+      [
+       "IgM",
+       "premiers produits, activent le complément"
+      ],
+      [
+       "IgG",
+       "les plus abondants, traversent le placenta"
+      ],
+      [
+       "IgA",
+       "protègent les muqueuses (sécrétions)"
+      ],
+      [
+       "IgE",
+       "réactions allergiques"
+      ],
+      [
+       "IgD",
+       "récepteurs des lymphocytes B"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Soi : marqueurs CMH ; non-soi : antigènes.",
@@ -1523,11 +1914,66 @@
      ]
     },
     {
+     "h": "Organes lymphoïdes",
+     "lines": [],
+     "table": [
+      [
+       "Type",
+       "Organes",
+       "Rôle"
+      ],
+      [
+       "Primaires",
+       "moelle osseuse rouge, thymus",
+       "production et maturation"
+      ],
+      [
+       "Secondaires",
+       "rate, ganglions, amygdales, plaques de Peyer",
+       "rencontre avec l’antigène, activation"
+      ]
+     ]
+    },
+    {
      "h": "II. Cellules immunitaires",
      "lines": [
       "Toutes dérivent d’une cellule souche de la moelle osseuse.",
       "Lignée myéloïde : granulocytes (polynucléaires) neutrophiles, éosinophiles, basophiles ; monocytes → macrophages ; mastocytes ; cellules dendritiques : immunité non spécifique et présentation de l’antigène.",
       "Lignée lymphoïde : lymphocytes B (→ plasmocytes sécréteurs d’anticorps), lymphocytes T4 (auxiliaires), T8 (cytotoxiques), cellules NK."
+     ]
+    },
+    {
+     "h": "Cellules",
+     "lines": [],
+     "table": [
+      [
+       "Cellule",
+       "Rôle"
+      ],
+      [
+       "Granulocyte neutrophile",
+       "phagocytose"
+      ],
+      [
+       "Macrophage",
+       "phagocytose, présentation de l’antigène"
+      ],
+      [
+       "Lymphocyte B / plasmocyte",
+       "anticorps"
+      ],
+      [
+       "LT4",
+       "auxiliaire (cytokines)"
+      ],
+      [
+       "LT8",
+       "cytotoxique"
+      ],
+      [
+       "Cellule NK",
+       "détruit cellules infectées ou tumorales"
+      ]
      ]
     },
     {
@@ -1621,6 +2067,28 @@
       "Phase vasculaire : vasodilatation et augmentation de la perméabilité des capillaires (histamine des mastocytes).",
       "Phase cellulaire : les leucocytes traversent la paroi des capillaires (diapédèse) et gagnent le foyer infectieux (chimiotactisme).",
       "Pus : leucocytes morts, débris, microbes."
+     ]
+    },
+    {
+     "h": "Signes de l’inflammation",
+     "lines": [],
+     "table": [
+      [
+       "Signe",
+       "Cause"
+      ],
+      [
+       "Rougeur, chaleur",
+       "vasodilatation"
+      ],
+      [
+       "Gonflement (œdème)",
+       "sortie de plasma"
+      ],
+      [
+       "Douleur",
+       "compression, médiateurs chimiques"
+      ]
      ]
     },
     {
@@ -1763,6 +2231,42 @@
      ]
     },
     {
+     "h": "Mise en évidence des sels minéraux",
+     "lines": [],
+     "table": [
+      [
+       "Sel",
+       "Réactif",
+       "Résultat"
+      ],
+      [
+       "Chlorures",
+       "nitrate d’argent",
+       "précipité blanc noircissant à la lumière"
+      ],
+      [
+       "Sulfates",
+       "chlorure de baryum",
+       "précipité blanc"
+      ],
+      [
+       "Phosphates",
+       "réactif nitromolybdique",
+       "précipité jaune serin"
+      ],
+      [
+       "Calcium",
+       "oxalate d’ammonium",
+       "précipité blanc"
+      ],
+      [
+       "Potassium",
+       "acide picrique",
+       "aiguilles jaunes"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Matière vivante : C, H, O, N.",
@@ -1852,6 +2356,32 @@
       "Maltose = glucose + glucose ; lactose = glucose + galactose : réducteurs.",
       "Saccharose = glucose + fructose : non réducteur ; après hydrolyse acide à chaud, il réduit la liqueur de Fehling.",
       "C₁₂H₂₂O₁₁ + H₂O → 2 C₆H₁₂O₆."
+     ]
+    },
+    {
+     "h": "Classification",
+     "lines": [],
+     "table": [
+      [
+       "Groupe",
+       "Exemples",
+       "Hydrolyse"
+      ],
+      [
+       "Oses",
+       "glucose, fructose, galactose, ribose",
+       "non hydrolysables"
+      ],
+      [
+       "Diholosides",
+       "maltose, lactose, saccharose",
+       "2 oses"
+      ],
+      [
+       "Polyholosides",
+       "amidon, glycogène, cellulose",
+       "nombreux glucoses"
+      ]
      ]
     },
     {
@@ -1965,6 +2495,36 @@
      ]
     },
     {
+     "h": "Expériences",
+     "lines": [],
+     "table": [
+      [
+       "Test",
+       "Résultat"
+      ],
+      [
+       "Papier",
+       "tache translucide indélébile"
+      ],
+      [
+       "Soudan III",
+       "coloration rouge orangé"
+      ],
+      [
+       "Huile + eau agitées",
+       "émulsion instable"
+      ],
+      [
+       "+ moutarde ou savon",
+       "émulsion stable"
+      ],
+      [
+       "+ soude à chaud",
+       "savon (saponification)"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Tache translucide ; Soudan III.",
@@ -2061,6 +2621,37 @@
      "h": "III. Rôles",
      "lines": [
       "Structure (kératine, collagène), enzymes, hormones (insuline), transport (hémoglobine), défense (anticorps), contraction (actine, myosine)."
+     ]
+    },
+    {
+     "h": "Classification",
+     "lines": [],
+     "table": [
+      [
+       "Groupe",
+       "Exemple",
+       "Masse molaire"
+      ],
+      [
+       "Acide aminé",
+       "alanine",
+       "≈ 100"
+      ],
+      [
+       "Polypeptide",
+       "sécrétine",
+       "≈ 5 000"
+      ],
+      [
+       "Holoprotéine",
+       "ovalbumine",
+       "≈ 44 000"
+      ],
+      [
+       "Hétéroprotéine",
+       "hémoglobine",
+       "≈ 68 000"
+      ]
      ]
     },
     {
@@ -2194,6 +2785,37 @@
      ]
     },
     {
+     "h": "Comparaison",
+     "lines": [],
+     "table": [
+      [
+       "Caractère",
+       "Fibre squelettique",
+       "Fibre cardiaque"
+      ],
+      [
+       "Striation",
+       "oui (actine/myosine)",
+       "oui"
+      ],
+      [
+       "Noyaux",
+       "nombreux, périphériques",
+       "un seul, central"
+      ],
+      [
+       "Jonctions",
+       "—",
+       "disques intercalaires"
+      ],
+      [
+       "Contraction",
+       "volontaire",
+       "rythmique, spontanée"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Sarcomère : entre deux stries Z.",
@@ -2282,6 +2904,32 @@
       "Décarboxylation oxydative : pyruvate → acétyl-CoA (C₂) + CO₂.",
       "Cycle de Krebs (matrice) : l’acétyl-CoA est complètement oxydé : CO₂, transporteurs réduits (NADH,H⁺, FADH₂), 1 ATP par tour.",
       "Chaîne respiratoire (crêtes de la membrane interne) : les transporteurs sont réoxydés ; O₂ accepteur final → H₂O ; synthèse d’ATP (phosphorylation oxydative)."
+     ]
+    },
+    {
+     "h": "Étapes de la respiration",
+     "lines": [],
+     "table": [
+      [
+       "Étape",
+       "Lieu",
+       "Bilan"
+      ],
+      [
+       "Glycolyse",
+       "hyaloplasme",
+       "2 pyruvates, 2 ATP, 2 NADH,H⁺"
+      ],
+      [
+       "Cycle de Krebs",
+       "matrice mitochondriale",
+       "CO₂, transporteurs réduits, ATP"
+      ],
+      [
+       "Phosphorylation oxydative",
+       "membrane interne (crêtes)",
+       "H₂O, environ 36 ATP"
+      ]
      ]
     },
     {
@@ -2391,6 +3039,37 @@
      ]
     },
     {
+     "h": "Respiration et fermentation",
+     "lines": [],
+     "table": [
+      [
+       "Critère",
+       "Respiration",
+       "Fermentation"
+      ],
+      [
+       "O₂",
+       "nécessaire",
+       "absent"
+      ],
+      [
+       "Lieu",
+       "cytoplasme + mitochondrie",
+       "cytoplasme"
+      ],
+      [
+       "Dégradation",
+       "complète (CO₂ + H₂O)",
+       "incomplète (éthanol, acide lactique)"
+      ],
+      [
+       "ATP par glucose",
+       "38",
+       "2"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Fermentation : sans O₂, cytoplasme, 2 ATP.",
@@ -2471,6 +3150,30 @@
       "Glycolyse bloquée (acide monoiodoacétique) : la contraction continue en consommant la phosphocréatine.",
       "Si l’utilisation de la phosphocréatine est aussi bloquée : l’ATP diminue et la contraction s’arrête vite.",
       "ATP + H₂O → ADP + Pi + énergie (ATPase de la myosine)."
+     ]
+    },
+    {
+     "h": "Expériences sur le muscle",
+     "lines": [],
+     "table": [
+      [
+       "Muscle",
+       "Glycogène",
+       "ATP",
+       "Phosphocréatine"
+      ],
+      [
+       "Intact",
+       "1,62 → 1,21",
+       "2 → 2",
+       "1,5 → 1,5"
+      ],
+      [
+       "Glycolyse bloquée",
+       "1,62 → 1,62",
+       "2 → 2",
+       "1,5 → 0,4"
+      ]
      ]
     },
     {
@@ -2570,6 +3273,27 @@
       "Chaleur initiale : libérée pendant la secousse (fraction de seconde), de grande amplitude ; chaleur de contraction, de maintien et de relâchement ; due à des réactions anaérobies (hydrolyse de l’ATP et de la phosphocréatine).",
       "Chaleur retardée : plus faible mais durable (plusieurs minutes) après la secousse ; due à des réactions surtout aérobies (respiration) qui régénèrent les réserves.",
       "En absence d’O₂, la chaleur retardée diminue fortement."
+     ]
+    },
+    {
+     "h": "Deux types de chaleur",
+     "lines": [],
+     "table": [
+      [
+       "Chaleur",
+       "Moment",
+       "Origine"
+      ],
+      [
+       "Initiale",
+       "pendant la secousse",
+       "hydrolyse de l’ATP et de la phosphocréatine (anaérobie)"
+      ],
+      [
+       "Retardée",
+       "après la secousse, plusieurs minutes",
+       "régénération par la respiration (aérobie)"
+      ]
      ]
     },
     {

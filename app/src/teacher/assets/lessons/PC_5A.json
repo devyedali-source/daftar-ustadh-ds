@@ -153,6 +153,36 @@
      ]
     },
     {
+     "h": "III. Indice de réfraction",
+     "lines": [],
+     "table": [
+      [
+       "Milieu",
+       "Indice n"
+      ],
+      [
+       "Vide / air",
+       "1"
+      ],
+      [
+       "Eau",
+       "1,33"
+      ],
+      [
+       "Glace",
+       "1,31"
+      ],
+      [
+       "Verre",
+       "1,5"
+      ],
+      [
+       "Diamant",
+       "2,4"
+      ]
+     ]
+    },
+    {
      "h": "II. Lois de Descartes",
      "lines": [
       "Le rayon réfracté est dans le plan d’incidence.",
@@ -257,6 +287,32 @@
       "Infrarouge (IR) : au-delà du rouge ; effet thermique (télécommandes, caméras thermiques).",
       "Ultraviolet (UV) : au-delà du violet ; bronzage, stérilisation, mais dangereux pour la peau et les yeux.",
       "Rayons X : radiographie ; dangereux à forte dose : protection obligatoire."
+     ]
+    },
+    {
+     "h": "IV. Rayonnements invisibles",
+     "lines": [],
+     "table": [
+      [
+       "Rayonnement",
+       "Effets / usages",
+       "Précautions"
+      ],
+      [
+       "UV",
+       "bronzage, stérilisation, coups de soleil",
+       "crème, lunettes"
+      ],
+      [
+       "IR",
+       "chaleur, télécommandes, caméras thermiques",
+       "éviter l’exposition prolongée"
+      ],
+      [
+       "Rayons X",
+       "radiographie médicale",
+       "limiter les expositions, protection en plomb"
+      ]
      ]
     },
     {

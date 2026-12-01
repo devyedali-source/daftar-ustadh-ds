@@ -64,6 +64,28 @@
      ]
     },
     {
+     "h": "Nature du travail",
+     "lines": [],
+     "table": [
+      [
+       "Angle α",
+       "Travail"
+      ],
+      [
+       "0 ≤ α < 90°",
+       "moteur (W > 0)"
+      ],
+      [
+       "α = 90°",
+       "nul"
+      ],
+      [
+       "90° < α ≤ 180°",
+       "résistant (W < 0)"
+      ]
+     ]
+    },
+    {
      "h": "III. Cas particuliers",
      "lines": [
       "Poids : W(P) = m g (z_A − z_B) : ne dépend que de la différence d’altitude.",
@@ -336,6 +358,37 @@
      ]
     },
     {
+     "h": "Tableau des émissions",
+     "lines": [],
+     "table": [
+      [
+       "Type",
+       "Particule",
+       "Équation"
+      ],
+      [
+       "α",
+       "⁴₂He",
+       "ᴬ_Z X → ᴬ⁻⁴_(Z−2) Y + ⁴₂He"
+      ],
+      [
+       "β⁻",
+       "électron ⁰₋₁e",
+       "ᴬ_Z X → ᴬ_(Z+1) Y + ⁰₋₁e"
+      ],
+      [
+       "β⁺",
+       "positon ⁰₁e",
+       "ᴬ_Z X → ᴬ_(Z−1) Y + ⁰₁e"
+      ],
+      [
+       "γ",
+       "rayonnement",
+       "Y* → Y + γ"
+      ]
+     ]
+    },
+    {
      "h": "II. Applications",
      "lines": [
       "Médecine : radiothérapie, scintigraphie, stérilisation.",
@@ -438,6 +491,20 @@
      ]
     },
     {
+     "h": "Classement des sources",
+     "lines": [],
+     "table": [
+      [
+       "Renouvelables",
+       "Non renouvelables"
+      ],
+      [
+       "soleil, vent, eau, bois (biomasse), marée",
+       "pétrole, charbon, gaz naturel, uranium"
+      ]
+     ]
+    },
+    {
      "h": "III. Conservation et chaîne d’énergie",
      "lines": [
       "L’énergie ne se crée pas et ne disparaît pas : elle se transforme.",
@@ -536,6 +603,36 @@
      "h": "III. Atouts de la Mauritanie",
      "lines": [
       "Fort ensoleillement (centrales solaires), vent côtier (éoliennes de Nouakchott), fleuve Sénégal (Manantali), gaz offshore, projets d’hydrogène vert."
+     ]
+    },
+    {
+     "h": "Atouts de la Mauritanie",
+     "lines": [],
+     "table": [
+      [
+       "Ressource",
+       "Exemple"
+      ],
+      [
+       "Solaire",
+       "plus de 3 000 h d’ensoleillement par an"
+      ],
+      [
+       "Éolien",
+       "Nouadhibou, côte atlantique"
+      ],
+      [
+       "Hydraulique",
+       "fleuve Sénégal (OMVS)"
+      ],
+      [
+       "Gaz",
+       "Grand Tortue Ahmeyim"
+      ],
+      [
+       "Hydrogène vert",
+       "projets en cours"
+      ]
      ]
     },
     {
@@ -719,6 +816,42 @@
      "lines": [
       "Une double liaison C=C ; formule CₙH₂ₙ ; suffixe « ène » (éthène, propène, but-1-ène).",
       "Numéroter pour donner le plus petit indice à la double liaison."
+     ]
+    },
+    {
+     "h": "Familles d’hydrocarbures",
+     "lines": [],
+     "table": [
+      [
+       "Famille",
+       "Liaison",
+       "Formule",
+       "Exemple"
+      ],
+      [
+       "Alcane",
+       "simple",
+       "CₙH₂ₙ₊₂",
+       "propane"
+      ],
+      [
+       "Alcène",
+       "double C=C",
+       "CₙH₂ₙ",
+       "propène CH₃–CH=CH₂"
+      ],
+      [
+       "Alcyne",
+       "triple C≡C",
+       "CₙH₂ₙ₋₂",
+       "propyne CH₃–C≡CH"
+      ],
+      [
+       "Aromatique",
+       "cycle benzénique",
+       "C₆H₆…",
+       "benzène, xylène"
+      ]
      ]
     },
     {
@@ -907,6 +1040,42 @@
      ]
     },
     {
+     "h": "Réactions d’addition",
+     "lines": [],
+     "table": [
+      [
+       "Réactif",
+       "Sur l’éthylène",
+       "Produit"
+      ],
+      [
+       "H₂ (Ni)",
+       "CH₂=CH₂ + H₂",
+       "éthane"
+      ],
+      [
+       "Cl₂",
+       "CH₂=CH₂ + Cl₂",
+       "1,2-dichloroéthane"
+      ],
+      [
+       "Br₂",
+       "CH₂=CH₂ + Br₂",
+       "1,2-dibromoéthane"
+      ],
+      [
+       "HCl",
+       "CH₂=CH₂ + HCl",
+       "chloroéthane"
+      ],
+      [
+       "H₂O (H₂SO₄)",
+       "CH₂=CH₂ + H₂O",
+       "éthanol"
+      ]
+     ]
+    },
+    {
      "h": "II. Polymérisation",
      "lines": [
       "n monomères identiques s’additionnent pour former une macromolécule (polymère).",
@@ -1014,6 +1183,32 @@
      ]
     },
     {
+     "h": "Classes d’alcools",
+     "lines": [],
+     "table": [
+      [
+       "Classe",
+       "Exemple",
+       "Oxydation ménagée"
+      ],
+      [
+       "Primaire",
+       "éthanol CH₃–CH₂OH",
+       "aldéhyde puis acide"
+      ],
+      [
+       "Secondaire",
+       "propan-2-ol CH₃–CHOH–CH₃",
+       "cétone (propanone)"
+      ],
+      [
+       "Tertiaire",
+       "2-méthylpropan-2-ol",
+       "aucune"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "R–OH ; CₙH₂ₙ₊₂O ; M = 14n + 18.",
@@ -1100,6 +1295,30 @@
       "Organiques (fumier, compost) : action lente, améliorent le sol.",
       "Minéraux (urée, nitrates, phosphates, NPK) : action rapide.",
       "Formule NPK 15-15-15 : pourcentages de N, P₂O₅ et K₂O."
+     ]
+    },
+    {
+     "h": "Organiques et minéraux",
+     "lines": [],
+     "table": [
+      [
+       "Type",
+       "Exemples",
+       "Avantages",
+       "Inconvénients"
+      ],
+      [
+       "Organique",
+       "fumier, compost",
+       "améliore le sol, libération lente",
+       "action lente"
+      ],
+      [
+       "Minéral",
+       "NPK, DAP, TSP",
+       "action rapide, dosage précis",
+       "pollution (eutrophisation)"
+      ]
      ]
     },
     {

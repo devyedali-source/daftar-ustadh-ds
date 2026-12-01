@@ -69,6 +69,32 @@
      }
     },
     {
+     "h": "I. Cellule végétale à l’œil nu (pomme de terre)",
+     "lines": [],
+     "table": [
+      [
+       "Milieu",
+       "Longueur du cylindre"
+      ],
+      [
+       "Eau distillée",
+       "augmente"
+      ],
+      [
+       "Saccharose 10 %",
+       "augmente légèrement"
+      ],
+      [
+       "Saccharose 20 %",
+       "constante"
+      ],
+      [
+       "Saccharose 30 % et 40 %",
+       "diminue"
+      ]
+     ]
+    },
+    {
      "h": "II. Cellule animale (globules rouges)",
      "lines": [
       "Eau distillée (hypotonique) : l’eau entre, les globules rouges gonflent et éclatent : hémolyse.",
@@ -182,6 +208,32 @@
       "Diffusion facilitée : dans le sens du gradient, grâce à des protéines transporteuses, sans énergie (glucose).",
       "Transport actif : contre le gradient, avec consommation d’énergie (ATP) : pompe Na⁺/K⁺.",
       "La membrane est sélective : sa perméabilité varie selon les substances (modèle de la mosaïque fluide : bicouche de phospholipides + protéines)."
+     ]
+    },
+    {
+     "h": "III. Modes de transport",
+     "lines": [],
+     "table": [
+      [
+       "Mode",
+       "Sens",
+       "Énergie"
+      ],
+      [
+       "Diffusion libre",
+       "selon le gradient",
+       "non"
+      ],
+      [
+       "Diffusion facilitée",
+       "selon le gradient (transporteurs)",
+       "non"
+      ],
+      [
+       "Transport actif",
+       "contre le gradient",
+       "oui (ATP)"
+      ]
      ]
     },
     {
@@ -333,6 +385,28 @@
      ]
     },
     {
+     "h": "II. Types et rôles des aliments",
+     "lines": [],
+     "table": [
+      [
+       "Rôle",
+       "Aliments simples"
+      ],
+      [
+       "Énergétique",
+       "glucides, lipides"
+      ],
+      [
+       "Bâtisseur (plastique)",
+       "protides, eau, sels minéraux"
+      ],
+      [
+       "Protecteur (fonctionnel)",
+       "vitamines, oligoéléments"
+      ]
+     ]
+    },
+    {
      "h": "III. Besoins et ration alimentaire",
      "lines": [
       "Les besoins énergétiques varient selon l’âge, le sexe, l’activité et le climat.",
@@ -437,6 +511,28 @@
       "Estomac : pepsine (pH acide, HCl) : protéines → polypeptides.",
       "Intestin grêle : amylase pancréatique, lipase (avec la bile qui émulsionne les lipides), trypsine, peptidases, maltase…",
       "Produits finaux (nutriments) : glucose, acides aminés, acides gras + glycérol."
+     ]
+    },
+    {
+     "h": "II. Étapes de la digestion",
+     "lines": [],
+     "table": [
+      [
+       "Organe",
+       "Action"
+      ],
+      [
+       "Bouche",
+       "mastication ; amylase salivaire : amidon → maltose"
+      ],
+      [
+       "Estomac",
+       "brassage ; suc gastrique (début de la digestion des protides)"
+      ],
+      [
+       "Intestin grêle",
+       "sucs pancréatique et intestinal, bile : nutriments"
+      ]
      ]
     },
     {
@@ -594,6 +690,30 @@
       "L’eau entre par osmose (la vacuole du poil est hypertonique par rapport au sol).",
       "Les ions minéraux entrent par diffusion ou par transport actif (sélectivité, énergie).",
       "La sève brute (eau + sels minéraux) circule dans les vaisseaux du xylème des racines vers les feuilles."
+     ]
+    },
+    {
+     "h": "II. Les sèves",
+     "lines": [],
+     "table": [
+      [
+       "Vaisseau",
+       "Sève",
+       "Composition",
+       "Sens"
+      ],
+      [
+       "Xylème",
+       "brute",
+       "eau + sels minéraux",
+       "ascendante"
+      ],
+      [
+       "Phloème",
+       "élaborée",
+       "produits de la photosynthèse",
+       "descendante"
+      ]
      ]
     },
     {
@@ -846,6 +966,37 @@
      ]
     },
     {
+     "h": "I. Tectonique des plaques",
+     "lines": [],
+     "table": [
+      [
+       "Frontière",
+       "Mouvement",
+       "Conséquence"
+      ],
+      [
+       "Dorsale",
+       "écartement",
+       "expansion océanique"
+      ],
+      [
+       "Subduction",
+       "plaque océanique qui s’enfonce",
+       "volcans, séismes profonds"
+      ],
+      [
+       "Obduction",
+       "croûte océanique sur continentale",
+       "ophiolites"
+      ],
+      [
+       "Collision",
+       "deux continents",
+       "chaînes de montagnes"
+      ]
+     ]
+    },
+    {
      "h": "IV. Prévention",
      "lines": [
       "Constructions parasismiques, surveillance des volcans, plans d’évacuation, information de la population."
@@ -983,6 +1134,42 @@
       "Bassin de Taoudéni (est et centre) : roches sédimentaires (grès, calcaires) déposées sur le socle.",
       "Chaîne des Mauritanides (ouest/sud) : chaîne plissée ancienne.",
       "Bassin côtier (sénégalo-mauritanien) : sédiments récents ; hydrocarbures en mer."
+     ]
+    },
+    {
+     "h": "I. Les ensembles géologiques",
+     "lines": [],
+     "table": [
+      [
+       "Ensemble",
+       "Situation",
+       "Roches"
+      ],
+      [
+       "Dorsale Réguibat",
+       "nord",
+       "précambriennes variées (granite, gneiss…)"
+      ],
+      [
+       "Bassin de Taoudéni",
+       "centre et est",
+       "sédimentaires (argiles, calcaires)"
+      ],
+      [
+       "Bassin de Tindouf",
+       "nord",
+       "gréseuses"
+      ],
+      [
+       "Mauritanides",
+       "ouest du Taoudéni",
+       "cristallines, métamorphiques, sédimentaires"
+      ],
+      [
+       "Bassin côtier",
+       "littoral",
+       "sables mio-plio-quaternaires"
+      ]
      ]
     },
     {

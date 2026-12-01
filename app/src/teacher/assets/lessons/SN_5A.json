@@ -59,6 +59,32 @@
      ]
     },
     {
+     "h": "I. Cellule végétale à l’œil nu (pomme de terre)",
+     "lines": [],
+     "table": [
+      [
+       "Milieu",
+       "Longueur du cylindre"
+      ],
+      [
+       "Eau distillée",
+       "augmente"
+      ],
+      [
+       "Saccharose 10 %",
+       "augmente légèrement"
+      ],
+      [
+       "Saccharose 20 %",
+       "constante"
+      ],
+      [
+       "Saccharose 30 % et 40 %",
+       "diminue"
+      ]
+     ]
+    },
+    {
      "h": "II. Cellule animale (globules rouges)",
      "lines": [
       "Eau distillée (hypotonique) : l’eau entre, les globules rouges gonflent et éclatent : hémolyse.",
@@ -175,6 +201,32 @@
      ]
     },
     {
+     "h": "III. Modes de transport",
+     "lines": [],
+     "table": [
+      [
+       "Mode",
+       "Sens",
+       "Énergie"
+      ],
+      [
+       "Diffusion libre",
+       "selon le gradient",
+       "non"
+      ],
+      [
+       "Diffusion facilitée",
+       "selon le gradient (transporteurs)",
+       "non"
+      ],
+      [
+       "Transport actif",
+       "contre le gradient",
+       "oui (ATP)"
+      ]
+     ]
+    },
+    {
      "h": "IV. Endocytose et exocytose",
      "lines": [
       "Endocytose : entrée de grosses particules par déformation de la membrane (phagocytose : particules solides ; pinocytose : gouttelettes).",
@@ -270,6 +322,28 @@
       "Aliments énergétiques : glucides (17 kJ/g) et lipides (38 kJ/g).",
       "Aliments bâtisseurs (construction et renouvellement) : protides, calcium, phosphore.",
       "Aliments protecteurs (fonctionnement) : vitamines, sels minéraux, eau."
+     ]
+    },
+    {
+     "h": "II. Types et rôles des aliments",
+     "lines": [],
+     "table": [
+      [
+       "Rôle",
+       "Aliments simples"
+      ],
+      [
+       "Énergétique",
+       "glucides, lipides"
+      ],
+      [
+       "Bâtisseur (plastique)",
+       "protides, eau, sels minéraux"
+      ],
+      [
+       "Protecteur (fonctionnel)",
+       "vitamines, oligoéléments"
+      ]
      ]
     },
     {
@@ -377,6 +451,28 @@
       "Estomac : pepsine (pH acide, HCl) : protéines → polypeptides.",
       "Intestin grêle : amylase pancréatique, lipase (avec la bile qui émulsionne les lipides), trypsine, peptidases, maltase…",
       "Produits finaux (nutriments) : glucose, acides aminés, acides gras + glycérol."
+     ]
+    },
+    {
+     "h": "II. Étapes de la digestion",
+     "lines": [],
+     "table": [
+      [
+       "Organe",
+       "Action"
+      ],
+      [
+       "Bouche",
+       "mastication ; amylase salivaire : amidon → maltose"
+      ],
+      [
+       "Estomac",
+       "brassage ; suc gastrique (début de la digestion des protides)"
+      ],
+      [
+       "Intestin grêle",
+       "sucs pancréatique et intestinal, bile : nutriments"
+      ]
      ]
     },
     {

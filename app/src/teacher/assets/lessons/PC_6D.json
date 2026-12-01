@@ -1,8 +1,2047 @@
 {
  "subject": "PC",
- "book": "books/PC_6CD_CHI.pdf",
- "bookTitle": "Chimie 6ème C et D",
+ "book": "books/PC_6D_PHY.pdf",
+ "bookTitle": "Physique 6ème SN",
  "lessons": [
+  {
+   "title": "Chimie – Chapitre I : Ressources organiques naturelles et analyse élémentaire",
+   "match": [
+    "Ressources organiques naturelles et analyse élémentaire"
+   ],
+   "pages": [
+    9,
+    18
+   ],
+   "objectives": [
+    "Définir une ressource naturelle et un composé organique.",
+    "Connaître le pétrole, ses dérivés et ses usages.",
+    "Déterminer une composition centésimale et une formule brute."
+   ],
+   "intro": "D’où viennent l’essence, le gaz butane et les matières plastiques que nous utilisons chaque jour ?",
+   "summary": "Une ressource naturelle est une substance, un organisme, un milieu ou un objet présent dans la nature et utilisé pour satisfaire les besoins (énergie, alimentation, construction…). Les molécules organiques contiennent le plus souvent au moins un atome de carbone lié à un atome d’hydrogène. Houilles, pétroles et gaz naturels sont d’origine organique : ils se sont formés par décomposition anaérobie d’organismes. Le pétrole brut, mélange d’hydrocarbures, n’est pas utilisable tel quel : on le raffine (distillation fractionnée) pour obtenir carburants (essence, gazole, GPL, kérosène), fioul et matières premières des polymères. L’analyse qualitative met en évidence les éléments (la buée révèle H, l’eau de chaux troublée révèle C). L’analyse quantitative donne les pourcentages massiques : pour CxHyOz de masse molaire M, 12x/%C = y/%H = 16z/%O = M/100 ; à partir d’une combustion, m(C) = m(CO₂) × 12/44 et m(H) = m(H₂O) × 2/18.",
+   "points": [
+    "Composé organique : C lié à H (le plus souvent).",
+    "Combustibles fossiles d’origine organique.",
+    "Raffinage : distillation fractionnée.",
+    "Buée ⇒ H ; eau de chaux ⇒ C.",
+    "12x/%C = y/%H = 16z/%O = M/100."
+   ],
+   "application": {
+    "q": "3,6 g de CxHyOz donnent 8,7 g de CO₂ et 3,7 g d’eau ; d(vapeur) = 2,48. Formule brute ?",
+    "a": "m(C) = 8,7 × 12/44 = 2,4 g (66,7 %) ; m(H) = 3,7 × 2/18 = 0,4 g (11,1 %) ; %O = 22,2 % ; M = 29 × 2,48 = 72 g/mol ⇒ x = 4, y = 8, z = 1 : C₄H₈O."
+   },
+   "applications": [
+    {
+     "q": "Le méthane CH₄ est-il organique ?",
+     "a": "Oui : il contient du carbone lié à l’hydrogène."
+    },
+    {
+     "q": "Composition centésimale du saccharose C₁₂H₂₂O₁₁ (M = 342 g/mol) ?",
+     "a": "%C = 144/342 ≈ 42,1 % ; %H = 22/342 ≈ 6,4 % ; %O = 176/342 ≈ 51,5 %."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "L’essence, le gaz butane et les sacs en plastique viennent tous du pétrole. Qu’est-ce que le pétrole et comment connaître la composition d’un composé organique ?"
+     ]
+    },
+    {
+     "h": "I. Ressources naturelles",
+     "lines": [
+      "Ressource naturelle : substance ou milieu présent dans la nature et utilisé pour les besoins (énergie, alimentation, construction…).",
+      "Exemples : matières minérales (eau, roches, minerais), produits biologiques (bois, poisson), sol, matières fossiles (pétrole, charbon, gaz naturel), sources d’énergie (soleil, vent)."
+     ]
+    },
+    {
+     "h": "II. Composés organiques",
+     "lines": [
+      "Ils contiennent le plus souvent au moins un atome de carbone lié à l’hydrogène (liaison C−H).",
+      "Ils sont au cœur du vivant et de l’industrie (produits dérivés du pétrole).",
+      "Les combustibles fossiles fournissent plus de 80 % de l’énergie utilisée dans le monde."
+     ]
+    },
+    {
+     "h": "III. Le pétrole brut et ses dérivés",
+     "lines": [
+      "Le pétrole (« or noir ») est un combustible non renouvelable, mélange naturel d’hydrocarbures issu de la lente dégradation de micro-organismes.",
+      "Inutilisable brut : il est raffiné en carburants (essence, gazole, GPL, kérosène), fioul, bitume et matières premières de la pétrochimie (polymères : PVC, polyéthylène…).",
+      "Distillation fractionnée : le pétrole chauffé s’évapore ; les constituants les plus volatils se condensent dans les étages les plus hauts de la tour, les moins volatils en bas."
+     ]
+    },
+    {
+     "h": "IV. Analyse qualitative",
+     "lines": [
+      "Elle recherche les éléments présents dans la molécule.",
+      "Combustion du butane : C₄H₁₀ + 13/2 O₂ → 4 CO₂ + 5 H₂O.",
+      "Buée sur un bécher froid : formation d’eau ⇒ présence de l’élément hydrogène.",
+      "Eau de chaux troublée : formation de CO₂ ⇒ présence de l’élément carbone."
+     ],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.25,
+       0.22,
+       0.69,
+       0.38
+      ],
+      "caption": "Combustion du butane : buée et eau de chaux troublée"
+     }
+    },
+    {
+     "h": "V. Analyse quantitative",
+     "lines": [
+      "Composition centésimale massique : %C = 12x·100/M ; %H = y·100/M ; %O = 16z·100/M pour CₓHᵧO_z.",
+      "Formule brute : 12x/%C = y/%H = 16z/%O = M/100.",
+      "À partir de la combustion d’une masse m : m(C) = m(CO₂) × 12/44 ; m(H) = m(H₂O) × 2/18 ; m(O) = m − m(C) − m(H).",
+      "Masse molaire d’un gaz ou d’une vapeur : M = 29·d (d : densité par rapport à l’air)."
+     ]
+    },
+    {
+     "h": "Analyse quantitative",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "C",
+       "H",
+       "O"
+      ],
+      [
+       "1 mole (M)",
+       "12x",
+       "y",
+       "16z"
+      ],
+      [
+       "100 g",
+       "%C",
+       "%H",
+       "%O"
+      ]
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Pétrole : mélange d’hydrocarbures séparé par distillation fractionnée.",
+      "Buée ⇒ H ; eau de chaux troublée ⇒ C.",
+      "12x/%C = y/%H = 16z/%O = M/100 ; M = 29 d."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Calculer la composition centésimale massique de l’éthanol C₂H₆O.",
+      "Solution : M = 46 g·mol⁻¹ ; %C = 24 × 100/46 ≈ 52,2 % ; %H = 6 × 100/46 ≈ 13,0 % ; %O = 16 × 100/46 ≈ 34,8 %."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "La combustion complète de 3,6 g d’un composé CₓHᵧO_z donne 8,7 g de CO₂ et 3,7 g d’eau ; la densité de sa vapeur est d = 2,48. Trouver sa formule brute.",
+      "Solution : m(C) = 8,7 × 12/44 ≈ 2,4 g ⇒ %C ≈ 66,7 % ; m(H) = 3,7 × 2/18 ≈ 0,4 g ⇒ %H ≈ 11,1 % ; %O ≈ 22,2 %. M = 29 × 2,48 ≈ 72 g·mol⁻¹ ⇒ x = 4, y = 8, z = 1 : C₄H₈O."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On brûle 0,15 mol d’une essence formée de C et H ; on obtient 21,6 g d’eau et 46,2 g de CO₂. Trouver sa formule.",
+      "Solution : n(CO₂) = 46,2/44 = 1,05 mol ⇒ x = 1,05/0,15 = 7 ; n(H₂O) = 21,6/18 = 1,2 mol ⇒ y = 2 × 1,2/0,15 = 16 : C₇H₁₆ (heptane)."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 14, exercice résolu",
+     "q": "La combustion complète de 3,6 g d’un composé CₓHᵧO_z fournit 8,7 g de CO₂ et 3,7 g d’eau ; la densité de sa vapeur par rapport à l’air est 2,48.\na) Composition centésimale massique. b) Masse molaire. c) Formule brute.",
+     "a": "a) m(C) = 8,7 × 12/44 ≈ 2,4 g ⇒ %C ≈ 66,7 % ; m(H) = 3,7 × 2/18 ≈ 0,4 g ⇒ %H ≈ 11,1 % ; %O ≈ 22,2 %.\nb) M = 29d = 29 × 2,48 ≈ 72 g/mol.\nc) 12x/66,7 = y/11,1 = 16z/22,2 = 72/100 ⇒ x = 4, y = 8, z = 1 : C₄H₈O."
+    },
+    {
+     "k": "book",
+     "src": "p. 15, application",
+     "q": "Calculer les pourcentages massiques de carbone, d’hydrogène et d’oxygène de l’éthanol C₂H₆O.",
+     "a": "M = 46 g/mol. %C = 24/46 ≈ 52,2 % ; %H = 6/46 ≈ 13,0 % ; %O = 16/46 ≈ 34,8 %."
+    },
+    {
+     "k": "book",
+     "src": "p. 17, ex. 1",
+     "q": "Classer en substances naturelles et synthétiques : plastique, bois, fruits, médicaments, air, colorants, essence, cuivre, verre, propane, peinture, sang, eau.",
+     "a": "Naturelles : bois, fruits, air, cuivre, sang, eau (et le propane du gaz naturel). Synthétiques (fabriquées par l’homme) : plastique, médicaments, colorants, essence (issue du raffinage), verre, peinture. (Certains, comme les colorants ou les médicaments, peuvent aussi être d’origine naturelle.)"
+    },
+    {
+     "k": "book",
+     "src": "p. 17, ex. 2",
+     "q": "1) Peut-on utiliser le pétrole brut tel quel ? 2) Principe de la distillation fractionnée. 3) Les dérivés du pétrole sont-ils naturels ou synthétiques ? 4) Citer deux matériaux synthétisés à partir de ces dérivés.",
+     "a": "1) Non : c’est un mélange de nombreux hydrocarbures qu’il faut séparer (raffinage).\n2) On chauffe le pétrole ; les constituants se séparent selon leur température d’ébullition et se condensent à différentes hauteurs de la colonne.\n3) Les fractions obtenues par distillation sont des produits naturels séparés ; les produits obtenus ensuite par réactions chimiques sont synthétiques.\n4) Matières plastiques (polyéthylène, PVC), fibres textiles (nylon), caoutchouc synthétique…"
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un hydrocarbure contient 85,7 % de carbone en masse ; sa masse molaire est 56 g/mol. Déterminer sa formule brute.",
+     "a": "x = 0,857 × 56/12 = 4 ; y = 0,143 × 56/1 = 8 : C₄H₈."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Comment met-on en évidence la présence de carbone et d’hydrogène dans un composé organique ?",
+     "a": "On le brûle : l’eau formée (hydrogène) se condense en buée et colore en bleu le sulfate de cuivre anhydre ; le dioxyde de carbone (carbone) trouble l’eau de chaux."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Un laboratoire analyse un produit vendu comme « vinaigre pur ». Le composé actif contient 40,0 % de C, 6,7 % de H et 53,3 % de O ; sa masse molaire est 60 g/mol.\n1) Déterminer sa formule brute.\n2) Le produit pur est l’acide éthanoïque CH₃COOH : le résultat est-il cohérent ?",
+     "a": "1) x = 0,40 × 60/12 = 2 ; y = 0,067 × 60 = 4 ; z = 0,533 × 60/16 = 2 : C₂H₄O₂.\n2) CH₃COOH a pour formule brute C₂H₄O₂ : le résultat est cohérent."
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre II : Les alcanes",
+   "match": [
+    "Les alcanes"
+   ],
+   "pages": [
+    19,
+    33
+   ],
+   "objectives": [
+    "Connaître la formule générale et la nomenclature des alcanes.",
+    "Reconnaître des isomères de constitution.",
+    "Écrire les réactions de combustion et de substitution."
+   ],
+   "intro": "Le gaz de nos cuisinières est du butane. Pourquoi brûle-t-il si bien ? Que se passe-t-il si l’air manque ?",
+   "summary": "Les alcanes sont des hydrocarbures saturés (liaisons simples) de formule générale CnH2n+2 : méthane, éthane, propane, butane, pentane, hexane, heptane, octane, nonane, décane. Un groupe alkyle CnH2n+1– (méthyle, éthyle…) dérive de l’alcane. Nomenclature des alcanes ramifiés : chaîne la plus longue, numérotation donnant les plus petits indices aux substituants, préfixes di-, tri-… Des isomères ont même formule brute mais des formules développées différentes (butane et méthylpropane). Propriétés physiques : gaz jusqu’à 4 C, liquides de 5 à 16 C, solides au-delà ; insolubles dans l’eau. Combustion complète : CnH2n+2 + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O ; incomplète (défaut de O₂) : formation de carbone ou de CO. Substitution par le dichlore à la lumière : CH₄ + Cl₂ → CH₃Cl + HCl, puis CH₂Cl₂, CHCl₃ (chloroforme), CCl₄. Les cycloalcanes ont pour formule CnH2n.",
+   "points": [
+    "CnH2n+2 ; liaisons simples.",
+    "Nomenclature : chaîne principale, indices minimaux.",
+    "Isomères : même formule brute.",
+    "Combustion : CO₂ + H₂O (complète).",
+    "Substitution : CH₄ + Cl₂ → CH₃Cl + HCl."
+   ],
+   "application": {
+    "q": "Équation de la combustion complète du butane.",
+    "a": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O."
+   },
+   "applications": [
+    {
+     "q": "Formule brute d’un alcane de masse molaire 72 g/mol ?",
+     "a": "14n + 2 = 72 ⇒ n = 5 : C₅H₁₂ (pentane, méthylbutane, diméthylpropane)."
+    },
+    {
+     "q": "Nommer CH₃–CH(CH₃)–CH₃.",
+     "a": "Méthylpropane."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Le gaz de nos bouteilles de cuisine est du butane. À quelle famille appartient-il et comment le nomme-t-on ?"
+     ]
+    },
+    {
+     "h": "I. Définition",
+     "lines": [
+      "Les alcanes sont des hydrocarbures saturés : seulement des atomes C et H reliés par des liaisons simples.",
+      "Formule générale : CₙH₂ₙ₊₂.",
+      "Méthane CH₄ ; éthane C₂H₆ ; propane C₃H₈ ; butane C₄H₁₀ ; pentane C₅H₁₂ ; hexane C₆H₁₄ ; heptane C₇H₁₆ ; octane C₈H₁₈ ; nonane C₉H₂₀ ; décane C₁₀H₂₂."
+     ],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.1,
+       0.22,
+       0.78,
+       0.56
+      ],
+      "caption": "Les dix premiers alcanes linéaires"
+     }
+    },
+    {
+     "h": "Alcanes linéaires",
+     "lines": [],
+     "table": [
+      [
+       "n",
+       "Formule",
+       "Nom"
+      ],
+      [
+       "1",
+       "CH₄",
+       "méthane"
+      ],
+      [
+       "2",
+       "C₂H₆",
+       "éthane"
+      ],
+      [
+       "3",
+       "C₃H₈",
+       "propane"
+      ],
+      [
+       "4",
+       "C₄H₁₀",
+       "butane"
+      ],
+      [
+       "5",
+       "C₅H₁₂",
+       "pentane"
+      ],
+      [
+       "6",
+       "C₆H₁₄",
+       "hexane"
+      ]
+     ]
+    },
+    {
+     "h": "II. Groupes alkyles et formules",
+     "lines": [
+      "En retirant un H terminal à un alcane, on obtient un groupe alkyle CₙH₂ₙ₊₁− (terminaison « -yle ») : méthyle CH₃− ; éthyle C₂H₅−.",
+      "Formule développée : toutes les liaisons sont représentées ; semi-développée : seules les liaisons C−C sont dessinées.",
+      "L’éthane : tétraèdres autour de chaque carbone ; rotation libre autour de la liaison C−C."
+     ],
+     "fig": {
+      "page": 25,
+      "rect": [
+       0.11,
+       0.3,
+       0.85,
+       0.44
+      ],
+      "caption": "Molécule d’éthane : formule développée et modèles"
+     }
+    },
+    {
+     "h": "III. Nomenclature (règles de l’U.I.C.P.A)",
+     "lines": [
+      "1) Repérer la chaîne carbonée la plus longue (chaîne principale).",
+      "2) La numéroter dans le sens qui donne les plus petits indices aux ramifications.",
+      "3) Nommer les ramifications par ordre alphabétique, précédées de leur indice (préfixes di-, tri-… si plusieurs identiques).",
+      "4) Terminer par le nom de l’alcane linéaire de la chaîne principale.",
+      "Exemples : CH₃−CH(CH₃)−CH₂−CH₃ : 2-méthylbutane ; CH₃−CH(CH₃)−CH(CH₃)−CH₃ : 2,3-diméthylbutane."
+     ]
+    },
+    {
+     "h": "IV. Isomérie",
+     "lines": [
+      "Isomères : même formule brute, formules semi-développées différentes.",
+      "C₄H₁₀ : butane (θ_éb = −0,5 °C) et méthylpropane (−10 °C) : isomères de chaîne.",
+      "C₅H₁₂ : pentane (36 °C), méthylbutane (25 °C), diméthylpropane (9 °C) : plus la chaîne est ramifiée, plus θ_éb est bas."
+     ]
+    },
+    {
+     "h": "V. Propriétés des alcanes",
+     "lines": [
+      "Physiques : de C₁ à C₄ gazeux, à partir de C₅ liquides, à partir de C₁₇ solides ; insolubles dans l’eau.",
+      "Combustion complète : CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O. Ex. : CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+      "Combustion incomplète (manque de dioxygène) : il se forme du carbone (suie) ou CO : CH₄ + O₂ → C + 2 H₂O.",
+      "Substitution (à la lumière) : un H est remplacé par un halogène : CH₄ + Cl₂ → CH₃Cl + HCl, puis CH₂Cl₂, CHCl₃ (chloroforme), CCl₄."
+     ]
+    },
+    {
+     "h": "VI. Cycloalcanes",
+     "lines": [
+      "Hydrocarbures saturés à chaîne fermée : formule générale CₙH₂ₙ ; nom : préfixe « cyclo » + nom de l’alcane (cyclopropane, cyclobutane, cyclohexane)."
+     ],
+     "fig": {
+      "page": 24,
+      "rect": [
+       0.27,
+       0.74,
+       0.76,
+       0.88
+      ],
+      "caption": "Cyclopropane, cyclobutane et cyclohexane"
+     }
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Alcanes : CₙH₂ₙ₊₂ ; cycloalcanes : CₙH₂ₙ.",
+      "Nom : indices + ramifications + nom de la chaîne principale.",
+      "Combustion : CO₂ + H₂O ; substitution par Cl₂ à la lumière."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Nommer : a) CH₃−CH(CH₃)−CH₂−CH₂−CH₃ ; b) (CH₃)₃C−CH₃.",
+      "Solution : a) 2-méthylpentane ; b) 2,2-diméthylpropane."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Un alcane a une masse molaire M = 58 g·mol⁻¹. Trouver sa formule brute et écrire ses isomères.",
+      "Solution : 14n + 2 = 58 ⇒ n = 4 : C₄H₁₀ ; isomères : butane CH₃−CH₂−CH₂−CH₃ et méthylpropane CH₃−CH(CH₃)−CH₃."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Une bouteille contient 7 kg de propane. Écrire l’équation de combustion et calculer la masse de CO₂ produite.",
+      "Solution : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O ; n(C₃H₈) = 7 000/44 ≈ 159 mol ⇒ n(CO₂) = 477 mol ⇒ m ≈ 477 × 44 ≈ 21 kg."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 32, ex. 6",
+     "q": "Une bouteille contient 6 kg de gaz C₄H₁₀ (Vm = 24 L/mol).\n1) Famille. 2) Nom et les deux formules développées. 3) Équation de combustion complète. 4) Masse molaire. 5) Nombre de moles. 6) Volume de dioxygène nécessaire.",
+     "a": "1) Les alcanes.\n2) Butane : CH₃–CH₂–CH₂–CH₃ et méthylpropane CH₃–CH(CH₃)–CH₃.\n3) 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O.\n4) M = 58 g/mol.\n5) n = 6000/58 ≈ 103 mol.\n6) n(O₂) = 6,5 × 103 ≈ 672 mol ⇒ V ≈ 16,1 m³."
+    },
+    {
+     "k": "book",
+     "src": "p. 32, ex. 7",
+     "q": "Un alcane a pour formule C₅H₁₂. 1) Formule développée et nom. 2) Masse molaire. 3) Équation de combustion équilibrée. 4) Masse de dioxygène pour 1 mol d’alcane.",
+     "a": "1) CH₃–CH₂–CH₂–CH₂–CH₃ : pentane (isomères : méthylbutane, diméthylpropane).\n2) M = 72 g/mol.\n3) C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O.\n4) 8 mol, soit 256 g."
+    },
+    {
+     "k": "book",
+     "src": "p. 32, ex. 8",
+     "q": "On récupère 2100 L de méthane par jour (Vm = 24 L/mol). 1) Nombre de moles. 2) Équation de combustion. 3) Moles et volume de dioxygène nécessaires.",
+     "a": "1) n = 2100/24 = 87,5 mol.\n2) CH₄ + 2O₂ → CO₂ + 2H₂O.\n3) 175 mol, soit 4200 L."
+    },
+    {
+     "k": "book",
+     "src": "p. 32, ex. 9",
+     "q": "Le butane est un alcane à 4 atomes de carbone : formule brute, développée et semi-développée. Formule brute d’un alcane à n atomes de carbone.",
+     "a": "C₄H₁₀ ; CH₃–CH₂–CH₂–CH₃. Formule générale CₙH₂ₙ₊₂."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Nommer : a) CH₃–CH(CH₃)–CH₂–CH₃ ; b) CH₃–C(CH₃)₂–CH₂–CH(CH₃)–CH₃. Écrire la formule du 3-éthyl-2-méthylhexane.",
+     "a": "a) 2-méthylbutane. b) 2,2,4-triméthylpentane. 3-éthyl-2-méthylhexane : CH₃–CH(CH₃)–CH(C₂H₅)–CH₂–CH₂–CH₃."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Écrire les équations de monochloration du méthane à la lumière. Combien de dérivés monochlorés donne le propane ?",
+     "a": "CH₄ + Cl₂ → CH₃Cl + HCl (substitution, à la lumière ; on peut aller jusqu’à CCl₄). Le propane donne deux dérivés monochlorés : 1-chloropropane et 2-chloropropane."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Une famille utilise une bouteille de 12,5 kg de butane en un mois.\n1) Quelle masse de CO₂ rejette-t-elle ?\n2) Une voiture rejette environ 120 g de CO₂ par km. À combien de kilomètres en voiture cela correspond-il ?",
+     "a": "1) n(C₄H₁₀) = 12 500/58 ≈ 216 mol ⇒ n(CO₂) = 4 × 216 ≈ 862 mol ⇒ m ≈ 37,9 kg.\n2) 37 900/120 ≈ 316 km."
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre III : Les alcènes",
+   "match": [
+    "Les alcènes"
+   ],
+   "pages": [
+    35,
+    43
+   ],
+   "objectives": [
+    "Connaître la formule générale et la nomenclature des alcènes.",
+    "Distinguer les isomères Z et E.",
+    "Écrire les réactions d’addition et de polymérisation de l’éthylène."
+   ],
+   "intro": "Les sacs plastiques sont faits de polyéthylène. Comment passe-t-on d’un petit gaz, l’éthylène, à un long polymère ?",
+   "summary": "Les alcènes sont des hydrocarbures insaturés non cycliques de formule CnH2n (n ≥ 2) comportant une double liaison C=C. Nom : celui de l’alcane en remplaçant « ane » par « ène », précédé de l’indice du premier carbone de la double liaison (but-2-ène). Si chaque carbone de la double liaison porte deux groupes différents, il existe deux diastéréoisomères Z (cis) et E (trans). L’éthylène C₂H₄ (CH₂=CH₂) est plan, angles ≈ 120°, M = 28 g/mol, d ≈ 0,97 ; c’est le composé le plus important de l’industrie chimique. Réactions : combustion (C₂H₄ + 3 O₂ → 2 CO₂ + 2 H₂O) ; additions : dihalogène (CH₂Cl–CH₂Cl), dihydrogène sur Ni (éthane), eau en milieu acide (éthanol), HCl (chloroéthane) ; règle de Markovnikov pour les alcènes dissymétriques ; polymérisation : n CH₂=CH₂ → –(CH₂–CH₂)n–.",
+   "points": [
+    "CnH2n ; double liaison C=C.",
+    "Suffixe « ène » + indice.",
+    "Isomères Z / E.",
+    "Additions : X₂, H₂, H₂O, HX.",
+    "Polymérisation : polyéthylène."
+   ],
+   "application": {
+    "q": "Produit de l’addition de l’eau sur le propène (H₂SO₄) ?",
+    "a": "Majoritaire : propan-2-ol CH₃–CHOH–CH₃ (Markovnikov) ; minoritaire : propan-1-ol."
+   },
+   "applications": [
+    {
+     "q": "Formule de l’alcène à 5 C ?",
+     "a": "C₅H₁₀."
+    },
+    {
+     "q": "Le but-1-ène a-t-il des isomères Z/E ?",
+     "a": "Non : le carbone 1 porte deux H."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Les sacs en plastique sont faits de polyéthylène. De quelle molécule part-on pour les fabriquer ?"
+     ]
+    },
+    {
+     "h": "I. Définition",
+     "lines": [
+      "Hydrocarbures insaturés non cycliques possédant une double liaison C=C.",
+      "Formule générale : CₙH₂ₙ (n ≥ 2)."
+     ]
+    },
+    {
+     "h": "Nomenclature",
+     "lines": [],
+     "table": [
+      [
+       "Formule",
+       "Nom"
+      ],
+      [
+       "C₂H₄",
+       "éthène (éthylène)"
+      ],
+      [
+       "C₃H₆",
+       "propène (propylène)"
+      ],
+      [
+       "C₄H₈",
+       "butène"
+      ],
+      [
+       "CH₃–CH=CH–CH₃",
+       "but-2-ène (Z ou E)"
+      ]
+     ]
+    },
+    {
+     "h": "II. Nomenclature",
+     "lines": [
+      "Nom de l’alcane correspondant avec la terminaison « ène », précédée de l’indice (le plus petit) du premier carbone de la double liaison.",
+      "Éthène (éthylène) CH₂=CH₂ ; propène CH₂=CH−CH₃ ; but-2-ène CH₃−CH=CH−CH₃ ; hex-1-ène.",
+      "Chaîne ramifiée : la chaîne principale est la plus longue contenant la double liaison, numérotée du côté le plus proche de C=C. Ex. : CH₂=C(CH₃)−CH₃ : méthylpropène."
+     ]
+    },
+    {
+     "h": "III. Stéréo-isomérie Z/E",
+     "lines": [
+      "Même formule semi-développée mais dispositions différentes dans l’espace (pas de rotation autour de C=C).",
+      "Z (cis) : les deux groupes du même côté de la double liaison ; E (trans) : de part et d’autre.",
+      "Exemple : (Z)-but-2-ène et (E)-but-2-ène."
+     ],
+     "fig": {
+      "page": 38,
+      "rect": [
+       0.13,
+       0.26,
+       0.59,
+       0.6
+      ],
+      "caption": "(E)-but-2-ène et (Z)-but-2-ène"
+     }
+    },
+    {
+     "h": "IV. L’éthylène",
+     "lines": [
+      "C₂H₄ : molécule plane, angles ≈ 120°, d(C=C) = 1,33 Å ; M = 28 g·mol⁻¹ ; d = 28/29 ≈ 0,97.",
+      "Préparation au laboratoire : déshydratation de l’éthanol par l’acide sulfurique : C₂H₅OH → C₂H₄ + H₂O."
+     ],
+     "fig": {
+      "page": 41,
+      "rect": [
+       0.08,
+       0.45,
+       0.83,
+       0.73
+      ],
+      "caption": "Préparation de l’éthylène par déshydratation de l’éthanol"
+     }
+    },
+    {
+     "h": "V. Propriétés chimiques",
+     "lines": [
+      "Combustion : CₙH₂ₙ + 3n/2 O₂ → n CO₂ + n H₂O.",
+      "Addition d’un halogène (décoloration de l’eau de brome) : CH₂=CH₂ + Br₂ → CH₂Br−CH₂Br.",
+      "Hydrogénation (Ni) : CₙH₂ₙ + H₂ → CₙH₂ₙ₊₂.",
+      "Hydratation (H₂SO₄) : CH₂=CH₂ + H₂O → CH₃−CH₂OH.",
+      "Addition de HCl ; règle de Markovnikov : H se fixe sur le carbone le plus hydrogéné : propène + H₂O → propan-2-ol (majoritaire).",
+      "Polymérisation : n CH₂=CH₂ → −(CH₂−CH₂)ₙ− (polyéthylène)."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Alcènes : CₙH₂ₙ, double liaison C=C, nom en « -ène ».",
+      "Réactions d’addition : X₂, H₂, H₂O, HCl (Markovnikov) ; polymérisation."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Nommer : a) CH₃−CH=CH−CH₂−CH₃ ; b) CH₂=C(CH₃)−CH₂−CH₃.",
+      "Solution : a) pent-2-ène ; b) 2-méthylbut-1-ène."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Écrire l’addition de HCl sur le propène et nommer les produits.",
+      "Solution : CH₂=CH−CH₃ + HCl → CH₃−CHCl−CH₃ (2-chloropropane, majoritaire) + CH₂Cl−CH₂−CH₃ (1-chloropropane, minoritaire)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "L’hydrogénation de 5,6 g d’un alcène consomme 2,24 L de H₂ (V_m = 22,4 L·mol⁻¹). Trouver sa formule brute.",
+      "Solution : n(H₂) = 0,1 mol = n(alcène) ⇒ M = 5,6/0,1 = 56 g·mol⁻¹ ⇒ 14n = 56 ⇒ n = 4 : C₄H₈ (butène)."
+     ]
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre III : Les alcynes",
+   "match": [
+    "Les alcynes"
+   ],
+   "pages": [
+    44,
+    53
+   ],
+   "objectives": [
+    "Connaître la formule générale et la nomenclature des alcynes.",
+    "Connaître la structure et les propriétés de l’acétylène.",
+    "Écrire les réactions d’addition des alcynes."
+   ],
+   "intro": "Le chalumeau des soudeurs brûle de l’acétylène. Pourquoi cette flamme est-elle si chaude ?",
+   "summary": "Les alcynes sont des hydrocarbures insaturés non cycliques de formule CnH2n−2 (n ≥ 2) comportant une triple liaison C≡C ; on les nomme comme les alcènes en remplaçant « ène » par « yne » (propyne, but-2-yne). L’acétylène (éthyne) C₂H₂, H–C≡C–H, est linéaire ; c’est un gaz incolore, M = 26 g/mol, ρ = 26/22,4 ≈ 1,16 kg/m³, d ≈ 0,9 ; facile à liquéfier mais dangereux, peu soluble dans l’eau, très soluble dans les cétones. Réactions : combustion C₂H₂ + 5/2 O₂ → 2 CO₂ + H₂O (flamme très chaude) ; additions : 2 Cl₂ (tétrachloroéthane), 2 H₂ sur Ni (éthane), H₂O en milieu acide (éthanal).",
+   "points": [
+    "CnH2n−2 ; triple liaison C≡C.",
+    "Suffixe « yne ».",
+    "Acétylène : linéaire, M = 26 g/mol.",
+    "Additions : Cl₂, H₂, H₂O."
+   ],
+   "application": {
+    "q": "Équation de la combustion complète de l’acétylène.",
+    "a": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O."
+   },
+   "applications": [
+    {
+     "q": "Formule de l’alcyne à 4 C ?",
+     "a": "C₄H₆."
+    },
+    {
+     "q": "L’acétylène est-il plus dense que l’air ?",
+     "a": "Non : d ≈ 0,9 < 1."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Le soudeur utilise une flamme très chaude obtenue en brûlant l’acétylène. Qu’a de particulier cette molécule ?"
+     ]
+    },
+    {
+     "h": "I. Définition et nomenclature",
+     "lines": [
+      "Hydrocarbures insaturés non cycliques possédant une triple liaison C≡C ; formule générale CₙH₂ₙ₋₂ (n ≥ 2).",
+      "Nom : on remplace « ène » par « yne » : éthyne (acétylène) HC≡CH ; propyne HC≡C−CH₃ ; but-2-yne CH₃−C≡C−CH₃.",
+      "Chaîne ramifiée : mêmes règles que les alcènes. Ex. : HC≡C−CH₂−CH(CH₃)−CH₃ : 4-méthylpent-1-yne."
+     ]
+    },
+    {
+     "h": "Exemples",
+     "lines": [],
+     "table": [
+      [
+       "Formule",
+       "Nom"
+      ],
+      [
+       "CH≡CH",
+       "éthyne (acétylène)"
+      ],
+      [
+       "CH≡C–CH₃",
+       "propyne"
+      ],
+      [
+       "CH₃–C≡C–CH₃",
+       "but-2-yne"
+      ],
+      [
+       "CH₃–C≡C–CH₂–CH₃",
+       "pent-2-yne"
+      ]
+     ]
+    },
+    {
+     "h": "II. L’acétylène",
+     "lines": [
+      "C₂H₂ : molécule linéaire (angles 180°) ; d(C≡C) = 1,2 Å ; d(C−H) = 1,06 Å.",
+      "Gaz incolore, M = 26 g·mol⁻¹, d ≈ 0,9 ; peu soluble dans l’eau, très soluble dans l’acétone ; facile à liquéfier (précautions).",
+      "Préparation : action de l’eau sur le carbure de calcium : CaC₂ + 2 H₂O → Ca(OH)₂ + C₂H₂."
+     ],
+     "fig": {
+      "page": 46,
+      "rect": [
+       0.15,
+       0.16,
+       0.67,
+       0.33
+      ],
+      "caption": "Molécule linéaire d’acétylène"
+     }
+    },
+    {
+     "h": "III. Propriétés chimiques",
+     "lines": [
+      "Combustion : CₙH₂ₙ₋₂ + (3n − 1)/2 O₂ → n CO₂ + (n − 1) H₂O ; C₂H₂ + 5/2 O₂ → 2 CO₂ + H₂O.",
+      "Addition de Cl₂ : HC≡CH + 2 Cl₂ → CHCl₂−CHCl₂ (tétrachloroéthane).",
+      "Hydrogénation (Ni) : HC≡CH + 2 H₂ → CH₃−CH₃.",
+      "Hydratation : HC≡CH + H₂O → CH₃−CHO (éthanal).",
+      "Addition de HCl : HC≡CH + HCl → CH₂=CHCl (chlorure de vinyle) puis CH₃−CHCl₂.",
+      "Trimérisation à 600 °C : 3 HC≡CH → C₆H₆ (benzène)."
+     ],
+     "fig": {
+      "page": 47,
+      "rect": [
+       0.47,
+       0.62,
+       0.89,
+       0.78
+      ],
+      "caption": "Préparation de l’acétylène à partir du carbure de calcium"
+     }
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Alcynes : CₙH₂ₙ₋₂, triple liaison C≡C, nom en « -yne ».",
+      "Acétylène : CaC₂ + 2 H₂O → C₂H₂ + Ca(OH)₂ ; additions possibles deux fois."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Donner les formules semi-développées de : a) 3-méthylbut-1-yne ; b) 4-méthylpent-2-yne.",
+      "Solution : a) HC≡C−CH(CH₃)−CH₃ ; b) CH₃−C≡C−CH(CH₃)−CH₃."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Écrire l’addition de HCl sur le propyne (une molécule) et nommer le produit majoritaire.",
+      "Solution : HC≡C−CH₃ + HCl → CH₂=CCl−CH₃ (2-chloropropène, majoritaire) + CHCl=CH−CH₃ (1-chloropropène, minoritaire)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel volume d’acétylène (V_m = 24 L·mol⁻¹) obtient-on avec 32 g de carbure de calcium (M = 64 g·mol⁻¹) ?",
+      "Solution : n(CaC₂) = 32/64 = 0,5 mol = n(C₂H₂) ⇒ V = 0,5 × 24 = 12 L."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 53, ex. 1 (1-1)",
+     "q": "La combustion complète de 40 mL d’un mélange de propane et de propène a nécessité 192,5 mL de dioxygène. Composition volumique du mélange ?",
+     "a": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O et C₃H₆ + 9/2 O₂ → 3CO₂ + 3H₂O. Avec x mL de propane : 5x + 4,5(40 − x) = 192,5 ⇒ x = 25 mL. 62,5 % de propane et 37,5 % de propène (réponse A)."
+    },
+    {
+     "k": "book",
+     "src": "p. 53, ex. 1 (1-2)",
+     "q": "1,68 g d’un alcène X fixe 2,4 g de dibrome. Identifier X parmi C₄H₈, C₈H₁₆, C₅H₁₀. (Correction : le manuel écrit « 168 g », ce qui est impossible.)",
+     "a": "n(Br₂) = 2,4/160 = 0,015 mol = n(X) ⇒ M = 1,68/0,015 = 112 g/mol = 14n ⇒ n = 8 : C₈H₁₆."
+    },
+    {
+     "k": "book",
+     "src": "p. 53, ex. 2",
+     "q": "Compléter : a) CH₃–CH=CH₂ + Br₂ ; b) CH₃–CH₂–CH=CH₂ + H₂O ; c) n CH₂=CHCl ; d) CH₃–CH=CH–CH₃ + H₂ (platine) ; e) HC≡CH + H₂O (Hg²⁺).",
+     "a": "a) CH₃–CHBr–CH₂Br (1,2-dibromopropane).\nb) butan-2-ol (majoritaire) et butan-1-ol.\nc) –(CH₂–CHCl)ₙ– : polychlorure de vinyle (PVC).\nd) CH₃–CH₂–CH₂–CH₃ (butane).\ne) CH₂=CHOH (énol instable) → CH₃–CHO (éthanal)."
+    },
+    {
+     "k": "book",
+     "src": "p. 53, ex. 3",
+     "q": "Écrire les formules de : a) 2,6-diméthylhept-3-yne ; b) 5-méthylhex-2-ène ; c) 2-méthyl-4-éthylhex-2-ène ; d) cyclohexène.",
+     "a": "a) CH₃–CH(CH₃)–C≡C–CH₂–CH(CH₃)–CH₃.\nb) CH₃–CH=CH–CH₂–CH(CH₃)–CH₃.\nc) (CH₃)₂C=CH–CH(C₂H₅)–CH₂–CH₃.\nd) Cycle de 6 carbones comportant une double liaison (C₆H₁₀)."
+    },
+    {
+     "k": "book",
+     "src": "p. 53, ex. 4",
+     "q": "On réalise l’addition d’eau sur le butène C₄H₈. a) Combien d’isomères du butène à chaîne non ramifiée ? b) Équations des réactions possibles ; combien de butanols différents obtient-on ?",
+     "a": "a) Deux : but-1-ène et but-2-ène (le but-2-ène existant en Z et E).\nb) but-1-ène + H₂O → butan-1-ol ou butan-2-ol ; but-2-ène + H₂O → butan-2-ol. On obtient deux butanols."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "L’acétylène est préparé par action de l’eau sur le carbure de calcium : CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂. Quel volume d’acétylène (Vm = 24 L/mol) obtient-on avec 32 g de carbure ? Écrire l’équation de sa combustion complète.",
+     "a": "n(CaC₂) = 32/64 = 0,50 mol ⇒ V(C₂H₂) = 12 L. 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Un soudeur utilise un chalumeau oxyacétylénique. Pour 1 heure de travail il consomme 500 L d’acétylène (Vm = 24 L/mol).\n1) Quel volume de dioxygène faut-il prévoir ?\n2) Pourquoi la flamme oxyacétylénique est-elle très chaude ?",
+     "a": "1) 2C₂H₂ + 5O₂ → … : V(O₂) = 2,5 × 500 = 1250 L.\n2) La combustion de l’acétylène dans le dioxygène pur libère beaucoup d’énergie (la flamme dépasse 3000 °C), ce qui permet de fondre les métaux."
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre IV : Les composés aromatiques",
+   "match": [
+    "Les composés aromatiques"
+   ],
+   "pages": [
+    55,
+    66
+   ],
+   "objectives": [
+    "Connaître la structure du benzène.",
+    "Écrire les réactions d’addition et de substitution du benzène.",
+    "Reconnaître quelques dérivés aromatiques (toluène, phénol, TNT, aniline)."
+   ],
+   "intro": "Pourquoi le benzène, très insaturé, réagit-il plutôt par substitution que par addition ?",
+   "summary": "Le benzène C₆H₆ est un hydrocarbure cyclique ; la formule générale des aromatiques de cette série est CnH2n−6 (n ≥ 6). La molécule est plane, les angles sont de 120°, d(C–C) = 1,40 Å, d(C–H) = 1,08 Å ; M = 78 g/mol, densité de vapeur 2,69. Réactions : combustion C₆H₆ + 15/2 O₂ → 6 CO₂ + 3 H₂O ; additions : 3 H₂ (Ni) → cyclohexane C₆H₁₂ ; 3 Cl₂ à la lumière → hexachlorocyclohexane C₆H₆Cl₆ ; substitution (catalyseur FeCl₃) : C₆H₆ + Cl₂ → C₆H₅Cl + HCl, jusqu’à C₆Cl₆ ; le dichlorobenzène existe en trois isomères ortho (1,2), méta (1,3) et para (1,4). Dérivés : toluène C₇H₈, phénol C₆H₆O, TNT C₇H₅N₃O₆, acide benzoïque C₇H₆O₂, aniline C₆H₇N.",
+   "points": [
+    "C₆H₆ : plan, 120°, cycle.",
+    "Addition : H₂ → cyclohexane ; Cl₂ → C₆H₆Cl₆.",
+    "Substitution (FeCl₃) : C₆H₅Cl…",
+    "Isomères ortho, méta, para.",
+    "Dérivés : toluène, phénol, TNT, aniline."
+   ],
+   "application": {
+    "q": "Équation de la monochloration du benzène.",
+    "a": "C₆H₆ + Cl₂ → C₆H₅Cl + HCl (catalyseur FeCl₃)."
+   },
+   "applications": [
+    {
+     "q": "Combien d’isomères pour le dichlorobenzène ?",
+     "a": "Trois : ortho, méta, para."
+    },
+    {
+     "q": "Produit de l’hydrogénation complète du benzène ?",
+     "a": "Le cyclohexane C₆H₁₂."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Le benzène est à la base de nombreux médicaments, colorants et insecticides. Pourquoi sa molécule est-elle si particulière ?"
+     ]
+    },
+    {
+     "h": "I. Structure du benzène",
+     "lines": [
+      "Hydrocarbure cyclique : C₆H₆ (formule générale des aromatiques CₙH₂ₙ₋₆, n ≥ 6).",
+      "Molécule plane : les 12 atomes sont dans un même plan ; angles de 120° ; d(C−C) = 1,4 Å ; d(C−H) = 1,08 Å.",
+      "Les six liaisons C−C sont identiques : six électrons délocalisés, représentés par un cercle dans l’hexagone : c’est le noyau benzénique.",
+      "M = 78 g·mol⁻¹ ; densité de vapeur d = 78/29 ≈ 2,69."
+     ],
+     "fig": {
+      "page": 56,
+      "rect": [
+       0.12,
+       0.17,
+       0.9,
+       0.8
+      ],
+      "caption": "Molécule de benzène : modèles et formules"
+     }
+    },
+    {
+     "h": "Fiche du benzène",
+     "lines": [],
+     "table": [
+      [
+       "Propriété",
+       "Valeur"
+      ],
+      [
+       "Formule brute",
+       "C₆H₆"
+      ],
+      [
+       "Masse molaire",
+       "78 g/mol"
+      ],
+      [
+       "Densité de vapeur",
+       "78/29 ≈ 2,69"
+      ],
+      [
+       "Géométrie",
+       "plane, angles 120°"
+      ],
+      [
+       "d(C–C)",
+       "1,40 Å"
+      ]
+     ]
+    },
+    {
+     "h": "II. Propriétés physiques",
+     "lines": [
+      "Liquide incolore à odeur forte (20 °C), d ≈ 0,9 ; se solidifie à 5,5 °C, bout à 80 °C.",
+      "Non miscible à l’eau ; excellent solvant (iode, graisses)."
+     ]
+    },
+    {
+     "h": "III. Propriétés chimiques",
+     "lines": [
+      "Combustion : C₆H₆ + 15/2 O₂ → 6 CO₂ + 3 H₂O (flamme fuligineuse).",
+      "Addition de H₂ (Ni, 200 °C) : C₆H₆ + 3 H₂ → C₆H₁₂ (cyclohexane).",
+      "Addition de Cl₂ (lumière) : C₆H₆ + 3 Cl₂ → C₆H₆Cl₆ (hexachlorocyclohexane).",
+      "Substitution par Cl₂ (catalyseur FeCl₃) : C₆H₆ + Cl₂ → C₆H₅Cl + HCl (chlorobenzène) ; dichlorobenzène : trois isomères ortho (1,2), méta (1,3), para (1,4).",
+      "Nitration (HNO₃ + H₂SO₄, < 60 °C) : C₆H₆ + HO−NO₂ → C₆H₅NO₂ + H₂O (nitrobenzène).",
+      "Sulfonation : C₆H₆ + HO−SO₃H → C₆H₅SO₃H + H₂O."
+     ],
+     "fig": {
+      "page": 59,
+      "rect": [
+       0.03,
+       0.05,
+       0.62,
+       0.24
+      ],
+      "caption": "Les trois isomères du dichlorobenzène"
+     }
+    },
+    {
+     "h": "IV. Quelques dérivés du benzène",
+     "lines": [
+      "Toluène C₆H₅−CH₃ ; phénol C₆H₅−OH ; acide benzoïque C₆H₅−COOH ; aniline (phénylamine) C₆H₅−NH₂.",
+      "Trinitrotoluène (TNT) C₇H₅N₃O₆ : les dérivés polynitrés sont des explosifs."
+     ],
+     "fig": {
+      "page": 60,
+      "rect": [
+       0.05,
+       0.74,
+       0.9,
+       0.97
+      ],
+      "caption": "Le trinitrotoluène (TNT)"
+     }
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Benzène C₆H₆ : plan, six électrons délocalisés.",
+      "Il donne surtout des substitutions (Cl₂/FeCl₃, nitration, sulfonation), plus difficilement des additions."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Écrire la nitration du benzène et calculer la masse de nitrobenzène obtenue à partir de 39 g de benzène (rendement 100 %).",
+      "Solution : C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O ; n = 39/78 = 0,5 mol ⇒ m = 0,5 × 123 = 61,5 g."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel volume de benzène (ρ = 0,9 kg·L⁻¹) faut-il pour obtenir 100 g de paradichlorobenzène (M = 147 g·mol⁻¹) avec un rendement de 80 % ?",
+      "Solution : n = 100/147 ≈ 0,68 mol ; n(benzène) = 0,68/0,8 ≈ 0,85 mol ⇒ m ≈ 66,3 g ⇒ V = 66,3/900 ≈ 0,0737 L ≈ 73,7 mL."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calculer le volume de CO₂ (V_m = 25 L·mol⁻¹) produit par la combustion de 7,8 g de benzène.",
+      "Solution : n = 0,1 mol ⇒ n(CO₂) = 0,6 mol ⇒ V = 15 L."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 65, ex. 1 (1, 2)",
+     "q": "1) Le benzène se prête surtout aux réactions : d’addition, de substitution, ou à toutes les réactions ? 2) La nitration du benzène donne de l’eau et un composé de masse molaire : 123, 168 ou 120 g/mol ?",
+     "a": "1) De substitution (le cycle aromatique est stable ; les additions sont difficiles).\n2) C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O ; M(C₆H₅NO₂) = 123 g/mol."
+    },
+    {
+     "k": "book",
+     "src": "p. 65, ex. 2",
+     "q": "Combien de composés différents peuvent être appelés dichlorobenzène ? trichlorobenzène ? tétrachlorobenzène ?",
+     "a": "Trois dans chaque cas : dichloro 1,2 ; 1,3 ; 1,4 (ortho, méta, para) ; trichloro 1,2,3 ; 1,2,4 ; 1,3,5 ; tétrachloro 1,2,3,4 ; 1,2,3,5 ; 1,2,4,5."
+    },
+    {
+     "k": "book",
+     "src": "p. 65, ex. 3",
+     "q": "On réalise la bromation de 3 g de benzène (catalyseur FeBr₃, dibrome en excès) avec un rendement de 80 %. Quantité de monobromobenzène obtenue (en mol et en g) ?",
+     "a": "n(C₆H₆) = 3/78 ≈ 3,85 × 10⁻² mol ; n(C₆H₅Br) = 0,80 × 3,85 × 10⁻² ≈ 3,08 × 10⁻² mol ; M = 157 g/mol ⇒ m ≈ 4,8 g."
+    },
+    {
+     "k": "book",
+     "src": "p. 65, ex. 4",
+     "q": "On fait réagir 2 g de phénol avec 8 g de dibrome ; il se forme du 2,4,6-tribromophénol (réaction totale). Quantité de dérivé bromé obtenu ?",
+     "a": "C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr. n(phénol) = 2/94 ≈ 2,13 × 10⁻² mol ; n(Br₂) = 8/160 = 5,0 × 10⁻² mol < 3 × 2,13 × 10⁻² : le dibrome est limitant. n = 5,0 × 10⁻²/3 ≈ 1,67 × 10⁻² mol ; M = 331 g/mol ⇒ m ≈ 5,5 g."
+    },
+    {
+     "k": "book",
+     "src": "p. 65, ex. 5",
+     "q": "On fait passer 1 g de benzène vapeur avec du dihydrogène sur un catalyseur ; le produit, brûlé dans un excès de dioxygène, donne 1 g d’eau. a) Masse de CO₂ obtenue. b) Masse de benzène ayant réagi. c) Rendement.",
+     "a": "C₆H₆ + 3H₂ → C₆H₁₂ puis C₆H₁₂ + 9O₂ → 6CO₂ + 6H₂O.\na) n(H₂O) = 1/18 ≈ 5,56 × 10⁻² mol = n(CO₂) ⇒ m(CO₂) ≈ 2,44 g.\nb) n(C₆H₁₂) = 9,26 × 10⁻³ mol = n(benzène ayant réagi) ⇒ 0,72 g.\nc) Rendement ≈ 72 %."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Écrire l’équation de la chloration du benzène à la lumière (addition) et celle en présence de chlorure d’aluminium (substitution). Nommer les produits.",
+     "a": "Addition : C₆H₆ + 3Cl₂ → C₆H₆Cl₆ (hexachlorocyclohexane). Substitution : C₆H₆ + Cl₂ → C₆H₅Cl + HCl (chlorobenzène)."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Le toluène (méthylbenzène) sert à fabriquer le TNT (trinitrotoluène) par trinitration.\n1) Écrire l’équation de la réaction (C₆H₅CH₃ + 3HNO₃).\n2) Quelle masse de TNT obtient-on à partir de 46 kg de toluène avec un rendement de 90 % ?",
+     "a": "1) C₆H₅CH₃ + 3HNO₃ → C₆H₂(NO₂)₃CH₃ + 3H₂O.\n2) n(toluène) = 46 000/92 = 500 mol ; n(TNT) = 450 mol ; M = 227 g/mol ⇒ m ≈ 102 kg."
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre V : Fonctions oxygénées et amines",
+   "match": [
+    "Fonctions oxygénées et amines"
+   ],
+   "pages": [
+    67,
+    73
+   ],
+   "objectives": [
+    "Reconnaître alcools, aldéhydes, cétones, acides carboxyliques, esters et amines.",
+    "Nommer ces composés.",
+    "Déterminer la classe d’un alcool ou d’une amine."
+   ],
+   "intro": "L’alcool à 90°, le vinaigre et l’acétone ont tous de l’oxygène. Qu’est-ce qui les différencie ?",
+   "summary": "Alcool : groupe hydroxyle –OH porté par un carbone tétragonal ; formule CnH2n+2O ; nom : alcane → « ol » avec l’indice du carbone fonctionnel ; classe primaire (carbone lié à au plus un carbone), secondaire (deux), tertiaire (trois). Aldéhyde : groupe –CHO en bout de chaîne, CnH2nO, suffixe « al » (méthanal, éthanal, propanal). Cétone : groupe carbonyle C=O lié à deux groupes alkyles, CnH2nO, suffixe « one » avec indice (propanone). Acide carboxylique : –COOH, suffixe « oïque ». Amines : dérivées de NH₃ par substitution de H par des groupes alkyles ; formule CnH2n+3N ; primaires (–NH₂), secondaires (–NH–), tertiaires ; nom : alkylamine ou alcanamine (méthylamine, éthanamine, propan-1-amine).",
+   "points": [
+    "Alcool R–OH : suffixe « ol » ; classes I, II, III.",
+    "Aldéhyde R–CHO : « al ».",
+    "Cétone R–CO–R’ : « one ».",
+    "Acide R–COOH : « oïque ».",
+    "Amine : dérivée de NH₃ ; classes."
+   ],
+   "application": {
+    "q": "Classe du propan-2-ol ?",
+    "a": "Secondaire : le carbone porteur de –OH est lié à deux carbones."
+   },
+   "applications": [
+    {
+     "q": "Nommer CH₃–CH₂–CHO.",
+     "a": "Propanal."
+    },
+    {
+     "q": "Classe de (CH₃)₂NH ?",
+     "a": "Amine secondaire (N-méthylméthanamine)."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Le vinaigre, l’alcool de pharmacie, le dissolvant pour vernis et l’odeur de la banane correspondent à des familles chimiques différentes. Comment les reconnaître ?"
+     ]
+    },
+    {
+     "h": "I. Alcools R−OH",
+     "lines": [
+      "Groupe hydroxyle −OH sur un carbone tétragonal ; formule brute CₙH₂ₙ₊₂O.",
+      "Nom : alcane avec le suffixe « -ol » et l’indice du carbone fonctionnel (propan-2-ol).",
+      "Classes : primaire R−CH₂OH ; secondaire R−CHOH−R’ ; tertiaire R−C(OH)(R’)−R’’."
+     ]
+    },
+    {
+     "h": "Groupes fonctionnels",
+     "lines": [],
+     "table": [
+      [
+       "Famille",
+       "Groupe",
+       "Suffixe",
+       "Exemple"
+      ],
+      [
+       "Alcool",
+       "–OH",
+       "-ol",
+       "éthanol CH₃–CH₂OH"
+      ],
+      [
+       "Aldéhyde",
+       "–CHO",
+       "-al",
+       "éthanal CH₃–CHO"
+      ],
+      [
+       "Cétone",
+       "–CO–",
+       "-one",
+       "propanone CH₃–CO–CH₃"
+      ],
+      [
+       "Acide",
+       "–COOH",
+       "acide -oïque",
+       "acide éthanoïque"
+      ],
+      [
+       "Amine",
+       "–NH₂",
+       "-amine",
+       "méthylamine CH₃–NH₂"
+      ]
+     ]
+    },
+    {
+     "h": "II. Composés carbonylés et acides",
+     "lines": [
+      "Aldéhyde R−CHO (CₙH₂ₙO) : suffixe « -al », toujours en bout de chaîne (méthanal HCHO, éthanal CH₃CHO, propanal).",
+      "Cétone R−CO−R’ (R et R’ alkyles, CₙH₂ₙO) : suffixe « -one » avec indice (propanone CH₃−CO−CH₃).",
+      "Acide carboxylique R−COOH (CₙH₂ₙO₂) : « acide …oïque » (acide éthanoïque CH₃COOH)."
+     ]
+    },
+    {
+     "h": "III. Éther-oxydes et esters",
+     "lines": [
+      "Éther-oxyde R−O−R’ (CₙH₂ₙ₊₂O) : préfixe « alkoxy » + nom de la chaîne la plus longue : CH₃−O−C₃H₇ : 1-méthoxypropane ; C₂H₅−O−C₂H₅ : éthoxyéthane.",
+      "Ester R−COO−R’ (CₙH₂ₙO₂) : « …oate de …yle » : H−COO−C₂H₅ : méthanoate d’éthyle ; CH₃−COO−C₂H₅ : éthanoate d’éthyle."
+     ]
+    },
+    {
+     "h": "IV. Les amines",
+     "lines": [
+      "Dérivées de l’ammoniac NH₃ en remplaçant des H par des groupes alkyles ; formule brute CₙH₂ₙ₊₃N.",
+      "Primaire R−NH₂ : méthylamine (méthanamine) CH₃NH₂ ; propan-1-amine.",
+      "Secondaire R−NH−R’ : CH₃−NH−CH₃ : N-méthylméthanamine (diméthylamine).",
+      "Tertiaire R−N(R’)−R’’ : (CH₃)₃N : N,N-diméthylméthanamine (triméthylamine)."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "−OH : -ol ; −CHO : -al ; −CO− : -one ; −COOH : acide …oïque.",
+      "−O− : alkoxy… ; −COO− : …oate de …yle ; −NH₂ : -amine."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Donner la fonction et le nom : a) CH₃−CH₂−CH₂−CH₂OH ; b) C₂H₅−O−C₃H₇ ; c) CH₃−CH₂−CH(CH₃)−CHO.",
+      "Solution : a) alcool, butan-1-ol ; b) éther-oxyde, 1-éthoxypropane ; c) aldéhyde, 2-méthylbutanal."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Même question : a) CH₃−CO−CH₂−CH₂−CH₃ ; b) CH₃−CH₂−CH₂−COOH ; c) CH₃−CH₂−COO−CH₃.",
+      "Solution : a) cétone, pentan-2-one ; b) acide carboxylique, acide butanoïque ; c) ester, propanoate de méthyle."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Nommer et classer les amines : a) CH₃−CH₂−NH₂ ; b) CH₃−NH−CH₂−CH₃ ; c) (CH₃)₂N−C₂H₅.",
+      "Solution : a) éthanamine, primaire ; b) N-méthyléthanamine, secondaire ; c) N,N-diméthyléthanamine, tertiaire."
+     ]
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre V : Isomérie",
+   "match": [
+    "Isomérie"
+   ],
+   "pages": [
+    74,
+    78
+   ],
+   "objectives": [
+    "Définir l’isomérie de constitution (chaîne, position, fonction).",
+    "Définir la stéréo-isomérie (énantiomères, Z/E).",
+    "Repérer un carbone asymétrique."
+   ],
+   "intro": "Pourquoi nos deux mains, pourtant semblables, ne se superposent-elles pas ?",
+   "summary": "Deux molécules sont isomères si elles ont la même formule brute mais des formules développées ou semi-développées différentes ; elles ont des propriétés différentes. Isomérie de constitution : de chaîne (butane / méthylpropane), de position (propan-1-ol / propan-2-ol), de fonction (éthanol / méthoxyméthane ; aldéhyde / cétone). Stéréo-isomérie : même enchaînement mais disposition spatiale différente. Énantiomères : images l’un de l’autre dans un miroir, non superposables ; la molécule est chirale, à cause d’un carbone asymétrique C* lié à quatre groupes différents (acide lactique CH₃–C*H(OH)–COOH). Diastéréoisomères Z/E : rotation impossible autour de la double liaison ; Z si les H (ou groupes prioritaires) sont du même côté, E s’ils sont de part et d’autre.",
+   "points": [
+    "Isomères : même formule brute.",
+    "Constitution : chaîne, position, fonction.",
+    "Énantiomères : images miroir non superposables.",
+    "C* : quatre groupes différents.",
+    "Z / E autour de C=C."
+   ],
+   "application": {
+    "q": "L’acide lactique est-il chiral ?",
+    "a": "Oui : son carbone central porte CH₃, H, OH et COOH (carbone asymétrique)."
+   },
+   "applications": [
+    {
+     "q": "Le propanal et la propanone sont-ils isomères ?",
+     "a": "Oui (C₃H₆O) : isomérie de fonction."
+    },
+    {
+     "q": "Le 2-chlorobutane a-t-il un carbone asymétrique ?",
+     "a": "Oui : C2 porte H, Cl, CH₃ et C₂H₅."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "L’éthanol et le méthoxyméthane ont la même formule C₂H₆O ; pourtant l’un est un liquide qu’on boit et l’autre un gaz. Comment est-ce possible ?"
+     ]
+    },
+    {
+     "h": "I. Définition",
+     "lines": [
+      "Des isomères ont la même formule brute mais des formules semi-développées ou des structures spatiales différentes ; leurs propriétés sont différentes."
+     ]
+    },
+    {
+     "h": "II. Isomérie de constitution",
+     "lines": [
+      "De chaîne : squelette carboné différent. C₄H₁₀ : butane et méthylpropane ; C₄H₁₀O : butan-1-ol et 2-méthylpropan-1-ol.",
+      "De position : même chaîne, groupe fonctionnel à une autre place. C₃H₈O : propan-1-ol et propan-2-ol.",
+      "De fonction : groupes fonctionnels différents. C₂H₆O : éthanol CH₃−CH₂−OH (alcool) et méthoxyméthane CH₃−O−CH₃ (éther-oxyde)."
+     ]
+    },
+    {
+     "h": "Types d’isomérie",
+     "lines": [],
+     "table": [
+      [
+       "Type",
+       "Exemple"
+      ],
+      [
+       "de chaîne",
+       "butane / méthylpropane"
+      ],
+      [
+       "de position",
+       "propan-1-ol / propan-2-ol"
+      ],
+      [
+       "de fonction",
+       "éthanol / méthoxyméthane"
+      ],
+      [
+       "Z / E",
+       "(Z)-but-2-ène / (E)-but-2-ène"
+      ],
+      [
+       "énantiomères",
+       "deux formes de l’acide lactique"
+      ]
+     ]
+    },
+    {
+     "h": "III. Stéréo-isomérie de conformation",
+     "lines": [
+      "Même formule plane, structures spatiales différentes obtenues par rotation autour des liaisons simples (ex. éthane éclipsé et décalé, projection de Newman).",
+      "Ce sont des conformations d’une même molécule, non isolables."
+     ],
+     "fig": {
+      "page": 75,
+      "rect": [
+       0.05,
+       0.47,
+       0.9,
+       0.88
+      ],
+      "caption": "Conformations éclipsée et décalée de l’éthane"
+     }
+    },
+    {
+     "h": "IV. Stéréo-isomérie de configuration",
+     "lines": [
+      "Énantiomères : images l’une de l’autre dans un miroir, non superposables ; molécule chirale grâce à un carbone asymétrique C* (4 groupes différents). Ex. : acide lactique CH₃−C*H(OH)−COOH.",
+      "Diastéréo-isomères Z/E : autour d’une double liaison portant deux groupes différents sur chaque carbone ; Z : H du même côté, E : de part et d’autre ((2Z)- et (2E)-but-2-ène)."
+     ],
+     "fig": {
+      "page": 76,
+      "rect": [
+       0.05,
+       0.17,
+       0.8,
+       0.52
+      ],
+      "caption": "Deux énantiomères, images l’un de l’autre dans un miroir"
+     }
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Constitution : chaîne, position, fonction.",
+      "Configuration : énantiomères (C*) et isomères Z/E ; conformation : rotation autour des liaisons simples."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Écrire et nommer les isomères de formule C₃H₈O ; préciser le type d’isomérie.",
+      "Solution : propan-1-ol et propan-2-ol (position) ; méthoxyéthane CH₃−O−C₂H₅ (fonction)."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Le butan-2-ol CH₃−CHOH−CH₂−CH₃ possède-t-il un carbone asymétrique ?",
+      "Solution : oui, le carbone 2 porte H, OH, CH₃ et C₂H₅ (quatre groupes différents) : la molécule existe sous deux formes énantiomères."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Le but-1-ène et le but-2-ène présentent-ils l’isomérie Z/E ?",
+      "Solution : but-1-ène CH₂=CH−C₂H₅ : non (le carbone 1 porte deux H) ; but-2-ène CH₃−CH=CH−CH₃ : oui, (Z) et (E)."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 77, ex. 1 (1, 2, 3)",
+     "q": "Formules semi-développées de : acide 2-méthylbutanoïque ; acide 3-chloropropanoïque ; 3-méthylpentanal ; 2-méthylpropanal ; hexan-3-one ; 3-méthylbutan-2-one.",
+     "a": "CH₃–CH₂–CH(CH₃)–COOH ; Cl–CH₂–CH₂–COOH ; CH₃–CH₂–CH(CH₃)–CH₂–CHO ; CH₃–CH(CH₃)–CHO ; CH₃–CH₂–CO–CH₂–CH₂–CH₃ ; CH₃–CO–CH(CH₃)–CH₃."
+    },
+    {
+     "k": "book",
+     "src": "p. 77, ex. 1 (4, 5)",
+     "q": "Formules semi-développées de : éthanoate de propyle ; propanoate d’éthyle ; 1-méthoxypropane ; 2-éthoxybutane.",
+     "a": "CH₃–COO–CH₂–CH₂–CH₃ ; CH₃–CH₂–COO–CH₂–CH₃ ; CH₃–O–CH₂–CH₂–CH₃ ; CH₃–CH₂–O–CH(CH₃)–CH₂–CH₃."
+    },
+    {
+     "k": "book",
+     "src": "p. 77, ex. 2",
+     "q": "Donner les formules et les noms des 7 isomères de formule C₄H₁₀O et les grouper par fonction.",
+     "a": "Alcools : butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol, 2-méthylpropan-2-ol. Éthers-oxydes : 1-méthoxypropane, 2-méthoxypropane, éthoxyéthane."
+    },
+    {
+     "k": "book",
+     "src": "p. 77, ex. 3",
+     "q": "Donner les formules et les noms des 7 aldéhydes et cétones isomères de formule C₅H₁₀O.",
+     "a": "Aldéhydes : pentanal, 2-méthylbutanal, 3-méthylbutanal, 2,2-diméthylpropanal. Cétones : pentan-2-one, pentan-3-one, 3-méthylbutan-2-one."
+    },
+    {
+     "k": "book",
+     "src": "p. 77, remarque",
+     "q": "Écrire et nommer les deux stéréo-isomères du but-2-ène. Quelle condition faut-il pour qu’un alcène présente cette isomérie ?",
+     "a": "(2Z)-but-2-ène (les deux CH₃ du même côté de la double liaison) et (2E)-but-2-ène (de part et d’autre). Chaque carbone de la double liaison doit porter deux groupes différents."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Les composés C₂H₆O peuvent être l’éthanol ou le méthoxyméthane. Quel type d’isomérie ? Comment les distinguer ?",
+     "a": "Isomérie de fonction (alcool / éther-oxyde). L’éthanol réagit avec le sodium (dégagement de H₂) et est liquide à 20 °C ; le méthoxyméthane est un gaz qui ne réagit pas avec le sodium."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Un parfumeur dispose d’un composé de formule C₄H₈O₂ à odeur fruitée, issu de la réaction d’un acide et d’un alcool.\n1) Quelle est sa fonction ?\n2) Écrire les formules et les noms des quatre esters de formule C₄H₈O₂.",
+     "a": "1) Un ester.\n2) Méthanoate de propyle HCOO–CH₂–CH₂–CH₃ ; méthanoate d’isopropyle HCOO–CH(CH₃)₂ ; éthanoate d’éthyle CH₃COO–C₂H₅ ; propanoate de méthyle C₂H₅COO–CH₃."
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre VI : Oxydoréduction — définitions et couples",
+   "match": [
+    "Oxydoréduction — définitions et couples"
+   ],
+   "pages": [
+    79,
+    89
+   ],
+   "objectives": [
+    "Connaître les métaux et leurs ions.",
+    "Définir oxydant, réducteur, oxydation, réduction et couple rédox.",
+    "Écrire des demi-équations et l’équation-bilan ; utiliser les nombres d’oxydation."
+   ],
+   "intro": "Une lame de zinc plongée dans l’acide chlorhydrique se recouvre de bulles et disparaît. Que deviennent les atomes de zinc ?",
+   "summary": "Les métaux sont formés d’atomes ordonnés (structure cristalline) avec des électrons libres responsables des conductibilités électrique et thermique ; ils donnent des cations Mⁿ⁺. Réaction entre le zinc et l’acide chlorhydrique : Zn + 2 H⁺ → Zn²⁺ + H₂ : le zinc perd des électrons. Un réducteur est une espèce capable de céder des électrons, un oxydant une espèce capable d’en capter ; une oxydation est une perte d’électrons, une réduction un gain ; une réaction d’oxydoréduction est un transfert d’électrons du réducteur d’un couple vers l’oxydant d’un autre. Un couple oxydant/réducteur s’écrit Ox/Red avec la demi-équation Ox + n e⁻ ⇄ Red. Nombre d’oxydation : un élément est oxydé si son n.o. augmente, réduit s’il diminue.",
+   "points": [
+    "Réducteur : cède des électrons ; oxydant : en capte.",
+    "Oxydation = perte d’électrons ; réduction = gain.",
+    "Couple Ox/Red : Ox + n e⁻ ⇄ Red.",
+    "Équation-bilan : combiner deux demi-équations (mêmes électrons).",
+    "n.o. augmente : oxydation."
+   ],
+   "application": {
+    "q": "Écrire l’équation de la réaction entre Fe et Cu²⁺.",
+    "a": "Fe → Fe²⁺ + 2 e⁻ ; Cu²⁺ + 2 e⁻ → Cu ⇒ Cu²⁺ + Fe → Fe²⁺ + Cu."
+   },
+   "applications": [
+    {
+     "q": "Dans Cu²⁺ + Zn → Cu + Zn²⁺, quel est l’oxydant ?",
+     "a": "Cu²⁺ (il est réduit)."
+    },
+    {
+     "q": "Demi-équation du couple Ag⁺/Ag ?",
+     "a": "Ag⁺ + e⁻ ⇄ Ag."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Un clou en fer plongé dans une solution bleue de sulfate de cuivre se couvre de cuivre rouge. Que se passe-t-il entre le fer et les ions cuivre ?"
+     ]
+    },
+    {
+     "h": "I. Métaux et ions métalliques",
+     "lines": [
+      "Les métaux conduisent l’électricité et la chaleur grâce à leurs électrons libres ; ils ont une structure cristalline et un éclat métallique.",
+      "Ils perdent facilement des électrons pour donner des cations : Fe²⁺, Fe³⁺, Cu²⁺, Zn²⁺, Ag⁺, Al³⁺, Na⁺… (métaux électropositifs).",
+      "Tests (soude) : Cu²⁺ précipité bleu ; Fe²⁺ précipité vert ; Fe³⁺ précipité rouille ; Zn²⁺ précipité blanc soluble dans un excès."
+     ]
+    },
+    {
+     "h": "II. Deux expériences",
+     "lines": [
+      "Zinc + acide chlorhydrique : dégagement de H₂ (détonation à la flamme) et formation d’ions Zn²⁺ : Zn → Zn²⁺ + 2e⁻ ; 2H⁺ + 2e⁻ → H₂ ; bilan : Zn + 2H⁺ → Zn²⁺ + H₂.",
+      "Cuivre + nitrate d’argent : dépôt d’argent et solution bleue : Cu → Cu²⁺ + 2e⁻ ; Ag⁺ + e⁻ → Ag ; bilan : Cu + 2Ag⁺ → Cu²⁺ + 2Ag."
+     ],
+     "fig": {
+      "page": 82,
+      "rect": [
+       0.6,
+       0.06,
+       0.93,
+       0.22
+      ],
+      "caption": "Action de l’acide chlorhydrique sur le zinc"
+     }
+    },
+    {
+     "h": "III. Définitions",
+     "lines": [
+      "Oxydoréduction : réaction avec transfert d’électrons du réducteur vers l’oxydant.",
+      "Réducteur : espèce qui cède des électrons ; oxydant : espèce qui capte des électrons.",
+      "Oxydation : perte d’électrons ; réduction : gain d’électrons."
+     ]
+    },
+    {
+     "h": "IV. Nombre d’oxydation (n.o.)",
+     "lines": [
+      "Électronégativité : tendance d’un atome à attirer les électrons d’une liaison (échelle de Pauling : F 4 ; O 3,5 ; Cl 3,2 ; N 3 ; H 2,2).",
+      "Règles : n.o.(H) = +I ; n.o.(O) = −II ; corps simple : 0 ; ion monoatomique : sa charge ; somme des n.o. = charge de l’espèce (0 pour une molécule).",
+      "Oxydation : le n.o. d’un élément augmente ; réduction : il diminue.",
+      "Dans une réaction rédox, la diminution totale des n.o. de l’oxydant égale l’augmentation totale des n.o. du réducteur."
+     ]
+    },
+    {
+     "h": "V. Couple oxydant/réducteur",
+     "lines": [
+      "Un oxydant et le réducteur conjugué forment un couple Ox/Red : Ox + n e⁻ ⇄ Red. Ex. Cu²⁺/Cu ; Zn²⁺/Zn ; H⁺/H₂ ; Fe³⁺/Fe²⁺.",
+      "Demi-équation : équilibrer l’élément, puis O avec H₂O, H avec H⁺, enfin les charges avec e⁻ : MnO₄⁻ + 8H⁺ + 5e⁻ ⇄ Mn²⁺ + 4H₂O.",
+      "Équation-bilan : combiner deux demi-équations pour que les électrons s’éliminent."
+     ]
+    },
+    {
+     "h": "Vocabulaire",
+     "lines": [],
+     "table": [
+      [
+       "Terme",
+       "Définition"
+      ],
+      [
+       "Oxydant",
+       "capte des électrons"
+      ],
+      [
+       "Réducteur",
+       "cède des électrons"
+      ],
+      [
+       "Oxydation",
+       "perte d’électrons (n.o. augmente)"
+      ],
+      [
+       "Réduction",
+       "gain d’électrons (n.o. diminue)"
+      ]
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Réducteur cède des e⁻ (s’oxyde) ; oxydant capte des e⁻ (se réduit).",
+      "Ox + n e⁻ ⇄ Red ; n.o. ↗ = oxydation, n.o. ↘ = réduction."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Calculer le n.o. du manganèse dans MnO₄⁻ et du chrome dans Cr₂O₇²⁻.",
+      "Solution : x + 4(−2) = −1 ⇒ x = +VII ; 2x + 7(−2) = −2 ⇒ x = +VI."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Écrire les demi-équations et le bilan de la réaction entre le fer et les ions Cu²⁺.",
+      "Solution : Fe → Fe²⁺ + 2e⁻ ; Cu²⁺ + 2e⁻ → Cu ; bilan : Fe + Cu²⁺ → Fe²⁺ + Cu (le fer est oxydé, Cu²⁺ est réduit)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On plonge 1,3 g de zinc dans un excès d’acide chlorhydrique. Calculer le volume de H₂ dégagé (M(Zn) = 65 g·mol⁻¹, V_m = 24 L·mol⁻¹).",
+      "Solution : n(Zn) = 0,02 mol = n(H₂) ⇒ V = 0,02 × 24 = 0,48 L."
+     ]
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre VI : Classification des couples et prévision des réactions",
+   "match": [
+    "Classification des couples et prévision des réactions"
+   ],
+   "pages": [
+    90,
+    99
+   ],
+   "objectives": [
+    "Comparer la force de deux couples ion métallique/métal par l’expérience.",
+    "Établir une classification qualitative.",
+    "Prévoir une réaction naturelle avec la règle du gamma."
+   ],
+   "intro": "Une lame de fer dans une solution de sulfate de cuivre se couvre de cuivre. Une lame de cuivre dans une solution de sulfate de fer ne change pas. Pourquoi ?",
+   "summary": "Lame de fer dans CuSO₄ : la solution bleue se décolore et du cuivre se dépose : Cu²⁺ + Fe → Fe²⁺ + Cu ; le fer a réduit Cu²⁺. Lame de cuivre dans FeSO₄ : aucune réaction. Donc Cu²⁺ est un oxydant plus fort que Fe²⁺ et Fe un réducteur plus fort que Cu. On classe ainsi les couples ion métallique/métal sur un axe (oxydants à gauche, réducteurs à droite, pouvoir oxydant croissant vers le haut). Une réaction d’oxydoréduction est naturelle (spontanée) si elle a lieu entre l’oxydant le plus fort et le réducteur le plus fort, pour donner l’oxydant le plus faible et le réducteur le plus faible : c’est la règle du gamma (γ).",
+   "points": [
+    "Expérience Fe / Cu²⁺ : dépôt de cuivre.",
+    "Cu²⁺ oxydant plus fort que Fe²⁺.",
+    "Classification sur un axe vertical.",
+    "Règle du gamma : oxydant fort + réducteur fort."
+   ],
+   "application": {
+    "q": "Une lame de zinc réagit-elle avec Cu²⁺ ?",
+    "a": "Oui : Cu²⁺ est un oxydant plus fort que Zn²⁺ ⇒ Cu²⁺ + Zn → Cu + Zn²⁺."
+   },
+   "applications": [
+    {
+     "q": "Le cuivre réagit-il avec l’acide chlorhydrique ?",
+     "a": "Non : H⁺ est un oxydant plus faible que Cu²⁺."
+    },
+    {
+     "q": "Le fer réagit-il avec les ions Ag⁺ ?",
+     "a": "Oui : 2 Ag⁺ + Fe → 2 Ag + Fe²⁺."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Le fer réagit avec les ions cuivre, mais le cuivre ne réagit pas avec les ions fer. Comment prévoir qu’une réaction rédox aura lieu ?"
+     ]
+    },
+    {
+     "h": "I. Comparaison de deux couples",
+     "lines": [
+      "Fer dans CuSO₄ : dépôt de cuivre, la solution se décolore : Cu²⁺ + Fe → Fe²⁺ + Cu.",
+      "Cuivre dans FeSO₄ : aucune réaction.",
+      "Le fer est plus réducteur que le cuivre ; Cu²⁺ est plus oxydant que Fe²⁺.",
+      "Plus l’oxydant d’un couple est fort, plus son réducteur conjugué est faible."
+     ]
+    },
+    {
+     "h": "II. Classification électrochimique",
+     "lines": [
+      "Un métal M₁ est plus réducteur que M₂ s’il réagit avec les ions M₂ⁿ⁺.",
+      "Couple H⁺/H₂ : 2H⁺ + 2e⁻ ⇄ H₂. Les ions H⁺ oxydent Pb, Ni, Fe, Zn, Al, Mg… mais pas Cu, Ag, Hg, Pt, Au.",
+      "Classement (pouvoir oxydant croissant vers le haut) : … Mg²⁺/Mg, Al³⁺/Al, Zn²⁺/Zn, Fe²⁺/Fe, Ni²⁺/Ni, Pb²⁺/Pb, H⁺/H₂, Cu²⁺/Cu, Ag⁺/Ag, Au³⁺/Au."
+     ],
+     "fig": {
+      "page": 91,
+      "rect": [
+       0.57,
+       0.5,
+       0.93,
+       0.88
+      ],
+      "caption": "Classification électrochimique des couples ion métallique/métal"
+     }
+    },
+    {
+     "h": "Exemple de classification",
+     "lines": [],
+     "table": [
+      [
+       "Oxydant",
+       "Réducteur"
+      ],
+      [
+       "Ag⁺",
+       "Ag"
+      ],
+      [
+       "Cu²⁺",
+       "Cu"
+      ],
+      [
+       "H⁺",
+       "H₂"
+      ],
+      [
+       "Fe²⁺",
+       "Fe"
+      ],
+      [
+       "Zn²⁺",
+       "Zn"
+      ]
+     ]
+    },
+    {
+     "h": "III. Prévision des réactions : règle du gamma",
+     "lines": [
+      "La réaction naturelle se fait entre l’oxydant le plus fort et le réducteur le plus fort ; elle donne l’oxydant et le réducteur les plus faibles.",
+      "Placer les deux couples sur l’axe (oxydant le plus fort en haut, oxydants à gauche) ; le tracé en forme de γ donne les réactifs (branche descendante) et les produits.",
+      "Exemple : Cu²⁺/Cu au-dessus de Fe²⁺/Fe ⇒ Cu²⁺ + Fe → Fe²⁺ + Cu."
+     ],
+     "fig": {
+      "page": 92,
+      "rect": [
+       0.62,
+       0.11,
+       0.86,
+       0.36
+      ],
+      "caption": "Règle du gamma"
+     }
+    },
+    {
+     "h": "IV. Dosage d’oxydoréduction (manganimétrie)",
+     "lines": [
+      "On dose les ions Fe²⁺ (bécher, milieu acide) par le permanganate MnO₄⁻ violet (burette).",
+      "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O ; Fe²⁺ → Fe³⁺ + e⁻ (× 5).",
+      "Bilan : 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.",
+      "Équivalence : la première goutte de MnO₄⁻ en excès donne une teinte rose persistante ; n(Fe²⁺) = 5 n(MnO₄⁻) ⇒ C₁V₁ = 5 C₂V₂.",
+      "En général : n₂·C_ox·V_ox = n₁·C_red·V_red (n : nombres d’électrons échangés)."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Oxydant fort ↔ réducteur conjugué faible.",
+      "Règle du gamma : oxydant le plus fort + réducteur le plus fort.",
+      "Dosage Fe²⁺/MnO₄⁻ : C(Fe²⁺)·V = 5·C(MnO₄⁻)·V_E."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Une lame de zinc est plongée dans une solution de sulfate de cuivre. Y a-t-il réaction ? Écrire le bilan.",
+      "Solution : Zn est plus réducteur que Cu (Zn²⁺/Zn plus bas) : Cu²⁺ + Zn → Zn²⁺ + Cu ; dépôt de cuivre, la solution se décolore."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Un acide chlorhydrique attaque-t-il l’argent ? le magnésium ?",
+      "Solution : l’argent est au-dessus de H⁺/H₂ : pas de réaction ; le magnésium est en dessous : Mg + 2H⁺ → Mg²⁺ + H₂."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On dose V₁ = 20 mL d’une solution de Fe²⁺ ; l’équivalence est obtenue pour V₂ = 12 mL de MnO₄⁻ à 0,02 mol·L⁻¹. Calculer C₁.",
+      "Solution : C₁ = 5 C₂V₂/V₁ = 5 × 0,02 × 12/20 = 0,06 mol·L⁻¹."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 96, ex. 1",
+     "q": "Peut-on décolorer une solution de sulfate de cuivre II en y versant de la poudre d’argent ? de la poudre de zinc ? Justifier.",
+     "a": "Argent : non, Ag est un réducteur plus faible que Cu (l’ion Cu²⁺ ne peut pas oxyder Ag). Zinc : oui, Zn + Cu²⁺ → Zn²⁺ + Cu ; les ions Cu²⁺ (bleus) disparaissent."
+    },
+    {
+     "k": "book",
+     "src": "p. 96, ex. 2",
+     "q": "Une goutte de chlorure de mercure II déposée sur une plaque de cuivre donne un dépôt gris. Équation et conclusion.",
+     "a": "Hg²⁺ + Cu → Hg + Cu²⁺. Le cuivre est un réducteur plus fort que le mercure : Hg²⁺/Hg est placé au-dessus de Cu²⁺/Cu dans la classification."
+    },
+    {
+     "k": "book",
+     "src": "p. 96, ex. 3",
+     "q": "2Na + 2H₂O → 2Na⁺ + 2HO⁻ + H₂. Est-ce une oxydoréduction ? Rôles du sodium et de l’eau ?",
+     "a": "Oui : le sodium perd des électrons (Na → Na⁺ + e⁻), c’est le réducteur ; l’eau en gagne (2H₂O + 2e⁻ → H₂ + 2HO⁻), c’est l’oxydant."
+    },
+    {
+     "k": "book",
+     "src": "p. 96, ex. 4 et 5",
+     "q": "1) Former les couples avec : Zn²⁺, Pb²⁺, Cr³⁺, Hg, Cu, Pb, Cr, Zn et écrire leurs demi-équations. 2) Oxydant et réducteur de : a) 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ ; b) Fe²⁺ + Ce⁴⁺ → Fe³⁺ + Ce³⁺ ; c) Au³⁺ + 3Ag → Au + 3Ag⁺ ; d) 2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻.",
+     "a": "1) Zn²⁺ + 2e⁻ ⇌ Zn ; Pb²⁺ + 2e⁻ ⇌ Pb ; Cr³⁺ + 3e⁻ ⇌ Cr ; Hg²⁺ + 2e⁻ ⇌ Hg et Cu²⁺ + 2e⁻ ⇌ Cu (Hg²⁺ et Cu²⁺ n’étaient pas dans la liste, il faut les ajouter pour former ces couples).\n2) a) Oxydant Fe³⁺, réducteur I⁻. b) Oxydant Ce⁴⁺, réducteur Fe²⁺. c) Oxydant Au³⁺, réducteur Ag. d) Oxydant S₂O₈²⁻, réducteur Fe²⁺."
+    },
+    {
+     "k": "book",
+     "src": "p. 96, ex. 6",
+     "q": "Couples Cu²⁺/Cu, Fe²⁺/Fe, Zn²⁺/Zn, Ag⁺/Ag. Un fil de cuivre se recouvre d’argent dans le nitrate d’argent ; un fil de fer se recouvre de cuivre dans le sulfate de cuivre ; les ions Fe²⁺ réagissent avec le zinc. Classer ces couples.",
+     "a": "Ag⁺ oxyde Cu ; Cu²⁺ oxyde Fe ; Fe²⁺ oxyde Zn. Pouvoir oxydant décroissant : Ag⁺ > Cu²⁺ > Fe²⁺ > Zn²⁺ ; pouvoir réducteur croissant : Ag < Cu < Fe < Zn."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On plonge une lame de fer de 5,6 g dans une solution contenant 0,05 mol d’ions Cu²⁺. Quelle masse de cuivre se dépose ? Que reste-t-il de la lame ?",
+     "a": "Fe + Cu²⁺ → Fe²⁺ + Cu. n(Fe) = 0,10 mol ; Cu²⁺ est limitant : 0,05 mol de Cu, soit 3,18 g ; il reste 0,05 mol de fer (2,8 g)."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Pour protéger la coque en acier (fer) d’un bateau, on fixe des blocs de zinc qu’il faut remplacer régulièrement.\n1) Expliquer le rôle du zinc à l’aide de la classification des couples.\n2) Pourquoi les blocs disparaissent-ils peu à peu ?",
+     "a": "1) Zn est un réducteur plus fort que Fe : c’est le zinc qui s’oxyde (Zn → Zn²⁺ + 2e⁻) à la place du fer ; on parle de protection par anode sacrificielle.\n2) Le zinc est consommé : il passe en solution sous forme d’ions Zn²⁺."
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre VII : Piles et potentiels d’oxydoréduction",
+   "match": [
+    "Piles et potentiels d’oxydoréduction"
+   ],
+   "pages": [
+    100,
+    108
+   ],
+   "objectives": [
+    "Décrire une pile électrochimique (pile Daniell).",
+    "Définir le potentiel standard et l’électrode standard à hydrogène.",
+    "Calculer la f.é.m. d’une pile et l’énergie fournie."
+   ],
+   "intro": "Comment transformer une réaction chimique en courant électrique pour allumer une lampe ?",
+   "summary": "Une pile électrochimique sépare physiquement les deux couples d’une réaction d’oxydoréduction spontanée et fait circuler les électrons par un circuit extérieur ; elle transforme l’énergie chimique en énergie électrique. Pile Daniell : lame de zinc dans ZnSO₄ et lame de cuivre dans CuSO₄, reliées par un pont salin ; le zinc (pôle −) est oxydé, Cu²⁺ est réduit sur le cuivre (pôle +). Le potentiel d’un couple Mⁿ⁺/M est mesuré par rapport à l’électrode standard à hydrogène (E°(H⁺/H₂) = 0 V). La f.é.m. d’une pile est la différence entre le potentiel du couple au pôle + et celui du couple au pôle −. Énergie électrique fournie : W = n F E (F = 96 500 C, n électrons échangés).",
+   "points": [
+    "Pile : deux demi-piles + pont salin.",
+    "Pôle − : oxydation ; pôle + : réduction.",
+    "E°(H⁺/H₂) = 0 V (référence).",
+    "f.é.m. e = E(pôle +) − E(pôle −).",
+    "W = n F E ; F = 96 500 C."
+   ],
+   "application": {
+    "q": "f.é.m. de la pile Ni/Ag (E°(Ag⁺/Ag) = 0,80 V ; E°(Ni²⁺/Ni) = −0,23 V) ?",
+    "a": "e = 0,80 − (−0,23) = 1,03 V ; bilan : 2 Ag⁺ + Ni → 2 Ag + Ni²⁺."
+   },
+   "applications": [
+    {
+     "q": "Quel est le pôle positif de la pile Daniell ?",
+     "a": "L’électrode de cuivre."
+    },
+    {
+     "q": "Énergie fournie par une pile de 1,1 V qui débite 2 mol d’électrons ?",
+     "a": "W = 2 × 96 500 × 1,1 ≈ 2,1·10⁵ J."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Une pile de lampe torche produit du courant sans être branchée. D’où vient cette énergie électrique ?"
+     ]
+    },
+    {
+     "h": "I. Principe d’une pile",
+     "lines": [
+      "Une réaction rédox spontanée transfère des électrons du réducteur à l’oxydant.",
+      "Dans une pile, on sépare les deux couples et les électrons passent par un circuit extérieur : l’énergie chimique devient énergie électrique."
+     ]
+    },
+    {
+     "h": "II. La pile Daniell (zinc/cuivre)",
+     "lines": [
+      "Demi-pile 1 : lame de zinc dans ZnSO₄ ; demi-pile 2 : lame de cuivre dans CuSO₄ ; reliées par un pont salin (KCl ou KNO₃).",
+      "Pôle + : cuivre (cathode, réduction) : Cu²⁺ + 2e⁻ → Cu.",
+      "Pôle − : zinc (anode, oxydation) : Zn → Zn²⁺ + 2e⁻.",
+      "Bilan : Cu²⁺ + Zn → Zn²⁺ + Cu ; notation : (−) Zn | Zn²⁺ || Cu²⁺ | Cu (+).",
+      "Le pont salin assure la neutralité électrique de chaque demi-pile (migration des ions).",
+      "f.é.m. mesurée : E = 1,10 V."
+     ],
+     "fig": {
+      "page": 103,
+      "rect": [
+       0.41,
+       0.27,
+       0.9,
+       0.58
+      ],
+      "caption": "Fonctionnement de la pile Daniell"
+     }
+    },
+    {
+     "h": "III. Potentiel d’oxydoréduction",
+     "lines": [
+      "Référence : électrode standard à hydrogène (ESH), potentiel 0 V (pH = 0, P = 1 bar) ; en pratique : électrode au calomel saturé (E = 0,24 V).",
+      "Potentiel du couple Mⁿ⁺/M : f.é.m. de la pile {couple ; ESH} ; standard E° si [Mⁿ⁺] = 1 mol·L⁻¹.",
+      "Exemples : Ag⁺/Ag 0,80 V ; Cu²⁺/Cu 0,34 V ; H⁺/H₂ 0 V ; Pb²⁺/Pb −0,13 V ; Fe²⁺/Fe −0,44 V ; Zn²⁺/Zn −0,76 V.",
+      "Plus E° est grand, plus l’oxydant est fort ; plus E° est petit, plus le réducteur est fort.",
+      "f.é.m. d’une pile : E = E°(pôle +) − E°(pôle −) ; le pôle + est le couple de plus haut potentiel.",
+      "La réaction spontanée se fait entre l’oxydant du couple de plus haut E° et le réducteur du couple de plus bas E° ; elle est pratiquement totale si ΔE° ≥ 0,3 V."
+     ],
+     "fig": {
+      "page": 104,
+      "rect": [
+       0.69,
+       0.53,
+       0.97,
+       0.82
+      ],
+      "caption": "Échelle des potentiels standard"
+     }
+    },
+    {
+     "h": "IV. Piles commerciales",
+     "lines": [
+      "Pile Leclanché (zinc-carbone), piles alcalines, piles au lithium.",
+      "Énergie électrique fournie : W = E·I·t (ou Q·E)."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Pôle + : réduction (cathode) ; pôle − : oxydation (anode).",
+      "E = E°(+) − E°(−) ; Daniell : 1,10 V.",
+      "Oxydant le plus fort (E° haut) + réducteur le plus fort (E° bas)."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "On réalise la pile Ni²⁺/Ni (−0,23 V) et Ag⁺/Ag (0,80 V). Donner ses pôles, sa f.é.m. et la réaction de fonctionnement.",
+      "Solution : pôle + argent, pôle − nickel ; E = 0,80 − (−0,23) = 1,03 V ; Ni → Ni²⁺ + 2e⁻ ; Ag⁺ + e⁻ → Ag ; bilan : 2Ag⁺ + Ni → 2Ag + Ni²⁺."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Le diiode (I₂/I⁻ : 0,54 V) oxyde-t-il le fer (Fe²⁺/Fe : −0,44 V) ? Écrire le bilan.",
+      "Solution : oui, E°(I₂/I⁻) > E°(Fe²⁺/Fe) : Fe + I₂ → Fe²⁺ + 2I⁻."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Les ions Fe³⁺ (Fe³⁺/Fe²⁺ : 0,68 V) oxydent-ils les ions iodure ? Écrire le bilan.",
+      "Solution : oui, 0,68 V > 0,54 V : 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂."
+     ]
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
+  {
+   "title": "Chimie – Chapitre VII : Électrolyse",
+   "match": [
+    "Électrolyse"
+   ],
+   "pages": [
+    109,
+    120
+   ],
+   "objectives": [
+    "Définir l’électrolyse comme une réaction forcée.",
+    "Identifier les réactions à l’anode et à la cathode.",
+    "Connaître les applications industrielles."
+   ],
+   "intro": "Comment obtient-on l’aluminium pur à partir de son minerai ?",
+   "summary": "L’électrolyse est l’ensemble des réactions qui se produisent lors du passage d’un courant électrique dans une solution (ou un composé fondu). Elle ne commence que si la tension aux bornes des électrodes atteint une valeur liée aux potentiels des couples présents. C’est une réaction d’oxydoréduction forcée, inverse de la réaction spontanée prévisible : à la cathode (reliée au pôle −) a lieu une réduction, à l’anode (reliée au pôle +) une oxydation. Applications : préparation de métaux (zinc, aluminium), purification du cuivre par électrolyse à anode soluble, préparation de non-métaux (dichlore, dihydrogène), dépôts métalliques (galvanoplastie).",
+   "points": [
+    "Électrolyse : réaction forcée par un générateur.",
+    "Cathode : réduction ; anode : oxydation.",
+    "Tension minimale nécessaire.",
+    "Applications : Zn, Al, Cu pur, Cl₂, H₂."
+   ],
+   "application": {
+    "q": "Électrolyse d’une solution de CuSO₄ avec électrodes de cuivre : que se passe-t-il ?",
+    "a": "Cathode : Cu²⁺ + 2 e⁻ → Cu (dépôt) ; anode : Cu → Cu²⁺ + 2 e⁻ (anode soluble) : le cuivre est transporté et purifié."
+   },
+   "applications": [
+    {
+     "q": "À quelle électrode se dépose un métal ?",
+     "a": "À la cathode (réduction des cations)."
+    },
+    {
+     "q": "Pourquoi faut-il une tension minimale ?",
+     "a": "Pour forcer la réaction inverse de la réaction spontanée."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Comment fabrique-t-on l’eau de Javel, le dichlore et la soude à partir de l’eau salée ? Et pourquoi les bateaux portent-ils des blocs de zinc ?"
+     ]
+    },
+    {
+     "h": "I. Définition",
+     "lines": [
+      "L’électrolyse est l’ensemble des réactions produites par le passage d’un courant électrique dans une solution.",
+      "C’est une réaction rédox forcée, inverse de la réaction spontanée ; elle exige une tension minimale.",
+      "À la cathode (−) : réduction ; à l’anode (+) : oxydation."
+     ]
+    },
+    {
+     "h": "Comparaison pile / électrolyse",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Pile",
+       "Électrolyse"
+      ],
+      [
+       "Réaction",
+       "spontanée",
+       "forcée"
+      ],
+      [
+       "Énergie",
+       "chimique → électrique",
+       "électrique → chimique"
+      ],
+      [
+       "Anode",
+       "pôle −, oxydation",
+       "pôle +, oxydation"
+      ],
+      [
+       "Cathode",
+       "pôle +, réduction",
+       "pôle −, réduction"
+      ]
+     ]
+    },
+    {
+     "h": "II. Électrolyse d’une solution de chlorure de sodium",
+     "lines": [
+      "Tube en U, électrodes inertes, solution de NaCl (0,1 mol·L⁻¹), tension > 2 V.",
+      "Anode : dégagement de dichlore (décolore l’indigo) : 2Cl⁻ → Cl₂ + 2e⁻.",
+      "Cathode : dégagement de dihydrogène ; le BBT devient bleu (OH⁻) : 2H₂O + 2e⁻ → H₂ + 2OH⁻ (Na⁺ n’est pas réduit).",
+      "Bilan : 2H₂O + 2Cl⁻ → H₂ + Cl₂ + 2OH⁻ : on obtient H₂, Cl₂ et la soude."
+     ],
+     "fig": {
+      "page": 109,
+      "rect": [
+       0.77,
+       0.47,
+       0.97,
+       0.85
+      ],
+      "caption": "Électrolyse d’une solution de chlorure de sodium dans un tube en U"
+     }
+    },
+    {
+     "h": "III. Applications de l’électrolyse",
+     "lines": [
+      "Préparation ou purification de métaux (zinc, aluminium ; purification du cuivre à anode soluble).",
+      "Préparation de dichlore, dihydrogène et soude.",
+      "Dépôts métalliques (galvanoplastie) : l’objet à recouvrir est la cathode.",
+      "Recharge des accumulateurs."
+     ]
+    },
+    {
+     "h": "IV. Corrosion et protection",
+     "lines": [
+      "Corrosion : destruction lente d’un métal par l’eau et l’air (humidité, sel) ; les impuretés créent de petites piles.",
+      "Métaux précieux (or, platine) peu réducteurs : peu attaqués ; aluminium et zinc : couche d’oxyde protectrice ; fer : rouille poreuse.",
+      "Protection : revêtement (peinture, vernis), métal résistant (chrome, étain), anode sacrificielle en zinc (fer galvanisé, coques de navires), passivation."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Électrolyse : réaction forcée ; cathode = réduction, anode = oxydation.",
+      "NaCl aqueux : Cl₂ à l’anode, H₂ et OH⁻ à la cathode.",
+      "Protection du fer par le zinc, plus réducteur."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Pourquoi les ions Na⁺ ne sont-ils pas réduits à la cathode lors de l’électrolyse de NaCl aqueux ?",
+      "Solution : E°(Na⁺/Na) = −2,7 V est très bas ; l’eau (E° ≈ 0 V) est réduite plus facilement : 2H₂O + 2e⁻ → H₂ + 2OH⁻."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "On veut cuivrer un objet par électrolyse d’une solution de CuSO₄. Quelle électrode est l’objet ? Écrire la réaction à cette électrode.",
+      "Solution : l’objet est la cathode (pôle −) : Cu²⁺ + 2e⁻ → Cu (dépôt de cuivre)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Expliquer pourquoi on fixe des blocs de zinc sur la coque en acier d’un bateau.",
+      "Solution : le zinc est plus réducteur que le fer (E° = −0,76 V < −0,44 V) : c’est lui qui s’oxyde (Zn → Zn²⁺ + 2e⁻) et protège le fer ; il faut le remplacer régulièrement."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 114, ex. 1",
+     "q": "Une pile associe les couples Ni²⁺/Ni et Cu²⁺/Cu ; on mesure E°(Ni²⁺/Ni) − E°(Cu²⁺/Cu) = −0,6 V. 1) Potentiel du couple Ni²⁺/Ni sachant que E°(Cu²⁺/Cu) = 0,34 V. 2) Un fil de nickel plongé dans une solution de nitrate de cuivre réagit-il ?",
+     "a": "1) E°(Ni²⁺/Ni) = 0,34 − 0,6 = −0,26 V.\n2) Oui : Ni est un réducteur plus fort que Cu ; Ni + Cu²⁺ → Ni²⁺ + Cu (dépôt de cuivre sur le fil)."
+    },
+    {
+     "k": "book",
+     "src": "p. 114, ex. 2",
+     "q": "Pile argent-zinc (solutions à 1 mol/L) ; E°(Ag⁺/Ag) = 0,80 V et E°(Zn²⁺/Zn) = −0,76 V. 1) Polarités. 2) F.é.m.",
+     "a": "1) L’argent est le pôle +, le zinc le pôle −.\n2) E = 0,80 − (−0,76) = 1,56 V. En fonctionnement : Zn + 2Ag⁺ → Zn²⁺ + 2Ag."
+    },
+    {
+     "k": "book",
+     "src": "p. 114, ex. 3",
+     "q": "Couples Cu²⁺/Cu (0,34 V) et Mg²⁺/Mg (−2,37 V). 1) Équation de la réaction spontanée. 2) F.é.m. de la pile et polarités.",
+     "a": "1) Mg + Cu²⁺ → Mg²⁺ + Cu.\n2) E = 0,34 − (−2,37) = 2,71 V ; pôle + : cuivre ; pôle − : magnésium."
+    },
+    {
+     "k": "book",
+     "src": "p. 108, exercice résolu 2",
+     "q": "Avec E°(Fe²⁺/Fe) = −0,44 V, E°(I₂/I⁻) = 0,54 V et E°(Fe³⁺/Fe²⁺) = 0,68 V, écrire les équations des réactions entre : 1) le fer et le diiode ; 2) les ions Fe³⁺ et les ions iodure.",
+     "a": "1) I₂ + 2e⁻ → 2I⁻ et Fe → Fe²⁺ + 2e⁻ : Fe + I₂ → Fe²⁺ + 2I⁻.\n2) (Fe³⁺ + e⁻ → Fe²⁺) × 2 et 2I⁻ → I₂ + 2e⁻ : 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On électrolyse une solution de sulfate de cuivre avec une cathode en fer et une anode en cuivre, sous 0,5 A pendant 1 heure. 1) Réactions aux électrodes. 2) Masse de cuivre déposée (F = 96 500 C/mol ; M(Cu) = 63,5 g/mol).",
+     "a": "1) Cathode : Cu²⁺ + 2e⁻ → Cu ; anode : Cu → Cu²⁺ + 2e⁻ (électrolyse à anode soluble).\n2) Q = 0,5 × 3600 = 1800 C ; n(e⁻) = 1800/96 500 ≈ 1,87 × 10⁻² mol ; n(Cu) ≈ 9,3 × 10⁻³ mol ⇒ m ≈ 0,59 g."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Lors de l’électrolyse de l’eau (rendue conductrice), on recueille 120 mL de dihydrogène. Quel volume de dioxygène obtient-on ? Écrire les demi-équations.",
+     "a": "Cathode : 2H₂O + 2e⁻ → H₂ + 2HO⁻ ; anode : 2H₂O → O₂ + 4H⁺ + 4e⁻. Bilan : 2H₂O → 2H₂ + O₂ : 60 mL de dioxygène."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Un bijoutier veut argenter une bague de surface 4 cm² avec une couche de 10 μm d’argent (ρ = 10,5 g/cm³ ; M(Ag) = 108 g/mol ; F = 96 500 C/mol). Il électrolyse une solution de nitrate d’argent sous 0,2 A.\n1) Où place-t-il la bague ?\n2) Quelle masse d’argent faut-il déposer ?\n3) Combien de temps dure l’opération ?",
+     "a": "1) À la cathode (Ag⁺ + e⁻ → Ag).\n2) V = 4 × 10⁻³ = 4 × 10⁻³ cm³ ⇒ m = 0,042 g.\n3) n(Ag) = 3,9 × 10⁻⁴ mol = n(e⁻) ⇒ Q ≈ 37,5 C ⇒ t = Q/I ≈ 188 s (un peu plus de 3 min)."
+    }
+   ],
+   "book": "books/PC_6CD_CHI.pdf",
+   "bookTitle": "Chimie 6ème C et D"
+  },
   {
    "title": "Physique – Chapitre I : Cinématique — référentiel, position, vitesse, accélération",
    "match": [
@@ -75,6 +2114,32 @@
       ],
       "caption": "Référentiel géocentrique : centre de la Terre et étoiles lointaines"
      }
+    },
+    {
+     "h": "Référentiels",
+     "lines": [],
+     "table": [
+      [
+       "Référentiel",
+       "Constitué de",
+       "Usage"
+      ],
+      [
+       "terrestre",
+       "un point de la surface de la Terre",
+       "mouvements au sol, laboratoire"
+      ],
+      [
+       "géocentrique",
+       "centre de la Terre + 3 étoiles fixes",
+       "satellites"
+      ],
+      [
+       "de Copernic",
+       "centre du système solaire + 3 étoiles",
+       "planètes"
+      ]
+     ]
     },
     {
      "h": "III. Repères, mobile et trajectoire",
@@ -223,6 +2288,30 @@
       "Trajectoire droite et vitesse constante : a = 0, V = constante.",
       "Équation horaire : x = V t + x₀ (x₀ : abscisse à t = 0) ; si x₀ = 0 : x = V t.",
       "Exemple : x₁ = 2 m à t₁ = 2 s et x₂ = 6 m à t₂ = 4 s ⇒ V = 2 m·s⁻¹ et x = 2t − 2."
+     ]
+    },
+    {
+     "h": "Tableau récapitulatif",
+     "lines": [],
+     "table": [
+      [
+       "Mouvement",
+       "a",
+       "v(t)",
+       "x(t)"
+      ],
+      [
+       "MRU",
+       "0",
+       "v₀",
+       "v₀t + x₀"
+      ],
+      [
+       "MRUV",
+       "constante",
+       "at + v₀",
+       "½at² + v₀t + x₀"
+      ]
      ]
     },
     {
@@ -404,6 +2493,32 @@
       ],
       "caption": "Force F⃗ faisant l’angle α avec le déplacement AB"
      }
+    },
+    {
+     "h": "Signe du travail",
+     "lines": [],
+     "table": [
+      [
+       "Angle α",
+       "cos α",
+       "Travail"
+      ],
+      [
+       "0 ≤ α < 90°",
+       "> 0",
+       "moteur"
+      ],
+      [
+       "α = 90°",
+       "0",
+       "nul"
+      ],
+      [
+       "90° < α ≤ 180°",
+       "< 0",
+       "résistant"
+      ]
+     ]
     },
     {
      "h": "Cas particuliers",
@@ -1084,6 +3199,32 @@
      }
     },
     {
+     "h": "Sources de champ magnétique",
+     "lines": [],
+     "table": [
+      [
+       "Source",
+       "Caractéristique"
+      ],
+      [
+       "Aimant droit / en U",
+       "champ uniforme entre les branches du U"
+      ],
+      [
+       "Fil rectiligne",
+       "lignes de champ circulaires"
+      ],
+      [
+       "Solénoïde",
+       "champ uniforme à l’intérieur ; faces nord et sud"
+      ],
+      [
+       "Terre",
+       "composantes horizontale et verticale"
+      ]
+     ]
+    },
+    {
      "h": "V. Champ créé par un courant",
      "lines": [
       "Un fil parcouru par un courant fait dévier une aiguille aimantée : le courant crée un champ magnétique.",
@@ -1412,6 +3553,28 @@
      }
     },
     {
+     "h": "Relations",
+     "lines": [],
+     "table": [
+      [
+       "Grandeur",
+       "Relation"
+      ],
+      [
+       "Travail",
+       "W = q (V_A − V_B)"
+      ],
+      [
+       "Champ uniforme",
+       "E = U/d"
+      ],
+      [
+       "Énergie potentielle",
+       "Ep = q V"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "W_AB = q (V_A − V_B) = q U_AB ; E = U/d.",
@@ -1565,6 +3728,30 @@
       ],
       "caption": "Vérification de la loi de Joule avec un calorimètre"
      }
+    },
+    {
+     "h": "Bilan",
+     "lines": [],
+     "table": [
+      [
+       "Dipôle",
+       "Puissance totale",
+       "Pertes Joule",
+       "Puissance utile"
+      ],
+      [
+       "Générateur",
+       "E I",
+       "r I²",
+       "U I"
+      ],
+      [
+       "Récepteur",
+       "U I",
+       "r’ I²",
+       "E’ I"
+      ]
+     ]
     },
     {
      "h": "III. Le générateur",
@@ -1761,6 +3948,27 @@
      ]
     },
     {
+     "h": "Associations",
+     "lines": [],
+     "table": [
+      [
+       "Montage",
+       "Capacité équivalente",
+       "Grandeur commune"
+      ],
+      [
+       "Série",
+       "1/Céq = 1/C₁ + 1/C₂ + …",
+       "charge Q"
+      ],
+      [
+       "Parallèle",
+       "Céq = C₁ + C₂ + …",
+       "tension U"
+      ]
+     ]
+    },
+    {
      "h": "IV. Énergie emmagasinée",
      "lines": [
       "W = ½ Q²/C = ½ C U² (W en J, C en F, U en V)."
@@ -1953,6 +4161,32 @@
      }
     },
     {
+     "h": "Grandeurs",
+     "lines": [],
+     "table": [
+      [
+       "Grandeur",
+       "Relation"
+      ],
+      [
+       "Période / fréquence",
+       "f = 1/T"
+      ],
+      [
+       "Pulsation",
+       "ω = 2πf"
+      ],
+      [
+       "Valeur efficace",
+       "U_eff = U_m/√2"
+      ],
+      [
+       "Transformateur",
+       "U₂/U₁ = N₂/N₁"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "U = S_v × divisions ; T = S_h × divisions ; N = 1/T.",
@@ -2028,1739 +4262,6 @@
    ],
    "book": "books/PC_6D_PHY.pdf",
    "bookTitle": "Physique 6ème SN"
-  },
-  {
-   "title": "Chimie – Chapitre I : Ressources organiques naturelles et analyse élémentaire",
-   "match": [
-    "Ressources organiques naturelles et analyse élémentaire"
-   ],
-   "pages": [
-    9,
-    18
-   ],
-   "objectives": [
-    "Définir une ressource naturelle et un composé organique.",
-    "Connaître le pétrole, ses dérivés et ses usages.",
-    "Déterminer une composition centésimale et une formule brute."
-   ],
-   "intro": "D’où viennent l’essence, le gaz butane et les matières plastiques que nous utilisons chaque jour ?",
-   "summary": "Une ressource naturelle est une substance, un organisme, un milieu ou un objet présent dans la nature et utilisé pour satisfaire les besoins (énergie, alimentation, construction…). Les molécules organiques contiennent le plus souvent au moins un atome de carbone lié à un atome d’hydrogène. Houilles, pétroles et gaz naturels sont d’origine organique : ils se sont formés par décomposition anaérobie d’organismes. Le pétrole brut, mélange d’hydrocarbures, n’est pas utilisable tel quel : on le raffine (distillation fractionnée) pour obtenir carburants (essence, gazole, GPL, kérosène), fioul et matières premières des polymères. L’analyse qualitative met en évidence les éléments (la buée révèle H, l’eau de chaux troublée révèle C). L’analyse quantitative donne les pourcentages massiques : pour CxHyOz de masse molaire M, 12x/%C = y/%H = 16z/%O = M/100 ; à partir d’une combustion, m(C) = m(CO₂) × 12/44 et m(H) = m(H₂O) × 2/18.",
-   "points": [
-    "Composé organique : C lié à H (le plus souvent).",
-    "Combustibles fossiles d’origine organique.",
-    "Raffinage : distillation fractionnée.",
-    "Buée ⇒ H ; eau de chaux ⇒ C.",
-    "12x/%C = y/%H = 16z/%O = M/100."
-   ],
-   "application": {
-    "q": "3,6 g de CxHyOz donnent 8,7 g de CO₂ et 3,7 g d’eau ; d(vapeur) = 2,48. Formule brute ?",
-    "a": "m(C) = 8,7 × 12/44 = 2,4 g (66,7 %) ; m(H) = 3,7 × 2/18 = 0,4 g (11,1 %) ; %O = 22,2 % ; M = 29 × 2,48 = 72 g/mol ⇒ x = 4, y = 8, z = 1 : C₄H₈O."
-   },
-   "applications": [
-    {
-     "q": "Le méthane CH₄ est-il organique ?",
-     "a": "Oui : il contient du carbone lié à l’hydrogène."
-    },
-    {
-     "q": "Composition centésimale du saccharose C₁₂H₂₂O₁₁ (M = 342 g/mol) ?",
-     "a": "%C = 144/342 ≈ 42,1 % ; %H = 22/342 ≈ 6,4 % ; %O = 176/342 ≈ 51,5 %."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "L’essence, le gaz butane et les sacs en plastique viennent tous du pétrole. Qu’est-ce que le pétrole et comment connaître la composition d’un composé organique ?"
-     ]
-    },
-    {
-     "h": "I. Ressources naturelles",
-     "lines": [
-      "Ressource naturelle : substance ou milieu présent dans la nature et utilisé pour les besoins (énergie, alimentation, construction…).",
-      "Exemples : matières minérales (eau, roches, minerais), produits biologiques (bois, poisson), sol, matières fossiles (pétrole, charbon, gaz naturel), sources d’énergie (soleil, vent)."
-     ]
-    },
-    {
-     "h": "II. Composés organiques",
-     "lines": [
-      "Ils contiennent le plus souvent au moins un atome de carbone lié à l’hydrogène (liaison C−H).",
-      "Ils sont au cœur du vivant et de l’industrie (produits dérivés du pétrole).",
-      "Les combustibles fossiles fournissent plus de 80 % de l’énergie utilisée dans le monde."
-     ]
-    },
-    {
-     "h": "III. Le pétrole brut et ses dérivés",
-     "lines": [
-      "Le pétrole (« or noir ») est un combustible non renouvelable, mélange naturel d’hydrocarbures issu de la lente dégradation de micro-organismes.",
-      "Inutilisable brut : il est raffiné en carburants (essence, gazole, GPL, kérosène), fioul, bitume et matières premières de la pétrochimie (polymères : PVC, polyéthylène…).",
-      "Distillation fractionnée : le pétrole chauffé s’évapore ; les constituants les plus volatils se condensent dans les étages les plus hauts de la tour, les moins volatils en bas."
-     ]
-    },
-    {
-     "h": "IV. Analyse qualitative",
-     "lines": [
-      "Elle recherche les éléments présents dans la molécule.",
-      "Combustion du butane : C₄H₁₀ + 13/2 O₂ → 4 CO₂ + 5 H₂O.",
-      "Buée sur un bécher froid : formation d’eau ⇒ présence de l’élément hydrogène.",
-      "Eau de chaux troublée : formation de CO₂ ⇒ présence de l’élément carbone."
-     ],
-     "fig": {
-      "page": 12,
-      "rect": [
-       0.25,
-       0.22,
-       0.69,
-       0.38
-      ],
-      "caption": "Combustion du butane : buée et eau de chaux troublée"
-     }
-    },
-    {
-     "h": "V. Analyse quantitative",
-     "lines": [
-      "Composition centésimale massique : %C = 12x·100/M ; %H = y·100/M ; %O = 16z·100/M pour CₓHᵧO_z.",
-      "Formule brute : 12x/%C = y/%H = 16z/%O = M/100.",
-      "À partir de la combustion d’une masse m : m(C) = m(CO₂) × 12/44 ; m(H) = m(H₂O) × 2/18 ; m(O) = m − m(C) − m(H).",
-      "Masse molaire d’un gaz ou d’une vapeur : M = 29·d (d : densité par rapport à l’air)."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Pétrole : mélange d’hydrocarbures séparé par distillation fractionnée.",
-      "Buée ⇒ H ; eau de chaux troublée ⇒ C.",
-      "12x/%C = y/%H = 16z/%O = M/100 ; M = 29 d."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Calculer la composition centésimale massique de l’éthanol C₂H₆O.",
-      "Solution : M = 46 g·mol⁻¹ ; %C = 24 × 100/46 ≈ 52,2 % ; %H = 6 × 100/46 ≈ 13,0 % ; %O = 16 × 100/46 ≈ 34,8 %."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "La combustion complète de 3,6 g d’un composé CₓHᵧO_z donne 8,7 g de CO₂ et 3,7 g d’eau ; la densité de sa vapeur est d = 2,48. Trouver sa formule brute.",
-      "Solution : m(C) = 8,7 × 12/44 ≈ 2,4 g ⇒ %C ≈ 66,7 % ; m(H) = 3,7 × 2/18 ≈ 0,4 g ⇒ %H ≈ 11,1 % ; %O ≈ 22,2 %. M = 29 × 2,48 ≈ 72 g·mol⁻¹ ⇒ x = 4, y = 8, z = 1 : C₄H₈O."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "On brûle 0,15 mol d’une essence formée de C et H ; on obtient 21,6 g d’eau et 46,2 g de CO₂. Trouver sa formule.",
-      "Solution : n(CO₂) = 46,2/44 = 1,05 mol ⇒ x = 1,05/0,15 = 7 ; n(H₂O) = 21,6/18 = 1,2 mol ⇒ y = 2 × 1,2/0,15 = 16 : C₇H₁₆ (heptane)."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 14, exercice résolu",
-     "q": "La combustion complète de 3,6 g d’un composé CₓHᵧO_z fournit 8,7 g de CO₂ et 3,7 g d’eau ; la densité de sa vapeur par rapport à l’air est 2,48.\na) Composition centésimale massique. b) Masse molaire. c) Formule brute.",
-     "a": "a) m(C) = 8,7 × 12/44 ≈ 2,4 g ⇒ %C ≈ 66,7 % ; m(H) = 3,7 × 2/18 ≈ 0,4 g ⇒ %H ≈ 11,1 % ; %O ≈ 22,2 %.\nb) M = 29d = 29 × 2,48 ≈ 72 g/mol.\nc) 12x/66,7 = y/11,1 = 16z/22,2 = 72/100 ⇒ x = 4, y = 8, z = 1 : C₄H₈O."
-    },
-    {
-     "k": "book",
-     "src": "p. 15, application",
-     "q": "Calculer les pourcentages massiques de carbone, d’hydrogène et d’oxygène de l’éthanol C₂H₆O.",
-     "a": "M = 46 g/mol. %C = 24/46 ≈ 52,2 % ; %H = 6/46 ≈ 13,0 % ; %O = 16/46 ≈ 34,8 %."
-    },
-    {
-     "k": "book",
-     "src": "p. 17, ex. 1",
-     "q": "Classer en substances naturelles et synthétiques : plastique, bois, fruits, médicaments, air, colorants, essence, cuivre, verre, propane, peinture, sang, eau.",
-     "a": "Naturelles : bois, fruits, air, cuivre, sang, eau (et le propane du gaz naturel). Synthétiques (fabriquées par l’homme) : plastique, médicaments, colorants, essence (issue du raffinage), verre, peinture. (Certains, comme les colorants ou les médicaments, peuvent aussi être d’origine naturelle.)"
-    },
-    {
-     "k": "book",
-     "src": "p. 17, ex. 2",
-     "q": "1) Peut-on utiliser le pétrole brut tel quel ? 2) Principe de la distillation fractionnée. 3) Les dérivés du pétrole sont-ils naturels ou synthétiques ? 4) Citer deux matériaux synthétisés à partir de ces dérivés.",
-     "a": "1) Non : c’est un mélange de nombreux hydrocarbures qu’il faut séparer (raffinage).\n2) On chauffe le pétrole ; les constituants se séparent selon leur température d’ébullition et se condensent à différentes hauteurs de la colonne.\n3) Les fractions obtenues par distillation sont des produits naturels séparés ; les produits obtenus ensuite par réactions chimiques sont synthétiques.\n4) Matières plastiques (polyéthylène, PVC), fibres textiles (nylon), caoutchouc synthétique…"
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Un hydrocarbure contient 85,7 % de carbone en masse ; sa masse molaire est 56 g/mol. Déterminer sa formule brute.",
-     "a": "x = 0,857 × 56/12 = 4 ; y = 0,143 × 56/1 = 8 : C₄H₈."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Comment met-on en évidence la présence de carbone et d’hydrogène dans un composé organique ?",
-     "a": "On le brûle : l’eau formée (hydrogène) se condense en buée et colore en bleu le sulfate de cuivre anhydre ; le dioxyde de carbone (carbone) trouble l’eau de chaux."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Un laboratoire analyse un produit vendu comme « vinaigre pur ». Le composé actif contient 40,0 % de C, 6,7 % de H et 53,3 % de O ; sa masse molaire est 60 g/mol.\n1) Déterminer sa formule brute.\n2) Le produit pur est l’acide éthanoïque CH₃COOH : le résultat est-il cohérent ?",
-     "a": "1) x = 0,40 × 60/12 = 2 ; y = 0,067 × 60 = 4 ; z = 0,533 × 60/16 = 2 : C₂H₄O₂.\n2) CH₃COOH a pour formule brute C₂H₄O₂ : le résultat est cohérent."
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre II : Les alcanes",
-   "match": [
-    "Les alcanes"
-   ],
-   "pages": [
-    19,
-    33
-   ],
-   "objectives": [
-    "Connaître la formule générale et la nomenclature des alcanes.",
-    "Reconnaître des isomères de constitution.",
-    "Écrire les réactions de combustion et de substitution."
-   ],
-   "intro": "Le gaz de nos cuisinières est du butane. Pourquoi brûle-t-il si bien ? Que se passe-t-il si l’air manque ?",
-   "summary": "Les alcanes sont des hydrocarbures saturés (liaisons simples) de formule générale CnH2n+2 : méthane, éthane, propane, butane, pentane, hexane, heptane, octane, nonane, décane. Un groupe alkyle CnH2n+1– (méthyle, éthyle…) dérive de l’alcane. Nomenclature des alcanes ramifiés : chaîne la plus longue, numérotation donnant les plus petits indices aux substituants, préfixes di-, tri-… Des isomères ont même formule brute mais des formules développées différentes (butane et méthylpropane). Propriétés physiques : gaz jusqu’à 4 C, liquides de 5 à 16 C, solides au-delà ; insolubles dans l’eau. Combustion complète : CnH2n+2 + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O ; incomplète (défaut de O₂) : formation de carbone ou de CO. Substitution par le dichlore à la lumière : CH₄ + Cl₂ → CH₃Cl + HCl, puis CH₂Cl₂, CHCl₃ (chloroforme), CCl₄. Les cycloalcanes ont pour formule CnH2n.",
-   "points": [
-    "CnH2n+2 ; liaisons simples.",
-    "Nomenclature : chaîne principale, indices minimaux.",
-    "Isomères : même formule brute.",
-    "Combustion : CO₂ + H₂O (complète).",
-    "Substitution : CH₄ + Cl₂ → CH₃Cl + HCl."
-   ],
-   "application": {
-    "q": "Équation de la combustion complète du butane.",
-    "a": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O."
-   },
-   "applications": [
-    {
-     "q": "Formule brute d’un alcane de masse molaire 72 g/mol ?",
-     "a": "14n + 2 = 72 ⇒ n = 5 : C₅H₁₂ (pentane, méthylbutane, diméthylpropane)."
-    },
-    {
-     "q": "Nommer CH₃–CH(CH₃)–CH₃.",
-     "a": "Méthylpropane."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Le gaz de nos bouteilles de cuisine est du butane. À quelle famille appartient-il et comment le nomme-t-on ?"
-     ]
-    },
-    {
-     "h": "I. Définition",
-     "lines": [
-      "Les alcanes sont des hydrocarbures saturés : seulement des atomes C et H reliés par des liaisons simples.",
-      "Formule générale : CₙH₂ₙ₊₂.",
-      "Méthane CH₄ ; éthane C₂H₆ ; propane C₃H₈ ; butane C₄H₁₀ ; pentane C₅H₁₂ ; hexane C₆H₁₄ ; heptane C₇H₁₆ ; octane C₈H₁₈ ; nonane C₉H₂₀ ; décane C₁₀H₂₂."
-     ],
-     "fig": {
-      "page": 20,
-      "rect": [
-       0.1,
-       0.22,
-       0.78,
-       0.56
-      ],
-      "caption": "Les dix premiers alcanes linéaires"
-     }
-    },
-    {
-     "h": "II. Groupes alkyles et formules",
-     "lines": [
-      "En retirant un H terminal à un alcane, on obtient un groupe alkyle CₙH₂ₙ₊₁− (terminaison « -yle ») : méthyle CH₃− ; éthyle C₂H₅−.",
-      "Formule développée : toutes les liaisons sont représentées ; semi-développée : seules les liaisons C−C sont dessinées.",
-      "L’éthane : tétraèdres autour de chaque carbone ; rotation libre autour de la liaison C−C."
-     ],
-     "fig": {
-      "page": 25,
-      "rect": [
-       0.11,
-       0.3,
-       0.85,
-       0.44
-      ],
-      "caption": "Molécule d’éthane : formule développée et modèles"
-     }
-    },
-    {
-     "h": "III. Nomenclature (règles de l’U.I.C.P.A)",
-     "lines": [
-      "1) Repérer la chaîne carbonée la plus longue (chaîne principale).",
-      "2) La numéroter dans le sens qui donne les plus petits indices aux ramifications.",
-      "3) Nommer les ramifications par ordre alphabétique, précédées de leur indice (préfixes di-, tri-… si plusieurs identiques).",
-      "4) Terminer par le nom de l’alcane linéaire de la chaîne principale.",
-      "Exemples : CH₃−CH(CH₃)−CH₂−CH₃ : 2-méthylbutane ; CH₃−CH(CH₃)−CH(CH₃)−CH₃ : 2,3-diméthylbutane."
-     ]
-    },
-    {
-     "h": "IV. Isomérie",
-     "lines": [
-      "Isomères : même formule brute, formules semi-développées différentes.",
-      "C₄H₁₀ : butane (θ_éb = −0,5 °C) et méthylpropane (−10 °C) : isomères de chaîne.",
-      "C₅H₁₂ : pentane (36 °C), méthylbutane (25 °C), diméthylpropane (9 °C) : plus la chaîne est ramifiée, plus θ_éb est bas."
-     ]
-    },
-    {
-     "h": "V. Propriétés des alcanes",
-     "lines": [
-      "Physiques : de C₁ à C₄ gazeux, à partir de C₅ liquides, à partir de C₁₇ solides ; insolubles dans l’eau.",
-      "Combustion complète : CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O. Ex. : CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
-      "Combustion incomplète (manque de dioxygène) : il se forme du carbone (suie) ou CO : CH₄ + O₂ → C + 2 H₂O.",
-      "Substitution (à la lumière) : un H est remplacé par un halogène : CH₄ + Cl₂ → CH₃Cl + HCl, puis CH₂Cl₂, CHCl₃ (chloroforme), CCl₄."
-     ]
-    },
-    {
-     "h": "VI. Cycloalcanes",
-     "lines": [
-      "Hydrocarbures saturés à chaîne fermée : formule générale CₙH₂ₙ ; nom : préfixe « cyclo » + nom de l’alcane (cyclopropane, cyclobutane, cyclohexane)."
-     ],
-     "fig": {
-      "page": 24,
-      "rect": [
-       0.27,
-       0.74,
-       0.76,
-       0.88
-      ],
-      "caption": "Cyclopropane, cyclobutane et cyclohexane"
-     }
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Alcanes : CₙH₂ₙ₊₂ ; cycloalcanes : CₙH₂ₙ.",
-      "Nom : indices + ramifications + nom de la chaîne principale.",
-      "Combustion : CO₂ + H₂O ; substitution par Cl₂ à la lumière."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Nommer : a) CH₃−CH(CH₃)−CH₂−CH₂−CH₃ ; b) (CH₃)₃C−CH₃.",
-      "Solution : a) 2-méthylpentane ; b) 2,2-diméthylpropane."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Un alcane a une masse molaire M = 58 g·mol⁻¹. Trouver sa formule brute et écrire ses isomères.",
-      "Solution : 14n + 2 = 58 ⇒ n = 4 : C₄H₁₀ ; isomères : butane CH₃−CH₂−CH₂−CH₃ et méthylpropane CH₃−CH(CH₃)−CH₃."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "Une bouteille contient 7 kg de propane. Écrire l’équation de combustion et calculer la masse de CO₂ produite.",
-      "Solution : C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O ; n(C₃H₈) = 7 000/44 ≈ 159 mol ⇒ n(CO₂) = 477 mol ⇒ m ≈ 477 × 44 ≈ 21 kg."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 32, ex. 6",
-     "q": "Une bouteille contient 6 kg de gaz C₄H₁₀ (Vm = 24 L/mol).\n1) Famille. 2) Nom et les deux formules développées. 3) Équation de combustion complète. 4) Masse molaire. 5) Nombre de moles. 6) Volume de dioxygène nécessaire.",
-     "a": "1) Les alcanes.\n2) Butane : CH₃–CH₂–CH₂–CH₃ et méthylpropane CH₃–CH(CH₃)–CH₃.\n3) 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O.\n4) M = 58 g/mol.\n5) n = 6000/58 ≈ 103 mol.\n6) n(O₂) = 6,5 × 103 ≈ 672 mol ⇒ V ≈ 16,1 m³."
-    },
-    {
-     "k": "book",
-     "src": "p. 32, ex. 7",
-     "q": "Un alcane a pour formule C₅H₁₂. 1) Formule développée et nom. 2) Masse molaire. 3) Équation de combustion équilibrée. 4) Masse de dioxygène pour 1 mol d’alcane.",
-     "a": "1) CH₃–CH₂–CH₂–CH₂–CH₃ : pentane (isomères : méthylbutane, diméthylpropane).\n2) M = 72 g/mol.\n3) C₅H₁₂ + 8O₂ → 5CO₂ + 6H₂O.\n4) 8 mol, soit 256 g."
-    },
-    {
-     "k": "book",
-     "src": "p. 32, ex. 8",
-     "q": "On récupère 2100 L de méthane par jour (Vm = 24 L/mol). 1) Nombre de moles. 2) Équation de combustion. 3) Moles et volume de dioxygène nécessaires.",
-     "a": "1) n = 2100/24 = 87,5 mol.\n2) CH₄ + 2O₂ → CO₂ + 2H₂O.\n3) 175 mol, soit 4200 L."
-    },
-    {
-     "k": "book",
-     "src": "p. 32, ex. 9",
-     "q": "Le butane est un alcane à 4 atomes de carbone : formule brute, développée et semi-développée. Formule brute d’un alcane à n atomes de carbone.",
-     "a": "C₄H₁₀ ; CH₃–CH₂–CH₂–CH₃. Formule générale CₙH₂ₙ₊₂."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Nommer : a) CH₃–CH(CH₃)–CH₂–CH₃ ; b) CH₃–C(CH₃)₂–CH₂–CH(CH₃)–CH₃. Écrire la formule du 3-éthyl-2-méthylhexane.",
-     "a": "a) 2-méthylbutane. b) 2,2,4-triméthylpentane. 3-éthyl-2-méthylhexane : CH₃–CH(CH₃)–CH(C₂H₅)–CH₂–CH₂–CH₃."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Écrire les équations de monochloration du méthane à la lumière. Combien de dérivés monochlorés donne le propane ?",
-     "a": "CH₄ + Cl₂ → CH₃Cl + HCl (substitution, à la lumière ; on peut aller jusqu’à CCl₄). Le propane donne deux dérivés monochlorés : 1-chloropropane et 2-chloropropane."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Une famille utilise une bouteille de 12,5 kg de butane en un mois.\n1) Quelle masse de CO₂ rejette-t-elle ?\n2) Une voiture rejette environ 120 g de CO₂ par km. À combien de kilomètres en voiture cela correspond-il ?",
-     "a": "1) n(C₄H₁₀) = 12 500/58 ≈ 216 mol ⇒ n(CO₂) = 4 × 216 ≈ 862 mol ⇒ m ≈ 37,9 kg.\n2) 37 900/120 ≈ 316 km."
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre III : Les alcènes",
-   "match": [
-    "Les alcènes"
-   ],
-   "pages": [
-    35,
-    43
-   ],
-   "objectives": [
-    "Connaître la formule générale et la nomenclature des alcènes.",
-    "Distinguer les isomères Z et E.",
-    "Écrire les réactions d’addition et de polymérisation de l’éthylène."
-   ],
-   "intro": "Les sacs plastiques sont faits de polyéthylène. Comment passe-t-on d’un petit gaz, l’éthylène, à un long polymère ?",
-   "summary": "Les alcènes sont des hydrocarbures insaturés non cycliques de formule CnH2n (n ≥ 2) comportant une double liaison C=C. Nom : celui de l’alcane en remplaçant « ane » par « ène », précédé de l’indice du premier carbone de la double liaison (but-2-ène). Si chaque carbone de la double liaison porte deux groupes différents, il existe deux diastéréoisomères Z (cis) et E (trans). L’éthylène C₂H₄ (CH₂=CH₂) est plan, angles ≈ 120°, M = 28 g/mol, d ≈ 0,97 ; c’est le composé le plus important de l’industrie chimique. Réactions : combustion (C₂H₄ + 3 O₂ → 2 CO₂ + 2 H₂O) ; additions : dihalogène (CH₂Cl–CH₂Cl), dihydrogène sur Ni (éthane), eau en milieu acide (éthanol), HCl (chloroéthane) ; règle de Markovnikov pour les alcènes dissymétriques ; polymérisation : n CH₂=CH₂ → –(CH₂–CH₂)n–.",
-   "points": [
-    "CnH2n ; double liaison C=C.",
-    "Suffixe « ène » + indice.",
-    "Isomères Z / E.",
-    "Additions : X₂, H₂, H₂O, HX.",
-    "Polymérisation : polyéthylène."
-   ],
-   "application": {
-    "q": "Produit de l’addition de l’eau sur le propène (H₂SO₄) ?",
-    "a": "Majoritaire : propan-2-ol CH₃–CHOH–CH₃ (Markovnikov) ; minoritaire : propan-1-ol."
-   },
-   "applications": [
-    {
-     "q": "Formule de l’alcène à 5 C ?",
-     "a": "C₅H₁₀."
-    },
-    {
-     "q": "Le but-1-ène a-t-il des isomères Z/E ?",
-     "a": "Non : le carbone 1 porte deux H."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Les sacs en plastique sont faits de polyéthylène. De quelle molécule part-on pour les fabriquer ?"
-     ]
-    },
-    {
-     "h": "I. Définition",
-     "lines": [
-      "Hydrocarbures insaturés non cycliques possédant une double liaison C=C.",
-      "Formule générale : CₙH₂ₙ (n ≥ 2)."
-     ]
-    },
-    {
-     "h": "II. Nomenclature",
-     "lines": [
-      "Nom de l’alcane correspondant avec la terminaison « ène », précédée de l’indice (le plus petit) du premier carbone de la double liaison.",
-      "Éthène (éthylène) CH₂=CH₂ ; propène CH₂=CH−CH₃ ; but-2-ène CH₃−CH=CH−CH₃ ; hex-1-ène.",
-      "Chaîne ramifiée : la chaîne principale est la plus longue contenant la double liaison, numérotée du côté le plus proche de C=C. Ex. : CH₂=C(CH₃)−CH₃ : méthylpropène."
-     ]
-    },
-    {
-     "h": "III. Stéréo-isomérie Z/E",
-     "lines": [
-      "Même formule semi-développée mais dispositions différentes dans l’espace (pas de rotation autour de C=C).",
-      "Z (cis) : les deux groupes du même côté de la double liaison ; E (trans) : de part et d’autre.",
-      "Exemple : (Z)-but-2-ène et (E)-but-2-ène."
-     ],
-     "fig": {
-      "page": 38,
-      "rect": [
-       0.13,
-       0.26,
-       0.59,
-       0.6
-      ],
-      "caption": "(E)-but-2-ène et (Z)-but-2-ène"
-     }
-    },
-    {
-     "h": "IV. L’éthylène",
-     "lines": [
-      "C₂H₄ : molécule plane, angles ≈ 120°, d(C=C) = 1,33 Å ; M = 28 g·mol⁻¹ ; d = 28/29 ≈ 0,97.",
-      "Préparation au laboratoire : déshydratation de l’éthanol par l’acide sulfurique : C₂H₅OH → C₂H₄ + H₂O."
-     ],
-     "fig": {
-      "page": 41,
-      "rect": [
-       0.08,
-       0.45,
-       0.83,
-       0.73
-      ],
-      "caption": "Préparation de l’éthylène par déshydratation de l’éthanol"
-     }
-    },
-    {
-     "h": "V. Propriétés chimiques",
-     "lines": [
-      "Combustion : CₙH₂ₙ + 3n/2 O₂ → n CO₂ + n H₂O.",
-      "Addition d’un halogène (décoloration de l’eau de brome) : CH₂=CH₂ + Br₂ → CH₂Br−CH₂Br.",
-      "Hydrogénation (Ni) : CₙH₂ₙ + H₂ → CₙH₂ₙ₊₂.",
-      "Hydratation (H₂SO₄) : CH₂=CH₂ + H₂O → CH₃−CH₂OH.",
-      "Addition de HCl ; règle de Markovnikov : H se fixe sur le carbone le plus hydrogéné : propène + H₂O → propan-2-ol (majoritaire).",
-      "Polymérisation : n CH₂=CH₂ → −(CH₂−CH₂)ₙ− (polyéthylène)."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Alcènes : CₙH₂ₙ, double liaison C=C, nom en « -ène ».",
-      "Réactions d’addition : X₂, H₂, H₂O, HCl (Markovnikov) ; polymérisation."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Nommer : a) CH₃−CH=CH−CH₂−CH₃ ; b) CH₂=C(CH₃)−CH₂−CH₃.",
-      "Solution : a) pent-2-ène ; b) 2-méthylbut-1-ène."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Écrire l’addition de HCl sur le propène et nommer les produits.",
-      "Solution : CH₂=CH−CH₃ + HCl → CH₃−CHCl−CH₃ (2-chloropropane, majoritaire) + CH₂Cl−CH₂−CH₃ (1-chloropropane, minoritaire)."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "L’hydrogénation de 5,6 g d’un alcène consomme 2,24 L de H₂ (V_m = 22,4 L·mol⁻¹). Trouver sa formule brute.",
-      "Solution : n(H₂) = 0,1 mol = n(alcène) ⇒ M = 5,6/0,1 = 56 g·mol⁻¹ ⇒ 14n = 56 ⇒ n = 4 : C₄H₈ (butène)."
-     ]
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre III : Les alcynes",
-   "match": [
-    "Les alcynes"
-   ],
-   "pages": [
-    44,
-    53
-   ],
-   "objectives": [
-    "Connaître la formule générale et la nomenclature des alcynes.",
-    "Connaître la structure et les propriétés de l’acétylène.",
-    "Écrire les réactions d’addition des alcynes."
-   ],
-   "intro": "Le chalumeau des soudeurs brûle de l’acétylène. Pourquoi cette flamme est-elle si chaude ?",
-   "summary": "Les alcynes sont des hydrocarbures insaturés non cycliques de formule CnH2n−2 (n ≥ 2) comportant une triple liaison C≡C ; on les nomme comme les alcènes en remplaçant « ène » par « yne » (propyne, but-2-yne). L’acétylène (éthyne) C₂H₂, H–C≡C–H, est linéaire ; c’est un gaz incolore, M = 26 g/mol, ρ = 26/22,4 ≈ 1,16 kg/m³, d ≈ 0,9 ; facile à liquéfier mais dangereux, peu soluble dans l’eau, très soluble dans les cétones. Réactions : combustion C₂H₂ + 5/2 O₂ → 2 CO₂ + H₂O (flamme très chaude) ; additions : 2 Cl₂ (tétrachloroéthane), 2 H₂ sur Ni (éthane), H₂O en milieu acide (éthanal).",
-   "points": [
-    "CnH2n−2 ; triple liaison C≡C.",
-    "Suffixe « yne ».",
-    "Acétylène : linéaire, M = 26 g/mol.",
-    "Additions : Cl₂, H₂, H₂O."
-   ],
-   "application": {
-    "q": "Équation de la combustion complète de l’acétylène.",
-    "a": "2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O."
-   },
-   "applications": [
-    {
-     "q": "Formule de l’alcyne à 4 C ?",
-     "a": "C₄H₆."
-    },
-    {
-     "q": "L’acétylène est-il plus dense que l’air ?",
-     "a": "Non : d ≈ 0,9 < 1."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Le soudeur utilise une flamme très chaude obtenue en brûlant l’acétylène. Qu’a de particulier cette molécule ?"
-     ]
-    },
-    {
-     "h": "I. Définition et nomenclature",
-     "lines": [
-      "Hydrocarbures insaturés non cycliques possédant une triple liaison C≡C ; formule générale CₙH₂ₙ₋₂ (n ≥ 2).",
-      "Nom : on remplace « ène » par « yne » : éthyne (acétylène) HC≡CH ; propyne HC≡C−CH₃ ; but-2-yne CH₃−C≡C−CH₃.",
-      "Chaîne ramifiée : mêmes règles que les alcènes. Ex. : HC≡C−CH₂−CH(CH₃)−CH₃ : 4-méthylpent-1-yne."
-     ]
-    },
-    {
-     "h": "II. L’acétylène",
-     "lines": [
-      "C₂H₂ : molécule linéaire (angles 180°) ; d(C≡C) = 1,2 Å ; d(C−H) = 1,06 Å.",
-      "Gaz incolore, M = 26 g·mol⁻¹, d ≈ 0,9 ; peu soluble dans l’eau, très soluble dans l’acétone ; facile à liquéfier (précautions).",
-      "Préparation : action de l’eau sur le carbure de calcium : CaC₂ + 2 H₂O → Ca(OH)₂ + C₂H₂."
-     ],
-     "fig": {
-      "page": 46,
-      "rect": [
-       0.15,
-       0.16,
-       0.67,
-       0.33
-      ],
-      "caption": "Molécule linéaire d’acétylène"
-     }
-    },
-    {
-     "h": "III. Propriétés chimiques",
-     "lines": [
-      "Combustion : CₙH₂ₙ₋₂ + (3n − 1)/2 O₂ → n CO₂ + (n − 1) H₂O ; C₂H₂ + 5/2 O₂ → 2 CO₂ + H₂O.",
-      "Addition de Cl₂ : HC≡CH + 2 Cl₂ → CHCl₂−CHCl₂ (tétrachloroéthane).",
-      "Hydrogénation (Ni) : HC≡CH + 2 H₂ → CH₃−CH₃.",
-      "Hydratation : HC≡CH + H₂O → CH₃−CHO (éthanal).",
-      "Addition de HCl : HC≡CH + HCl → CH₂=CHCl (chlorure de vinyle) puis CH₃−CHCl₂.",
-      "Trimérisation à 600 °C : 3 HC≡CH → C₆H₆ (benzène)."
-     ],
-     "fig": {
-      "page": 47,
-      "rect": [
-       0.47,
-       0.62,
-       0.89,
-       0.78
-      ],
-      "caption": "Préparation de l’acétylène à partir du carbure de calcium"
-     }
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Alcynes : CₙH₂ₙ₋₂, triple liaison C≡C, nom en « -yne ».",
-      "Acétylène : CaC₂ + 2 H₂O → C₂H₂ + Ca(OH)₂ ; additions possibles deux fois."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Donner les formules semi-développées de : a) 3-méthylbut-1-yne ; b) 4-méthylpent-2-yne.",
-      "Solution : a) HC≡C−CH(CH₃)−CH₃ ; b) CH₃−C≡C−CH(CH₃)−CH₃."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Écrire l’addition de HCl sur le propyne (une molécule) et nommer le produit majoritaire.",
-      "Solution : HC≡C−CH₃ + HCl → CH₂=CCl−CH₃ (2-chloropropène, majoritaire) + CHCl=CH−CH₃ (1-chloropropène, minoritaire)."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "Quel volume d’acétylène (V_m = 24 L·mol⁻¹) obtient-on avec 32 g de carbure de calcium (M = 64 g·mol⁻¹) ?",
-      "Solution : n(CaC₂) = 32/64 = 0,5 mol = n(C₂H₂) ⇒ V = 0,5 × 24 = 12 L."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 53, ex. 1 (1-1)",
-     "q": "La combustion complète de 40 mL d’un mélange de propane et de propène a nécessité 192,5 mL de dioxygène. Composition volumique du mélange ?",
-     "a": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O et C₃H₆ + 9/2 O₂ → 3CO₂ + 3H₂O. Avec x mL de propane : 5x + 4,5(40 − x) = 192,5 ⇒ x = 25 mL. 62,5 % de propane et 37,5 % de propène (réponse A)."
-    },
-    {
-     "k": "book",
-     "src": "p. 53, ex. 1 (1-2)",
-     "q": "1,68 g d’un alcène X fixe 2,4 g de dibrome. Identifier X parmi C₄H₈, C₈H₁₆, C₅H₁₀. (Correction : le manuel écrit « 168 g », ce qui est impossible.)",
-     "a": "n(Br₂) = 2,4/160 = 0,015 mol = n(X) ⇒ M = 1,68/0,015 = 112 g/mol = 14n ⇒ n = 8 : C₈H₁₆."
-    },
-    {
-     "k": "book",
-     "src": "p. 53, ex. 2",
-     "q": "Compléter : a) CH₃–CH=CH₂ + Br₂ ; b) CH₃–CH₂–CH=CH₂ + H₂O ; c) n CH₂=CHCl ; d) CH₃–CH=CH–CH₃ + H₂ (platine) ; e) HC≡CH + H₂O (Hg²⁺).",
-     "a": "a) CH₃–CHBr–CH₂Br (1,2-dibromopropane).\nb) butan-2-ol (majoritaire) et butan-1-ol.\nc) –(CH₂–CHCl)ₙ– : polychlorure de vinyle (PVC).\nd) CH₃–CH₂–CH₂–CH₃ (butane).\ne) CH₂=CHOH (énol instable) → CH₃–CHO (éthanal)."
-    },
-    {
-     "k": "book",
-     "src": "p. 53, ex. 3",
-     "q": "Écrire les formules de : a) 2,6-diméthylhept-3-yne ; b) 5-méthylhex-2-ène ; c) 2-méthyl-4-éthylhex-2-ène ; d) cyclohexène.",
-     "a": "a) CH₃–CH(CH₃)–C≡C–CH₂–CH(CH₃)–CH₃.\nb) CH₃–CH=CH–CH₂–CH(CH₃)–CH₃.\nc) (CH₃)₂C=CH–CH(C₂H₅)–CH₂–CH₃.\nd) Cycle de 6 carbones comportant une double liaison (C₆H₁₀)."
-    },
-    {
-     "k": "book",
-     "src": "p. 53, ex. 4",
-     "q": "On réalise l’addition d’eau sur le butène C₄H₈. a) Combien d’isomères du butène à chaîne non ramifiée ? b) Équations des réactions possibles ; combien de butanols différents obtient-on ?",
-     "a": "a) Deux : but-1-ène et but-2-ène (le but-2-ène existant en Z et E).\nb) but-1-ène + H₂O → butan-1-ol ou butan-2-ol ; but-2-ène + H₂O → butan-2-ol. On obtient deux butanols."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "L’acétylène est préparé par action de l’eau sur le carbure de calcium : CaC₂ + 2H₂O → C₂H₂ + Ca(OH)₂. Quel volume d’acétylène (Vm = 24 L/mol) obtient-on avec 32 g de carbure ? Écrire l’équation de sa combustion complète.",
-     "a": "n(CaC₂) = 32/64 = 0,50 mol ⇒ V(C₂H₂) = 12 L. 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Un soudeur utilise un chalumeau oxyacétylénique. Pour 1 heure de travail il consomme 500 L d’acétylène (Vm = 24 L/mol).\n1) Quel volume de dioxygène faut-il prévoir ?\n2) Pourquoi la flamme oxyacétylénique est-elle très chaude ?",
-     "a": "1) 2C₂H₂ + 5O₂ → … : V(O₂) = 2,5 × 500 = 1250 L.\n2) La combustion de l’acétylène dans le dioxygène pur libère beaucoup d’énergie (la flamme dépasse 3000 °C), ce qui permet de fondre les métaux."
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre IV : Les composés aromatiques",
-   "match": [
-    "Les composés aromatiques"
-   ],
-   "pages": [
-    55,
-    66
-   ],
-   "objectives": [
-    "Connaître la structure du benzène.",
-    "Écrire les réactions d’addition et de substitution du benzène.",
-    "Reconnaître quelques dérivés aromatiques (toluène, phénol, TNT, aniline)."
-   ],
-   "intro": "Pourquoi le benzène, très insaturé, réagit-il plutôt par substitution que par addition ?",
-   "summary": "Le benzène C₆H₆ est un hydrocarbure cyclique ; la formule générale des aromatiques de cette série est CnH2n−6 (n ≥ 6). La molécule est plane, les angles sont de 120°, d(C–C) = 1,40 Å, d(C–H) = 1,08 Å ; M = 78 g/mol, densité de vapeur 2,69. Réactions : combustion C₆H₆ + 15/2 O₂ → 6 CO₂ + 3 H₂O ; additions : 3 H₂ (Ni) → cyclohexane C₆H₁₂ ; 3 Cl₂ à la lumière → hexachlorocyclohexane C₆H₆Cl₆ ; substitution (catalyseur FeCl₃) : C₆H₆ + Cl₂ → C₆H₅Cl + HCl, jusqu’à C₆Cl₆ ; le dichlorobenzène existe en trois isomères ortho (1,2), méta (1,3) et para (1,4). Dérivés : toluène C₇H₈, phénol C₆H₆O, TNT C₇H₅N₃O₆, acide benzoïque C₇H₆O₂, aniline C₆H₇N.",
-   "points": [
-    "C₆H₆ : plan, 120°, cycle.",
-    "Addition : H₂ → cyclohexane ; Cl₂ → C₆H₆Cl₆.",
-    "Substitution (FeCl₃) : C₆H₅Cl…",
-    "Isomères ortho, méta, para.",
-    "Dérivés : toluène, phénol, TNT, aniline."
-   ],
-   "application": {
-    "q": "Équation de la monochloration du benzène.",
-    "a": "C₆H₆ + Cl₂ → C₆H₅Cl + HCl (catalyseur FeCl₃)."
-   },
-   "applications": [
-    {
-     "q": "Combien d’isomères pour le dichlorobenzène ?",
-     "a": "Trois : ortho, méta, para."
-    },
-    {
-     "q": "Produit de l’hydrogénation complète du benzène ?",
-     "a": "Le cyclohexane C₆H₁₂."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Le benzène est à la base de nombreux médicaments, colorants et insecticides. Pourquoi sa molécule est-elle si particulière ?"
-     ]
-    },
-    {
-     "h": "I. Structure du benzène",
-     "lines": [
-      "Hydrocarbure cyclique : C₆H₆ (formule générale des aromatiques CₙH₂ₙ₋₆, n ≥ 6).",
-      "Molécule plane : les 12 atomes sont dans un même plan ; angles de 120° ; d(C−C) = 1,4 Å ; d(C−H) = 1,08 Å.",
-      "Les six liaisons C−C sont identiques : six électrons délocalisés, représentés par un cercle dans l’hexagone : c’est le noyau benzénique.",
-      "M = 78 g·mol⁻¹ ; densité de vapeur d = 78/29 ≈ 2,69."
-     ],
-     "fig": {
-      "page": 56,
-      "rect": [
-       0.12,
-       0.17,
-       0.9,
-       0.8
-      ],
-      "caption": "Molécule de benzène : modèles et formules"
-     }
-    },
-    {
-     "h": "II. Propriétés physiques",
-     "lines": [
-      "Liquide incolore à odeur forte (20 °C), d ≈ 0,9 ; se solidifie à 5,5 °C, bout à 80 °C.",
-      "Non miscible à l’eau ; excellent solvant (iode, graisses)."
-     ]
-    },
-    {
-     "h": "III. Propriétés chimiques",
-     "lines": [
-      "Combustion : C₆H₆ + 15/2 O₂ → 6 CO₂ + 3 H₂O (flamme fuligineuse).",
-      "Addition de H₂ (Ni, 200 °C) : C₆H₆ + 3 H₂ → C₆H₁₂ (cyclohexane).",
-      "Addition de Cl₂ (lumière) : C₆H₆ + 3 Cl₂ → C₆H₆Cl₆ (hexachlorocyclohexane).",
-      "Substitution par Cl₂ (catalyseur FeCl₃) : C₆H₆ + Cl₂ → C₆H₅Cl + HCl (chlorobenzène) ; dichlorobenzène : trois isomères ortho (1,2), méta (1,3), para (1,4).",
-      "Nitration (HNO₃ + H₂SO₄, < 60 °C) : C₆H₆ + HO−NO₂ → C₆H₅NO₂ + H₂O (nitrobenzène).",
-      "Sulfonation : C₆H₆ + HO−SO₃H → C₆H₅SO₃H + H₂O."
-     ],
-     "fig": {
-      "page": 59,
-      "rect": [
-       0.03,
-       0.05,
-       0.62,
-       0.24
-      ],
-      "caption": "Les trois isomères du dichlorobenzène"
-     }
-    },
-    {
-     "h": "IV. Quelques dérivés du benzène",
-     "lines": [
-      "Toluène C₆H₅−CH₃ ; phénol C₆H₅−OH ; acide benzoïque C₆H₅−COOH ; aniline (phénylamine) C₆H₅−NH₂.",
-      "Trinitrotoluène (TNT) C₇H₅N₃O₆ : les dérivés polynitrés sont des explosifs."
-     ],
-     "fig": {
-      "page": 60,
-      "rect": [
-       0.05,
-       0.74,
-       0.9,
-       0.97
-      ],
-      "caption": "Le trinitrotoluène (TNT)"
-     }
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Benzène C₆H₆ : plan, six électrons délocalisés.",
-      "Il donne surtout des substitutions (Cl₂/FeCl₃, nitration, sulfonation), plus difficilement des additions."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Écrire la nitration du benzène et calculer la masse de nitrobenzène obtenue à partir de 39 g de benzène (rendement 100 %).",
-      "Solution : C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O ; n = 39/78 = 0,5 mol ⇒ m = 0,5 × 123 = 61,5 g."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Quel volume de benzène (ρ = 0,9 kg·L⁻¹) faut-il pour obtenir 100 g de paradichlorobenzène (M = 147 g·mol⁻¹) avec un rendement de 80 % ?",
-      "Solution : n = 100/147 ≈ 0,68 mol ; n(benzène) = 0,68/0,8 ≈ 0,85 mol ⇒ m ≈ 66,3 g ⇒ V = 66,3/900 ≈ 0,0737 L ≈ 73,7 mL."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "Calculer le volume de CO₂ (V_m = 25 L·mol⁻¹) produit par la combustion de 7,8 g de benzène.",
-      "Solution : n = 0,1 mol ⇒ n(CO₂) = 0,6 mol ⇒ V = 15 L."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 65, ex. 1 (1, 2)",
-     "q": "1) Le benzène se prête surtout aux réactions : d’addition, de substitution, ou à toutes les réactions ? 2) La nitration du benzène donne de l’eau et un composé de masse molaire : 123, 168 ou 120 g/mol ?",
-     "a": "1) De substitution (le cycle aromatique est stable ; les additions sont difficiles).\n2) C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O ; M(C₆H₅NO₂) = 123 g/mol."
-    },
-    {
-     "k": "book",
-     "src": "p. 65, ex. 2",
-     "q": "Combien de composés différents peuvent être appelés dichlorobenzène ? trichlorobenzène ? tétrachlorobenzène ?",
-     "a": "Trois dans chaque cas : dichloro 1,2 ; 1,3 ; 1,4 (ortho, méta, para) ; trichloro 1,2,3 ; 1,2,4 ; 1,3,5 ; tétrachloro 1,2,3,4 ; 1,2,3,5 ; 1,2,4,5."
-    },
-    {
-     "k": "book",
-     "src": "p. 65, ex. 3",
-     "q": "On réalise la bromation de 3 g de benzène (catalyseur FeBr₃, dibrome en excès) avec un rendement de 80 %. Quantité de monobromobenzène obtenue (en mol et en g) ?",
-     "a": "n(C₆H₆) = 3/78 ≈ 3,85 × 10⁻² mol ; n(C₆H₅Br) = 0,80 × 3,85 × 10⁻² ≈ 3,08 × 10⁻² mol ; M = 157 g/mol ⇒ m ≈ 4,8 g."
-    },
-    {
-     "k": "book",
-     "src": "p. 65, ex. 4",
-     "q": "On fait réagir 2 g de phénol avec 8 g de dibrome ; il se forme du 2,4,6-tribromophénol (réaction totale). Quantité de dérivé bromé obtenu ?",
-     "a": "C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr. n(phénol) = 2/94 ≈ 2,13 × 10⁻² mol ; n(Br₂) = 8/160 = 5,0 × 10⁻² mol < 3 × 2,13 × 10⁻² : le dibrome est limitant. n = 5,0 × 10⁻²/3 ≈ 1,67 × 10⁻² mol ; M = 331 g/mol ⇒ m ≈ 5,5 g."
-    },
-    {
-     "k": "book",
-     "src": "p. 65, ex. 5",
-     "q": "On fait passer 1 g de benzène vapeur avec du dihydrogène sur un catalyseur ; le produit, brûlé dans un excès de dioxygène, donne 1 g d’eau. a) Masse de CO₂ obtenue. b) Masse de benzène ayant réagi. c) Rendement.",
-     "a": "C₆H₆ + 3H₂ → C₆H₁₂ puis C₆H₁₂ + 9O₂ → 6CO₂ + 6H₂O.\na) n(H₂O) = 1/18 ≈ 5,56 × 10⁻² mol = n(CO₂) ⇒ m(CO₂) ≈ 2,44 g.\nb) n(C₆H₁₂) = 9,26 × 10⁻³ mol = n(benzène ayant réagi) ⇒ 0,72 g.\nc) Rendement ≈ 72 %."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Écrire l’équation de la chloration du benzène à la lumière (addition) et celle en présence de chlorure d’aluminium (substitution). Nommer les produits.",
-     "a": "Addition : C₆H₆ + 3Cl₂ → C₆H₆Cl₆ (hexachlorocyclohexane). Substitution : C₆H₆ + Cl₂ → C₆H₅Cl + HCl (chlorobenzène)."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Le toluène (méthylbenzène) sert à fabriquer le TNT (trinitrotoluène) par trinitration.\n1) Écrire l’équation de la réaction (C₆H₅CH₃ + 3HNO₃).\n2) Quelle masse de TNT obtient-on à partir de 46 kg de toluène avec un rendement de 90 % ?",
-     "a": "1) C₆H₅CH₃ + 3HNO₃ → C₆H₂(NO₂)₃CH₃ + 3H₂O.\n2) n(toluène) = 46 000/92 = 500 mol ; n(TNT) = 450 mol ; M = 227 g/mol ⇒ m ≈ 102 kg."
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre V : Fonctions oxygénées et amines",
-   "match": [
-    "Fonctions oxygénées et amines"
-   ],
-   "pages": [
-    67,
-    73
-   ],
-   "objectives": [
-    "Reconnaître alcools, aldéhydes, cétones, acides carboxyliques, esters et amines.",
-    "Nommer ces composés.",
-    "Déterminer la classe d’un alcool ou d’une amine."
-   ],
-   "intro": "L’alcool à 90°, le vinaigre et l’acétone ont tous de l’oxygène. Qu’est-ce qui les différencie ?",
-   "summary": "Alcool : groupe hydroxyle –OH porté par un carbone tétragonal ; formule CnH2n+2O ; nom : alcane → « ol » avec l’indice du carbone fonctionnel ; classe primaire (carbone lié à au plus un carbone), secondaire (deux), tertiaire (trois). Aldéhyde : groupe –CHO en bout de chaîne, CnH2nO, suffixe « al » (méthanal, éthanal, propanal). Cétone : groupe carbonyle C=O lié à deux groupes alkyles, CnH2nO, suffixe « one » avec indice (propanone). Acide carboxylique : –COOH, suffixe « oïque ». Amines : dérivées de NH₃ par substitution de H par des groupes alkyles ; formule CnH2n+3N ; primaires (–NH₂), secondaires (–NH–), tertiaires ; nom : alkylamine ou alcanamine (méthylamine, éthanamine, propan-1-amine).",
-   "points": [
-    "Alcool R–OH : suffixe « ol » ; classes I, II, III.",
-    "Aldéhyde R–CHO : « al ».",
-    "Cétone R–CO–R’ : « one ».",
-    "Acide R–COOH : « oïque ».",
-    "Amine : dérivée de NH₃ ; classes."
-   ],
-   "application": {
-    "q": "Classe du propan-2-ol ?",
-    "a": "Secondaire : le carbone porteur de –OH est lié à deux carbones."
-   },
-   "applications": [
-    {
-     "q": "Nommer CH₃–CH₂–CHO.",
-     "a": "Propanal."
-    },
-    {
-     "q": "Classe de (CH₃)₂NH ?",
-     "a": "Amine secondaire (N-méthylméthanamine)."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Le vinaigre, l’alcool de pharmacie, le dissolvant pour vernis et l’odeur de la banane correspondent à des familles chimiques différentes. Comment les reconnaître ?"
-     ]
-    },
-    {
-     "h": "I. Alcools R−OH",
-     "lines": [
-      "Groupe hydroxyle −OH sur un carbone tétragonal ; formule brute CₙH₂ₙ₊₂O.",
-      "Nom : alcane avec le suffixe « -ol » et l’indice du carbone fonctionnel (propan-2-ol).",
-      "Classes : primaire R−CH₂OH ; secondaire R−CHOH−R’ ; tertiaire R−C(OH)(R’)−R’’."
-     ]
-    },
-    {
-     "h": "II. Composés carbonylés et acides",
-     "lines": [
-      "Aldéhyde R−CHO (CₙH₂ₙO) : suffixe « -al », toujours en bout de chaîne (méthanal HCHO, éthanal CH₃CHO, propanal).",
-      "Cétone R−CO−R’ (R et R’ alkyles, CₙH₂ₙO) : suffixe « -one » avec indice (propanone CH₃−CO−CH₃).",
-      "Acide carboxylique R−COOH (CₙH₂ₙO₂) : « acide …oïque » (acide éthanoïque CH₃COOH)."
-     ]
-    },
-    {
-     "h": "III. Éther-oxydes et esters",
-     "lines": [
-      "Éther-oxyde R−O−R’ (CₙH₂ₙ₊₂O) : préfixe « alkoxy » + nom de la chaîne la plus longue : CH₃−O−C₃H₇ : 1-méthoxypropane ; C₂H₅−O−C₂H₅ : éthoxyéthane.",
-      "Ester R−COO−R’ (CₙH₂ₙO₂) : « …oate de …yle » : H−COO−C₂H₅ : méthanoate d’éthyle ; CH₃−COO−C₂H₅ : éthanoate d’éthyle."
-     ]
-    },
-    {
-     "h": "IV. Les amines",
-     "lines": [
-      "Dérivées de l’ammoniac NH₃ en remplaçant des H par des groupes alkyles ; formule brute CₙH₂ₙ₊₃N.",
-      "Primaire R−NH₂ : méthylamine (méthanamine) CH₃NH₂ ; propan-1-amine.",
-      "Secondaire R−NH−R’ : CH₃−NH−CH₃ : N-méthylméthanamine (diméthylamine).",
-      "Tertiaire R−N(R’)−R’’ : (CH₃)₃N : N,N-diméthylméthanamine (triméthylamine)."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "−OH : -ol ; −CHO : -al ; −CO− : -one ; −COOH : acide …oïque.",
-      "−O− : alkoxy… ; −COO− : …oate de …yle ; −NH₂ : -amine."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Donner la fonction et le nom : a) CH₃−CH₂−CH₂−CH₂OH ; b) C₂H₅−O−C₃H₇ ; c) CH₃−CH₂−CH(CH₃)−CHO.",
-      "Solution : a) alcool, butan-1-ol ; b) éther-oxyde, 1-éthoxypropane ; c) aldéhyde, 2-méthylbutanal."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Même question : a) CH₃−CO−CH₂−CH₂−CH₃ ; b) CH₃−CH₂−CH₂−COOH ; c) CH₃−CH₂−COO−CH₃.",
-      "Solution : a) cétone, pentan-2-one ; b) acide carboxylique, acide butanoïque ; c) ester, propanoate de méthyle."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "Nommer et classer les amines : a) CH₃−CH₂−NH₂ ; b) CH₃−NH−CH₂−CH₃ ; c) (CH₃)₂N−C₂H₅.",
-      "Solution : a) éthanamine, primaire ; b) N-méthyléthanamine, secondaire ; c) N,N-diméthyléthanamine, tertiaire."
-     ]
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre V : Isomérie",
-   "match": [
-    "Isomérie"
-   ],
-   "pages": [
-    74,
-    78
-   ],
-   "objectives": [
-    "Définir l’isomérie de constitution (chaîne, position, fonction).",
-    "Définir la stéréo-isomérie (énantiomères, Z/E).",
-    "Repérer un carbone asymétrique."
-   ],
-   "intro": "Pourquoi nos deux mains, pourtant semblables, ne se superposent-elles pas ?",
-   "summary": "Deux molécules sont isomères si elles ont la même formule brute mais des formules développées ou semi-développées différentes ; elles ont des propriétés différentes. Isomérie de constitution : de chaîne (butane / méthylpropane), de position (propan-1-ol / propan-2-ol), de fonction (éthanol / méthoxyméthane ; aldéhyde / cétone). Stéréo-isomérie : même enchaînement mais disposition spatiale différente. Énantiomères : images l’un de l’autre dans un miroir, non superposables ; la molécule est chirale, à cause d’un carbone asymétrique C* lié à quatre groupes différents (acide lactique CH₃–C*H(OH)–COOH). Diastéréoisomères Z/E : rotation impossible autour de la double liaison ; Z si les H (ou groupes prioritaires) sont du même côté, E s’ils sont de part et d’autre.",
-   "points": [
-    "Isomères : même formule brute.",
-    "Constitution : chaîne, position, fonction.",
-    "Énantiomères : images miroir non superposables.",
-    "C* : quatre groupes différents.",
-    "Z / E autour de C=C."
-   ],
-   "application": {
-    "q": "L’acide lactique est-il chiral ?",
-    "a": "Oui : son carbone central porte CH₃, H, OH et COOH (carbone asymétrique)."
-   },
-   "applications": [
-    {
-     "q": "Le propanal et la propanone sont-ils isomères ?",
-     "a": "Oui (C₃H₆O) : isomérie de fonction."
-    },
-    {
-     "q": "Le 2-chlorobutane a-t-il un carbone asymétrique ?",
-     "a": "Oui : C2 porte H, Cl, CH₃ et C₂H₅."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "L’éthanol et le méthoxyméthane ont la même formule C₂H₆O ; pourtant l’un est un liquide qu’on boit et l’autre un gaz. Comment est-ce possible ?"
-     ]
-    },
-    {
-     "h": "I. Définition",
-     "lines": [
-      "Des isomères ont la même formule brute mais des formules semi-développées ou des structures spatiales différentes ; leurs propriétés sont différentes."
-     ]
-    },
-    {
-     "h": "II. Isomérie de constitution",
-     "lines": [
-      "De chaîne : squelette carboné différent. C₄H₁₀ : butane et méthylpropane ; C₄H₁₀O : butan-1-ol et 2-méthylpropan-1-ol.",
-      "De position : même chaîne, groupe fonctionnel à une autre place. C₃H₈O : propan-1-ol et propan-2-ol.",
-      "De fonction : groupes fonctionnels différents. C₂H₆O : éthanol CH₃−CH₂−OH (alcool) et méthoxyméthane CH₃−O−CH₃ (éther-oxyde)."
-     ]
-    },
-    {
-     "h": "III. Stéréo-isomérie de conformation",
-     "lines": [
-      "Même formule plane, structures spatiales différentes obtenues par rotation autour des liaisons simples (ex. éthane éclipsé et décalé, projection de Newman).",
-      "Ce sont des conformations d’une même molécule, non isolables."
-     ],
-     "fig": {
-      "page": 75,
-      "rect": [
-       0.05,
-       0.47,
-       0.9,
-       0.88
-      ],
-      "caption": "Conformations éclipsée et décalée de l’éthane"
-     }
-    },
-    {
-     "h": "IV. Stéréo-isomérie de configuration",
-     "lines": [
-      "Énantiomères : images l’une de l’autre dans un miroir, non superposables ; molécule chirale grâce à un carbone asymétrique C* (4 groupes différents). Ex. : acide lactique CH₃−C*H(OH)−COOH.",
-      "Diastéréo-isomères Z/E : autour d’une double liaison portant deux groupes différents sur chaque carbone ; Z : H du même côté, E : de part et d’autre ((2Z)- et (2E)-but-2-ène)."
-     ],
-     "fig": {
-      "page": 76,
-      "rect": [
-       0.05,
-       0.17,
-       0.8,
-       0.52
-      ],
-      "caption": "Deux énantiomères, images l’un de l’autre dans un miroir"
-     }
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Constitution : chaîne, position, fonction.",
-      "Configuration : énantiomères (C*) et isomères Z/E ; conformation : rotation autour des liaisons simples."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Écrire et nommer les isomères de formule C₃H₈O ; préciser le type d’isomérie.",
-      "Solution : propan-1-ol et propan-2-ol (position) ; méthoxyéthane CH₃−O−C₂H₅ (fonction)."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Le butan-2-ol CH₃−CHOH−CH₂−CH₃ possède-t-il un carbone asymétrique ?",
-      "Solution : oui, le carbone 2 porte H, OH, CH₃ et C₂H₅ (quatre groupes différents) : la molécule existe sous deux formes énantiomères."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "Le but-1-ène et le but-2-ène présentent-ils l’isomérie Z/E ?",
-      "Solution : but-1-ène CH₂=CH−C₂H₅ : non (le carbone 1 porte deux H) ; but-2-ène CH₃−CH=CH−CH₃ : oui, (Z) et (E)."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 77, ex. 1 (1, 2, 3)",
-     "q": "Formules semi-développées de : acide 2-méthylbutanoïque ; acide 3-chloropropanoïque ; 3-méthylpentanal ; 2-méthylpropanal ; hexan-3-one ; 3-méthylbutan-2-one.",
-     "a": "CH₃–CH₂–CH(CH₃)–COOH ; Cl–CH₂–CH₂–COOH ; CH₃–CH₂–CH(CH₃)–CH₂–CHO ; CH₃–CH(CH₃)–CHO ; CH₃–CH₂–CO–CH₂–CH₂–CH₃ ; CH₃–CO–CH(CH₃)–CH₃."
-    },
-    {
-     "k": "book",
-     "src": "p. 77, ex. 1 (4, 5)",
-     "q": "Formules semi-développées de : éthanoate de propyle ; propanoate d’éthyle ; 1-méthoxypropane ; 2-éthoxybutane.",
-     "a": "CH₃–COO–CH₂–CH₂–CH₃ ; CH₃–CH₂–COO–CH₂–CH₃ ; CH₃–O–CH₂–CH₂–CH₃ ; CH₃–CH₂–O–CH(CH₃)–CH₂–CH₃."
-    },
-    {
-     "k": "book",
-     "src": "p. 77, ex. 2",
-     "q": "Donner les formules et les noms des 7 isomères de formule C₄H₁₀O et les grouper par fonction.",
-     "a": "Alcools : butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol, 2-méthylpropan-2-ol. Éthers-oxydes : 1-méthoxypropane, 2-méthoxypropane, éthoxyéthane."
-    },
-    {
-     "k": "book",
-     "src": "p. 77, ex. 3",
-     "q": "Donner les formules et les noms des 7 aldéhydes et cétones isomères de formule C₅H₁₀O.",
-     "a": "Aldéhydes : pentanal, 2-méthylbutanal, 3-méthylbutanal, 2,2-diméthylpropanal. Cétones : pentan-2-one, pentan-3-one, 3-méthylbutan-2-one."
-    },
-    {
-     "k": "book",
-     "src": "p. 77, remarque",
-     "q": "Écrire et nommer les deux stéréo-isomères du but-2-ène. Quelle condition faut-il pour qu’un alcène présente cette isomérie ?",
-     "a": "(2Z)-but-2-ène (les deux CH₃ du même côté de la double liaison) et (2E)-but-2-ène (de part et d’autre). Chaque carbone de la double liaison doit porter deux groupes différents."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Les composés C₂H₆O peuvent être l’éthanol ou le méthoxyméthane. Quel type d’isomérie ? Comment les distinguer ?",
-     "a": "Isomérie de fonction (alcool / éther-oxyde). L’éthanol réagit avec le sodium (dégagement de H₂) et est liquide à 20 °C ; le méthoxyméthane est un gaz qui ne réagit pas avec le sodium."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Un parfumeur dispose d’un composé de formule C₄H₈O₂ à odeur fruitée, issu de la réaction d’un acide et d’un alcool.\n1) Quelle est sa fonction ?\n2) Écrire les formules et les noms des quatre esters de formule C₄H₈O₂.",
-     "a": "1) Un ester.\n2) Méthanoate de propyle HCOO–CH₂–CH₂–CH₃ ; méthanoate d’isopropyle HCOO–CH(CH₃)₂ ; éthanoate d’éthyle CH₃COO–C₂H₅ ; propanoate de méthyle C₂H₅COO–CH₃."
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre VI : Oxydoréduction — définitions et couples",
-   "match": [
-    "Oxydoréduction — définitions et couples"
-   ],
-   "pages": [
-    79,
-    89
-   ],
-   "objectives": [
-    "Connaître les métaux et leurs ions.",
-    "Définir oxydant, réducteur, oxydation, réduction et couple rédox.",
-    "Écrire des demi-équations et l’équation-bilan ; utiliser les nombres d’oxydation."
-   ],
-   "intro": "Une lame de zinc plongée dans l’acide chlorhydrique se recouvre de bulles et disparaît. Que deviennent les atomes de zinc ?",
-   "summary": "Les métaux sont formés d’atomes ordonnés (structure cristalline) avec des électrons libres responsables des conductibilités électrique et thermique ; ils donnent des cations Mⁿ⁺. Réaction entre le zinc et l’acide chlorhydrique : Zn + 2 H⁺ → Zn²⁺ + H₂ : le zinc perd des électrons. Un réducteur est une espèce capable de céder des électrons, un oxydant une espèce capable d’en capter ; une oxydation est une perte d’électrons, une réduction un gain ; une réaction d’oxydoréduction est un transfert d’électrons du réducteur d’un couple vers l’oxydant d’un autre. Un couple oxydant/réducteur s’écrit Ox/Red avec la demi-équation Ox + n e⁻ ⇄ Red. Nombre d’oxydation : un élément est oxydé si son n.o. augmente, réduit s’il diminue.",
-   "points": [
-    "Réducteur : cède des électrons ; oxydant : en capte.",
-    "Oxydation = perte d’électrons ; réduction = gain.",
-    "Couple Ox/Red : Ox + n e⁻ ⇄ Red.",
-    "Équation-bilan : combiner deux demi-équations (mêmes électrons).",
-    "n.o. augmente : oxydation."
-   ],
-   "application": {
-    "q": "Écrire l’équation de la réaction entre Fe et Cu²⁺.",
-    "a": "Fe → Fe²⁺ + 2 e⁻ ; Cu²⁺ + 2 e⁻ → Cu ⇒ Cu²⁺ + Fe → Fe²⁺ + Cu."
-   },
-   "applications": [
-    {
-     "q": "Dans Cu²⁺ + Zn → Cu + Zn²⁺, quel est l’oxydant ?",
-     "a": "Cu²⁺ (il est réduit)."
-    },
-    {
-     "q": "Demi-équation du couple Ag⁺/Ag ?",
-     "a": "Ag⁺ + e⁻ ⇄ Ag."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Un clou en fer plongé dans une solution bleue de sulfate de cuivre se couvre de cuivre rouge. Que se passe-t-il entre le fer et les ions cuivre ?"
-     ]
-    },
-    {
-     "h": "I. Métaux et ions métalliques",
-     "lines": [
-      "Les métaux conduisent l’électricité et la chaleur grâce à leurs électrons libres ; ils ont une structure cristalline et un éclat métallique.",
-      "Ils perdent facilement des électrons pour donner des cations : Fe²⁺, Fe³⁺, Cu²⁺, Zn²⁺, Ag⁺, Al³⁺, Na⁺… (métaux électropositifs).",
-      "Tests (soude) : Cu²⁺ précipité bleu ; Fe²⁺ précipité vert ; Fe³⁺ précipité rouille ; Zn²⁺ précipité blanc soluble dans un excès."
-     ]
-    },
-    {
-     "h": "II. Deux expériences",
-     "lines": [
-      "Zinc + acide chlorhydrique : dégagement de H₂ (détonation à la flamme) et formation d’ions Zn²⁺ : Zn → Zn²⁺ + 2e⁻ ; 2H⁺ + 2e⁻ → H₂ ; bilan : Zn + 2H⁺ → Zn²⁺ + H₂.",
-      "Cuivre + nitrate d’argent : dépôt d’argent et solution bleue : Cu → Cu²⁺ + 2e⁻ ; Ag⁺ + e⁻ → Ag ; bilan : Cu + 2Ag⁺ → Cu²⁺ + 2Ag."
-     ],
-     "fig": {
-      "page": 82,
-      "rect": [
-       0.6,
-       0.06,
-       0.93,
-       0.22
-      ],
-      "caption": "Action de l’acide chlorhydrique sur le zinc"
-     }
-    },
-    {
-     "h": "III. Définitions",
-     "lines": [
-      "Oxydoréduction : réaction avec transfert d’électrons du réducteur vers l’oxydant.",
-      "Réducteur : espèce qui cède des électrons ; oxydant : espèce qui capte des électrons.",
-      "Oxydation : perte d’électrons ; réduction : gain d’électrons."
-     ]
-    },
-    {
-     "h": "IV. Nombre d’oxydation (n.o.)",
-     "lines": [
-      "Électronégativité : tendance d’un atome à attirer les électrons d’une liaison (échelle de Pauling : F 4 ; O 3,5 ; Cl 3,2 ; N 3 ; H 2,2).",
-      "Règles : n.o.(H) = +I ; n.o.(O) = −II ; corps simple : 0 ; ion monoatomique : sa charge ; somme des n.o. = charge de l’espèce (0 pour une molécule).",
-      "Oxydation : le n.o. d’un élément augmente ; réduction : il diminue.",
-      "Dans une réaction rédox, la diminution totale des n.o. de l’oxydant égale l’augmentation totale des n.o. du réducteur."
-     ]
-    },
-    {
-     "h": "V. Couple oxydant/réducteur",
-     "lines": [
-      "Un oxydant et le réducteur conjugué forment un couple Ox/Red : Ox + n e⁻ ⇄ Red. Ex. Cu²⁺/Cu ; Zn²⁺/Zn ; H⁺/H₂ ; Fe³⁺/Fe²⁺.",
-      "Demi-équation : équilibrer l’élément, puis O avec H₂O, H avec H⁺, enfin les charges avec e⁻ : MnO₄⁻ + 8H⁺ + 5e⁻ ⇄ Mn²⁺ + 4H₂O.",
-      "Équation-bilan : combiner deux demi-équations pour que les électrons s’éliminent."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Réducteur cède des e⁻ (s’oxyde) ; oxydant capte des e⁻ (se réduit).",
-      "Ox + n e⁻ ⇄ Red ; n.o. ↗ = oxydation, n.o. ↘ = réduction."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Calculer le n.o. du manganèse dans MnO₄⁻ et du chrome dans Cr₂O₇²⁻.",
-      "Solution : x + 4(−2) = −1 ⇒ x = +VII ; 2x + 7(−2) = −2 ⇒ x = +VI."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Écrire les demi-équations et le bilan de la réaction entre le fer et les ions Cu²⁺.",
-      "Solution : Fe → Fe²⁺ + 2e⁻ ; Cu²⁺ + 2e⁻ → Cu ; bilan : Fe + Cu²⁺ → Fe²⁺ + Cu (le fer est oxydé, Cu²⁺ est réduit)."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "On plonge 1,3 g de zinc dans un excès d’acide chlorhydrique. Calculer le volume de H₂ dégagé (M(Zn) = 65 g·mol⁻¹, V_m = 24 L·mol⁻¹).",
-      "Solution : n(Zn) = 0,02 mol = n(H₂) ⇒ V = 0,02 × 24 = 0,48 L."
-     ]
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre VI : Classification des couples et prévision des réactions",
-   "match": [
-    "Classification des couples et prévision des réactions"
-   ],
-   "pages": [
-    90,
-    99
-   ],
-   "objectives": [
-    "Comparer la force de deux couples ion métallique/métal par l’expérience.",
-    "Établir une classification qualitative.",
-    "Prévoir une réaction naturelle avec la règle du gamma."
-   ],
-   "intro": "Une lame de fer dans une solution de sulfate de cuivre se couvre de cuivre. Une lame de cuivre dans une solution de sulfate de fer ne change pas. Pourquoi ?",
-   "summary": "Lame de fer dans CuSO₄ : la solution bleue se décolore et du cuivre se dépose : Cu²⁺ + Fe → Fe²⁺ + Cu ; le fer a réduit Cu²⁺. Lame de cuivre dans FeSO₄ : aucune réaction. Donc Cu²⁺ est un oxydant plus fort que Fe²⁺ et Fe un réducteur plus fort que Cu. On classe ainsi les couples ion métallique/métal sur un axe (oxydants à gauche, réducteurs à droite, pouvoir oxydant croissant vers le haut). Une réaction d’oxydoréduction est naturelle (spontanée) si elle a lieu entre l’oxydant le plus fort et le réducteur le plus fort, pour donner l’oxydant le plus faible et le réducteur le plus faible : c’est la règle du gamma (γ).",
-   "points": [
-    "Expérience Fe / Cu²⁺ : dépôt de cuivre.",
-    "Cu²⁺ oxydant plus fort que Fe²⁺.",
-    "Classification sur un axe vertical.",
-    "Règle du gamma : oxydant fort + réducteur fort."
-   ],
-   "application": {
-    "q": "Une lame de zinc réagit-elle avec Cu²⁺ ?",
-    "a": "Oui : Cu²⁺ est un oxydant plus fort que Zn²⁺ ⇒ Cu²⁺ + Zn → Cu + Zn²⁺."
-   },
-   "applications": [
-    {
-     "q": "Le cuivre réagit-il avec l’acide chlorhydrique ?",
-     "a": "Non : H⁺ est un oxydant plus faible que Cu²⁺."
-    },
-    {
-     "q": "Le fer réagit-il avec les ions Ag⁺ ?",
-     "a": "Oui : 2 Ag⁺ + Fe → 2 Ag + Fe²⁺."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Le fer réagit avec les ions cuivre, mais le cuivre ne réagit pas avec les ions fer. Comment prévoir qu’une réaction rédox aura lieu ?"
-     ]
-    },
-    {
-     "h": "I. Comparaison de deux couples",
-     "lines": [
-      "Fer dans CuSO₄ : dépôt de cuivre, la solution se décolore : Cu²⁺ + Fe → Fe²⁺ + Cu.",
-      "Cuivre dans FeSO₄ : aucune réaction.",
-      "Le fer est plus réducteur que le cuivre ; Cu²⁺ est plus oxydant que Fe²⁺.",
-      "Plus l’oxydant d’un couple est fort, plus son réducteur conjugué est faible."
-     ]
-    },
-    {
-     "h": "II. Classification électrochimique",
-     "lines": [
-      "Un métal M₁ est plus réducteur que M₂ s’il réagit avec les ions M₂ⁿ⁺.",
-      "Couple H⁺/H₂ : 2H⁺ + 2e⁻ ⇄ H₂. Les ions H⁺ oxydent Pb, Ni, Fe, Zn, Al, Mg… mais pas Cu, Ag, Hg, Pt, Au.",
-      "Classement (pouvoir oxydant croissant vers le haut) : … Mg²⁺/Mg, Al³⁺/Al, Zn²⁺/Zn, Fe²⁺/Fe, Ni²⁺/Ni, Pb²⁺/Pb, H⁺/H₂, Cu²⁺/Cu, Ag⁺/Ag, Au³⁺/Au."
-     ],
-     "fig": {
-      "page": 91,
-      "rect": [
-       0.57,
-       0.5,
-       0.93,
-       0.88
-      ],
-      "caption": "Classification électrochimique des couples ion métallique/métal"
-     }
-    },
-    {
-     "h": "III. Prévision des réactions : règle du gamma",
-     "lines": [
-      "La réaction naturelle se fait entre l’oxydant le plus fort et le réducteur le plus fort ; elle donne l’oxydant et le réducteur les plus faibles.",
-      "Placer les deux couples sur l’axe (oxydant le plus fort en haut, oxydants à gauche) ; le tracé en forme de γ donne les réactifs (branche descendante) et les produits.",
-      "Exemple : Cu²⁺/Cu au-dessus de Fe²⁺/Fe ⇒ Cu²⁺ + Fe → Fe²⁺ + Cu."
-     ],
-     "fig": {
-      "page": 92,
-      "rect": [
-       0.62,
-       0.11,
-       0.86,
-       0.36
-      ],
-      "caption": "Règle du gamma"
-     }
-    },
-    {
-     "h": "IV. Dosage d’oxydoréduction (manganimétrie)",
-     "lines": [
-      "On dose les ions Fe²⁺ (bécher, milieu acide) par le permanganate MnO₄⁻ violet (burette).",
-      "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O ; Fe²⁺ → Fe³⁺ + e⁻ (× 5).",
-      "Bilan : 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.",
-      "Équivalence : la première goutte de MnO₄⁻ en excès donne une teinte rose persistante ; n(Fe²⁺) = 5 n(MnO₄⁻) ⇒ C₁V₁ = 5 C₂V₂.",
-      "En général : n₂·C_ox·V_ox = n₁·C_red·V_red (n : nombres d’électrons échangés)."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Oxydant fort ↔ réducteur conjugué faible.",
-      "Règle du gamma : oxydant le plus fort + réducteur le plus fort.",
-      "Dosage Fe²⁺/MnO₄⁻ : C(Fe²⁺)·V = 5·C(MnO₄⁻)·V_E."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Une lame de zinc est plongée dans une solution de sulfate de cuivre. Y a-t-il réaction ? Écrire le bilan.",
-      "Solution : Zn est plus réducteur que Cu (Zn²⁺/Zn plus bas) : Cu²⁺ + Zn → Zn²⁺ + Cu ; dépôt de cuivre, la solution se décolore."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Un acide chlorhydrique attaque-t-il l’argent ? le magnésium ?",
-      "Solution : l’argent est au-dessus de H⁺/H₂ : pas de réaction ; le magnésium est en dessous : Mg + 2H⁺ → Mg²⁺ + H₂."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "On dose V₁ = 20 mL d’une solution de Fe²⁺ ; l’équivalence est obtenue pour V₂ = 12 mL de MnO₄⁻ à 0,02 mol·L⁻¹. Calculer C₁.",
-      "Solution : C₁ = 5 C₂V₂/V₁ = 5 × 0,02 × 12/20 = 0,06 mol·L⁻¹."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 96, ex. 1",
-     "q": "Peut-on décolorer une solution de sulfate de cuivre II en y versant de la poudre d’argent ? de la poudre de zinc ? Justifier.",
-     "a": "Argent : non, Ag est un réducteur plus faible que Cu (l’ion Cu²⁺ ne peut pas oxyder Ag). Zinc : oui, Zn + Cu²⁺ → Zn²⁺ + Cu ; les ions Cu²⁺ (bleus) disparaissent."
-    },
-    {
-     "k": "book",
-     "src": "p. 96, ex. 2",
-     "q": "Une goutte de chlorure de mercure II déposée sur une plaque de cuivre donne un dépôt gris. Équation et conclusion.",
-     "a": "Hg²⁺ + Cu → Hg + Cu²⁺. Le cuivre est un réducteur plus fort que le mercure : Hg²⁺/Hg est placé au-dessus de Cu²⁺/Cu dans la classification."
-    },
-    {
-     "k": "book",
-     "src": "p. 96, ex. 3",
-     "q": "2Na + 2H₂O → 2Na⁺ + 2HO⁻ + H₂. Est-ce une oxydoréduction ? Rôles du sodium et de l’eau ?",
-     "a": "Oui : le sodium perd des électrons (Na → Na⁺ + e⁻), c’est le réducteur ; l’eau en gagne (2H₂O + 2e⁻ → H₂ + 2HO⁻), c’est l’oxydant."
-    },
-    {
-     "k": "book",
-     "src": "p. 96, ex. 4 et 5",
-     "q": "1) Former les couples avec : Zn²⁺, Pb²⁺, Cr³⁺, Hg, Cu, Pb, Cr, Zn et écrire leurs demi-équations. 2) Oxydant et réducteur de : a) 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ ; b) Fe²⁺ + Ce⁴⁺ → Fe³⁺ + Ce³⁺ ; c) Au³⁺ + 3Ag → Au + 3Ag⁺ ; d) 2Fe²⁺ + S₂O₈²⁻ → 2Fe³⁺ + 2SO₄²⁻.",
-     "a": "1) Zn²⁺ + 2e⁻ ⇌ Zn ; Pb²⁺ + 2e⁻ ⇌ Pb ; Cr³⁺ + 3e⁻ ⇌ Cr ; Hg²⁺ + 2e⁻ ⇌ Hg et Cu²⁺ + 2e⁻ ⇌ Cu (Hg²⁺ et Cu²⁺ n’étaient pas dans la liste, il faut les ajouter pour former ces couples).\n2) a) Oxydant Fe³⁺, réducteur I⁻. b) Oxydant Ce⁴⁺, réducteur Fe²⁺. c) Oxydant Au³⁺, réducteur Ag. d) Oxydant S₂O₈²⁻, réducteur Fe²⁺."
-    },
-    {
-     "k": "book",
-     "src": "p. 96, ex. 6",
-     "q": "Couples Cu²⁺/Cu, Fe²⁺/Fe, Zn²⁺/Zn, Ag⁺/Ag. Un fil de cuivre se recouvre d’argent dans le nitrate d’argent ; un fil de fer se recouvre de cuivre dans le sulfate de cuivre ; les ions Fe²⁺ réagissent avec le zinc. Classer ces couples.",
-     "a": "Ag⁺ oxyde Cu ; Cu²⁺ oxyde Fe ; Fe²⁺ oxyde Zn. Pouvoir oxydant décroissant : Ag⁺ > Cu²⁺ > Fe²⁺ > Zn²⁺ ; pouvoir réducteur croissant : Ag < Cu < Fe < Zn."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "On plonge une lame de fer de 5,6 g dans une solution contenant 0,05 mol d’ions Cu²⁺. Quelle masse de cuivre se dépose ? Que reste-t-il de la lame ?",
-     "a": "Fe + Cu²⁺ → Fe²⁺ + Cu. n(Fe) = 0,10 mol ; Cu²⁺ est limitant : 0,05 mol de Cu, soit 3,18 g ; il reste 0,05 mol de fer (2,8 g)."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Pour protéger la coque en acier (fer) d’un bateau, on fixe des blocs de zinc qu’il faut remplacer régulièrement.\n1) Expliquer le rôle du zinc à l’aide de la classification des couples.\n2) Pourquoi les blocs disparaissent-ils peu à peu ?",
-     "a": "1) Zn est un réducteur plus fort que Fe : c’est le zinc qui s’oxyde (Zn → Zn²⁺ + 2e⁻) à la place du fer ; on parle de protection par anode sacrificielle.\n2) Le zinc est consommé : il passe en solution sous forme d’ions Zn²⁺."
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre VII : Piles et potentiels d’oxydoréduction",
-   "match": [
-    "Piles et potentiels d’oxydoréduction"
-   ],
-   "pages": [
-    100,
-    108
-   ],
-   "objectives": [
-    "Décrire une pile électrochimique (pile Daniell).",
-    "Définir le potentiel standard et l’électrode standard à hydrogène.",
-    "Calculer la f.é.m. d’une pile et l’énergie fournie."
-   ],
-   "intro": "Comment transformer une réaction chimique en courant électrique pour allumer une lampe ?",
-   "summary": "Une pile électrochimique sépare physiquement les deux couples d’une réaction d’oxydoréduction spontanée et fait circuler les électrons par un circuit extérieur ; elle transforme l’énergie chimique en énergie électrique. Pile Daniell : lame de zinc dans ZnSO₄ et lame de cuivre dans CuSO₄, reliées par un pont salin ; le zinc (pôle −) est oxydé, Cu²⁺ est réduit sur le cuivre (pôle +). Le potentiel d’un couple Mⁿ⁺/M est mesuré par rapport à l’électrode standard à hydrogène (E°(H⁺/H₂) = 0 V). La f.é.m. d’une pile est la différence entre le potentiel du couple au pôle + et celui du couple au pôle −. Énergie électrique fournie : W = n F E (F = 96 500 C, n électrons échangés).",
-   "points": [
-    "Pile : deux demi-piles + pont salin.",
-    "Pôle − : oxydation ; pôle + : réduction.",
-    "E°(H⁺/H₂) = 0 V (référence).",
-    "f.é.m. e = E(pôle +) − E(pôle −).",
-    "W = n F E ; F = 96 500 C."
-   ],
-   "application": {
-    "q": "f.é.m. de la pile Ni/Ag (E°(Ag⁺/Ag) = 0,80 V ; E°(Ni²⁺/Ni) = −0,23 V) ?",
-    "a": "e = 0,80 − (−0,23) = 1,03 V ; bilan : 2 Ag⁺ + Ni → 2 Ag + Ni²⁺."
-   },
-   "applications": [
-    {
-     "q": "Quel est le pôle positif de la pile Daniell ?",
-     "a": "L’électrode de cuivre."
-    },
-    {
-     "q": "Énergie fournie par une pile de 1,1 V qui débite 2 mol d’électrons ?",
-     "a": "W = 2 × 96 500 × 1,1 ≈ 2,1·10⁵ J."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Une pile de lampe torche produit du courant sans être branchée. D’où vient cette énergie électrique ?"
-     ]
-    },
-    {
-     "h": "I. Principe d’une pile",
-     "lines": [
-      "Une réaction rédox spontanée transfère des électrons du réducteur à l’oxydant.",
-      "Dans une pile, on sépare les deux couples et les électrons passent par un circuit extérieur : l’énergie chimique devient énergie électrique."
-     ]
-    },
-    {
-     "h": "II. La pile Daniell (zinc/cuivre)",
-     "lines": [
-      "Demi-pile 1 : lame de zinc dans ZnSO₄ ; demi-pile 2 : lame de cuivre dans CuSO₄ ; reliées par un pont salin (KCl ou KNO₃).",
-      "Pôle + : cuivre (cathode, réduction) : Cu²⁺ + 2e⁻ → Cu.",
-      "Pôle − : zinc (anode, oxydation) : Zn → Zn²⁺ + 2e⁻.",
-      "Bilan : Cu²⁺ + Zn → Zn²⁺ + Cu ; notation : (−) Zn | Zn²⁺ || Cu²⁺ | Cu (+).",
-      "Le pont salin assure la neutralité électrique de chaque demi-pile (migration des ions).",
-      "f.é.m. mesurée : E = 1,10 V."
-     ],
-     "fig": {
-      "page": 103,
-      "rect": [
-       0.41,
-       0.27,
-       0.9,
-       0.58
-      ],
-      "caption": "Fonctionnement de la pile Daniell"
-     }
-    },
-    {
-     "h": "III. Potentiel d’oxydoréduction",
-     "lines": [
-      "Référence : électrode standard à hydrogène (ESH), potentiel 0 V (pH = 0, P = 1 bar) ; en pratique : électrode au calomel saturé (E = 0,24 V).",
-      "Potentiel du couple Mⁿ⁺/M : f.é.m. de la pile {couple ; ESH} ; standard E° si [Mⁿ⁺] = 1 mol·L⁻¹.",
-      "Exemples : Ag⁺/Ag 0,80 V ; Cu²⁺/Cu 0,34 V ; H⁺/H₂ 0 V ; Pb²⁺/Pb −0,13 V ; Fe²⁺/Fe −0,44 V ; Zn²⁺/Zn −0,76 V.",
-      "Plus E° est grand, plus l’oxydant est fort ; plus E° est petit, plus le réducteur est fort.",
-      "f.é.m. d’une pile : E = E°(pôle +) − E°(pôle −) ; le pôle + est le couple de plus haut potentiel.",
-      "La réaction spontanée se fait entre l’oxydant du couple de plus haut E° et le réducteur du couple de plus bas E° ; elle est pratiquement totale si ΔE° ≥ 0,3 V."
-     ],
-     "fig": {
-      "page": 104,
-      "rect": [
-       0.69,
-       0.53,
-       0.97,
-       0.82
-      ],
-      "caption": "Échelle des potentiels standard"
-     }
-    },
-    {
-     "h": "IV. Piles commerciales",
-     "lines": [
-      "Pile Leclanché (zinc-carbone), piles alcalines, piles au lithium.",
-      "Énergie électrique fournie : W = E·I·t (ou Q·E)."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Pôle + : réduction (cathode) ; pôle − : oxydation (anode).",
-      "E = E°(+) − E°(−) ; Daniell : 1,10 V.",
-      "Oxydant le plus fort (E° haut) + réducteur le plus fort (E° bas)."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "On réalise la pile Ni²⁺/Ni (−0,23 V) et Ag⁺/Ag (0,80 V). Donner ses pôles, sa f.é.m. et la réaction de fonctionnement.",
-      "Solution : pôle + argent, pôle − nickel ; E = 0,80 − (−0,23) = 1,03 V ; Ni → Ni²⁺ + 2e⁻ ; Ag⁺ + e⁻ → Ag ; bilan : 2Ag⁺ + Ni → 2Ag + Ni²⁺."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "Le diiode (I₂/I⁻ : 0,54 V) oxyde-t-il le fer (Fe²⁺/Fe : −0,44 V) ? Écrire le bilan.",
-      "Solution : oui, E°(I₂/I⁻) > E°(Fe²⁺/Fe) : Fe + I₂ → Fe²⁺ + 2I⁻."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "Les ions Fe³⁺ (Fe³⁺/Fe²⁺ : 0,68 V) oxydent-ils les ions iodure ? Écrire le bilan.",
-      "Solution : oui, 0,68 V > 0,54 V : 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂."
-     ]
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
-  },
-  {
-   "title": "Chimie – Chapitre VII : Électrolyse",
-   "match": [
-    "Électrolyse"
-   ],
-   "pages": [
-    109,
-    120
-   ],
-   "objectives": [
-    "Définir l’électrolyse comme une réaction forcée.",
-    "Identifier les réactions à l’anode et à la cathode.",
-    "Connaître les applications industrielles."
-   ],
-   "intro": "Comment obtient-on l’aluminium pur à partir de son minerai ?",
-   "summary": "L’électrolyse est l’ensemble des réactions qui se produisent lors du passage d’un courant électrique dans une solution (ou un composé fondu). Elle ne commence que si la tension aux bornes des électrodes atteint une valeur liée aux potentiels des couples présents. C’est une réaction d’oxydoréduction forcée, inverse de la réaction spontanée prévisible : à la cathode (reliée au pôle −) a lieu une réduction, à l’anode (reliée au pôle +) une oxydation. Applications : préparation de métaux (zinc, aluminium), purification du cuivre par électrolyse à anode soluble, préparation de non-métaux (dichlore, dihydrogène), dépôts métalliques (galvanoplastie).",
-   "points": [
-    "Électrolyse : réaction forcée par un générateur.",
-    "Cathode : réduction ; anode : oxydation.",
-    "Tension minimale nécessaire.",
-    "Applications : Zn, Al, Cu pur, Cl₂, H₂."
-   ],
-   "application": {
-    "q": "Électrolyse d’une solution de CuSO₄ avec électrodes de cuivre : que se passe-t-il ?",
-    "a": "Cathode : Cu²⁺ + 2 e⁻ → Cu (dépôt) ; anode : Cu → Cu²⁺ + 2 e⁻ (anode soluble) : le cuivre est transporté et purifié."
-   },
-   "applications": [
-    {
-     "q": "À quelle électrode se dépose un métal ?",
-     "a": "À la cathode (réduction des cations)."
-    },
-    {
-     "q": "Pourquoi faut-il une tension minimale ?",
-     "a": "Pour forcer la réaction inverse de la réaction spontanée."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Comment fabrique-t-on l’eau de Javel, le dichlore et la soude à partir de l’eau salée ? Et pourquoi les bateaux portent-ils des blocs de zinc ?"
-     ]
-    },
-    {
-     "h": "I. Définition",
-     "lines": [
-      "L’électrolyse est l’ensemble des réactions produites par le passage d’un courant électrique dans une solution.",
-      "C’est une réaction rédox forcée, inverse de la réaction spontanée ; elle exige une tension minimale.",
-      "À la cathode (−) : réduction ; à l’anode (+) : oxydation."
-     ]
-    },
-    {
-     "h": "II. Électrolyse d’une solution de chlorure de sodium",
-     "lines": [
-      "Tube en U, électrodes inertes, solution de NaCl (0,1 mol·L⁻¹), tension > 2 V.",
-      "Anode : dégagement de dichlore (décolore l’indigo) : 2Cl⁻ → Cl₂ + 2e⁻.",
-      "Cathode : dégagement de dihydrogène ; le BBT devient bleu (OH⁻) : 2H₂O + 2e⁻ → H₂ + 2OH⁻ (Na⁺ n’est pas réduit).",
-      "Bilan : 2H₂O + 2Cl⁻ → H₂ + Cl₂ + 2OH⁻ : on obtient H₂, Cl₂ et la soude."
-     ],
-     "fig": {
-      "page": 109,
-      "rect": [
-       0.77,
-       0.47,
-       0.97,
-       0.85
-      ],
-      "caption": "Électrolyse d’une solution de chlorure de sodium dans un tube en U"
-     }
-    },
-    {
-     "h": "III. Applications de l’électrolyse",
-     "lines": [
-      "Préparation ou purification de métaux (zinc, aluminium ; purification du cuivre à anode soluble).",
-      "Préparation de dichlore, dihydrogène et soude.",
-      "Dépôts métalliques (galvanoplastie) : l’objet à recouvrir est la cathode.",
-      "Recharge des accumulateurs."
-     ]
-    },
-    {
-     "h": "IV. Corrosion et protection",
-     "lines": [
-      "Corrosion : destruction lente d’un métal par l’eau et l’air (humidité, sel) ; les impuretés créent de petites piles.",
-      "Métaux précieux (or, platine) peu réducteurs : peu attaqués ; aluminium et zinc : couche d’oxyde protectrice ; fer : rouille poreuse.",
-      "Protection : revêtement (peinture, vernis), métal résistant (chrome, étain), anode sacrificielle en zinc (fer galvanisé, coques de navires), passivation."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Électrolyse : réaction forcée ; cathode = réduction, anode = oxydation.",
-      "NaCl aqueux : Cl₂ à l’anode, H₂ et OH⁻ à la cathode.",
-      "Protection du fer par le zinc, plus réducteur."
-     ]
-    },
-    {
-     "h": "Application 1",
-     "lines": [
-      "Pourquoi les ions Na⁺ ne sont-ils pas réduits à la cathode lors de l’électrolyse de NaCl aqueux ?",
-      "Solution : E°(Na⁺/Na) = −2,7 V est très bas ; l’eau (E° ≈ 0 V) est réduite plus facilement : 2H₂O + 2e⁻ → H₂ + 2OH⁻."
-     ]
-    },
-    {
-     "h": "Application 2",
-     "lines": [
-      "On veut cuivrer un objet par électrolyse d’une solution de CuSO₄. Quelle électrode est l’objet ? Écrire la réaction à cette électrode.",
-      "Solution : l’objet est la cathode (pôle −) : Cu²⁺ + 2e⁻ → Cu (dépôt de cuivre)."
-     ]
-    },
-    {
-     "h": "Application 3",
-     "lines": [
-      "Expliquer pourquoi on fixe des blocs de zinc sur la coque en acier d’un bateau.",
-      "Solution : le zinc est plus réducteur que le fer (E° = −0,76 V < −0,44 V) : c’est lui qui s’oxyde (Zn → Zn²⁺ + 2e⁻) et protège le fer ; il faut le remplacer régulièrement."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 114, ex. 1",
-     "q": "Une pile associe les couples Ni²⁺/Ni et Cu²⁺/Cu ; on mesure E°(Ni²⁺/Ni) − E°(Cu²⁺/Cu) = −0,6 V. 1) Potentiel du couple Ni²⁺/Ni sachant que E°(Cu²⁺/Cu) = 0,34 V. 2) Un fil de nickel plongé dans une solution de nitrate de cuivre réagit-il ?",
-     "a": "1) E°(Ni²⁺/Ni) = 0,34 − 0,6 = −0,26 V.\n2) Oui : Ni est un réducteur plus fort que Cu ; Ni + Cu²⁺ → Ni²⁺ + Cu (dépôt de cuivre sur le fil)."
-    },
-    {
-     "k": "book",
-     "src": "p. 114, ex. 2",
-     "q": "Pile argent-zinc (solutions à 1 mol/L) ; E°(Ag⁺/Ag) = 0,80 V et E°(Zn²⁺/Zn) = −0,76 V. 1) Polarités. 2) F.é.m.",
-     "a": "1) L’argent est le pôle +, le zinc le pôle −.\n2) E = 0,80 − (−0,76) = 1,56 V. En fonctionnement : Zn + 2Ag⁺ → Zn²⁺ + 2Ag."
-    },
-    {
-     "k": "book",
-     "src": "p. 114, ex. 3",
-     "q": "Couples Cu²⁺/Cu (0,34 V) et Mg²⁺/Mg (−2,37 V). 1) Équation de la réaction spontanée. 2) F.é.m. de la pile et polarités.",
-     "a": "1) Mg + Cu²⁺ → Mg²⁺ + Cu.\n2) E = 0,34 − (−2,37) = 2,71 V ; pôle + : cuivre ; pôle − : magnésium."
-    },
-    {
-     "k": "book",
-     "src": "p. 108, exercice résolu 2",
-     "q": "Avec E°(Fe²⁺/Fe) = −0,44 V, E°(I₂/I⁻) = 0,54 V et E°(Fe³⁺/Fe²⁺) = 0,68 V, écrire les équations des réactions entre : 1) le fer et le diiode ; 2) les ions Fe³⁺ et les ions iodure.",
-     "a": "1) I₂ + 2e⁻ → 2I⁻ et Fe → Fe²⁺ + 2e⁻ : Fe + I₂ → Fe²⁺ + 2I⁻.\n2) (Fe³⁺ + e⁻ → Fe²⁺) × 2 et 2I⁻ → I₂ + 2e⁻ : 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "On électrolyse une solution de sulfate de cuivre avec une cathode en fer et une anode en cuivre, sous 0,5 A pendant 1 heure. 1) Réactions aux électrodes. 2) Masse de cuivre déposée (F = 96 500 C/mol ; M(Cu) = 63,5 g/mol).",
-     "a": "1) Cathode : Cu²⁺ + 2e⁻ → Cu ; anode : Cu → Cu²⁺ + 2e⁻ (électrolyse à anode soluble).\n2) Q = 0,5 × 3600 = 1800 C ; n(e⁻) = 1800/96 500 ≈ 1,87 × 10⁻² mol ; n(Cu) ≈ 9,3 × 10⁻³ mol ⇒ m ≈ 0,59 g."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Lors de l’électrolyse de l’eau (rendue conductrice), on recueille 120 mL de dihydrogène. Quel volume de dioxygène obtient-on ? Écrire les demi-équations.",
-     "a": "Cathode : 2H₂O + 2e⁻ → H₂ + 2HO⁻ ; anode : 2H₂O → O₂ + 4H⁺ + 4e⁻. Bilan : 2H₂O → 2H₂ + O₂ : 60 mL de dioxygène."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Un bijoutier veut argenter une bague de surface 4 cm² avec une couche de 10 μm d’argent (ρ = 10,5 g/cm³ ; M(Ag) = 108 g/mol ; F = 96 500 C/mol). Il électrolyse une solution de nitrate d’argent sous 0,2 A.\n1) Où place-t-il la bague ?\n2) Quelle masse d’argent faut-il déposer ?\n3) Combien de temps dure l’opération ?",
-     "a": "1) À la cathode (Ag⁺ + e⁻ → Ag).\n2) V = 4 × 10⁻³ = 4 × 10⁻³ cm³ ⇒ m = 0,042 g.\n3) n(Ag) = 3,9 × 10⁻⁴ mol = n(e⁻) ⇒ Q ≈ 37,5 C ⇒ t = Q/I ≈ 188 s (un peu plus de 3 min)."
-    }
-   ],
-   "book": "books/PC_6CD_CHI.pdf",
-   "bookTitle": "Chimie 6ème C et D"
   }
  ],
  "level": "6D"

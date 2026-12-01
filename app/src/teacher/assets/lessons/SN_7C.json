@@ -57,11 +57,73 @@
      ]
     },
     {
+     "h": "Appareil génital de l’homme",
+     "lines": [],
+     "table": [
+      [
+       "Partie",
+       "Organes",
+       "Rôle"
+      ],
+      [
+       "Gonades",
+       "2 testicules dans les bourses",
+       "spermatozoïdes et testostérone"
+      ],
+      [
+       "Voies génitales",
+       "épididymes, canaux déférents, urètre",
+       "maturation, stockage, conduction"
+      ],
+      [
+       "Glandes annexes",
+       "vésicules séminales, prostate, Cowper",
+       "liquide séminal (fructose, pH)"
+      ],
+      [
+       "Organe copulateur",
+       "pénis (2 corps caverneux, 1 corps spongieux)",
+       "dépôt du sperme"
+      ]
+     ]
+    },
+    {
      "h": "II. Structure du testicule",
      "lines": [
       "Tubes séminifères (lieu de la spermatogenèse) entourés de tissu conjonctif.",
       "Entre les tubes : cellules de Leydig (sécrètent la testostérone) et capillaires.",
       "Dans la paroi des tubes : cellules de Sertoli (nourrissent et protègent les cellules germinales)."
+     ]
+    },
+    {
+     "h": "Étapes de la spermatogenèse",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Cellules",
+       "Division"
+      ],
+      [
+       "Multiplication",
+       "spermatogonies (2n)",
+       "mitoses"
+      ],
+      [
+       "Accroissement",
+       "spermatocytes I (2n)",
+       "—"
+      ],
+      [
+       "Maturation",
+       "spermatocytes II (n) → spermatides (n)",
+       "méiose"
+      ],
+      [
+       "Différenciation",
+       "spermatides → spermatozoïdes",
+       "spermiogenèse"
+      ]
      ]
     },
     {
@@ -159,6 +221,32 @@
      ]
     },
     {
+     "h": "Action du CHH sur le testicule",
+     "lines": [],
+     "table": [
+      [
+       "Hormone",
+       "Origine",
+       "Rôle"
+      ],
+      [
+       "GnRH",
+       "hypothalamus",
+       "stimule la sécrétion de FSH et LH"
+      ],
+      [
+       "FSH",
+       "antéhypophyse",
+       "multiplication des gonies, sécrétion d’ABP"
+      ],
+      [
+       "LH (ICSH)",
+       "antéhypophyse",
+       "stimule la sécrétion de testostérone"
+      ]
+     ]
+    },
+    {
      "h": "II. Contrôle par le complexe hypothalamo-hypophysaire",
      "lines": [
       "Hypothalamus : GnRH (pulsatile) → antéhypophyse : FSH et LH.",
@@ -172,6 +260,32 @@
      "lines": [
       "La testostérone freine la sécrétion de GnRH et de LH ; l’inhibine freine la FSH.",
       "Ce rétrocontrôle maintient un taux de testostérone à peu près constant."
+     ]
+    },
+    {
+     "h": "Expériences",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Castration",
+       "régression des CSII, stérilité, FSH et LH ↑",
+       "le testicule maintient les CSII et freine le CHH"
+      ],
+      [
+       "Ablation de l’antéhypophyse",
+       "atrophie des testicules, FSH et LH ↓",
+       "l’hypophyse commande le testicule"
+      ],
+      [
+       "Lésion de l’hypothalamus",
+       "mêmes troubles ; extraits hypothalamiques : correction",
+       "l’hypothalamus commande l’hypophyse (GnRH)"
+      ]
      ]
     },
     {
@@ -275,6 +389,37 @@
      ]
     },
     {
+     "h": "Comparaison",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Spermatogenèse",
+       "Ovogenèse"
+      ],
+      [
+       "Multiplication",
+       "mitoses",
+       "mitoses"
+      ],
+      [
+       "Accroissement",
+       "faible",
+       "important"
+      ],
+      [
+       "Maturation",
+       "méiose continue (4 spermatides)",
+       "méiose bloquée en métaphase II"
+      ],
+      [
+       "Différenciation",
+       "importante",
+       "absente"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Ovaire : follicules → ovocyte ; corps jaune.",
@@ -355,6 +500,42 @@
       "Phase folliculaire (J1 à J14) : croissance des follicules ; un seul devient mûr, les autres dégénèrent.",
       "Ovulation (vers J14) : le follicule mûr éclate et libère l’ovocyte II ; elle a lieu 14 jours avant la fin du cycle.",
       "Phase lutéinique (J14 à J28) : le follicule rompu devient corps jaune (maximum vers J21) puis régresse en l’absence de fécondation."
+     ]
+    },
+    {
+     "h": "Les cycles",
+     "lines": [],
+     "table": [
+      [
+       "Organe",
+       "Phase folliculaire",
+       "Phase lutéale"
+      ],
+      [
+       "Ovaire",
+       "croissance d’un follicule",
+       "corps jaune"
+      ],
+      [
+       "Hormones",
+       "œstrogènes ↑ (pic avant J14)",
+       "progestérone + œstrogènes"
+      ],
+      [
+       "Endomètre",
+       "prolifération",
+       "dentelle utérine (sécrétion)"
+      ],
+      [
+       "Glaire",
+       "abondante, filante à l’ovulation",
+       "épaisse, peu abondante"
+      ],
+      [
+       "Température",
+       "< 37 °C",
+       "> 37 °C"
+      ]
      ]
     },
     {
@@ -476,6 +657,42 @@
      ]
     },
     {
+     "h": "Synthèse des expériences",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Interprétation"
+      ],
+      [
+       "Ablation de l’utérus",
+       "cycle ovarien normal",
+       "l’utérus ne contrôle pas l’ovaire"
+      ],
+      [
+       "Ablation des ovaires",
+       "arrêt du cycle utérin",
+       "l’ovaire contrôle l’utérus"
+      ],
+      [
+       "Greffe sous-cutanée d’un fragment d’utérus",
+       "il suit le cycle de l’utérus en place",
+       "contrôle à distance par voie sanguine"
+      ],
+      [
+       "Œstradiol à faible dose",
+       "FSH et LH ↓",
+       "rétrocontrôle négatif"
+      ],
+      [
+       "Forte dose d’œstradiol",
+       "pic de LH",
+       "rétrocontrôle positif"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "GnRH → FSH, LH → ovaire → œstrogènes, progestérone → utérus.",
@@ -567,6 +784,32 @@
       "Réaction corticale : exocytose des granules corticaux → durcissement de la zone pellucide : blocage de la polyspermie.",
       "Activation de l’ovocyte II : fin de la méiose (2e globule polaire).",
       "Formation des pronucléi mâle et femelle, réplication, puis caryogamie : zygote 2n."
+     ]
+    },
+    {
+     "h": "Quantité d’ADN",
+     "lines": [],
+     "table": [
+      [
+       "Étape",
+       "Contenu nucléaire"
+      ],
+      [
+       "Ovocyte II",
+       "n chromosomes dupliqués"
+      ],
+      [
+       "Entrée du spermatozoïde",
+       "+ n chromosomes simples"
+      ],
+      [
+       "Expulsion du GP II",
+       "– n chromosomes simples"
+      ],
+      [
+       "Zygote",
+       "2n simples puis 2n dupliqués"
+      ]
      ]
     },
     {
@@ -668,6 +911,37 @@
      ]
     },
     {
+     "h": "De l’œuf à l’embryon",
+     "lines": [],
+     "table": [
+      [
+       "Jour",
+       "Stade",
+       "Lieu"
+      ],
+      [
+       "0",
+       "zygote",
+       "tiers supérieur de la trompe"
+      ],
+      [
+       "≈ 4",
+       "morula",
+       "entrée de l’utérus"
+      ],
+      [
+       "5-6",
+       "blastocyste",
+       "cavité utérine"
+      ],
+      [
+       "≈ 7",
+       "nidation",
+       "endomètre"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "HCG → maintien du corps jaune ; test de grossesse.",
@@ -750,6 +1024,32 @@
       "Diaphragme + spermicide.",
       "Pilule combinée (œstrogène + progestatif) : rétrocontrôle négatif permanent → FSH et LH basses, pas de pic de LH, pas d’ovulation ; glaire épaisse, endomètre peu favorable.",
       "Dispositif intra-utérin (stérilet) : empêche la nidation."
+     ]
+    },
+    {
+     "h": "Méthodes",
+     "lines": [],
+     "table": [
+      [
+       "Méthode",
+       "Niveau d’action"
+      ],
+      [
+       "Pilule combinée",
+       "CHH (pas d’ovulation), glaire, endomètre"
+      ],
+      [
+       "Préservatif, diaphragme",
+       "empêchent la rencontre des gamètes"
+      ],
+      [
+       "Stérilet",
+       "empêche la nidation"
+      ],
+      [
+       "RU486 + prostaglandines",
+       "contragestion (élimination de l’embryon)"
+      ]
      ]
     },
     {
@@ -904,10 +1204,49 @@
      ]
     },
     {
+     "h": "Croisement F1 × F1 (souris)",
+     "lines": [],
+     "table": [
+      [
+       "Gamètes",
+       "1/2 G",
+       "1/2 b"
+      ],
+      [
+       "1/2 G",
+       "G//G [G] 1/4",
+       "G//b [G] 1/4"
+      ],
+      [
+       "1/2 b",
+       "G//b [G] 1/4",
+       "b//b [b] 1/4"
+      ]
+     ]
+    },
+    {
      "h": "III. Le test-cross",
      "lines": [
       "Croisement d’un individu de phénotype dominant avec un homozygote récessif.",
       "100 % dominant → l’individu est homozygote ; 50 % / 50 % → il est hétérozygote."
+     ]
+    },
+    {
+     "h": "Test-cross",
+     "lines": [],
+     "table": [
+      [
+       "Individu testé",
+       "Descendance"
+      ],
+      [
+       "G//G × b//b",
+       "100 % [G]"
+      ],
+      [
+       "G//b × b//b",
+       "50 % [G], 50 % [b]"
+      ]
      ]
     },
     {
@@ -994,6 +1333,27 @@
      ]
     },
     {
+     "h": "Muflier : codominance",
+     "lines": [],
+     "table": [
+      [
+       "Gamètes",
+       "1/2 R",
+       "1/2 B"
+      ],
+      [
+       "1/2 R",
+       "R//R rouge",
+       "R//B rose"
+      ],
+      [
+       "1/2 B",
+       "R//B rose",
+       "B//B blanc"
+      ]
+     ]
+    },
+    {
      "h": "II. Gène létal",
      "lines": [
       "Souris jaune × jaune → 2/3 jaunes, 1/3 noires (au lieu de 3/4 – 1/4).",
@@ -1007,6 +1367,28 @@
       "Un gène possède plus de deux allèles dans la population (chaque individu n’en porte que deux).",
       "Lapin : C (sauvage) > ch (chinchilla) > h (himalayen) > c (albinos).",
       "Groupes sanguins ABO : A = B > O : 6 génotypes, 4 phénotypes."
+     ]
+    },
+    {
+     "h": "Cas particuliers",
+     "lines": [],
+     "table": [
+      [
+       "Cas",
+       "Caractéristique"
+      ],
+      [
+       "Polyallélie (lapin)",
+       "C > ch > c (chinchilla, himalayan, albinos)"
+      ],
+      [
+       "Abeilles",
+       "♂ haploïdes, ♀ diploïdes"
+      ],
+      [
+       "Cornes des ovins",
+       "dominant chez le mâle, récessif chez la femelle"
+      ]
      ]
     },
     {
@@ -1098,6 +1480,24 @@
       "Croisement réciproque : femelle blanche X^b X^b × mâle rouge X^R Y → femelles rouges (X^R X^b), mâles blancs (X^b Y).",
       "Résultats différents des croisements réciproques ⇒ gène lié au sexe, porté par le segment propre de X.",
       "Le mâle n’a qu’un allèle : il exprime toujours celui de son X, reçu de sa mère."
+     ]
+    },
+    {
+     "h": "Drosophile (gène porté par X)",
+     "lines": [],
+     "table": [
+      [
+       "Croisement",
+       "F1"
+      ],
+      [
+       "♀ X^R//X^R × ♂ X^b//Y",
+       "♀ X^R//X^b [R], ♂ X^R//Y [R]"
+      ],
+      [
+       "♀ X^b//X^b × ♂ X^R//Y",
+       "♀ X^R//X^b [R], ♂ X^b//Y [b]"
+      ]
      ]
     },
     {
@@ -1205,6 +1605,28 @@
      ]
     },
     {
+     "h": "Résultats",
+     "lines": [],
+     "table": [
+      [
+       "Croisement",
+       "Proportions"
+      ],
+      [
+       "F1 × F1",
+       "9/16 [LJ], 3/16 [Lv], 3/16 [rJ], 1/16 [rv]"
+      ],
+      [
+       "F1 × double récessif",
+       "1/4 de chacun des 4 phénotypes"
+      ],
+      [
+       "Lapin (codominance + dominance)",
+       "6/16, 3/16, 3/16, 2/16, 1/16, 1/16"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Gènes indépendants : F2 9/3/3/1 ; test-cross 1/4 × 4.",
@@ -1285,6 +1707,32 @@
       "Gris-longues × noir-vestigiales (lignées pures) → F1 gris-longues.",
       "Test-cross mâle F1 × femelle double récessive : seulement 2 phénotypes parentaux (50 % / 50 %).",
       "Les gènes sont sur le même chromosome ; chez le mâle drosophile il n’y a pas de crossing-over."
+     ]
+    },
+    {
+     "h": "Comparer les test-cross",
+     "lines": [],
+     "table": [
+      [
+       "Situation",
+       "Gamètes de l’hybride",
+       "Descendance"
+      ],
+      [
+       "Gènes indépendants",
+       "4 types à 1/4",
+       "4 × 25 %"
+      ],
+      [
+       "Liaison absolue",
+       "2 types parentaux à 1/2",
+       "2 × 50 %"
+      ],
+      [
+       "Liaison partielle",
+       "2 parentaux (1–P)/2, 2 recombinés P/2",
+       "parentaux majoritaires"
+      ]
      ]
     },
     {
@@ -1386,6 +1834,36 @@
      ]
     },
     {
+     "h": "Lire un pedigree",
+     "lines": [],
+     "table": [
+      [
+       "Observation",
+       "Conclusion"
+      ],
+      [
+       "Parents sains, enfant atteint",
+       "allèle récessif"
+      ],
+      [
+       "Tout atteint a un parent atteint",
+       "allèle dominant"
+      ],
+      [
+       "Fille atteinte, père sain (récessif)",
+       "pas lié à X → autosomique"
+      ],
+      [
+       "Garçons atteints seulement, pères sains",
+       "lié à X probable"
+      ],
+      [
+       "Les deux sexes atteints",
+       "pas lié à Y"
+      ]
+     ]
+    },
+    {
      "h": "II. Analyse d’un arbre généalogique",
      "lines": [
       "Maladie récessive : deux parents sains ont un enfant atteint (saut de génération) ; parents hétérozygotes.",
@@ -1401,6 +1879,37 @@
       "Liées à X récessives : hémophilie, daltonisme, myopathie de Duchenne.",
       "Autosomique dominante : polydactylie, chorée de Huntington.",
       "Conseil génétique et diagnostic prénatal."
+     ]
+    },
+    {
+     "h": "Groupes sanguins ABO",
+     "lines": [],
+     "table": [
+      [
+       "Groupe",
+       "Génotypes",
+       "Agglutinines du sérum"
+      ],
+      [
+       "A",
+       "A//A, A//O",
+       "anti-B"
+      ],
+      [
+       "B",
+       "B//B, B//O",
+       "anti-A"
+      ],
+      [
+       "AB",
+       "A//B",
+       "aucune"
+      ],
+      [
+       "O",
+       "O//O",
+       "anti-A et anti-B"
+      ]
      ]
     },
     {
@@ -1486,6 +1995,32 @@
       "Trisomies 13 et 18 : mort rapide de l’enfant.",
       "Syndrome de Turner (45, X0) : femme de petite taille, stérile.",
       "Syndrome de Klinefelter (47, XXY) : homme stérile, grand."
+     ]
+    },
+    {
+     "h": "Anomalies de nombre",
+     "lines": [],
+     "table": [
+      [
+       "Anomalie",
+       "Formule",
+       "Sexe"
+      ],
+      [
+       "Trisomie 21",
+       "45 A + XX ou XY (47)",
+       "les deux sexes"
+      ],
+      [
+       "Turner",
+       "44 A + X (45)",
+       "féminin"
+      ],
+      [
+       "Klinefelter",
+       "44 A + XXY (47)",
+       "masculin"
+      ]
      ]
     },
     {
@@ -1644,6 +2179,32 @@
      ]
     },
     {
+     "h": "Organisation",
+     "lines": [],
+     "table": [
+      [
+       "Système",
+       "Composition",
+       "Rôle"
+      ],
+      [
+       "Central",
+       "encéphale + moelle épinière",
+       "intégration et commande"
+      ],
+      [
+       "Périphérique",
+       "nerfs crâniens et rachidiens, ganglions",
+       "conduction"
+      ],
+      [
+       "Autonome",
+       "sympathique, parasympathique",
+       "milieu intérieur"
+      ]
+     ]
+    },
+    {
      "h": "II. La moelle épinière",
      "lines": [
       "Substance grise centrale en papillon (cornes dorsales sensitives, ventrales motrices) ; substance blanche périphérique (fibres).",
@@ -1656,6 +2217,32 @@
       "Neurone : corps cellulaire (noyau), dendrites (reçoivent), axone (conduit) terminé par des arborisations ; gaine de myéline (cellules de Schwann, nœuds de Ranvier).",
       "Le neurone ne se divise pas.",
       "Nerf : faisceaux de fibres nerveuses (axones) entourés de tissu conjonctif ; nerf mixte (fibres sensitives et motrices)."
+     ]
+    },
+    {
+     "h": "Expériences de section",
+     "lines": [],
+     "table": [
+      [
+       "Section",
+       "Fibres dégénérées",
+       "Corps cellulaires"
+      ],
+      [
+       "Nerf rachidien",
+       "portion séparée du centre",
+       "du côté central"
+      ],
+      [
+       "Racine postérieure, au-delà du ganglion",
+       "côté moelle",
+       "dans le ganglion spinal (sensitifs)"
+      ],
+      [
+       "Racine antérieure",
+       "côté périphérique",
+       "corne antérieure (moteurs)"
+      ]
      ]
     },
     {
@@ -1751,6 +2338,28 @@
      ]
     },
     {
+     "h": "Facteurs de la vitesse",
+     "lines": [],
+     "table": [
+      [
+       "Facteur",
+       "Effet"
+      ],
+      [
+       "Diamètre de la fibre ↑",
+       "vitesse ↑"
+      ],
+      [
+       "Gaine de myéline",
+       "vitesse ↑ (conduction saltatoire)"
+      ],
+      [
+       "Température ↑",
+       "vitesse ↑"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Excitant efficace : intensité ≥ seuil, durée suffisante.",
@@ -1834,6 +2443,37 @@
      ]
     },
     {
+     "h": "Phases du PA et ions",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Canaux",
+       "Mouvement d’ions"
+      ],
+      [
+       "Dépolarisation",
+       "Na⁺ voltage-dépendants ouverts",
+       "entrée de Na⁺"
+      ],
+      [
+       "Repolarisation",
+       "Na⁺ inactivés, K⁺ ouverts",
+       "sortie de K⁺"
+      ],
+      [
+       "Hyperpolarisation",
+       "K⁺ encore ouverts",
+       "sortie de K⁺"
+      ],
+      [
+       "Repos",
+       "pompe Na⁺/K⁺, canaux de fuite",
+       "3 Na⁺ sortent, 2 K⁺ entrent"
+      ]
+     ]
+    },
+    {
      "h": "II. Potentiel d’action",
      "lines": [
       "Naît si la stimulation atteint le seuil ; réponse en « tout ou rien », d’amplitude constante (≈ +30 mV au sommet).",
@@ -1841,6 +2481,27 @@
       "Repolarisation : fermeture des canaux Na⁺, ouverture des canaux K⁺, sortie de K⁺.",
       "Hyperpolarisation brève, puis retour au repos.",
       "Période réfractaire : la fibre est momentanément inexcitable."
+     ]
+    },
+    {
+     "h": "Fibre et nerf",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Fibre isolée",
+       "Nerf"
+      ],
+      [
+       "Réponse",
+       "tout ou rien",
+       "amplitude graduée"
+      ],
+      [
+       "Explication",
+       "PA d’amplitude constante",
+       "recrutement de fibres"
+      ]
      ]
     },
     {
@@ -1942,6 +2603,32 @@
       "Synapse inhibitrice (GABA) : entrée de Cl⁻ → PPSI (hyperpolarisation).",
       "Le neurotransmetteur est ensuite dégradé (acétylcholinestérase) ou recapté.",
       "Message codé en concentration de neurotransmetteur."
+     ]
+    },
+    {
+     "h": "Synapses excitatrice et inhibitrice",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Excitatrice",
+       "Inhibitrice"
+      ],
+      [
+       "Exemple de médiateur",
+       "acétylcholine",
+       "GABA"
+      ],
+      [
+       "Ions",
+       "entrée de Na⁺",
+       "entrée de Cl⁻ ou sortie de K⁺"
+      ],
+      [
+       "Potentiel",
+       "PPSE (dépolarisation)",
+       "PPSI (hyperpolarisation)"
+      ]
      ]
     },
     {
@@ -2048,6 +2735,28 @@
      "h": "III. Prévention",
      "lines": [
       "Information, refus de la première prise, aide médicale et psychologique aux personnes dépendantes."
+     ]
+    },
+    {
+     "h": "Notions",
+     "lines": [],
+     "table": [
+      [
+       "Notion",
+       "Définition"
+      ],
+      [
+       "Tolérance",
+       "il faut augmenter la dose pour le même effet"
+      ],
+      [
+       "Dépendance",
+       "besoin psychique ou physique de la drogue"
+      ],
+      [
+       "Manque",
+       "troubles à l’arrêt de la consommation"
+      ]
      ]
     },
     {
@@ -2202,6 +2911,37 @@
      ]
     },
     {
+     "h": "Les ères géologiques",
+     "lines": [],
+     "table": [
+      [
+       "Ère",
+       "Durée",
+       "Événements"
+      ],
+      [
+       "Précambrien",
+       "4,6 à 0,54 Ga",
+       "formation de la Terre, premières vies"
+      ],
+      [
+       "Paléozoïque (Primaire)",
+       "541 à 252 Ma",
+       "explosion cambrienne, Pangée, extinction permienne"
+      ],
+      [
+       "Mésozoïque (Secondaire)",
+       "252 à 66 Ma",
+       "dinosaures, oiseaux, mammifères"
+      ],
+      [
+       "Cénozoïque",
+       "66 Ma à aujourd’hui",
+       "mammifères, Himalaya et Alpes, l’Homme"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Minéral ≠ roche ≠ minerai.",
@@ -2284,6 +3024,42 @@
       "Bassin de Taoudéni (est) : plus grand bassin sédimentaire d’Afrique de l’Ouest, couches peu déformées : potentiel pétrolier et gazier.",
       "Bassin côtier atlantique (ouest) : sédiments récents ; pétrole et gaz en mer, phosphates, eau.",
       "Formations du Quaternaire : dunes et dépôts récents."
+     ]
+    },
+    {
+     "h": "Les cinq ensembles",
+     "lines": [],
+     "table": [
+      [
+       "Ensemble",
+       "Nature et âge",
+       "Ressources"
+      ],
+      [
+       "Mauritanides",
+       "roches plissées et métamorphiques, hercynien",
+       "cuivre-or (Akjoujt), chrome, cobalt"
+      ],
+      [
+       "Dorsale Rgueïbat",
+       "socle cristallin précambrien",
+       "fer, or, uranium, kimberlites"
+      ],
+      [
+       "Bassin de Taoudéni",
+       "sédiments Protérozoïque → Carbonifère",
+       "pétrole et gaz potentiels"
+      ],
+      [
+       "Bassin côtier",
+       "sédiments Jurassique → Quaternaire",
+       "phosphates, sel, offshore"
+      ],
+      [
+       "Bassin de Tindouf",
+       "synclinal E-W sédimentaire",
+       "lien avec le nord des Mauritanides"
+      ]
      ]
     },
     {
@@ -2397,6 +3173,48 @@
      ]
     },
     {
+     "h": "Principaux gisements",
+     "lines": [],
+     "table": [
+      [
+       "Substance",
+       "Site",
+       "Ensemble",
+       "Minéral / teneur"
+      ],
+      [
+       "Fer",
+       "Kédia d’Idjil, guelbs (Zouérate)",
+       "Rgueïbat",
+       "hématite 65-68 % ; magnétite 37 %"
+      ],
+      [
+       "Cuivre",
+       "Guelb Moghrein (Akjoujt)",
+       "Mauritanides",
+       "chalcopyrite 1,8 % ; malachite 2,7 %"
+      ],
+      [
+       "Or",
+       "Tasiast (Inchiri)",
+       "—",
+       "≈ 2,5 g/t"
+      ],
+      [
+       "Phosphate",
+       "Bofal, Loubboira",
+       "bassin côtier",
+       "apatite, 19-21 % P₂O₅"
+      ],
+      [
+       "Sel, gypse",
+       "N’Terert, Idjil ; N’Drhamcha",
+       "bassin côtier, Rgueïbat",
+       "NaCl ; gypse"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Fer : hématite (Kédia) et magnétite (guelbs).",
@@ -2480,6 +3298,32 @@
      ]
     },
     {
+     "h": "Les roches du système pétrolier",
+     "lines": [],
+     "table": [
+      [
+       "Roche",
+       "Caractère",
+       "Rôle"
+      ],
+      [
+       "Roche-mère",
+       "argilo-calcaire riche en kérogène",
+       "formation des hydrocarbures"
+      ],
+      [
+       "Roche-réservoir",
+       "poreuse ou fissurée",
+       "stockage"
+      ],
+      [
+       "Roche de couverture",
+       "imperméable",
+       "blocage de la migration"
+      ]
+     ]
+    },
+    {
      "h": "II. Migration et piège",
      "lines": [
       "Moins denses que l’eau, les hydrocarbures migrent vers le haut.",
@@ -2492,6 +3336,32 @@
      "lines": [
       "Prospection sismique (ondes réfléchies), forages d’exploration.",
       "Mauritanie : champ pétrolier de Chinguetti (2006) ; gaz de Grand Tortue Ahmeyim (avec le Sénégal) ; potentiel du bassin de Taoudéni."
+     ]
+    },
+    {
+     "h": "Raffinage",
+     "lines": [],
+     "table": [
+      [
+       "Étape",
+       "Conditions",
+       "Produits"
+      ],
+      [
+       "Distillation atmosphérique",
+       "≈ 400 °C",
+       "gaz, essences, naphta, kérosène, gazole, lourds"
+      ],
+      [
+       "Distillation sous vide",
+       "colonne dépressurisée",
+       "gazole, fioul lourd, résidus (lubrifiants)"
+      ],
+      [
+       "Craquage",
+       "≈ 500 °C + catalyseur",
+       "molécules plus légères"
+      ]
      ]
     },
     {
@@ -2575,6 +3445,53 @@
       "L’eau de pluie s’infiltre dans les roches perméables (aquifères) et s’arrête sur une couche imperméable (mur).",
       "Nappe phréatique : peu profonde (1 à 20 m), libre, réalimentée par les pluies ; vulnérable à la pollution.",
       "Nappe captive : entre deux couches imperméables, sous pression, se renouvelle très lentement (eau souvent fossile)."
+     ]
+    },
+    {
+     "h": "Types de nappes",
+     "lines": [],
+     "table": [
+      [
+       "Nappe",
+       "Position",
+       "Caractères"
+      ],
+      [
+       "Phréatique",
+       "1 à 20 m, sur un mur imperméable",
+       "libre, renouvelable, vulnérable"
+      ],
+      [
+       "Captive",
+       "entre deux couches imperméables",
+       "sous pression, renouvellement lent"
+      ]
+     ]
+    },
+    {
+     "h": "Unités hydrogéologiques",
+     "lines": [],
+     "table": [
+      [
+       "Unité",
+       "Nappes ou caractères"
+      ],
+      [
+       "Bassin côtier",
+       "Continental Terminal, Boulanouar, Benichab, Trarza, Aleg, Kaédi, alluvions"
+      ],
+      [
+       "Bassin de Taoudéni",
+       "Adrar, Tagant, Assaba, Aouker, Aïoun, Hodh, Dhar de Néma"
+      ],
+      [
+       "Mauritanides",
+       "Akjoujt : ≈ 30 m³/h"
+      ],
+      [
+       "Dorsale Rgueïbat",
+       "aquifères discontinus, eaux souvent saumâtres"
+      ]
      ]
     },
     {

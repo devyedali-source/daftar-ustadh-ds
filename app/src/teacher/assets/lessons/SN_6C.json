@@ -55,6 +55,37 @@
      ]
     },
     {
+     "h": "Expériences",
+     "lines": [],
+     "table": [
+      [
+       "Expérience",
+       "Résultat",
+       "Conclusion"
+      ],
+      [
+       "Mérotomie de l’amibe",
+       "seul le fragment nucléé survit et se divise",
+       "le noyau est indispensable"
+      ],
+      [
+       "Section de l’acétabulaire",
+       "le rhizoïde (avec noyau) régénère l’algue",
+       "le noyau dirige la régénération"
+      ],
+      [
+       "Greffe croisée de noyaux",
+       "chapeau de l’espèce donneuse du noyau",
+       "le noyau porte les caractères"
+      ],
+      [
+       "Gurdon (xénopes)",
+       "xénopes albinos comme le donneur",
+       "l’information est dans le noyau"
+      ]
+     ]
+    },
+    {
      "h": "II. Expériences sur l’acétabulaire",
      "lines": [
       "Algue unicellulaire géante : rhizoïde (avec le noyau), pied, chapeau.",
@@ -178,6 +209,32 @@
      ]
     },
     {
+     "h": "Meselson et Stahl (azote ¹⁵N puis ¹⁴N)",
+     "lines": [],
+     "table": [
+      [
+       "Génération",
+       "ADN obtenu",
+       "Interprétation"
+      ],
+      [
+       "0",
+       "100 % lourd (¹⁵N)",
+       "départ"
+      ],
+      [
+       "1",
+       "100 % hybride",
+       "élimine le modèle conservatif"
+      ],
+      [
+       "2",
+       "50 % hybride, 50 % léger",
+       "valide le modèle semi-conservatif"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Homme : 2n = 46 (44 autosomes + XX ou XY).",
@@ -278,6 +335,37 @@
      ]
     },
     {
+     "h": "ADN et ARN",
+     "lines": [],
+     "table": [
+      [
+       "Caractère",
+       "ADN",
+       "ARN"
+      ],
+      [
+       "Sucre",
+       "désoxyribose",
+       "ribose"
+      ],
+      [
+       "Bases",
+       "A, T, G, C",
+       "A, U, G, C"
+      ],
+      [
+       "Brins",
+       "deux (double hélice)",
+       "un seul"
+      ],
+      [
+       "Localisation",
+       "noyau",
+       "surtout cytoplasme"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Gène (ADN) → ARNm → protéine → phénotype.",
@@ -368,6 +456,30 @@
       "Initiation : le ribosome s’assemble sur l’ARNm au codon AUG ; l’ARNt-méthionine s’y fixe.",
       "Élongation : un ARNt dont l’anticodon est complémentaire du codon suivant apporte son acide aminé ; une liaison peptidique se forme ; le ribosome avance d’un codon.",
       "Terminaison : au codon stop, la chaîne est libérée et le ribosome se dissocie."
+     ]
+    },
+    {
+     "h": "Deux étapes",
+     "lines": [],
+     "table": [
+      [
+       "Étape",
+       "Lieu",
+       "Matrice",
+       "Produit"
+      ],
+      [
+       "Transcription",
+       "noyau",
+       "un brin d’ADN",
+       "ARNm"
+      ],
+      [
+       "Traduction",
+       "cytoplasme (ribosomes)",
+       "ARNm",
+       "chaîne polypeptidique"
+      ]
      ]
     },
     {
@@ -471,6 +583,32 @@
      ]
     },
     {
+     "h": "Conséquences d’une substitution",
+     "lines": [],
+     "table": [
+      [
+       "Type",
+       "Effet sur la protéine"
+      ],
+      [
+       "Silencieuse",
+       "même acide aminé"
+      ],
+      [
+       "Faux-sens",
+       "un acide aminé remplacé"
+      ],
+      [
+       "Non-sens",
+       "codon stop : chaîne plus courte"
+      ],
+      [
+       "Neutre",
+       "acide aminé changé, activité conservée"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Mutation : changement de séquence d’ADN → nouvel allèle.",
@@ -560,6 +698,36 @@
       "ADN ligase : soude les fragments d’ADN (consomme de l’ATP).",
       "Transcriptase inverse : fabrique un ADN complémentaire (ADNc) à partir d’un ARNm (gène sans introns).",
       "Vecteurs : plasmides (petits ADN circulaires bactériens) ou virus."
+     ]
+    },
+    {
+     "h": "Outils",
+     "lines": [],
+     "table": [
+      [
+       "Outil",
+       "Rôle"
+      ],
+      [
+       "Enzyme de restriction",
+       "couper l’ADN à un site précis"
+      ],
+      [
+       "ADN ligase",
+       "souder deux fragments"
+      ],
+      [
+       "Transcriptase inverse",
+       "ARN → ADN complémentaire"
+      ],
+      [
+       "Plasmide / virus",
+       "vecteur du gène"
+      ],
+      [
+       "Sonde",
+       "repérer une séquence"
+      ]
      ]
     },
     {
@@ -662,6 +830,32 @@
      ]
     },
     {
+     "h": "Phases de la mitose",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Événements"
+      ],
+      [
+       "Prophase",
+       "condensation, disparition de l’enveloppe nucléaire, fuseau"
+      ],
+      [
+       "Métaphase",
+       "plaque équatoriale"
+      ],
+      [
+       "Anaphase",
+       "séparation et migration des chromatides"
+      ],
+      [
+       "Télophase",
+       "décondensation, deux noyaux, cytodiérèse"
+      ]
+     ]
+    },
+    {
      "h": "II. Le cycle cellulaire",
      "lines": [
       "Cycle = interphase + mitose.",
@@ -757,6 +951,37 @@
       "Deux divisions successives précédées d’une seule réplication : une cellule 2n → quatre cellules n.",
       "Division I (réductionnelle) : prophase I : appariement des homologues en bivalents (tétrades), chiasmas ; métaphase I : bivalents de part et d’autre de la plaque équatoriale ; anaphase I : séparation des homologues ; télophase I : deux cellules à n chromosomes à deux chromatides.",
       "Division II (équationnelle) : comme une mitose : séparation des chromatides : quatre cellules à n chromosomes à une chromatide."
+     ]
+    },
+    {
+     "h": "Méiose I et II",
+     "lines": [],
+     "table": [
+      [
+       "Phase",
+       "Division I",
+       "Division II"
+      ],
+      [
+       "Prophase",
+       "appariement, bivalents, chiasmas",
+       "brève"
+      ],
+      [
+       "Métaphase",
+       "bivalents de part et d’autre de l’équateur",
+       "chromosomes sur la plaque équatoriale"
+      ],
+      [
+       "Anaphase",
+       "séparation des homologues (2n → n)",
+       "séparation des chromatides"
+      ],
+      [
+       "Résultat",
+       "2 cellules n (2 chromatides)",
+       "4 cellules n (1 chromatide)"
+      ]
      ]
     },
     {
@@ -956,6 +1181,32 @@
      ]
     },
     {
+     "h": "Trois cycles",
+     "lines": [],
+     "table": [
+      [
+       "Cycle",
+       "Phase dominante",
+       "Exemple"
+      ],
+      [
+       "Diplophasique",
+       "diploïde (2n)",
+       "Homme, Fucus"
+      ],
+      [
+       "Haplophasique",
+       "haploïde (n)",
+       "Spirogyre"
+      ],
+      [
+       "Haplo-diplophasique",
+       "alternance sporophyte 2n / gamétophyte n",
+       "Polypode"
+      ]
+     ]
+    },
+    {
      "h": "III. Représentation",
      "lines": [
       "On dessine un cycle avec deux arcs : haplophase (n) et diplophase (2n), séparés par la fécondation et la méiose."
@@ -1103,6 +1354,37 @@
      ]
     },
     {
+     "h": "Comparaison",
+     "lines": [],
+     "table": [
+      [
+       "Caractère",
+       "Fibre squelettique",
+       "Fibre cardiaque"
+      ],
+      [
+       "Striation",
+       "oui (actine/myosine)",
+       "oui"
+      ],
+      [
+       "Noyaux",
+       "nombreux, périphériques",
+       "un seul, central"
+      ],
+      [
+       "Jonctions",
+       "—",
+       "disques intercalaires"
+      ],
+      [
+       "Contraction",
+       "volontaire",
+       "rythmique, spontanée"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Sarcomère : entre deux stries Z.",
@@ -1191,6 +1473,32 @@
       "Décarboxylation oxydative : pyruvate → acétyl-CoA (C₂) + CO₂.",
       "Cycle de Krebs (matrice) : l’acétyl-CoA est complètement oxydé : CO₂, transporteurs réduits (NADH,H⁺, FADH₂), 1 ATP par tour.",
       "Chaîne respiratoire (crêtes de la membrane interne) : les transporteurs sont réoxydés ; O₂ accepteur final → H₂O ; synthèse d’ATP (phosphorylation oxydative)."
+     ]
+    },
+    {
+     "h": "Étapes de la respiration",
+     "lines": [],
+     "table": [
+      [
+       "Étape",
+       "Lieu",
+       "Bilan"
+      ],
+      [
+       "Glycolyse",
+       "hyaloplasme",
+       "2 pyruvates, 2 ATP, 2 NADH,H⁺"
+      ],
+      [
+       "Cycle de Krebs",
+       "matrice mitochondriale",
+       "CO₂, transporteurs réduits, ATP"
+      ],
+      [
+       "Phosphorylation oxydative",
+       "membrane interne (crêtes)",
+       "H₂O, environ 36 ATP"
+      ]
      ]
     },
     {
@@ -1300,6 +1608,37 @@
      ]
     },
     {
+     "h": "Respiration et fermentation",
+     "lines": [],
+     "table": [
+      [
+       "Critère",
+       "Respiration",
+       "Fermentation"
+      ],
+      [
+       "O₂",
+       "nécessaire",
+       "absent"
+      ],
+      [
+       "Lieu",
+       "cytoplasme + mitochondrie",
+       "cytoplasme"
+      ],
+      [
+       "Dégradation",
+       "complète (CO₂ + H₂O)",
+       "incomplète (éthanol, acide lactique)"
+      ],
+      [
+       "ATP par glucose",
+       "38",
+       "2"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Fermentation : sans O₂, cytoplasme, 2 ATP.",
@@ -1380,6 +1719,30 @@
       "Glycolyse bloquée (acide monoiodoacétique) : la contraction continue en consommant la phosphocréatine.",
       "Si l’utilisation de la phosphocréatine est aussi bloquée : l’ATP diminue et la contraction s’arrête vite.",
       "ATP + H₂O → ADP + Pi + énergie (ATPase de la myosine)."
+     ]
+    },
+    {
+     "h": "Expériences sur le muscle",
+     "lines": [],
+     "table": [
+      [
+       "Muscle",
+       "Glycogène",
+       "ATP",
+       "Phosphocréatine"
+      ],
+      [
+       "Intact",
+       "1,62 → 1,21",
+       "2 → 2",
+       "1,5 → 1,5"
+      ],
+      [
+       "Glycolyse bloquée",
+       "1,62 → 1,62",
+       "2 → 2",
+       "1,5 → 0,4"
+      ]
      ]
     },
     {
@@ -1479,6 +1842,27 @@
       "Chaleur initiale : libérée pendant la secousse (fraction de seconde), de grande amplitude ; chaleur de contraction, de maintien et de relâchement ; due à des réactions anaérobies (hydrolyse de l’ATP et de la phosphocréatine).",
       "Chaleur retardée : plus faible mais durable (plusieurs minutes) après la secousse ; due à des réactions surtout aérobies (respiration) qui régénèrent les réserves.",
       "En absence d’O₂, la chaleur retardée diminue fortement."
+     ]
+    },
+    {
+     "h": "Deux types de chaleur",
+     "lines": [],
+     "table": [
+      [
+       "Chaleur",
+       "Moment",
+       "Origine"
+      ],
+      [
+       "Initiale",
+       "pendant la secousse",
+       "hydrolyse de l’ATP et de la phosphocréatine (anaérobie)"
+      ],
+      [
+       "Retardée",
+       "après la secousse, plusieurs minutes",
+       "régénération par la respiration (aérobie)"
+      ]
      ]
     },
     {
@@ -1631,6 +2015,32 @@
       "Convergentes : les plaques se rapprochent : subduction, obduction, collision (destruction ou épaississement de lithosphère).",
       "Transformantes (coulissantes) : les plaques glissent l’une contre l’autre (faille de San Andreas).",
       "Séismes et volcans jalonnent ces frontières."
+     ]
+    },
+    {
+     "h": "Types de frontières",
+     "lines": [],
+     "table": [
+      [
+       "Frontière",
+       "Mouvement",
+       "Exemple"
+      ],
+      [
+       "Divergente (dorsale)",
+       "éloignement, création de croûte",
+       "dorsale médio-atlantique"
+      ],
+      [
+       "Convergente",
+       "rapprochement : subduction, collision",
+       "Nazca sous l’Amérique du Sud ; Himalaya"
+      ],
+      [
+       "Transformante",
+       "coulissage horizontal",
+       "failles transformantes des dorsales"
+      ]
      ]
     },
     {
@@ -1832,6 +2242,32 @@
      ]
     },
     {
+     "h": "Trois types de convergence",
+     "lines": [],
+     "table": [
+      [
+       "Type",
+       "Mécanisme",
+       "Exemple"
+      ],
+      [
+       "Subduction",
+       "plongée d’une plaque océanique",
+       "Nazca sous l’Amérique du Sud (Andes)"
+      ],
+      [
+       "Obduction",
+       "chevauchement de croûte océanique sur un continent",
+       "ophiolite de Semail (Oman)"
+      ],
+      [
+       "Collision",
+       "affrontement de deux continents",
+       "Inde-Eurasie : Himalaya"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Subduction : fosse, séismes profonds, volcans explosifs.",
@@ -1932,6 +2368,37 @@
      ]
     },
     {
+     "h": "Types de plis",
+     "lines": [],
+     "table": [
+      [
+       "Pli",
+       "Plan axial",
+       "Flancs"
+      ],
+      [
+       "Droit",
+       "vertical",
+       "symétriques"
+      ],
+      [
+       "Déjeté",
+       "incliné",
+       "pendages opposés, inégaux"
+      ],
+      [
+       "Déversé",
+       "incliné",
+       "pendent dans le même sens"
+      ],
+      [
+       "Couché",
+       "presque horizontal",
+       "presque parallèles, flanc inverse étiré"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Pli : déformation souple, compression.",
@@ -2020,6 +2487,36 @@
       "Faille normale : distension ; le toit descend par rapport au mur ; allongement ; fossés d’effondrement (grabens) et horsts (rift africain, dorsales).",
       "Faille inverse : compression ; le toit monte et chevauche le mur ; raccourcissement ; chevauchements des chaînes de montagnes.",
       "Décrochement : déplacement horizontal des compartiments (failles transformantes)."
+     ]
+    },
+    {
+     "h": "Types de failles",
+     "lines": [],
+     "table": [
+      [
+       "Faille",
+       "Contrainte",
+       "Mouvement du toit",
+       "Exemple"
+      ],
+      [
+       "Normale",
+       "distension",
+       "descend",
+       "rift africain, fossé rhénan"
+      ],
+      [
+       "Inverse",
+       "compression",
+       "monte (chevauchement)",
+       "chaînes de montagnes"
+      ],
+      [
+       "Décrochement",
+       "cisaillement",
+       "déplacement horizontal",
+       "failles transformantes"
+      ]
      ]
     },
     {

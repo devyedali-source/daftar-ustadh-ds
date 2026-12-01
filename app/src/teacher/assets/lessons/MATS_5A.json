@@ -155,6 +155,32 @@
      ]
     },
     {
+     "h": "II. Règles de calcul",
+     "lines": [],
+     "table": [
+      [
+       "Règle",
+       "Exemple"
+      ],
+      [
+       "aⁿ × aᵐ = aⁿ⁺ᵐ",
+       "2⁻⁶ × 2⁵ = 2⁻¹"
+      ],
+      [
+       "aⁿ / aᵐ = aⁿ⁻ᵐ",
+       "7⁵ / 7² = 7³"
+      ],
+      [
+       "(aⁿ)ᵐ = aⁿᵐ",
+       "(2³)⁻² = 2⁻⁶"
+      ],
+      [
+       "(ab)ⁿ = aⁿbⁿ",
+       "(−a²b³)⁵ = −a¹⁰b¹⁵"
+      ]
+     ]
+    },
+    {
      "h": "III. Puissances de 10 et écriture scientifique",
      "lines": [
       "10ⁿ = 1 suivi de n zéros ; 10⁻ⁿ = 0,0…01 (n chiffres après la virgule).",
@@ -345,6 +371,32 @@
      "lines": [
       "[a ; b] : a ≤ x ≤ b ; ]a ; b[ : a < x < b ; [a ; +∞[ : x ≥ a ; ]−∞ ; b[ : x < b.",
       "Centre (a + b)/2 ; rayon (b − a)/2 ; amplitude b − a."
+     ]
+    },
+    {
+     "h": "III. Intervalles",
+     "lines": [],
+     "table": [
+      [
+       "Intervalle",
+       "Inégalité"
+      ],
+      [
+       "[a ; b]",
+       "a ≤ x ≤ b"
+      ],
+      [
+       "[a ; b[",
+       "a ≤ x < b"
+      ],
+      [
+       "]a ; +∞[",
+       "x > a"
+      ],
+      [
+       "]−∞ ; b]",
+       "x ≤ b"
+      ]
      ]
     },
     {
@@ -1209,6 +1261,60 @@
       "Fréquence fᵢ = nᵢ/N (souvent en %) ; somme des fréquences = 1.",
       "Effectifs cumulés croissants.",
       "Classe [a ; b[ : amplitude b − a ; centre (a + b)/2."
+     ]
+    },
+    {
+     "h": "II. Exemple : tailles de 26 élèves",
+     "lines": [],
+     "table": [
+      [
+       "Classe",
+       "[160;165[",
+       "[165;170[",
+       "[170;175[",
+       "[175;180[",
+       "[180;185["
+      ],
+      [
+       "Centre",
+       "162,5",
+       "167,5",
+       "172,5",
+       "177,5",
+       "182,5"
+      ],
+      [
+       "Effectif",
+       "2",
+       "4",
+       "10",
+       "8",
+       "2"
+      ],
+      [
+       "ECC",
+       "2",
+       "6",
+       "16",
+       "24",
+       "26"
+      ],
+      [
+       "Fréquence %",
+       "8",
+       "15",
+       "38",
+       "31",
+       "8"
+      ],
+      [
+       "FCC %",
+       "8",
+       "23",
+       "61",
+       "92",
+       "100"
+      ]
      ]
     },
     {

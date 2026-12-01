@@ -84,6 +84,37 @@
      ]
     },
     {
+     "h": "Propriétés du module et de l’argument",
+     "lines": [],
+     "table": [
+      [
+       "Opération",
+       "Module",
+       "Argument"
+      ],
+      [
+       "zz’",
+       "|z||z’|",
+       "arg z + arg z’"
+      ],
+      [
+       "z/z’",
+       "|z|/|z’|",
+       "arg z − arg z’"
+      ],
+      [
+       "zⁿ",
+       "|z|ⁿ",
+       "n arg z"
+      ],
+      [
+       "z̄",
+       "|z|",
+       "−arg z"
+      ]
+     ]
+    },
+    {
      "h": "V. Équations du second degré",
      "lines": [
       "az² + bz + c = 0 (a ≠ 0) ; Δ = b² − 4ac.",
@@ -181,6 +212,36 @@
       "Pour A, B, C distincts : |(z_C − z_A)/(z_B − z_A)| = AC/AB et arg((z_C − z_A)/(z_B − z_A)) = (AB⃗, AC⃗) [2π].",
       "A, B, C alignés ⇔ (z_C − z_A)/(z_B − z_A) réel ; (AB) ⊥ (AC) ⇔ ce quotient est imaginaire pur.",
       "|z − z_A| = R : cercle de centre A de rayon R ; |z − z_A| = |z − z_B| : médiatrice de [AB]."
+     ]
+    },
+    {
+     "h": "Configurations",
+     "lines": [],
+     "table": [
+      [
+       "Condition sur (zA − zB)/(zA − zC)",
+       "Interprétation"
+      ],
+      [
+       "réel",
+       "A, B, C alignés"
+      ],
+      [
+       "ki, k ≠ 0",
+       "ABC rectangle en A"
+      ],
+      [
+       "±i",
+       "rectangle isocèle en A"
+      ],
+      [
+       "module 1",
+       "isocèle en A"
+      ],
+      [
+       "e^(±iπ/3)",
+       "équilatéral"
+      ]
      ]
     },
     {
@@ -346,6 +407,28 @@
      ]
     },
     {
+     "h": "Dérivées successives",
+     "lines": [],
+     "table": [
+      [
+       "f(x)",
+       "f⁽ⁿ⁾(x)"
+      ],
+      [
+       "xⁿ",
+       "n!"
+      ],
+      [
+       "sin x",
+       "sin(x + nπ/2)"
+      ],
+      [
+       "cos x",
+       "cos(x + nπ/2)"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "Formes indéterminées : ∞ − ∞, 0 × ∞, ∞/∞, 0/0.",
@@ -480,6 +563,32 @@
       "4) Points particuliers : intersections avec les axes, tangentes remarquables, points d’inflexion (f’’ change de signe).",
       "5) Position de la courbe par rapport à l’asymptote : signe de f(x) − (ax + b).",
       "6) Tracé de la courbe."
+     ]
+    },
+    {
+     "h": "Exemples d’asymptotes",
+     "lines": [],
+     "table": [
+      [
+       "Fonction",
+       "Limite",
+       "Asymptote"
+      ],
+      [
+       "1/x²",
+       "→ +∞ en 0",
+       "x = 0"
+      ],
+      [
+       "2 − 1/x",
+       "→ 2 en ±∞",
+       "y = 2"
+      ],
+      [
+       "x + 1 − 1/(x − 3)",
+       "f(x) − (x + 1) → 0",
+       "y = x + 1"
+      ]
      ]
     },
     {
@@ -641,6 +750,26 @@
      ]
     },
     {
+     "h": "Tableau de variations de ln",
+     "lines": [],
+     "table": [
+      [
+       "x",
+       "0",
+       "1",
+       "e",
+       "+∞"
+      ],
+      [
+       "ln x",
+       "−∞",
+       "0",
+       "1",
+       "+∞"
+      ]
+     ]
+    },
+    {
      "h": "À retenir",
      "lines": [
       "ln(ab) = ln a + ln b ; eᵃ⁺ᵇ = eᵃeᵇ.",
@@ -788,6 +917,32 @@
       "uₙ₊₁ = q·uₙ (q : raison) ; uₙ = u₀ qⁿ = uₚ qⁿ⁻ᵖ.",
       "Somme (q ≠ 1) : S = premier terme × (1 − q^(nombre de termes))/(1 − q) ; 1 + q + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q).",
       "Suite périodique de période p : uₙ₊ₚ = uₙ."
+     ]
+    },
+    {
+     "h": "Arithmétique / géométrique",
+     "lines": [],
+     "table": [
+      [
+       "",
+       "Arithmétique",
+       "Géométrique"
+      ],
+      [
+       "Récurrence",
+       "Un+1 = Un + r",
+       "Un+1 = qUn"
+      ],
+      [
+       "Explicite",
+       "Un = U0 + nr",
+       "Un = U0qⁿ"
+      ],
+      [
+       "Somme de n termes",
+       "n(U0 + Un−1)/2",
+       "U0(1 − qⁿ)/(1 − q)"
+      ]
      ]
     },
     {
@@ -1022,6 +1177,40 @@
       "xⁿ → xⁿ⁺¹/(n + 1) (n ≠ −1) ; 1/x → ln|x| ; 1/x² → −1/x ; 1/√x → 2√x.",
       "eˣ → eˣ ; cos x → sin x ; sin x → −cos x ; 1 + tan²x → tan x.",
       "Composées : u’uⁿ → uⁿ⁺¹/(n + 1) ; u’/u → ln|u| ; u’/√u → 2√u ; u’eᵘ → eᵘ ; u’cos u → sin u ; u’ sin u → −cos u."
+     ]
+    },
+    {
+     "h": "Primitives des composées",
+     "lines": [],
+     "table": [
+      [
+       "f",
+       "F"
+      ],
+      [
+       "U’Uⁿ (n ≠ −1)",
+       "Uⁿ⁺¹/(n + 1)"
+      ],
+      [
+       "U’/U",
+       "ln|U|"
+      ],
+      [
+       "U’/√U",
+       "2√U"
+      ],
+      [
+       "U’eᵁ",
+       "eᵁ"
+      ],
+      [
+       "U’cos U",
+       "sin U"
+      ],
+      [
+       "U’sin U",
+       "−cos U"
+      ]
      ]
     },
     {
@@ -1262,6 +1451,28 @@
      ]
     },
     {
+     "h": "Solutions de y’’ + ay’ + by = 0",
+     "lines": [],
+     "table": [
+      [
+       "Racines de r² + ar + b = 0",
+       "Solutions"
+      ],
+      [
+       "r1 ≠ r2 réelles",
+       "Ae^(r1x) + Be^(r2x)"
+      ],
+      [
+       "r double",
+       "(Ax + B)e^(rx)"
+      ],
+      [
+       "α ± iβ",
+       "e^(αx)(A cos βx + B sin βx)"
+      ]
+     ]
+    },
+    {
      "h": "II. Équation y’ = ay + b",
      "lines": [
       "Solution particulière constante (a ≠ 0) : y₀ = −b/a.",
@@ -1432,6 +1643,26 @@
       "Épreuve de Bernoulli : succès (probabilité p) ou échec.",
       "n épreuves identiques et indépendantes : X = nombre de succès suit B(n ; p) : P(X = k) = Cₙᵏ pᵏ (1 − p)ⁿ⁻ᵏ.",
       "E(X) = np ; V(X) = np(1 − p)."
+     ]
+    },
+    {
+     "h": "Exemple : trois pièces, X = nombre de « pile »",
+     "lines": [],
+     "table": [
+      [
+       "k",
+       "0",
+       "1",
+       "2",
+       "3"
+      ],
+      [
+       "P(X = k)",
+       "1/8",
+       "3/8",
+       "3/8",
+       "1/8"
+      ]
      ]
     },
     {

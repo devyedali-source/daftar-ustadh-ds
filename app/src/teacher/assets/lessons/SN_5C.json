@@ -59,6 +59,32 @@
      ]
     },
     {
+     "h": "I. Cellule végétale à l’œil nu (pomme de terre)",
+     "lines": [],
+     "table": [
+      [
+       "Milieu",
+       "Longueur du cylindre"
+      ],
+      [
+       "Eau distillée",
+       "augmente"
+      ],
+      [
+       "Saccharose 10 %",
+       "augmente légèrement"
+      ],
+      [
+       "Saccharose 20 %",
+       "constante"
+      ],
+      [
+       "Saccharose 30 % et 40 %",
+       "diminue"
+      ]
+     ]
+    },
+    {
      "h": "II. Cellule animale (globules rouges)",
      "lines": [
       "Eau distillée (hypotonique) : l’eau entre, les globules rouges gonflent et éclatent : hémolyse.",
@@ -172,6 +198,32 @@
       "Diffusion facilitée : dans le sens du gradient, grâce à des protéines transporteuses, sans énergie (glucose).",
       "Transport actif : contre le gradient, avec consommation d’énergie (ATP) : pompe Na⁺/K⁺.",
       "La membrane est sélective : sa perméabilité varie selon les substances (modèle de la mosaïque fluide : bicouche de phospholipides + protéines)."
+     ]
+    },
+    {
+     "h": "III. Modes de transport",
+     "lines": [],
+     "table": [
+      [
+       "Mode",
+       "Sens",
+       "Énergie"
+      ],
+      [
+       "Diffusion libre",
+       "selon le gradient",
+       "non"
+      ],
+      [
+       "Diffusion facilitée",
+       "selon le gradient (transporteurs)",
+       "non"
+      ],
+      [
+       "Transport actif",
+       "contre le gradient",
+       "oui (ATP)"
+      ]
      ]
     },
     {
@@ -323,6 +375,28 @@
      ]
     },
     {
+     "h": "II. Types et rôles des aliments",
+     "lines": [],
+     "table": [
+      [
+       "Rôle",
+       "Aliments simples"
+      ],
+      [
+       "Énergétique",
+       "glucides, lipides"
+      ],
+      [
+       "Bâtisseur (plastique)",
+       "protides, eau, sels minéraux"
+      ],
+      [
+       "Protecteur (fonctionnel)",
+       "vitamines, oligoéléments"
+      ]
+     ]
+    },
+    {
      "h": "III. Besoins et ration alimentaire",
      "lines": [
       "Les besoins énergétiques varient selon l’âge, le sexe, l’activité et le climat.",
@@ -427,6 +501,28 @@
       "Estomac : pepsine (pH acide, HCl) : protéines → polypeptides.",
       "Intestin grêle : amylase pancréatique, lipase (avec la bile qui émulsionne les lipides), trypsine, peptidases, maltase…",
       "Produits finaux (nutriments) : glucose, acides aminés, acides gras + glycérol."
+     ]
+    },
+    {
+     "h": "II. Étapes de la digestion",
+     "lines": [],
+     "table": [
+      [
+       "Organe",
+       "Action"
+      ],
+      [
+       "Bouche",
+       "mastication ; amylase salivaire : amidon → maltose"
+      ],
+      [
+       "Estomac",
+       "brassage ; suc gastrique (début de la digestion des protides)"
+      ],
+      [
+       "Intestin grêle",
+       "sucs pancréatique et intestinal, bile : nutriments"
+      ]
      ]
     },
     {
@@ -596,6 +692,37 @@
       "Convergence (subduction) : plongée d’une plaque, séismes profonds, volcanisme explosif.",
       "Coulissage (failles transformantes) : séismes.",
       "Séismes et volcans soulignent les limites des plaques."
+     ]
+    },
+    {
+     "h": "I. Tectonique des plaques",
+     "lines": [],
+     "table": [
+      [
+       "Frontière",
+       "Mouvement",
+       "Conséquence"
+      ],
+      [
+       "Dorsale",
+       "écartement",
+       "expansion océanique"
+      ],
+      [
+       "Subduction",
+       "plaque océanique qui s’enfonce",
+       "volcans, séismes profonds"
+      ],
+      [
+       "Obduction",
+       "croûte océanique sur continentale",
+       "ophiolites"
+      ],
+      [
+       "Collision",
+       "deux continents",
+       "chaînes de montagnes"
+      ]
      ]
     },
     {

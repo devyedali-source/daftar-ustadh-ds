@@ -131,6 +131,49 @@ def load_boards(name, lessons, pages):
     return m.BOARDS
 
 
+def _words(t):
+    import re
+    return {w for w in re.findall(r"\w{4,}", (t or "").lower())}
+
+
+def with_book_visuals(hand, book):
+    """السبورة المكتوبة يدويًا تحتفظ برسوم الكتاب وجداوله المأخوذة من صفحاته:
+    كل رسم أو جدول من سبورة الكتاب لا يوجد في السبورة المكتوبة يوضع بعد القسم الأقرب إليه موضوعًا،
+    وإلا قبل «À retenir / أحفظ»؛ ويُترك الرسم إن كان في السبورة رسم من الصفحة نفسها."""
+    out = [dict(s) for s in hand]
+    pages = {s["fig"]["page"] for s in out if s.get("fig")}
+    tables = [s["table"] for s in out if s.get("table")]
+    stop = ("Application", "تطبيق", "Exercice d’application", "À retenir", "أحفظ", "Rappels", "Situation de départ", "وضعية الانطلاق")
+    for sec in book:
+        if sec.get("fig") and sec["fig"]["page"] in pages:
+            continue
+        if sec.get("table") and sec["table"] in tables:
+            continue
+        if not (sec.get("fig") or sec.get("table")):
+            continue
+        add = {k: v for k, v in sec.items() if k in ("h", "lines", "fig", "table")}
+        add["lines"] = add.get("lines") or []
+        key = _words(sec.get("h")) | _words((sec.get("fig") or {}).get("caption")) | _words(" ".join(map(str, (sec.get("table") or [[]])[0])))
+        course = [i for i, s in enumerate(out) if not s["h"].startswith(stop)]
+        best, score = None, 0
+        for i in course:
+            sc = len(key & (_words(out[i]["h"]) | _words(" ".join(out[i].get("lines", [])))))
+            if sc > score:
+                best, score = i, sc
+        if best is None:
+            ends = [i for i, s in enumerate(out) if s["h"].startswith(("À retenir", "أحفظ", "Application", "تطبيق"))]
+            best = (ends[0] if ends else len(out)) - 1
+        # بعد القسم الأقرب وبعد ما أُضيف إليه قبلُ
+        j = best + 1
+        while j < len(out) and out[j].get("_book"):
+            j += 1
+        add["_book"] = True
+        out.insert(j, add)
+    for s in out:
+        s.pop("_book", None)
+    return out
+
+
 def build(name):
     m = load(name)
     b = BOOKS[m.BOOK]
@@ -141,8 +184,8 @@ def build(name):
     m.LESSONS = load_series(name, m.LESSONS, pages)
     # السبورة الكاملة المنظمة (تُبنى من عناصر الدرس، وتبقى أقسام السبورة الخاصة في وسطها)
     boards = load_boards(name, m.LESSONS, pages)
-    m.LESSONS = [dict(l, board=boards[l["title"]]) if l["title"] in boards else dict(l, board=full_board(b["subject"], l))
-                 for l in m.LESSONS]
+    m.LESSONS = [dict(l, board=with_book_visuals(boards[l["title"]], l["board"])) if l["title"] in boards
+                 else dict(l, board=full_board(b["subject"], l)) for l in m.LESSONS]
     data = {"subject": b["subject"], "book": b["asset"], "bookTitle": b["title"], "lessons": m.LESSONS}
     for lv in b["levels"]:
         p = os.path.join(OUT, f"{b['subject']}_{lv}.json")
