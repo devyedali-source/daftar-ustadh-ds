@@ -1,1556 +1,8 @@
 {
  "subject": "PC",
- "book": "books/PC_7D_PHY.pdf",
- "bookTitle": "Physique 7ème SN",
+ "book": "books/PC_7CD_CHI.pdf",
+ "bookTitle": "Chimie 7ème",
  "lessons": [
-  {
-   "title": "Chimie – Chapitre I : Les alcools — classes, nomenclature, obtention",
-   "match": [
-    "Les alcools — classes, nomenclature, obtention"
-   ],
-   "pages": [
-    25,
-    30
-   ],
-   "objectives": [
-    "Reconnaître et nommer un alcool ; déterminer sa classe.",
-    "Écrire l’hydratation d’un alcène et appliquer la règle de Markovnikov."
-   ],
-   "intro": "Le propène hydraté donne-t-il un seul alcool ?",
-   "summary": "Un monoalcool saturé non cyclique a pour formule brute CnH2n+2O (CnH2n+1OH) ; le groupe hydroxyle –OH est porté par un carbone tétragonal (carbone fonctionnel). Le nom dérive de l’alcane correspondant : terminaison « -i-ol », i étant le numéro du carbone fonctionnel (le plus petit possible). Alcool primaire : R–CH2–OH (carbone fonctionnel lié à au plus un carbone) ; secondaire : R1–CH(OH)–R2 ; tertiaire : R1R2R3C–OH (R groupes alkyles). On obtient des alcools par hydratation des alcènes en milieu acide : R–CH=CH2 + H2O → R–CH(OH)–CH3 (majoritaire) et R–CH2–CH2OH. Règle de Markovnikov : lors de l’addition d’un hydracide (ou de l’eau) sur un alcène dissymétrique, l’atome d’hydrogène se fixe sur le carbone le moins substitué (le plus hydrogéné).",
-   "points": [
-    "CnH2n+2O ; groupe –OH.",
-    "Nom : alcane → « -i-ol ».",
-    "Primaire, secondaire, tertiaire.",
-    "Hydratation des alcènes (H⁺).",
-    "Markovnikov : H sur le carbone le plus hydrogéné."
-   ],
-   "application": {
-    "q": "Hydratation du propène : produits ?",
-    "a": "Propan-2-ol (majoritaire, Markovnikov) et propan-1-ol (minoritaire)."
-   },
-   "applications": [
-    {
-     "q": "Nom et classe de CH3–CH(OH)–CH2–CH3 ?",
-     "a": "Butan-2-ol, secondaire."
-    },
-    {
-     "q": "Formule brute d’un monoalcool saturé à 4 carbones ?",
-     "a": "C4H10O."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Le propène hydraté donne-t-il un seul alcool ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Un monoalcool saturé non cyclique a pour formule brute CnH2n+2O (CnH2n+1OH) ; le groupe hydroxyle –OH est porté par un carbone tétragonal (carbone fonctionnel).",
-      "Le nom dérive de l’alcane correspondant : terminaison « -i-ol », i étant le numéro du carbone fonctionnel (le plus petit possible).",
-      "Alcool primaire : R–CH2–OH (carbone fonctionnel lié à au plus un carbone) ; secondaire : R1–CH(OH)–R2 ; tertiaire : R1R2R3C–OH (R groupes alkyles).",
-      "On obtient des alcools par hydratation des alcènes en milieu acide : R–CH=CH2 + H2O → R–CH(OH)–CH3 (majoritaire) et R–CH2–CH2OH.",
-      "Règle de Markovnikov : lors de l’addition d’un hydracide (ou de l’eau) sur un alcène dissymétrique, l’atome d’hydrogène se fixe sur le carbone le moins substitué (le plus hydrogéné)."
-     ]
-    },
-    {
-     "h": "Classes d’alcools",
-     "lines": [],
-     "table": [
-      [
-       "Classe",
-       "Formule",
-       "Exemple"
-      ],
-      [
-       "Primaire",
-       "R–CH2–OH",
-       "éthanol"
-      ],
-      [
-       "Secondaire",
-       "R1–CH(OH)–R2",
-       "propan-2-ol"
-      ],
-      [
-       "Tertiaire",
-       "R1R2R3C–OH",
-       "2-méthylpropan-2-ol"
-      ]
-     ]
-    },
-    {
-     "h": "Correction",
-     "lines": [
-      "(Correction : p. 34, la formule R1R2R3C–OH est celle des alcools tertiaires, et non « secondaires ».)"
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "CnH2n+2O ; groupe –OH.",
-      "Nom : alcane → « -i-ol ».",
-      "Primaire, secondaire, tertiaire.",
-      "Hydratation des alcènes (H⁺).",
-      "Markovnikov : H sur le carbone le plus hydrogéné."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Nom et classe de CH3–CH(OH)–CH2–CH3 ?",
-      "→ Réponse : Butan-2-ol, secondaire.",
-      "Exemple 2 : Formule brute d’un monoalcool saturé à 4 carbones ?",
-      "→ Réponse : C4H10O."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "Hydratation du propène : produits ?",
-      "→ Solution : Propan-2-ol (majoritaire, Markovnikov) et propan-1-ol (minoritaire)."
-     ]
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre I : Les alcools — oxydation et déshydratation",
-   "match": [
-    "Les alcools — oxydation et déshydratation"
-   ],
-   "pages": [
-    30,
-    38
-   ],
-   "objectives": [
-    "Écrire la combustion d’un alcool.",
-    "Écrire les équations d’oxydation ménagée des alcools I et II (dichromate, permanganate).",
-    "Identifier aldéhydes et cétones (DNPH, Fehling, Schiff) ; écrire la déshydratation."
-   ],
-   "intro": "Comment distinguer au laboratoire un alcool primaire d’un alcool secondaire ?",
-   "summary": "Oxydation complète (combustion) : CnH2n+1OH + (3n/2) O2 → n CO2 + (n + 1) H2O. Une oxydation est ménagée lorsqu’elle ne modifie pas le squelette carboné : elle modifie seulement la fonction. Avec le dichromate de potassium (Cr2O7²⁻/Cr³⁺, orange → vert) ou le permanganate (MnO4⁻/Mn²⁺) en milieu acide : un alcool primaire donne un aldéhyde, puis un acide carboxylique (oxydant en excès) ; un alcool secondaire donne une cétone, qui ne s’oxyde pas ; un alcool tertiaire ne s’oxyde pas. Aldéhydes et cétones donnent un précipité jaune avec la DNPH ; seuls les aldéhydes réduisent la liqueur de Fehling (précipité rouge brique) et rosissent le réactif de Schiff. La déshydratation intramoléculaire d’un alcool conduit à un alcène ; la déshydratation intermoléculaire de deux molécules d’alcool donne un étheroxyde.",
-   "points": [
-    "Combustion : CO2 + H2O.",
-    "Ménagée : squelette conservé.",
-    "I → aldéhyde → acide ; II → cétone ; III : rien.",
-    "DNPH : aldéhydes et cétones ; Fehling : aldéhydes.",
-    "Déshydratation : alcène ou étheroxyde."
-   ],
-   "application": {
-    "q": "Un composé C5H10O donne un test positif à la DNPH et négatif à la liqueur de Fehling. Fonction ?",
-    "a": "C’est une cétone ; il provient de l’oxydation d’un alcool secondaire."
-   },
-   "applications": [
-    {
-     "q": "Combustion de l’éthanol ?",
-     "a": "C2H5OH + 3O2 → 2CO2 + 3H2O."
-    },
-    {
-     "q": "Que donne l’oxydation ménagée du propan-2-ol ?",
-     "a": "La propanone (cétone)."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Comment distinguer au laboratoire un alcool primaire d’un alcool secondaire ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Oxydation complète (combustion) : CnH2n+1OH + (3n/2) O2 → n CO2 + (n + 1) H2O.",
-      "Une oxydation est ménagée lorsqu’elle ne modifie pas le squelette carboné : elle modifie seulement la fonction.",
-      "Avec le dichromate de potassium (Cr2O7²⁻/Cr³⁺, orange → vert) ou le permanganate (MnO4⁻/Mn²⁺) en milieu acide : un alcool primaire donne un aldéhyde, puis un acide carboxylique (oxydant en excès) ; un alcool secondaire donne une cétone, qui ne s’oxyde pas ; un alcool tertiaire ne s’oxyde pas.",
-      "Aldéhydes et cétones donnent un précipité jaune avec la DNPH ; seuls les aldéhydes réduisent la liqueur de Fehling (précipité rouge brique) et rosissent le réactif de Schiff.",
-      "La déshydratation intramoléculaire d’un alcool conduit à un alcène ; la déshydratation intermoléculaire de deux molécules d’alcool donne un étheroxyde."
-     ]
-    },
-    {
-     "h": "Tests caractéristiques",
-     "lines": [],
-     "table": [
-      [
-       "Test",
-       "Aldéhyde",
-       "Cétone"
-      ],
-      [
-       "DNPH",
-       "précipité jaune",
-       "précipité jaune"
-      ],
-      [
-       "Liqueur de Fehling (chaud)",
-       "précipité rouge brique",
-       "rien"
-      ],
-      [
-       "Réactif de Schiff",
-       "rose",
-       "rien"
-      ]
-     ]
-    },
-    {
-     "h": "Exemple : éthanol + dichromate",
-     "lines": [
-      "Demi-équations : Cr2O7²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H2O ; CH3CH2OH → CH3CHO + 2H⁺ + 2e⁻.",
-      "Bilan : Cr2O7²⁻ + 8H⁺ + 3CH3CH2OH → 2Cr³⁺ + 7H2O + 3CH3CHO."
-     ]
-    },
-    {
-     "h": "Correction",
-     "lines": [
-      "(Correction : p. 34, l’oxydation ménagée d’un aldéhyde le transforme en acide carboxylique.)"
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Combustion : CO2 + H2O.",
-      "Ménagée : squelette conservé.",
-      "I → aldéhyde → acide ; II → cétone ; III : rien.",
-      "DNPH : aldéhydes et cétones ; Fehling : aldéhydes.",
-      "Déshydratation : alcène ou étheroxyde."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Combustion de l’éthanol ?",
-      "→ Réponse : C2H5OH + 3O2 → 2CO2 + 3H2O.",
-      "Exemple 2 : Que donne l’oxydation ménagée du propan-2-ol ?",
-      "→ Réponse : La propanone (cétone)."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "Un composé C5H10O donne un test positif à la DNPH et négatif à la liqueur de Fehling. Fonction ?",
-      "→ Solution : C’est une cétone ; il provient de l’oxydation d’un alcool secondaire."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 35, ex. 2",
-     "q": "Une substance contient en masse 60 % de C, 26,7 % de O et 13,3 % de H ; la densité de sa vapeur par rapport à l’air est 2,07. Elle décolore le permanganate acide en donnant un produit qui précipite avec la DNPH mais pas avec la liqueur de Fehling. Identifier la substance et le produit.",
-     "a": "M = 29 × 2,07 ≈ 60 g/mol ; x = 0,60 × 60/12 = 3, y = 0,133 × 60 = 8, z = 0,267 × 60/16 = 1 : C₃H₈O. Le produit d’oxydation est une cétone (DNPH +, Fehling −) : l’alcool est secondaire, c’est le propan-2-ol CH₃–CHOH–CH₃, oxydé en propanone CH₃–CO–CH₃."
-    },
-    {
-     "k": "book",
-     "src": "p. 35, ex. 3",
-     "q": "Deux alcools A₁ et A₂ de même formule brute se déshydratent en C₃H₆. 6 g du mélange sont oxydés par un oxydant en excès ; la masse totale des produits obtenus est 6,2 g. 1) Alcène, A₁ et A₂. 2) Produits d’oxydation. 3) Composition molaire du mélange.",
-     "a": "1) Propène CH₂=CH–CH₃ ; A₁ = propan-1-ol, A₂ = propan-2-ol (C₃H₈O, M = 60 g/mol).\n2) Propan-1-ol → propanal → acide propanoïque (le BBT jaunit) ; propan-2-ol → propanone (DNPH +, Fehling −).\n3) n total = 0,1 mol ; 74x + 58(0,1 − x) = 6,2 ⇒ x = 0,025 mol : 25 % de propan-1-ol et 75 % de propan-2-ol."
-    },
-    {
-     "k": "book",
-     "src": "p. 36, ex. 4",
-     "q": "Un alcool a pour masse molaire 74 g/mol. Son oxydation ménagée donne un produit qui réagit avec la 2,4-DNPH mais ne change pas l’aspect de la liqueur de Fehling. 1) Formule brute et alcools possibles. 2) Conclure sur la classe et le nom de l’alcool.",
-     "a": "1) CₙH₂ₙ₊₂O : 14n + 18 = 74 ⇒ n = 4, C₄H₁₀O : butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol, 2-méthylpropan-2-ol.\n2) DNPH positif (précipité jaune-orangé) : aldéhyde ou cétone ; Fehling négatif : c’est une cétone. L’alcool est secondaire : butan-2-ol (produit : butanone). On peut confirmer avec le réactif de Schiff (reste incolore)."
-    },
-    {
-     "k": "book",
-     "src": "p. 36, ex. 5",
-     "q": "A : CH₃–CHOH–CH₂–CH₃. 1) Nom et classe. 2) Réaction avec l’acide éthanoïque : équation, caractéristiques, nom du produit. 3) Carbone asymétrique. 4) Produit d’oxydation ménagée.",
-     "a": "1) Butan-2-ol, alcool secondaire.\n2) CH₃COOH + C₄H₉OH ⇌ CH₃COO–CH(CH₃)–C₂H₅ + H₂O : estérification lente, limitée, athermique ; éthanoate de 1-méthylpropyle.\n3) Le carbone 2 (lié à H, OH, CH₃ et C₂H₅) : deux énantiomères images l’un de l’autre dans un miroir.\n4) Butanone CH₃–CO–CH₂–CH₃."
-    },
-    {
-     "k": "book",
-     "src": "p. 37, ex. 8",
-     "q": "Un alcool A réagit avec un excès de sodium ; le sel obtenu contient 23,96 % de sodium. 1) Équation (formules générales). 2) Formule brute de A. 3) A est optiquement actif : nom.",
-     "a": "1) 2R–OH + 2Na → 2R–ONa + H₂.\n2) M(RONa) = 23/0,2396 ≈ 96 g/mol ⇒ M(R) = 96 − 39 = 57 : C₄H₉ ; A = C₄H₁₀O.\n3) Le seul alcool C₄H₁₀O chiral est le butan-2-ol."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Écrire l’équation de la déshydratation intramoléculaire de l’éthanol (vers 170 °C, H₂SO₄) et celle de la déshydratation intermoléculaire (vers 140 °C).",
-     "a": "CH₃–CH₂OH → CH₂=CH₂ + H₂O (éthylène) ; 2CH₃–CH₂OH → CH₃–CH₂–O–CH₂–CH₃ + H₂O (éthoxyéthane)."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Un contrôle d’alcoolémie : l’éthanol de l’haleine est oxydé par le dichromate (orange) en acide éthanoïque, et le dichromate devient Cr³⁺ (vert).\n1) Écrire les demi-équations et l’équation bilan (couples Cr₂O₇²⁻/Cr³⁺ et CH₃COOH/C₂H₅OH).\n2) Pourquoi la couleur du test indique-t-elle la présence d’alcool ?",
-     "a": "1) Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O ; C₂H₅OH + H₂O → CH₃COOH + 4H⁺ + 4e⁻. Bilan : 2Cr₂O₇²⁻ + 3C₂H₅OH + 16H⁺ → 4Cr³⁺ + 3CH₃COOH + 11H₂O.\n2) Plus il y a d’éthanol, plus de dichromate orange est transformé en ions Cr³⁺ verts."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre II : Chlorures d’acyle et anhydrides d’acide",
-   "match": [
-    "Chlorures d’acyle et anhydrides d’acide"
-   ],
-   "pages": [
-    39,
-    44
-   ],
-   "objectives": [
-    "Reconnaître et nommer chlorures d’acyle et anhydrides.",
-    "Écrire leurs réactions d’obtention."
-   ],
-   "intro": "Pourquoi remplace-t-on souvent l’acide par un chlorure d’acyle pour fabriquer un ester ?",
-   "summary": "Les dérivés des acides carboxyliques R–COOH s’obtiennent en remplaçant le groupe –OH. Chlorure d’acyle R–COCl (formule brute CnH2n−1OCl) : on remplace « acide … -oïque » par « chlorure de … -oyle » (chlorure d’éthanoyle). Obtention : action du chlorure de thionyle R–COOH + SOCl2 → R–COCl + HCl + SO2, ou du pentachlorure de phosphore R–COOH + PCl5 → R–COCl + POCl3 + HCl. Anhydride d’acide (R–CO)2O (CnH2n−2O3) : pour un anhydride symétrique, le mot « acide » est remplacé par « anhydride » (anhydride éthanoïque) ; pour un anhydride mixte : « anhydride alcanoïque alcanoïque » dans l’ordre alphabétique. Obtention : déshydratation intermoléculaire de deux molécules d’acide par un déshydratant fort (P4O10) et chauffage. Ces dérivés sont plus réactifs que l’acide.",
-   "points": [
-    "Chlorure d’acyle R–COCl.",
-    "SOCl2 ou PCl5.",
-    "Anhydride (R–CO)2O.",
-    "Déshydratation de deux acides.",
-    "Plus réactifs que l’acide."
-   ],
-   "application": {
-    "q": "Nom de CH3–COCl ?",
-    "a": "Chlorure d’éthanoyle."
-   },
-   "applications": [
-    {
-     "q": "Formule de l’anhydride éthanoïque ?",
-     "a": "(CH3–CO)2O."
-    },
-    {
-     "q": "Formule brute d’un chlorure d’acyle à 3 carbones ?",
-     "a": "C3H5OCl."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Pourquoi remplace-t-on souvent l’acide par un chlorure d’acyle pour fabriquer un ester ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Les dérivés des acides carboxyliques R–COOH s’obtiennent en remplaçant le groupe –OH.",
-      "Chlorure d’acyle R–COCl (formule brute CnH2n−1OCl) : on remplace « acide … -oïque » par « chlorure de … -oyle » (chlorure d’éthanoyle).",
-      "Obtention : action du chlorure de thionyle R–COOH + SOCl2 → R–COCl + HCl + SO2, ou du pentachlorure de phosphore R–COOH + PCl5 → R–COCl + POCl3 + HCl.",
-      "Anhydride d’acide (R–CO)2O (CnH2n−2O3) : pour un anhydride symétrique, le mot « acide » est remplacé par « anhydride » (anhydride éthanoïque) ; pour un anhydride mixte : « anhydride alcanoïque alcanoïque » dans l’ordre alphabétique.",
-      "Obtention : déshydratation intermoléculaire de deux molécules d’acide par un déshydratant fort (P4O10) et chauffage.",
-      "Ces dérivés sont plus réactifs que l’acide."
-     ]
-    },
-    {
-     "h": "Obtention",
-     "lines": [
-      "R–COOH + SOCl2 → R–COCl + HCl + SO2.",
-      "R–COOH + PCl5 → R–COCl + POCl3 + HCl.",
-      "2 R–COOH → (R–CO)2O + H2O (déshydratant fort)."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Chlorure d’acyle R–COCl.",
-      "SOCl2 ou PCl5.",
-      "Anhydride (R–CO)2O.",
-      "Déshydratation de deux acides.",
-      "Plus réactifs que l’acide."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Formule de l’anhydride éthanoïque ?",
-      "→ Réponse : (CH3–CO)2O.",
-      "Exemple 2 : Formule brute d’un chlorure d’acyle à 3 carbones ?",
-      "→ Réponse : C3H5OCl."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "Nom de CH3–COCl ?",
-      "→ Solution : Chlorure d’éthanoyle."
-     ]
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre II : Estérification, hydrolyse et saponification",
-   "match": [
-    "Estérification, hydrolyse et saponification"
-   ],
-   "pages": [
-    44,
-    54
-   ],
-   "objectives": [
-    "Écrire les réactions d’estérification et d’hydrolyse ; connaître leurs caractères.",
-    "Calculer K et le rendement ; déplacer l’équilibre.",
-    "Écrire une estérification totale (chlorure, anhydride) et une saponification."
-   ],
-   "intro": "Comment obtenir un meilleur rendement en ester ?",
-   "summary": "Estérification : R–COOH + R’–OH ⇌ R–COO–R’ + H2O ; elle est lente, limitée et athermique ; son inverse est l’hydrolyse de l’ester. Les deux aboutissent au même équilibre de constante K = [ester][eau]/([acide][alcool]) (K ≈ 4 pour un alcool primaire avec un mélange équimolaire, rendement 67 %). Rendement : r = n(ester)éq / n°(réactif limitant). Pour améliorer le rendement : introduire l’un des réactifs en excès, extraire l’ester ou l’eau au fur et à mesure, ou remplacer l’acide par un chlorure d’acyle ou un anhydride (réaction rapide et totale). Saponification : action d’une base forte sur un ester : R–COO–R’ + OH⁻ → R–COO⁻ + R’–OH, réaction lente et totale ; avec les corps gras, elle donne le savon et le glycérol.",
-   "points": [
-    "Estérification : lente, limitée, athermique.",
-    "K = [ester][eau]/([acide][alcool]).",
-    "r = n(ester)éq/n°(limitant).",
-    "Excès d’un réactif ou élimination d’un produit.",
-    "Saponification : totale ; savon."
-   ],
-   "application": {
-    "q": "1 mol d’acide éthanoïque + 1 mol d’éthanol, K = 4 : composition à l’équilibre ?",
-    "a": "x²/(1 − x)² = 4 ⇒ x = 2/3 mol d’ester et d’eau ; 1/3 mol d’acide et d’alcool ; r ≈ 67 %."
-   },
-   "applications": [
-    {
-     "q": "Nom de l’ester CH3–COO–CH2–CH3 ?",
-     "a": "Éthanoate d’éthyle."
-    },
-    {
-     "q": "Pourquoi la saponification est-elle totale ?",
-     "a": "L’ion carboxylate formé ne réagit pas avec l’alcool : la réaction inverse n’a pas lieu."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Comment obtenir un meilleur rendement en ester ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Estérification : R–COOH + R’–OH ⇌ R–COO–R’ + H2O ; elle est lente, limitée et athermique ; son inverse est l’hydrolyse de l’ester.",
-      "Les deux aboutissent au même équilibre de constante K = [ester][eau]/([acide][alcool]) (K ≈ 4 pour un alcool primaire avec un mélange équimolaire, rendement 67 %).",
-      "Rendement : r = n(ester)éq / n°(réactif limitant).",
-      "Pour améliorer le rendement : introduire l’un des réactifs en excès, extraire l’ester ou l’eau au fur et à mesure, ou remplacer l’acide par un chlorure d’acyle ou un anhydride (réaction rapide et totale).",
-      "Saponification : action d’une base forte sur un ester : R–COO–R’ + OH⁻ → R–COO⁻ + R’–OH, réaction lente et totale ; avec les corps gras, elle donne le savon et le glycérol."
-     ]
-    },
-    {
-     "h": "Comparaison",
-     "lines": [],
-     "table": [
-      [
-       "Réaction",
-       "Caractères"
-      ],
-      [
-       "Estérification (acide + alcool)",
-       "lente, limitée, athermique"
-      ],
-      [
-       "Hydrolyse (ester + eau)",
-       "lente, limitée, athermique"
-      ],
-      [
-       "Chlorure d’acyle ou anhydride + alcool",
-       "rapide, totale"
-      ],
-      [
-       "Saponification (ester + OH⁻)",
-       "lente, totale"
-      ]
-     ]
-    },
-    {
-     "h": "Correction",
-     "lines": [
-      "(Correction : p. 51, exercice 1, CH3–COO–CH(CH3)–CH3 est l’éthanoate de 1-méthyléthyle (isopropyle), et non l’éthanoate de méthyle ; sa masse molaire est bien 102 g/mol.)"
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Estérification : lente, limitée, athermique.",
-      "K = [ester][eau]/([acide][alcool]).",
-      "r = n(ester)éq/n°(limitant).",
-      "Excès d’un réactif ou élimination d’un produit.",
-      "Saponification : totale ; savon."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Nom de l’ester CH3–COO–CH2–CH3 ?",
-      "→ Réponse : Éthanoate d’éthyle.",
-      "Exemple 2 : Pourquoi la saponification est-elle totale ?",
-      "→ Réponse : L’ion carboxylate formé ne réagit pas avec l’alcool : la réaction inverse n’a pas lieu."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "1 mol d’acide éthanoïque + 1 mol d’éthanol, K = 4 : composition à l’équilibre ?",
-      "→ Solution : x²/(1 − x)² = 4 ⇒ x = 2/3 mol d’ester et d’eau ; 1/3 mol d’acide et d’alcool ; r ≈ 67 %."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 51, ex. 1",
-     "q": "On porte à 100 °C 7,2 g d’eau et 40,8 g d’ester CH₃–COO–CH(CH₃)–CH₃ (Correction : le manuel l’appelle « éthanoate de méthyle » ; c’est l’éthanoate de 1-méthyléthyle). 1) Quantités initiales. 2) Équation et produits. 3) À l’équilibre il reste 24,48 g d’ester : composition, constante K, rendement. 4) Effet d’un ajout d’eau.",
-     "a": "1) M(ester) = 102 g/mol : 0,40 mol ; eau 0,40 mol.\n2) CH₃COOCH(CH₃)₂ + H₂O ⇌ CH₃COOH + (CH₃)₂CHOH : acide éthanoïque et propan-2-ol (hydrolyse). La température accélère la réaction mais ne déplace pas l’équilibre (réaction athermique).\n3) Ester restant 0,24 mol : 0,24 mol d’eau, 0,16 mol d’acide et 0,16 mol d’alcool. K = 0,16²/0,24² ≈ 0,44 ; rendement de l’hydrolyse 40 %.\n4) L’équilibre se déplace dans le sens de l’hydrolyse."
-    },
-    {
-     "k": "book",
-     "src": "p. 52, ex. 2",
-     "q": "A et B (C, H, O ; chaînes saturées) ont la même masse molaire et des formules différentes. L’oxydation ménagée de A donne C (DNPH +, Fehling −). A et B donnent un ester D de masse molaire 130 g/mol. Identifier A, B, C, D et l’alcène A′ dont l’hydratation donne A.",
-     "a": "C est une cétone donc A est un alcool secondaire ; B est un acide carboxylique. D : CₙH₂ₙO₂, 14n + 32 = 130 ⇒ n = 7. Même masse molaire : alcool C₄H₁₀O (74) et acide C₃H₆O₂ (74). A = butan-2-ol ; B = acide propanoïque ; C = butanone ; D = CH₃–CH₂–COO–CH(CH₃)–CH₂–CH₃ (propanoate de 1-méthylpropyle). A′ : but-1-ène ou but-2-ène."
-    },
-    {
-     "k": "book",
-     "src": "p. 52, ex. 3 (4)",
-     "q": "1 mol de chlorure de propanoyle réagit avec 1 mol d’un alcool R–OH. 1) Équation. 2) La réaction est-elle limitée ? 3) On obtient 102 g d’ester : formules et noms de l’ester et de l’alcool.",
-     "a": "1) CH₃CH₂COCl + R–OH → CH₃CH₂COOR + HCl.\n2) Non : avec un chlorure d’acyle la réaction est rapide et totale.\n3) M(ester) = 102 g/mol : C₅H₁₀O₂ ⇒ R = C₂H₅ : propanoate d’éthyle CH₃CH₂COOCH₂CH₃ ; l’alcool est l’éthanol."
-    },
-    {
-     "k": "book",
-     "src": "p. 182, ex. 1",
-     "q": "On chauffe 2,3 g d’acide méthanoïque et 1,6 g de méthanol ; à l’équilibre il reste 0,76 g d’acide. 1) Équation et caractéristiques. 2) Rendement. 3) Synthèse avec l’anhydride méthanoïque : équation, masse maximale d’ester et masse d’anhydride nécessaire.",
-     "a": "1) HCOOH + CH₃OH ⇌ HCOOCH₃ + H₂O : lente, limitée, athermique.\n2) 0,050 mol de chaque réactif ; acide restant 0,0165 mol ⇒ ester 0,0335 mol : rendement ≈ 67 %.\n3) (HCO)₂O + CH₃OH → HCOOCH₃ + HCOOH, rapide et totale. Ester maximal 0,050 mol = 3,0 g ; anhydride 0,050 mol × 74 = 3,7 g."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "On saponifie 8,8 g d’éthanoate d’éthyle par un excès de soude. Équation, nom des produits et masse d’éthanoate de sodium obtenue.",
-     "a": "CH₃COOC₂H₅ + Na⁺ + HO⁻ → CH₃COO⁻ + Na⁺ + C₂H₅OH (totale). n = 8,8/88 = 0,10 mol ⇒ 0,10 mol d’éthanoate de sodium (82 g/mol) : 8,2 g."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Un savonnier traite 890 kg de trioléine (triester du glycérol et de l’acide oléique, M = 884 g/mol) par la soude.\n1) Écrire l’équation générale de la saponification d’un triglycéride.\n2) Quelle masse de savon (oléate de sodium, M = 304 g/mol) obtient-on au maximum ?",
-     "a": "1) Triglycéride + 3(Na⁺ + HO⁻) → glycérol + 3(RCOO⁻ + Na⁺).\n2) n ≈ 890 000/884 ≈ 1007 mol ⇒ 3021 mol de savon ≈ 918 kg."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre III : Les amides",
-   "match": [
-    "Les amides"
-   ],
-   "pages": [
-    55,
-    62
-   ],
-   "objectives": [
-    "Reconnaître et nommer les amides (non substitués, N-substitués, N,N-disubstitués).",
-    "Écrire les réactions d’obtention d’un amide."
-   ],
-   "intro": "Comment fabriquer le propanamide à partir du propan-1-ol ?",
-   "summary": "Les amides ont pour formule générale R–CO–NR1R2 (formule brute CnH2n+1ON pour les amides saturés) : non substitués R–CO–NH2, monosubstitués R–CO–NH–R1 (N-substitués), disubstitués R–CO–NR1R2 (N,N-disubstitués). Nom : on remplace la terminaison « -oïque » de l’acide par « -amide » et on enlève le mot acide (éthanamide) ; les groupes portés par l’azote sont précédés de N et cités dans l’ordre alphabétique (N-méthylpropanamide). Obtention : à partir d’un acide et d’une amine, on obtient d’abord un sel (carboxylate d’alkylammonium) qui, chauffé, se déshydrate en amide ; avec un chlorure d’acyle : R–COCl + 2 R’–NH–R’’ → R–CO–NR’R’’ + chlorure d’alkylammonium (il faut deux molécules d’amine) ; avec un anhydride : (R–CO)2O + R’–NH2 → R–CO–NH–R’ + R–COOH.",
-   "points": [
-    "R–CO–NH2, R–CO–NHR1, R–CO–NR1R2.",
-    "Nom : « -amide » ; préfixe N-.",
-    "Acide + amine → sel → amide (chauffage).",
-    "Chlorure d’acyle + 2 amines.",
-    "Anhydride + amine → amide + acide."
-   ],
-   "application": {
-    "q": "Synthèse du propanamide à partir du propan-1-ol ?",
-    "a": "Oxydation ménagée → acide propanoïque ; + NH3 → propanoate d’ammonium ; chauffage (déshydratation) → propanamide CH3–CH2–CO–NH2."
-   },
-   "applications": [
-    {
-     "q": "Que donne CH3–COCl + 2 NH3 ?",
-     "a": "CH3–CO–NH2 + NH4Cl."
-    },
-    {
-     "q": "Classe de l’amide CH3–CO–NH–C2H5 ?",
-     "a": "Amide N-substitué (N-éthyléthanamide)."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Comment fabriquer le propanamide à partir du propan-1-ol ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Les amides ont pour formule générale R–CO–NR1R2 (formule brute CnH2n+1ON pour les amides saturés) : non substitués R–CO–NH2, monosubstitués R–CO–NH–R1 (N-substitués), disubstitués R–CO–NR1R2 (N,N-disubstitués).",
-      "Nom : on remplace la terminaison « -oïque » de l’acide par « -amide » et on enlève le mot acide (éthanamide) ; les groupes portés par l’azote sont précédés de N et cités dans l’ordre alphabétique (N-méthylpropanamide).",
-      "Obtention : à partir d’un acide et d’une amine, on obtient d’abord un sel (carboxylate d’alkylammonium) qui, chauffé, se déshydrate en amide ; avec un chlorure d’acyle : R–COCl + 2 R’–NH–R’’ → R–CO–NR’R’’ + chlorure d’alkylammonium (il faut deux molécules d’amine) ; avec un anhydride : (R–CO)2O + R’–NH2 → R–CO–NH–R’ + R–COOH."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [],
-     "table": [
-      [
-       "Formule",
-       "Nom"
-      ],
-      [
-       "CH3–CO–NH2",
-       "éthanamide"
-      ],
-      [
-       "CH3–CH2–CO–NH–CH3",
-       "N-méthylpropanamide"
-      ],
-      [
-       "CH3–CO–N(CH3)2",
-       "N,N-diméthyléthanamide"
-      ]
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "R–CO–NH2, R–CO–NHR1, R–CO–NR1R2.",
-      "Nom : « -amide » ; préfixe N-.",
-      "Acide + amine → sel → amide (chauffage).",
-      "Chlorure d’acyle + 2 amines.",
-      "Anhydride + amine → amide + acide."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Que donne CH3–COCl + 2 NH3 ?",
-      "→ Réponse : CH3–CO–NH2 + NH4Cl.",
-      "Exemple 2 : Classe de l’amide CH3–CO–NH–C2H5 ?",
-      "→ Réponse : Amide N-substitué (N-éthyléthanamide)."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "Synthèse du propanamide à partir du propan-1-ol ?",
-      "→ Solution : Oxydation ménagée → acide propanoïque ; + NH3 → propanoate d’ammonium ; chauffage (déshydratation) → propanamide CH3–CH2–CO–NH2."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 62, ex. 1",
-     "q": "On veut préparer le propanamide (A) à partir du propan-1-ol (B). 1) Formules et familles. 2) Oxydation de B en C, réaction de C avec l’ammoniac (produit D), puis déshydratation de D. 3) Utilisation d’un dérivé E de C (obtenu par PCl₅ ou SOCl₂).",
-     "a": "1) A : CH₃CH₂CONH₂ (amide) ; B : CH₃CH₂CH₂OH (alcool primaire).\n2) C : acide propanoïque CH₃CH₂COOH. C + NH₃ → CH₃CH₂COO⁻NH₄⁺ (D, propanoate d’ammonium) : réaction acide-base. Par chauffage : CH₃CH₂COONH₄ → CH₃CH₂CONH₂ + H₂O.\n3) E : chlorure de propanoyle CH₃CH₂COCl ; CH₃CH₂COCl + 2NH₃ → CH₃CH₂CONH₂ + NH₄Cl (rapide et totale)."
-    },
-    {
-     "k": "book",
-     "src": "p. 63, ex. 2 (4)",
-     "q": "L’acide propanoïque B réagit sur une amine secondaire E pour donner F contenant 14,16 % d’oxygène. Fonction et formule de F.",
-     "a": "F est un amide N,N-disubstitué de formule CₙH₂ₙ₊₁NO : M = 16/0,1416 ≈ 113 g/mol ⇒ 14n + 31 = 113 ⇒ n ≈ 6 (C₆H₁₃NO). Avec l’acide propanoïque (3 C), l’amine contient 3 C, par exemple la N-méthyléthanamine : F = CH₃CH₂CON(CH₃)C₂H₅ (N-éthyl-N-méthylpropanamide)."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Nommer : a) CH₃CONH₂ ; b) CH₃CH₂CONHCH₃ ; c) HCON(CH₃)₂.",
-     "a": "a) Éthanamide. b) N-méthylpropanamide. c) N,N-diméthylméthanamide."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Écrire la réaction de l’anhydride éthanoïque avec la méthylamine. Quel est l’intérêt d’utiliser l’anhydride plutôt que l’acide ?",
-     "a": "(CH₃CO)₂O + 2CH₃NH₂ → CH₃CONHCH₃ + CH₃COO⁻ + CH₃NH₃⁺. La réaction est rapide et totale, alors qu’avec l’acide on forme d’abord un sel qu’il faut chauffer longtemps."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Le paracétamol est un amide obtenu à partir du 4-aminophénol (M = 109 g/mol) et de l’anhydride éthanoïque.\n1) Quel groupe du 4-aminophénol réagit ?\n2) Avec 10,9 g de 4-aminophénol et un rendement de 80 %, quelle masse de paracétamol (M = 151 g/mol) obtient-on ?",
-     "a": "1) Le groupe amino –NH₂, qui devient –NH–CO–CH₃.\n2) n = 0,100 mol ⇒ 0,080 mol de paracétamol ≈ 12,1 g."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre IV : Évolution quantitative d’un système chimique",
-   "match": [
-    "Évolution quantitative d’un système chimique"
-   ],
-   "pages": [
-    65,
-    78
-   ],
-   "objectives": [
-    "Distinguer réactions rapides, lentes, totales, réversibles.",
-    "Utiliser l’avancement x et le tableau d’avancement.",
-    "Déterminer le réactif limitant, xmax et xf."
-   ],
-   "intro": "Comment savoir quelle quantité de produit on obtiendra ?",
-   "summary": "Un système chimique est l’ensemble des espèces présentes lors de la transformation. Une réaction est rapide si l’évolution semble instantanée, lente si on peut suivre son évolution. Une réaction totale fait disparaître au moins un réactif ; une réaction réversible conduit à un équilibre chimique. L’avancement x mesure combien de fois la réaction s’est produite : pour aA + bB → cC + dD, n(A) = n°(A) − ax, n(B) = n°(B) − bx, n(C) = cx, n(D) = dx. Le réactif limitant est celui qui disparaît totalement ; l’avancement maximal xmax correspond à sa disparition ; l’avancement final xf est celui mesuré quand le système n’évolue plus (xf = xmax pour une réaction totale, xf < xmax pour une réaction limitée).",
-   "points": [
-    "Rapide / lente ; totale / réversible.",
-    "n(A) = n°(A) − ax ; n(C) = cx.",
-    "Réactif limitant.",
-    "xmax ; xf.",
-    "Totale : xf = xmax."
-   ],
-   "application": {
-    "q": "H2O2 + 2H⁺ + 2I⁻ → 2H2O + I2 avec n°(H2O2) = 0,28 mmol, n°(I⁻) = 1,0 mmol, n°(H⁺) = 0,60 mmol : réactif limitant ?",
-    "a": "xmax = min(0,28 ; 0,50 ; 0,30) = 0,28 mmol : H2O2 est limitant."
-   },
-   "applications": [
-    {
-     "q": "Qu’est-ce que la trempe ?",
-     "a": "Un refroidissement brutal (eau glacée) qui bloque la réaction pour la doser."
-    },
-    {
-     "q": "Réaction totale : relation entre xf et xmax ?",
-     "a": "xf = xmax."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Comment savoir quelle quantité de produit on obtiendra ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Un système chimique est l’ensemble des espèces présentes lors de la transformation.",
-      "Une réaction est rapide si l’évolution semble instantanée, lente si on peut suivre son évolution.",
-      "Une réaction totale fait disparaître au moins un réactif ; une réaction réversible conduit à un équilibre chimique.",
-      "L’avancement x mesure combien de fois la réaction s’est produite : pour aA + bB → cC + dD, n(A) = n°(A) − ax, n(B) = n°(B) − bx, n(C) = cx, n(D) = dx.",
-      "Le réactif limitant est celui qui disparaît totalement ; l’avancement maximal xmax correspond à sa disparition ; l’avancement final xf est celui mesuré quand le système n’évolue plus (xf = xmax pour une réaction totale, xf < xmax pour une réaction limitée)."
-     ]
-    },
-    {
-     "h": "Tableau d’avancement",
-     "lines": [],
-     "table": [
-      [
-       "État",
-       "aA",
-       "bB",
-       "cC",
-       "dD"
-      ],
-      [
-       "Initial",
-       "n°(A)",
-       "n°(B)",
-       "0",
-       "0"
-      ],
-      [
-       "En cours",
-       "n°(A) − ax",
-       "n°(B) − bx",
-       "cx",
-       "dx"
-      ],
-      [
-       "Final",
-       "n°(A) − axf",
-       "n°(B) − bxf",
-       "cxf",
-       "dxf"
-      ]
-     ]
-    },
-    {
-     "h": "Dosage du diiode formé (trempe)",
-     "lines": [
-      "I2 + 2S2O3²⁻ → 2I⁻ + S4O6²⁻ ; à l’équivalence n(I2) = n(S2O3²⁻)/2 = x."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Rapide / lente ; totale / réversible.",
-      "n(A) = n°(A) − ax ; n(C) = cx.",
-      "Réactif limitant.",
-      "xmax ; xf.",
-      "Totale : xf = xmax."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Qu’est-ce que la trempe ?",
-      "→ Réponse : Un refroidissement brutal (eau glacée) qui bloque la réaction pour la doser.",
-      "Exemple 2 : Réaction totale : relation entre xf et xmax ?",
-      "→ Réponse : xf = xmax."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "H2O2 + 2H⁺ + 2I⁻ → 2H2O + I2 avec n°(H2O2) = 0,28 mmol, n°(I⁻) = 1,0 mmol, n°(H⁺) = 0,60 mmol : réactif limitant ?",
-      "→ Solution : xmax = min(0,28 ; 0,50 ; 0,30) = 0,28 mmol : H2O2 est limitant."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 103, ex. 1",
-     "q": "Décomposition de l’eau oxygénée : 2H₂O₂ → 2H₂O + O₂ ; à t = 0 on a 0,06 mol de H₂O₂ dans 1 L. On mesure le volume V de dioxygène formé. 1) n(O₂) en fonction de V et Vm. 2) Quantité de H₂O₂ disparue et concentration c restante.",
-     "a": "1) n(O₂) = V/Vm.\n2) n(H₂O₂) disparu = 2V/Vm ; c = 0,06 − 2V/Vm (mol/L, volume 1 L)."
-    },
-    {
-     "k": "book",
-     "src": "p. 104, ex. 4 (1, 2)",
-     "q": "On mélange 50 mL de peroxodisulfate (5 × 10⁻² mol/L) et 50 mL d’iodure de potassium (16 × 10⁻² mol/L). Équation, tableau d’avancement, réactif limitant et concentration finale en diiode.",
-     "a": "S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂. n(S₂O₈²⁻) = 2,5 × 10⁻³ mol ; n(I⁻) = 8,0 × 10⁻³ mol (xmax = 4 × 10⁻³). S₂O₈²⁻ est limitant : xmax = 2,5 × 10⁻³ mol ; [I₂]final = 2,5 × 10⁻³/0,100 = 2,5 × 10⁻² mol/L."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Définir l’avancement volumique y. Pour la réaction précédente, exprimer [I⁻] en fonction de [I⁻]₀ et de y.",
-     "a": "y = x/V (mol/L). [I⁻] = [I⁻]₀ − 2y."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "On dose le diiode formé par le thiosulfate : I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻. Un prélèvement de 10 mL nécessite 12 mL de thiosulfate à 0,02 mol/L. Concentration du diiode ?",
-     "a": "n(I₂) = ½ × 0,02 × 0,012 = 1,2 × 10⁻⁴ mol ⇒ [I₂] = 1,2 × 10⁻² mol/L."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Un comprimé effervescent contient 1,7 g d’hydrogénocarbonate de sodium (M = 84 g/mol) qui réagit avec un excès d’acide : HCO₃⁻ + H⁺ → CO₂ + H₂O (Vm = 24 L/mol).\n1) Quel volume de gaz se dégage au maximum ?\n2) On mesure 300 mL au bout de 30 s : quel est l’avancement à cet instant ?",
-     "a": "1) n = 1,7/84 ≈ 0,020 mol ⇒ V ≈ 0,49 L.\n2) x = 0,300/24 = 0,0125 mol (environ 62 % de l’avancement maximal)."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre V : Vitesses de réaction et temps de demi-réaction",
-   "match": [
-    "Vitesses de réaction et temps de demi-réaction"
-   ],
-   "pages": [
-    79,
-    90
-   ],
-   "objectives": [
-    "Définir les vitesses moyennes et instantanées (réaction, formation, disparition).",
-    "Distinguer vitesse molaire et vitesse volumique.",
-    "Déterminer graphiquement une vitesse et le temps de demi-réaction."
-   ],
-   "intro": "Comment mesurer la rapidité d’une réaction à un instant donné ?",
-   "summary": "Vitesse moyenne de réaction entre t1 et t2 : Vm = Δx/Δt ; de formation d’un produit : Δn(P)/Δt ; de disparition d’un réactif : −Δn(R)/Δt. Vitesse instantanée : V = dx/dt, coefficient directeur de la tangente à la courbe x(t) ; V(P) = dn(P)/dt ; V(R) = −dn(R)/dt ; au même instant, V = V(R)/a = V(P)/c (division par les coefficients stœchiométriques). Vitesse volumique : Vv = (1/V)·dx/dt = dy/dt avec y = x/V (mol·L⁻¹·s⁻¹). La vitesse diminue en général au cours du temps (consommation des réactifs). Le temps de demi-réaction t1/2 est la durée au bout de laquelle x = xf/2 (pour une réaction totale, la moitié du réactif limitant a disparu).",
-   "points": [
-    "Vm = Δx/Δt.",
-    "V = dx/dt (pente de la tangente).",
-    "V = V(R)/a = V(P)/c.",
-    "Vv = (1/V)dx/dt.",
-    "t1/2 : x = xf/2."
-   ],
-   "application": {
-    "q": "2H2O2 → 2H2O + O2 : relation entre la vitesse de disparition de H2O2 et la vitesse de réaction ?",
-    "a": "V(H2O2) = 2V ; V(O2) = V."
-   },
-   "applications": [
-    {
-     "q": "Comment déterminer graphiquement t1/2 ?",
-     "a": "On lit sur la courbe x(t) l’instant où x = xf/2."
-    },
-    {
-     "q": "Pourquoi la vitesse diminue-t-elle au cours du temps ?",
-     "a": "Parce que les concentrations des réactifs diminuent."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Comment mesurer la rapidité d’une réaction à un instant donné ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Vitesse moyenne de réaction entre t1 et t2 : Vm = Δx/Δt ; de formation d’un produit : Δn(P)/Δt ; de disparition d’un réactif : −Δn(R)/Δt.",
-      "Vitesse instantanée : V = dx/dt, coefficient directeur de la tangente à la courbe x(t) ; V(P) = dn(P)/dt ; V(R) = −dn(R)/dt ; au même instant, V = V(R)/a = V(P)/c (division par les coefficients stœchiométriques).",
-      "Vitesse volumique : Vv = (1/V)·dx/dt = dy/dt avec y = x/V (mol·L⁻¹·s⁻¹).",
-      "La vitesse diminue en général au cours du temps (consommation des réactifs).",
-      "Le temps de demi-réaction t1/2 est la durée au bout de laquelle x = xf/2 (pour une réaction totale, la moitié du réactif limitant a disparu)."
-     ]
-    },
-    {
-     "h": "Définitions",
-     "lines": [],
-     "table": [
-      [
-       "Vitesse",
-       "Moyenne",
-       "Instantanée"
-      ],
-      [
-       "de réaction",
-       "Δx/Δt",
-       "dx/dt"
-      ],
-      [
-       "de formation de P",
-       "Δn(P)/Δt",
-       "dn(P)/dt"
-      ],
-      [
-       "de disparition de R",
-       "−Δn(R)/Δt",
-       "−dn(R)/dt"
-      ],
-      [
-       "volumique",
-       "Δy/Δt",
-       "(1/V)dx/dt"
-      ]
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Vm = Δx/Δt.",
-      "V = dx/dt (pente de la tangente).",
-      "V = V(R)/a = V(P)/c.",
-      "Vv = (1/V)dx/dt.",
-      "t1/2 : x = xf/2."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Comment déterminer graphiquement t1/2 ?",
-      "→ Réponse : On lit sur la courbe x(t) l’instant où x = xf/2.",
-      "Exemple 2 : Pourquoi la vitesse diminue-t-elle au cours du temps ?",
-      "→ Réponse : Parce que les concentrations des réactifs diminuent."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "2H2O2 → 2H2O + O2 : relation entre la vitesse de disparition de H2O2 et la vitesse de réaction ?",
-      "→ Solution : V(H2O2) = 2V ; V(O2) = V."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 104, ex. 3",
-     "q": "Oxydation des ions iodure par S₂O₈²⁻ : on mélange 50 mL de S₂O₈²⁻ (C₁) et 50 mL de KI (0,1 mol/L). 1) [I⁻]₀ dans le mélange. 2) Montrer que la vitesse volumique s’écrit v = −½ d[I⁻]/dt. 3) Dosage par le thiosulfate : montrer que [I₂] = C·Véq/(2V₀).",
-     "a": "1) [I⁻]₀ = 0,1 × 50/100 = 0,05 mol/L ; [S₂O₈²⁻]₀ = C₁/2.\n2) v = dy/dt et [I⁻] = [I⁻]₀ − 2y ⇒ v = −½ d[I⁻]/dt.\n3) À l’équivalence n(I₂) = ½ n(S₂O₃²⁻) = C·Véq/2 ⇒ [I₂] = C·Véq/(2V₀)."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Définir le temps de demi-réaction t½. Une réaction a pour avancement final 2,5 × 10⁻³ mol ; à quelle valeur de x correspond t½ ?",
-     "a": "t½ est la durée au bout de laquelle l’avancement atteint la moitié de sa valeur finale : x(t½) = 1,25 × 10⁻³ mol."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Comment détermine-t-on graphiquement la vitesse volumique à un instant t à partir de la courbe y = f(t) ? Comment évolue-t-elle au cours du temps et pourquoi ?",
-     "a": "C’est le coefficient directeur de la tangente à la courbe au point d’abscisse t. Elle diminue au cours du temps car la concentration des réactifs diminue."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "La concentration de diiode passe de 0 à 8 × 10⁻³ mol/L en 4 min puis à 1,2 × 10⁻² mol/L en 8 min. Calculer les vitesses moyennes sur [0 ; 4] et [4 ; 8] min. Conclusion ?",
-     "a": "2 × 10⁻³ puis 1 × 10⁻³ mol·L⁻¹·min⁻¹ : la réaction ralentit."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Le lait se conserve 3 jours à 4 °C mais aigrit en 12 heures à 30 °C.\n1) Quel facteur cinétique intervient ?\n2) Pourquoi conserve-t-on les aliments au réfrigérateur ?",
-     "a": "1) La température : la vitesse des réactions (ici les transformations dues aux bactéries) augmente avec la température.\n2) Le froid ralentit les réactions de dégradation."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre VI : Facteurs cinétiques et catalyse",
-   "match": [
-    "Facteurs cinétiques et catalyse"
-   ],
-   "pages": [
-    91,
-    114
-   ],
-   "objectives": [
-    "Étudier l’influence de la concentration et de la température.",
-    "Définir la catalyse homogène, hétérogène et enzymatique."
-   ],
-   "intro": "Pourquoi conserve-t-on les aliments au réfrigérateur ?",
-   "summary": "Les facteurs cinétiques sont les paramètres physiques ou chimiques qui influencent l’évolution d’une réaction. Concentration : la vitesse augmente quand les concentrations des réactifs augmentent (elle est donc maximale à t = 0 et diminue ensuite). Température : la vitesse augmente avec la température ; une diminution brutale de la température bloque la réaction : c’est la trempe. Un catalyseur est une espèce chimique qui accélère une réaction sans apparaître dans son équation-bilan ; il ne modifie pas l’état final. La catalyse est homogène si le catalyseur et les réactifs sont dans le même état physique (ions Fe³⁺ pour la décomposition de H2O2), hétérogène s’ils sont dans des états différents (platine), enzymatique si le catalyseur est une enzyme (catalase).",
-   "points": [
-    "Concentration ↑ ⇒ vitesse ↑.",
-    "Température ↑ ⇒ vitesse ↑.",
-    "Trempe : refroidissement brutal.",
-    "Catalyseur : accélère, absent du bilan.",
-    "Homogène, hétérogène, enzymatique."
-   ],
-   "application": {
-    "q": "On ajoute un catalyseur à la décomposition de H2O2 : la quantité finale de O2 change-t-elle ?",
-    "a": "Non : le catalyseur accélère la réaction mais ne modifie pas l’état final."
-   },
-   "applications": [
-    {
-     "q": "Citer deux facteurs cinétiques.",
-     "a": "La température et la concentration des réactifs."
-    },
-    {
-     "q": "Rôle du réfrigérateur ?",
-     "a": "Abaisser la température ralentit les réactions de dégradation."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Pourquoi conserve-t-on les aliments au réfrigérateur ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Les facteurs cinétiques sont les paramètres physiques ou chimiques qui influencent l’évolution d’une réaction.",
-      "Concentration : la vitesse augmente quand les concentrations des réactifs augmentent (elle est donc maximale à t = 0 et diminue ensuite).",
-      "Température : la vitesse augmente avec la température ; une diminution brutale de la température bloque la réaction : c’est la trempe.",
-      "Un catalyseur est une espèce chimique qui accélère une réaction sans apparaître dans son équation-bilan ; il ne modifie pas l’état final.",
-      "La catalyse est homogène si le catalyseur et les réactifs sont dans le même état physique (ions Fe³⁺ pour la décomposition de H2O2), hétérogène s’ils sont dans des états différents (platine), enzymatique si le catalyseur est une enzyme (catalase)."
-     ]
-    },
-    {
-     "h": "Types de catalyse",
-     "lines": [],
-     "table": [
-      [
-       "Catalyse",
-       "Condition",
-       "Exemple"
-      ],
-      [
-       "Homogène",
-       "même état physique",
-       "Fe³⁺ (aq) + H2O2 (aq)"
-      ],
-      [
-       "Hétérogène",
-       "états différents",
-       "platine (solide) + H2O2"
-      ],
-      [
-       "Enzymatique",
-       "enzyme",
-       "catalase"
-      ]
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Concentration ↑ ⇒ vitesse ↑.",
-      "Température ↑ ⇒ vitesse ↑.",
-      "Trempe : refroidissement brutal.",
-      "Catalyseur : accélère, absent du bilan.",
-      "Homogène, hétérogène, enzymatique."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Citer deux facteurs cinétiques.",
-      "→ Réponse : La température et la concentration des réactifs.",
-      "Exemple 2 : Rôle du réfrigérateur ?",
-      "→ Réponse : Abaisser la température ralentit les réactions de dégradation."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "On ajoute un catalyseur à la décomposition de H2O2 : la quantité finale de O2 change-t-elle ?",
-      "→ Solution : Non : le catalyseur accélère la réaction mais ne modifie pas l’état final."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 103, ex. 2",
-     "q": "On mélange de l’eau oxygénée et des ions dichromate en milieu acide (réaction totale). 1) Demi-équations et équation bilan (Cr₂O₇²⁻/Cr³⁺ ; O₂/H₂O₂). 2) Définir un catalyseur. 3) Comment reconnaître, sur la courbe n(H₂O₂) = f(t), l’expérience réalisée avec catalyseur ?",
-     "a": "1) Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O ; H₂O₂ → O₂ + 2H⁺ + 2e⁻. Bilan : Cr₂O₇²⁻ + 3H₂O₂ + 8H⁺ → 2Cr³⁺ + 3O₂ + 7H₂O.\n2) Une substance qui accélère une réaction sans être consommée et sans modifier l’état final.\n3) La courbe décroît plus vite mais atteint la même valeur finale."
-    },
-    {
-     "k": "book",
-     "src": "p. 104, ex. 4",
-     "q": "Dans le mélange peroxodisulfate/iodure, on prélève 10 mL qu’on verse dans de l’eau glacée avant de doser le diiode. Pourquoi ? Quel rôle joue l’empois d’amidon ?",
-     "a": "L’eau glacée refroidit et dilue : la réaction est pratiquement stoppée (trempe), ce qui permet de doser la quantité de diiode présente à la date du prélèvement. L’empois d’amidon colore en bleu nuit le diiode : sa disparition repère l’équivalence."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Citer trois facteurs cinétiques et donner un exemple de chacun dans la vie courante.",
-     "a": "Température (cuisson plus rapide en autocuiseur), concentration des réactifs (un détartrant concentré agit plus vite), catalyseur (pot catalytique, enzymes de la digestion). On peut aussi citer la surface de contact (sucre en poudre qui se dissout plus vite)."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Distinguer catalyse homogène, hétérogène et enzymatique, avec un exemple pour chacune.",
-     "a": "Homogène : catalyseur et réactifs dans la même phase (ions Fe²⁺ pour l’oxydation des iodures par S₂O₈²⁻). Hétérogène : phases différentes (platine du pot catalytique). Enzymatique : catalyseur biologique (catalase qui décompose l’eau oxygénée)."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "L’eau oxygénée d’une pharmacie se décompose lentement : 2H₂O₂ → 2H₂O + O₂. Sur une plaie, elle mousse immédiatement.\n1) Quel est le rôle du sang dans cette observation ?\n2) Pourquoi conserve-t-on l’eau oxygénée dans un flacon opaque, au frais ?",
-     "a": "1) Le sang contient une enzyme, la catalase, qui catalyse la décomposition : le dioxygène se dégage très vite.\n2) La lumière et la chaleur accélèrent la décomposition."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre VII : Solutions acides et basiques — pH, acides et bases forts",
-   "match": [
-    "Solutions acides et basiques — pH, acides et bases forts"
-   ],
-   "pages": [
-    117,
-    133
-   ],
-   "objectives": [
-    "Connaître l’autoprotolyse de l’eau et Ke ; calculer un pH.",
-    "Utiliser l’électroneutralité et la conservation de la matière.",
-    "Calculer le pH d’un acide fort, d’une base forte et de leurs mélanges."
-   ],
-   "intro": "Le pH d’une solution d’acide chlorhydrique à 0,01 mol/L ?",
-   "summary": "L’eau subit une autoprotolyse : 2H2O ⇌ H3O⁺ + OH⁻ ; à 25 °C, dans l’eau pure, [H3O⁺] = [OH⁻] = 10⁻⁷ mol/L et dans toute solution aqueuse Ke = [H3O⁺][OH⁻] = 10⁻¹⁴. pH = −log[H3O⁺] = 14 + log[OH⁻] ; [H3O⁺] = 10⁻ᵖᴴ, [OH⁻] = 10^(pH−14). Électroneutralité : somme des concentrations des charges positives = somme des charges négatives ; conservation de la matière : n0 = n(restante) + n(disparue). Un acide fort réagit totalement avec l’eau : HA + H2O → H3O⁺ + A⁻ ; pH = −log C (solutions de pH ≤ 6). Une base forte libère totalement OH⁻ ; pH = 14 + log C (pH ≥ 8). Mélange de deux acides forts : [H3O⁺] = (C1V1 + C2V2)/(V1 + V2) ; mélange d’un acide fort et d’une base forte : si CaVa > CbVb, [H3O⁺] = (CaVa − CbVb)/(Va + Vb).",
-   "points": [
-    "Ke = [H3O⁺][OH⁻] = 10⁻¹⁴ (25 °C).",
-    "pH = −log[H3O⁺].",
-    "Acide fort : pH = −log C.",
-    "Base forte : pH = 14 + log C.",
-    "Électroneutralité, conservation de la matière."
-   ],
-   "application": {
-    "q": "pH d’une solution de soude à 10⁻² mol/L ?",
-    "a": "pH = 14 + log 10⁻² = 12."
-   },
-   "applications": [
-    {
-     "q": "pH de HCl à 0,01 mol/L ?",
-     "a": "2."
-    },
-    {
-     "q": "[OH⁻] dans une solution de pH = 3 ?",
-     "a": "10⁻¹¹ mol/L."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Le pH d’une solution d’acide chlorhydrique à 0,01 mol/L ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "L’eau subit une autoprotolyse : 2H2O ⇌ H3O⁺ + OH⁻ ; à 25 °C, dans l’eau pure, [H3O⁺] = [OH⁻] = 10⁻⁷ mol/L et dans toute solution aqueuse Ke = [H3O⁺][OH⁻] = 10⁻¹⁴. pH = −log[H3O⁺] = 14 + log[OH⁻] ; [H3O⁺] = 10⁻ᵖᴴ, [OH⁻] = 10^(pH−14).",
-      "Électroneutralité : somme des concentrations des charges positives = somme des charges négatives ; conservation de la matière : n0 = n(restante) + n(disparue).",
-      "Un acide fort réagit totalement avec l’eau : HA + H2O → H3O⁺ + A⁻ ; pH = −log C (solutions de pH ≤ 6).",
-      "Une base forte libère totalement OH⁻ ; pH = 14 + log C (pH ≥ 8).",
-      "Mélange de deux acides forts : [H3O⁺] = (C1V1 + C2V2)/(V1 + V2) ; mélange d’un acide fort et d’une base forte : si CaVa > CbVb, [H3O⁺] = (CaVa − CbVb)/(Va + Vb)."
-     ]
-    },
-    {
-     "h": "Mélanges",
-     "lines": [
-      "Deux acides forts : pH = −log[(10^(−pH1)V1 + 10^(−pH2)V2)/(V1 + V2)].",
-      "Deux bases fortes : pH = 14 + log[(10^(pH1−14)V1 + 10^(pH2−14)V2)/(V1 + V2)].",
-      "Acide fort + base forte, CaVa > CbVb : pH = −log[(CaVa − CbVb)/(Va + Vb)]."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Ke = [H3O⁺][OH⁻] = 10⁻¹⁴ (25 °C).",
-      "pH = −log[H3O⁺].",
-      "Acide fort : pH = −log C.",
-      "Base forte : pH = 14 + log C.",
-      "Électroneutralité, conservation de la matière."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : pH de HCl à 0,01 mol/L ?",
-      "→ Réponse : 2.",
-      "Exemple 2 : [OH⁻] dans une solution de pH = 3 ?",
-      "→ Réponse : 10⁻¹¹ mol/L."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "pH d’une solution de soude à 10⁻² mol/L ?",
-      "→ Solution : pH = 14 + log 10⁻² = 12."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 132, ex. 1",
-     "q": "Une solution d’acide chlorhydrique a pH = 2,1. 1) Équation de dissolution de HCl. 2) Quantité d’ions H₃O⁺ dans 1 L. 3) Volume de gaz dissous (Vm = 24 L/mol).",
-     "a": "1) HCl + H₂O → H₃O⁺ + Cl⁻ (totale).\n2) n = 10⁻²·¹ ≈ 7,9 × 10⁻³ mol.\n3) V ≈ 0,19 L."
-    },
-    {
-     "k": "book",
-     "src": "p. 132, ex. 2",
-     "q": "Un flacon d’acide nitrique (densité 1,2) contient 76 % en masse de HNO₃. 1) Concentration C. 2) Volume à prélever pour 2 L de solution de pH 1,5.",
-     "a": "1) 1 L pèse 1200 g dont 912 g de HNO₃ (63 g/mol) : C ≈ 14,5 mol/L.\n2) n = 2 × 10⁻¹·⁵ ≈ 6,3 × 10⁻² mol ⇒ V ≈ 4,4 mL."
-    },
-    {
-     "k": "book",
-     "src": "p. 132, ex. 3",
-     "q": "On dissout 0,2 g de NaOH dans 200 cm³ d’eau. 1) pH. 2) Volume d’eau à ajouter à 20 mL pour obtenir pH = 11.",
-     "a": "1) c = 0,005/0,2 = 0,025 mol/L ; pH = 14 + log 0,025 ≈ 12,4.\n2) Il faut diviser par 25 : volume final 500 mL, soit 480 mL d’eau."
-    },
-    {
-     "k": "book",
-     "src": "p. 133, ex. 5",
-     "q": "Solution A d’acide chlorhydrique de pH 1,3. 1) Concentrations des espèces. 2) Volume de HCl gazeux (CNTP, 22,4 L/mol) pour 500 mL. 3) Volume de A et d’eau pour 1 L de solution B de pH 2.",
-     "a": "1) [H₃O⁺] = [Cl⁻] ≈ 5,0 × 10⁻² mol/L ; [HO⁻] ≈ 2 × 10⁻¹³ mol/L.\n2) n = 2,5 × 10⁻² mol ⇒ V ≈ 0,56 L.\n3) n = 0,01 mol ⇒ VA = 0,2 L et 0,8 L d’eau."
-    },
-    {
-     "k": "book",
-     "src": "p. 133, ex. 6 (5, 6)",
-     "q": "1) On mélange 20 mL d’acide chlorhydrique à 0,01 mol/L et 8 mL de soude à 5 × 10⁻³ mol/L : pH du mélange. 2) Quel volume de soude faut-il pour obtenir pH = 7 ?",
-     "a": "1) n(H₃O⁺) = 2 × 10⁻⁴ mol ; n(HO⁻) = 4 × 10⁻⁵ mol ; il reste 1,6 × 10⁻⁴ mol dans 28 mL : [H₃O⁺] ≈ 5,7 × 10⁻³ mol/L, pH ≈ 2,2.\n2) Équivalence : Vb = 2 × 10⁻⁴/5 × 10⁻³ = 40 mL."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Montrer que la dilution d’un facteur 10 d’un acide fort augmente le pH d’une unité (tant que pH < 6).",
-     "a": "pH = −log c ; après dilution c′ = c/10 ⇒ pH′ = −log c + 1."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Un aquarium de 100 L doit avoir un pH de 7 ; l’eau est à pH 8. Le vendeur propose une solution d’acide chlorhydrique à 0,1 mol/L.\n1) Pourquoi ne peut-on pas simplement calculer le volume d’acide comme pour une solution sans tampon ?\n2) Quelle précaution prendre ?",
-     "a": "1) L’eau naturelle contient des espèces (hydrogénocarbonates) qui consomment l’acide (effet tampon) : le calcul simple sous-estime la quantité nécessaire.\n2) Ajouter l’acide progressivement en contrôlant le pH, sans dépasser la valeur voulue (danger pour les poissons)."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre VIII : Couples acide/base, Ka et pKa",
-   "match": [
-    "Couples acide/base, Ka et pKa"
-   ],
-   "pages": [
-    134,
-    158
-   ],
-   "objectives": [
-    "Définir acide faible et base faible ; le coefficient d’ionisation.",
-    "Utiliser Ka, pKa et la relation de Henderson.",
-    "Comparer la force des acides et des bases ; diagramme de prédominance."
-   ],
-   "intro": "Pourquoi le vinaigre, à concentration égale, est-il moins acide que l’acide chlorhydrique ?",
-   "summary": "Un acide faible AH réagit partiellement avec l’eau : AH + H2O ⇌ A⁻ + H3O⁺ ; une base faible B réagit partiellement : B + H2O ⇌ BH⁺ + OH⁻. Le coefficient d’ionisation α est le pourcentage de molécules ionisées. Constante d’acidité du couple AH/A⁻ : Ka = [A⁻][H3O⁺]/[AH] ; pKa = −log Ka. Relation de Henderson : pH = pKa + log([base]/[acide]). Un acide faible est faiblement ionisé si [A⁻]/[AH] ≤ 0,1 (pH ≤ pKa − 1) : alors pH = ½(pKa − log Ca) ; pour une base faiblement ionisée : pH = ½(pKa + log Cb + 14). Plus Ka est grand (pKa petit), plus l’acide est fort et sa base conjuguée faible ; à concentrations égales, l’acide le plus fort donne le pH le plus petit. Si pH < pKa, la forme acide prédomine ; si pH > pKa, la forme basique prédomine.",
-   "points": [
-    "Acide faible : réaction partielle.",
-    "Ka = [A⁻][H3O⁺]/[AH] ; pKa = −log Ka.",
-    "pH = pKa + log([A⁻]/[AH]).",
-    "Faiblement ionisé : pH = ½(pKa − log C).",
-    "pH < pKa : forme acide prédomine."
-   ],
-   "application": {
-    "q": "Acide éthanoïque (pKa = 4,8) à 0,1 mol/L : pH ?",
-    "a": "pH = ½(4,8 + 1) = 2,9."
-   },
-   "applications": [
-    {
-     "q": "pH d’un mélange équimolaire CH3COOH/CH3COO⁻ (pKa = 4,8) ?",
-     "a": "pH = pKa = 4,8."
-    },
-    {
-     "q": "NH4⁺/NH3 (pKa = 9,2) à pH = 7 : espèce prédominante ?",
-     "a": "NH4⁺."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Pourquoi le vinaigre, à concentration égale, est-il moins acide que l’acide chlorhydrique ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Un acide faible AH réagit partiellement avec l’eau : AH + H2O ⇌ A⁻ + H3O⁺ ; une base faible B réagit partiellement : B + H2O ⇌ BH⁺ + OH⁻.",
-      "Le coefficient d’ionisation α est le pourcentage de molécules ionisées.",
-      "Constante d’acidité du couple AH/A⁻ : Ka = [A⁻][H3O⁺]/[AH] ; pKa = −log Ka.",
-      "Relation de Henderson : pH = pKa + log([base]/[acide]).",
-      "Un acide faible est faiblement ionisé si [A⁻]/[AH] ≤ 0,1 (pH ≤ pKa − 1) : alors pH = ½(pKa − log Ca) ; pour une base faiblement ionisée : pH = ½(pKa + log Cb + 14).",
-      "Plus Ka est grand (pKa petit), plus l’acide est fort et sa base conjuguée faible ; à concentrations égales, l’acide le plus fort donne le pH le plus petit.",
-      "Si pH < pKa, la forme acide prédomine ; si pH > pKa, la forme basique prédomine."
-     ]
-    },
-    {
-     "h": "Diagramme de prédominance",
-     "lines": [],
-     "table": [
-      [
-       "pH",
-       "< pKa",
-       "= pKa",
-       "> pKa"
-      ],
-      [
-       "Espèce prédominante",
-       "AH (acide)",
-       "[AH] = [A⁻]",
-       "A⁻ (base)"
-      ]
-     ]
-    },
-    {
-     "h": "Comparaison des forces",
-     "lines": [
-      "Ka plus grand (pKa plus petit) : acide plus fort, base conjuguée plus faible.",
-      "À pH égaux, la solution la moins concentrée correspond à l’acide le plus fort."
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Acide faible : réaction partielle.",
-      "Ka = [A⁻][H3O⁺]/[AH] ; pKa = −log Ka.",
-      "pH = pKa + log([A⁻]/[AH]).",
-      "Faiblement ionisé : pH = ½(pKa − log C).",
-      "pH < pKa : forme acide prédomine."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : pH d’un mélange équimolaire CH3COOH/CH3COO⁻ (pKa = 4,8) ?",
-      "→ Réponse : pH = pKa = 4,8.",
-      "Exemple 2 : NH4⁺/NH3 (pKa = 9,2) à pH = 7 : espèce prédominante ?",
-      "→ Réponse : NH4⁺."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "Acide éthanoïque (pKa = 4,8) à 0,1 mol/L : pH ?",
-      "→ Solution : pH = ½(4,8 + 1) = 2,9."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 153, ex. 2",
-     "q": "Calculer Ka et pKa d’un monoacide faible AH à 0,10 mol/L dont la solution a un pH de 3,6.",
-     "a": "[H₃O⁺] = [A⁻] ≈ 2,5 × 10⁻⁴ mol/L ; [AH] ≈ 0,10 mol/L ; Ka = [H₃O⁺]²/[AH] ≈ 6,3 × 10⁻⁷ ; pKa ≈ 6,2."
-    },
-    {
-     "k": "book",
-     "src": "p. 153, ex. 3",
-     "q": "Une solution d’ammoniac a pH = 11,2 ; pKa(NH₄⁺/NH₃) = 9,2. Espèces présentes et concentration initiale en ammoniac.",
-     "a": "[HO⁻] = 10⁻²·⁸ ≈ 1,6 × 10⁻³ mol/L = [NH₄⁺] ; [H₃O⁺] ≈ 6,3 × 10⁻¹² mol/L. [NH₃] = [NH₄⁺] × 10^(pH − pKa) = 1,6 × 10⁻³ × 100 ≈ 0,16 mol/L ; c₀ ≈ 0,16 mol/L."
-    },
-    {
-     "k": "book",
-     "src": "p. 153, ex. 4",
-     "q": "Acide formique à 10⁻² mol/L : pH = 2,9 ; après dilution par 10 : pH = 3,4. 1) Acide fort ? 2) Coefficients d’ionisation α₁ et α₂. Conclusion.",
-     "a": "1) Non : un acide fort aurait pH = 2 puis 3.\n2) α₁ = 10⁻²·⁹/10⁻² ≈ 0,13 ; α₂ = 10⁻³·⁴/10⁻³ ≈ 0,40. La dilution augmente l’ionisation d’un acide faible."
-    },
-    {
-     "k": "book",
-     "src": "p. 154, ex. 7",
-     "q": "Acide méthanoïque à 0,1 mol/L : pH = 2,4. 1) Concentrations, Ka, pKa, α. 2) Un mélange de 50 mL de cet acide et 50 mL de méthanoate de sodium à 0,2 mol/L a pH = 4,1 : retrouver le pKa.",
-     "a": "1) [H₃O⁺] = [HCOO⁻] ≈ 4,0 × 10⁻³ mol/L ; [HCOOH] ≈ 0,096 mol/L ; Ka ≈ 1,65 × 10⁻⁴ ; pKa ≈ 3,8 ; α ≈ 4 %.\n2) [HCOOH] ≈ 0,05 et [HCOO⁻] ≈ 0,1 mol/L ; pKa = pH − log([HCOO⁻]/[HCOOH]) = 4,1 − 0,3 = 3,8."
-    },
-    {
-     "k": "book",
-     "src": "p. 154, ex. 8",
-     "q": "Deux acides A₁H et A₂H ont pH = 3 ; après dilution par 10 : pH = 3,5 et pH = 4. 1) Lequel est fort ? Concentration. 2) 20 cm³ de l’acide faible sont dosés par 11,5 cm³ de soude à 0,1 mol/L : concentration.",
-     "a": "1) A₂H (le pH augmente d’une unité) : c = 10⁻³ mol/L.\n2) c = 0,1 × 11,5/20 ≈ 5,75 × 10⁻² mol/L."
-    },
-    {
-     "k": "book",
-     "src": "p. 154, ex. 6",
-     "q": "On dissout 2,46 g d’éthanoate de sodium dans 0,3 L ; pH = 8,9. Concentration ; base forte ou faible ? Équation avec l’eau.",
-     "a": "c = 2,46/82/0,3 = 0,10 mol/L. Une base forte donnerait pH = 13 : c’est une base faible. CH₃COO⁻ + H₂O ⇌ CH₃COOH + HO⁻ (couples CH₃COOH/CH₃COO⁻ et H₂O/HO⁻)."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Le vinaigre contient de l’acide éthanoïque (pKa = 4,8). Son pH est 2,4.\n1) Quelle espèce prédomine dans le vinaigre : CH₃COOH ou CH₃COO⁻ ?\n2) Dans l’intestin (pH 8), quelle est l’espèce prédominante ?",
-     "a": "1) pH < pKa : CH₃COOH prédomine ([CH₃COO⁻]/[CH₃COOH] = 10⁻²·⁴).\n2) pH > pKa : l’ion éthanoate prédomine (rapport 10³·²)."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
-  {
-   "title": "Chimie – Chapitre IX : Dosages acido-basiques et solutions tampons",
-   "match": [
-    "Dosages acido-basiques et solutions tampons"
-   ],
-   "pages": [
-    159,
-    196
-   ],
-   "objectives": [
-    "Réaliser et exploiter un dosage pH-métrique ou colorimétrique.",
-    "Déterminer l’équivalence et la concentration inconnue ; choisir un indicateur.",
-    "Utiliser la demi-équivalence (pH = pKa) ; définir une solution tampon."
-   ],
-   "intro": "Comment déterminer la concentration exacte d’un vinaigre ?",
-   "summary": "Doser une solution, c’est déterminer sa concentration à l’aide d’une solution titrante de concentration connue. À l’équivalence, les réactifs ont été mélangés dans les proportions stœchiométriques : CaVa = CbVbéq. Dosage acide fort / base forte : H3O⁺ + OH⁻ → 2H2O, pH = 7 à l’équivalence. Dosage d’un acide faible par une base forte : AH + OH⁻ → A⁻ + H2O (totale) ; à l’équivalence la solution est basique (pH > 7, présence de A⁻) ; à la demi-équivalence (Vb = Vbéq/2), pH = pKa. Dosage d’une base faible par un acide fort : B + H3O⁺ → BH⁺ + H2O ; équivalence acide (pH < 7) ; demi-équivalence pH = pKa. L’équivalence se repère par la méthode des tangentes parallèles ou par un indicateur coloré dont la zone de virage contient le pH d’équivalence. Une solution tampon est un mélange équimolaire d’un acide faible et de sa base conjuguée : son pH varie peu par ajout modéré d’acide fort, de base forte ou par dilution.",
-   "points": [
-    "Équivalence : CaVa = CbVbéq.",
-    "AF/BF : pH = 7.",
-    "Acide faible/BF : pH > 7 ; demi-équivalence pH = pKa.",
-    "Base faible/AF : pH < 7.",
-    "Tampon : pH stable."
-   ],
-   "application": {
-    "q": "10 mL de vinaigre dilué dosés par la soude à 0,1 mol/L : Vbéq = 12 mL. Concentration ?",
-    "a": "Ca = 0,1 × 12/10 = 0,12 mol/L."
-   },
-   "applications": [
-    {
-     "q": "Quel indicateur pour un dosage acide fort/base forte ?",
-     "a": "Le bleu de bromothymol (zone de virage autour de 7)."
-    },
-    {
-     "q": "Que vaut le pH à la demi-équivalence d’un acide faible ?",
-     "a": "pH = pKa."
-    }
-   ],
-   "board": [
-    {
-     "h": "Situation de départ",
-     "lines": [
-      "Comment déterminer la concentration exacte d’un vinaigre ?"
-     ]
-    },
-    {
-     "h": "Cours",
-     "lines": [
-      "Doser une solution, c’est déterminer sa concentration à l’aide d’une solution titrante de concentration connue.",
-      "À l’équivalence, les réactifs ont été mélangés dans les proportions stœchiométriques : CaVa = CbVbéq.",
-      "Dosage acide fort / base forte : H3O⁺ + OH⁻ → 2H2O, pH = 7 à l’équivalence.",
-      "Dosage d’un acide faible par une base forte : AH + OH⁻ → A⁻ + H2O (totale) ; à l’équivalence la solution est basique (pH > 7, présence de A⁻) ; à la demi-équivalence (Vb = Vbéq/2), pH = pKa.",
-      "Dosage d’une base faible par un acide fort : B + H3O⁺ → BH⁺ + H2O ; équivalence acide (pH < 7) ; demi-équivalence pH = pKa.",
-      "L’équivalence se repère par la méthode des tangentes parallèles ou par un indicateur coloré dont la zone de virage contient le pH d’équivalence.",
-      "Une solution tampon est un mélange équimolaire d’un acide faible et de sa base conjuguée : son pH varie peu par ajout modéré d’acide fort, de base forte ou par dilution."
-     ]
-    },
-    {
-     "h": "Trois dosages",
-     "lines": [],
-     "table": [
-      [
-       "Dosage",
-       "Réaction",
-       "pH à l’équivalence"
-      ],
-      [
-       "Acide fort / base forte",
-       "H3O⁺ + OH⁻ → 2H2O",
-       "7"
-      ],
-      [
-       "Acide faible / base forte",
-       "AH + OH⁻ → A⁻ + H2O",
-       "> 7"
-      ],
-      [
-       "Base faible / acide fort",
-       "B + H3O⁺ → BH⁺ + H2O",
-       "< 7"
-      ]
-     ]
-    },
-    {
-     "h": "Correction",
-     "lines": [
-      "(Correction : p. 171, dans le dosage d’un acide faible par une base forte, AH est l’acide faible, et non « l’acide fort ».)"
-     ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Équivalence : CaVa = CbVbéq.",
-      "AF/BF : pH = 7.",
-      "Acide faible/BF : pH > 7 ; demi-équivalence pH = pKa.",
-      "Base faible/AF : pH < 7.",
-      "Tampon : pH stable."
-     ]
-    },
-    {
-     "h": "Exemples",
-     "lines": [
-      "Exemple 1 : Quel indicateur pour un dosage acide fort/base forte ?",
-      "→ Réponse : Le bleu de bromothymol (zone de virage autour de 7).",
-      "Exemple 2 : Que vaut le pH à la demi-équivalence d’un acide faible ?",
-      "→ Réponse : pH = pKa."
-     ]
-    },
-    {
-     "h": "Exercice d’application",
-     "lines": [
-      "10 mL de vinaigre dilué dosés par la soude à 0,1 mol/L : Vbéq = 12 mL. Concentration ?",
-      "→ Solution : Ca = 0,1 × 12/10 = 0,12 mol/L."
-     ]
-    }
-   ],
-   "series": [
-    {
-     "k": "book",
-     "src": "p. 183, ex. 2",
-     "q": "On mélange 0,50 mol d’acide éthanoïque et 0,50 mol de propan-1-ol (ρ = 0,80 g/mL). Le contenu d’un erlenmeyer est dilué à 100 mL ; 5 mL sont titrés par la soude à 1 mol/L : Véq = 14,2 mL. 1) Volume d’alcool. 2) Constante de la réaction de titrage (pKa = 4,8). 3) Acide restant et ester formé.",
-     "a": "1) V = 0,50 × 60/0,80 = 37,5 mL.\n2) K = Ka/Ke = 10⁹·² : réaction totale.\n3) 5 mL contiennent 1,42 × 10⁻² mol d’acide ⇒ 0,284 mol dans l’erlenmeyer ; ester formé 0,216 mol."
-    },
-    {
-     "k": "book",
-     "src": "p. 184, ex. 3",
-     "q": "On mélange 36 g de propan-1-ol et 36 g d’acide éthanoïque (K = 4). 1) Quantités initiales. 2) Composition à l’équilibre. 3) Quantité X de propan-1-ol à ajouter pour obtenir 0,56 mol d’ester.",
-     "a": "1) 0,60 mol de chaque.\n2) Mélange équimolaire avec K = 4 : 2/3 d’estérification : 0,40 mol d’ester et d’eau, 0,20 mol d’acide et d’alcool.\n3) 0,56²/(0,04 × (0,04 + X)) = 4 ⇒ X ≈ 1,92 mol."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "On dose 20 mL d’acide éthanoïque par la soude à 0,10 mol/L ; Véq = 16 mL. 1) Concentration de l’acide. 2) pH à la demi-équivalence. 3) Le pH à l’équivalence est-il égal, inférieur ou supérieur à 7 ? Indicateur adapté ?",
-     "a": "1) c = 0,10 × 16/20 = 0,080 mol/L.\n2) pH = pKa = 4,8.\n3) Supérieur à 7 (il reste des ions éthanoate, basiques) : la phénolphtaléine convient."
-    },
-    {
-     "k": "extra",
-     "src": "",
-     "q": "Qu’est-ce qu’une solution tampon ? Comment préparer 100 mL d’une solution tampon de pH 4,8 avec de l’acide éthanoïque et de l’éthanoate de sodium à 0,1 mol/L ?",
-     "a": "Une solution dont le pH varie peu par ajout modéré d’acide, de base ou par dilution. Il faut [CH₃COOH] = [CH₃COO⁻] : on mélange 50 mL de chaque solution."
-    },
-    {
-     "k": "int",
-     "src": "",
-     "q": "Pour contrôler un vinaigre « 6° » (6 g d’acide éthanoïque pour 100 g, ρ ≈ 1), on dilue 10 fois le vinaigre puis on dose 10 mL de la solution diluée par la soude à 0,10 mol/L ; Véq = 10 mL.\n1) Concentration de la solution diluée puis du vinaigre.\n2) Le vinaigre est-il conforme à l’étiquette ?",
-     "a": "1) c = 0,10 × 10/10 = 0,10 mol/L ; vinaigre : 1,0 mol/L, soit 60 g/L.\n2) 60 g/L correspond à 6 g pour 100 mL (≈ 100 g) : il est conforme."
-    }
-   ],
-   "book": "books/PC_7CD_CHI.pdf",
-   "bookTitle": "Chimie 7ème"
-  },
   {
    "title": "Physique – Chapitre I : Cinématique du point — vitesse et accélération",
    "match": [
@@ -4445,6 +2897,1859 @@
    ],
    "book": "books/PC_7D_PHY.pdf",
    "bookTitle": "Physique 7ème SN"
+  },
+  {
+   "title": "Chimie – Chapitre I : Les alcools — classes, nomenclature, obtention",
+   "match": [
+    "Les alcools — classes, nomenclature, obtention"
+   ],
+   "pages": [
+    25,
+    30
+   ],
+   "objectives": [
+    "Reconnaître et nommer un alcool ; déterminer sa classe.",
+    "Écrire l’hydratation d’un alcène et appliquer la règle de Markovnikov."
+   ],
+   "intro": "Le propène hydraté donne-t-il un seul alcool ?",
+   "summary": "Un monoalcool saturé non cyclique a pour formule brute CnH2n+2O (CnH2n+1OH) ; le groupe hydroxyle –OH est porté par un carbone tétragonal (carbone fonctionnel). Le nom dérive de l’alcane correspondant : terminaison « -i-ol », i étant le numéro du carbone fonctionnel (le plus petit possible). Alcool primaire : R–CH2–OH (carbone fonctionnel lié à au plus un carbone) ; secondaire : R1–CH(OH)–R2 ; tertiaire : R1R2R3C–OH (R groupes alkyles). On obtient des alcools par hydratation des alcènes en milieu acide : R–CH=CH2 + H2O → R–CH(OH)–CH3 (majoritaire) et R–CH2–CH2OH. Règle de Markovnikov : lors de l’addition d’un hydracide (ou de l’eau) sur un alcène dissymétrique, l’atome d’hydrogène se fixe sur le carbone le moins substitué (le plus hydrogéné).",
+   "points": [
+    "CnH2n+2O ; groupe –OH.",
+    "Nom : alcane → « -i-ol ».",
+    "Primaire, secondaire, tertiaire.",
+    "Hydratation des alcènes (H⁺).",
+    "Markovnikov : H sur le carbone le plus hydrogéné."
+   ],
+   "application": {
+    "q": "Hydratation du propène : produits ?",
+    "a": "Propan-2-ol (majoritaire, Markovnikov) et propan-1-ol (minoritaire)."
+   },
+   "applications": [
+    {
+     "q": "Nom et classe de CH3–CH(OH)–CH2–CH3 ?",
+     "a": "Butan-2-ol, secondaire."
+    },
+    {
+     "q": "Formule brute d’un monoalcool saturé à 4 carbones ?",
+     "a": "C4H10O."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "L’alcool de pharmacie, l’éthanol, est obtenu à partir du jus de dattes ou de raisin. Qu’est-ce qu’un alcool et comment le nomme-t-on ?"
+     ]
+    },
+    {
+     "h": "I. Généralités",
+     "lines": [
+      "Un alcool est un composé organique dans lequel le groupe hydroxyle −OH est lié à un atome de carbone saturé (le carbone fonctionnel).",
+      "Formule brute (monoalcool saturé non cyclique) : CₙH₂ₙ₊₂O ou CₙH₂ₙ₊₁−OH.",
+      "Formule générale : R₁R₂R₃C−OH (R₁, R₂, R₃ : groupes alkyles ou atomes d’hydrogène)."
+     ]
+    },
+    {
+     "h": "II. Nomenclature",
+     "lines": [
+      "1) Chercher la chaîne la plus longue contenant le carbone fonctionnel.",
+      "2) La numéroter à partir de l’extrémité la plus proche du carbone fonctionnel.",
+      "3) Nommer les ramifications, précédées du numéro de leur carbone, dans l’ordre alphabétique.",
+      "4) Remplacer le « e » final de l’alcane par le suffixe « i-ol » (i : numéro du carbone fonctionnel).",
+      "Exemple : CH₃−CH(OH)−CH(CH₃)−CH₂−CH₃ : 3-méthylpentan-2-ol."
+     ]
+    },
+    {
+     "h": "III. Les classes d’alcools",
+     "lines": [
+      "Classe = nombre d’atomes de carbone liés au carbone fonctionnel.",
+      "Alcool primaire : R−CH₂−OH (carbone fonctionnel lié à un carbone au plus). Ex. : CH₃−CH₂−CH(CH₃)−CH₂−OH : 2-méthylbutan-1-ol.",
+      "Alcool secondaire : R₁−CH(OH)−R₂ (lié à deux carbones). Ex. : CH₃−CH₂−CH(OH)−CH₃ : butan-2-ol.",
+      "Alcool tertiaire : R₁R₂R₃C−OH (lié à trois carbones). Ex. : CH₃−CH₂−C(OH)(CH₃)−CH₃ : 2-méthylbutan-2-ol."
+     ]
+    },
+    {
+     "h": "IV. Obtention des alcools",
+     "lines": [
+      "Fermentation des jus sucrés par les levures (éthanol) : C₆H₁₂O₆ → 2 CO₂ + 2 CH₃−CH₂−OH.",
+      "Hydratation des alcènes (catalyseur H⁺) : R−CH=CH₂ + H₂O → R−CH(OH)−CH₃ (majoritaire) + R−CH₂−CH₂−OH (minoritaire).",
+      "Règle de Markovnikov : lors de l’addition sur un alcène dissymétrique, l’atome d’hydrogène se fixe sur le carbone le moins substitué (le plus hydrogéné).",
+      "Exemple : CH₃−CH=CH₂ + H₂O → CH₃−CHOH−CH₃ (majoritaire) + CH₃−CH₂−CH₂−OH (minoritaire)."
+     ]
+    },
+    {
+     "h": "V. Réaction avec le sodium",
+     "lines": [
+      "Réaction rapide et exothermique (l’alcool doit être pur, car le sodium réagit violemment avec l’eau).",
+      "R−OH + Na → (R−O⁻ + Na⁺) + ½ H₂ (alcoolate de sodium + dihydrogène).",
+      "Ex. : CH₃−CH₂−OH + Na → (CH₃−CH₂−O⁻ + Na⁺) + ½ H₂ (éthanolate de sodium)."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Alcool : −OH sur un carbone saturé ; CₙH₂ₙ₊₂O ; nom en « -ol ».",
+      "Classe : primaire (1 C), secondaire (2 C), tertiaire (3 C) liés au carbone fonctionnel.",
+      "Hydratation d’un alcène : règle de Markovnikov."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Nommer et donner la classe : a) CH₃−CH₂−CH₂−OH ; b) CH₃−CHOH−CH₃ ; c) (CH₃)₃C−OH.",
+      "Solution : a) propan-1-ol, primaire ; b) propan-2-ol, secondaire ; c) 2-méthylpropan-2-ol, tertiaire."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Un monoalcool saturé a une masse molaire M = 74 g·mol⁻¹. Trouver sa formule brute et écrire ses isomères alcools.",
+      "Solution : 14n + 18 = 74 ⇒ n = 4 : C₄H₁₀O. Isomères : butan-1-ol (I), butan-2-ol (II), 2-méthylpropan-1-ol (I), 2-méthylpropan-2-ol (III)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Écrire l’hydratation du but-1-ène CH₃−CH₂−CH=CH₂ et nommer le produit majoritaire.",
+      "Solution : CH₃−CH₂−CH=CH₂ + H₂O → CH₃−CH₂−CHOH−CH₃ (butan-2-ol, majoritaire d’après Markovnikov) + CH₃−CH₂−CH₂−CH₂−OH (butan-1-ol, minoritaire)."
+     ]
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre I : Les alcools — oxydation et déshydratation",
+   "match": [
+    "Les alcools — oxydation et déshydratation"
+   ],
+   "pages": [
+    30,
+    38
+   ],
+   "objectives": [
+    "Écrire la combustion d’un alcool.",
+    "Écrire les équations d’oxydation ménagée des alcools I et II (dichromate, permanganate).",
+    "Identifier aldéhydes et cétones (DNPH, Fehling, Schiff) ; écrire la déshydratation."
+   ],
+   "intro": "Comment distinguer au laboratoire un alcool primaire d’un alcool secondaire ?",
+   "summary": "Oxydation complète (combustion) : CnH2n+1OH + (3n/2) O2 → n CO2 + (n + 1) H2O. Une oxydation est ménagée lorsqu’elle ne modifie pas le squelette carboné : elle modifie seulement la fonction. Avec le dichromate de potassium (Cr2O7²⁻/Cr³⁺, orange → vert) ou le permanganate (MnO4⁻/Mn²⁺) en milieu acide : un alcool primaire donne un aldéhyde, puis un acide carboxylique (oxydant en excès) ; un alcool secondaire donne une cétone, qui ne s’oxyde pas ; un alcool tertiaire ne s’oxyde pas. Aldéhydes et cétones donnent un précipité jaune avec la DNPH ; seuls les aldéhydes réduisent la liqueur de Fehling (précipité rouge brique) et rosissent le réactif de Schiff. La déshydratation intramoléculaire d’un alcool conduit à un alcène ; la déshydratation intermoléculaire de deux molécules d’alcool donne un étheroxyde.",
+   "points": [
+    "Combustion : CO2 + H2O.",
+    "Ménagée : squelette conservé.",
+    "I → aldéhyde → acide ; II → cétone ; III : rien.",
+    "DNPH : aldéhydes et cétones ; Fehling : aldéhydes.",
+    "Déshydratation : alcène ou étheroxyde."
+   ],
+   "application": {
+    "q": "Un composé C5H10O donne un test positif à la DNPH et négatif à la liqueur de Fehling. Fonction ?",
+    "a": "C’est une cétone ; il provient de l’oxydation d’un alcool secondaire."
+   },
+   "applications": [
+    {
+     "q": "Combustion de l’éthanol ?",
+     "a": "C2H5OH + 3O2 → 2CO2 + 3H2O."
+    },
+    {
+     "q": "Que donne l’oxydation ménagée du propan-2-ol ?",
+     "a": "La propanone (cétone)."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Le vin laissé à l’air devient du vinaigre. Quelle transformation subit l’éthanol ?"
+     ]
+    },
+    {
+     "h": "I. Oxydation complète : la combustion",
+     "lines": [
+      "Elle détruit le squelette carboné.",
+      "CₙH₂ₙ₊₁−OH + (3n/2) O₂ → n CO₂ + (n + 1) H₂O.",
+      "Ex. : CH₃−CH₂−OH + 3 O₂ → 2 CO₂ + 3 H₂O."
+     ]
+    },
+    {
+     "h": "II. Oxydation ménagée",
+     "lines": [
+      "Elle conserve le squelette carboné et change seulement la fonction :",
+      "alcool primaire → aldéhyde → acide carboxylique ;",
+      "alcool secondaire → cétone (la cétone ne s’oxyde pas) ;",
+      "alcool tertiaire : pas d’oxydation ménagée."
+     ]
+    },
+    {
+     "h": "1. En phase gazeuse : la lampe sans flamme",
+     "lines": [
+      "Un fil de cuivre chauffé au rouge est placé au-dessus d’éthanol tiède : il reste incandescent (réaction exothermique), le papier pH indique un acide, une odeur fruitée apparaît.",
+      "CH₃−CH₂−OH + ½ O₂ → CH₃−CHO (éthanal) + H₂O.",
+      "CH₃−CHO + ½ O₂ → CH₃−COOH (acide éthanoïque)."
+     ],
+     "fig": {
+      "page": 28,
+      "rect": [
+       0.32,
+       0.36,
+       0.68,
+       0.55
+      ],
+      "caption": "Expérience de la lampe sans flamme"
+     }
+    },
+    {
+     "h": "2. En solution aqueuse acide",
+     "lines": [
+      "Permanganate (violet → incolore) : MnO₄⁻ + 5e⁻ + 8H⁺ ⇄ Mn²⁺ + 4H₂O.",
+      "Propan-1-ol (primaire) : 5 CH₃−CH₂−CH₂OH + 2 MnO₄⁻ + 6H⁺ → 5 CH₃−CH₂−CHO + 2 Mn²⁺ + 8 H₂O.",
+      "Si l’oxydant est en excès, l’aldéhyde devient acide : 5 CH₃−CH₂−CHO + 2 MnO₄⁻ + 6H⁺ → 5 CH₃−CH₂−COOH + 2 Mn²⁺ + 3 H₂O.",
+      "Dichromate (orange → vert) : Cr₂O₇²⁻ + 6e⁻ + 14H⁺ ⇄ 2Cr³⁺ + 7H₂O.",
+      "Propan-2-ol (secondaire) : 3 CH₃−CHOH−CH₃ + Cr₂O₇²⁻ + 8H⁺ → 3 CH₃−CO−CH₃ + 2Cr³⁺ + 7H₂O (propanone)."
+     ],
+     "fig": {
+      "page": 29,
+      "rect": [
+       0.63,
+       0.74,
+       0.88,
+       0.89
+      ],
+      "caption": "Le dichromate orange devient vert : l’alcool est oxydé"
+     }
+    },
+    {
+     "h": "III. Déshydratation des alcools",
+     "lines": [
+      "Intramoléculaire (alumine vers 350 °C) : alcool → alcène + eau : CH₃−CH₂−OH → CH₂=CH₂ + H₂O.",
+      "Intermoléculaire (conditions plus douces) : 2 alcools → éther-oxyde + eau : 2 CH₃−CH₂−OH → CH₃−CH₂−O−CH₂−CH₃ + H₂O (éthoxyéthane)."
+     ]
+    },
+    {
+     "h": "IV. Identification des aldéhydes et des cétones",
+     "lines": [
+      "Groupe carbonyle C=O commun aux aldéhydes R−CHO et aux cétones R−CO−R’.",
+      "2,4-DNPH : précipité jaune orangé avec aldéhydes et cétones (reconnaît le carbonyle).",
+      "Réactif de Schiff : coloration rose violacé avec les aldéhydes seulement (à froid, milieu neutre).",
+      "Liqueur de Fehling (bleue) : à chaud, précipité rouge brique Cu₂O avec un aldéhyde.",
+      "Réactif de Tollens : miroir d’argent avec un aldéhyde.",
+      "Les cétones ne réagissent ni avec Fehling, ni avec Schiff, ni avec Tollens."
+     ],
+     "fig": {
+      "page": 31,
+      "rect": [
+       0.22,
+       0.74,
+       0.78,
+       0.93
+      ],
+      "caption": "Liqueur de Fehling : bleue avant, rouge brique après chauffage avec un aldéhyde"
+     }
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "I → aldéhyde → acide ; II → cétone ; III : pas d’oxydation ménagée.",
+      "DNPH : carbonyle ; Fehling, Schiff, Tollens : aldéhyde seulement.",
+      "Déshydratation : alcène (intramoléculaire) ou éther-oxyde (intermoléculaire)."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Deux alcools A et B de formule C₄H₁₀O sont oxydés : A donne A₁ et B donne B₁. A₁ et B₁ précipitent avec la DNPH ; seul A₁ rosit le réactif de Schiff. Trouver les classes et les formules possibles.",
+      "Solution : A₁ aldéhyde ⇒ A primaire : butan-1-ol (A₁ = butanal) ou 2-méthylpropan-1-ol (A₁ = 2-méthylpropanal). B₁ cétone ⇒ B secondaire : butan-2-ol (B₁ = butanone)."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Écrire l’équation de combustion du propan-1-ol C₃H₇OH.",
+      "Solution : n = 3 ⇒ C₃H₇OH + 9/2 O₂ → 3 CO₂ + 4 H₂O (ou 2 C₃H₇OH + 9 O₂ → 6 CO₂ + 8 H₂O)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Écrire les deux déshydratations possibles du propan-1-ol et nommer les produits.",
+      "Solution : intramoléculaire : CH₃−CH₂−CH₂OH → CH₃−CH=CH₂ (propène) + H₂O ; intermoléculaire : 2 CH₃−CH₂−CH₂OH → C₃H₇−O−C₃H₇ (1-propoxypropane) + H₂O."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 35, ex. 2",
+     "q": "Une substance contient en masse 60 % de C, 26,7 % de O et 13,3 % de H ; la densité de sa vapeur par rapport à l’air est 2,07. Elle décolore le permanganate acide en donnant un produit qui précipite avec la DNPH mais pas avec la liqueur de Fehling. Identifier la substance et le produit.",
+     "a": "M = 29 × 2,07 ≈ 60 g/mol ; x = 0,60 × 60/12 = 3, y = 0,133 × 60 = 8, z = 0,267 × 60/16 = 1 : C₃H₈O. Le produit d’oxydation est une cétone (DNPH +, Fehling −) : l’alcool est secondaire, c’est le propan-2-ol CH₃–CHOH–CH₃, oxydé en propanone CH₃–CO–CH₃."
+    },
+    {
+     "k": "book",
+     "src": "p. 35, ex. 3",
+     "q": "Deux alcools A₁ et A₂ de même formule brute se déshydratent en C₃H₆. 6 g du mélange sont oxydés par un oxydant en excès ; la masse totale des produits obtenus est 6,2 g. 1) Alcène, A₁ et A₂. 2) Produits d’oxydation. 3) Composition molaire du mélange.",
+     "a": "1) Propène CH₂=CH–CH₃ ; A₁ = propan-1-ol, A₂ = propan-2-ol (C₃H₈O, M = 60 g/mol).\n2) Propan-1-ol → propanal → acide propanoïque (le BBT jaunit) ; propan-2-ol → propanone (DNPH +, Fehling −).\n3) n total = 0,1 mol ; 74x + 58(0,1 − x) = 6,2 ⇒ x = 0,025 mol : 25 % de propan-1-ol et 75 % de propan-2-ol."
+    },
+    {
+     "k": "book",
+     "src": "p. 36, ex. 4",
+     "q": "Un alcool a pour masse molaire 74 g/mol. Son oxydation ménagée donne un produit qui réagit avec la 2,4-DNPH mais ne change pas l’aspect de la liqueur de Fehling. 1) Formule brute et alcools possibles. 2) Conclure sur la classe et le nom de l’alcool.",
+     "a": "1) CₙH₂ₙ₊₂O : 14n + 18 = 74 ⇒ n = 4, C₄H₁₀O : butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol, 2-méthylpropan-2-ol.\n2) DNPH positif (précipité jaune-orangé) : aldéhyde ou cétone ; Fehling négatif : c’est une cétone. L’alcool est secondaire : butan-2-ol (produit : butanone). On peut confirmer avec le réactif de Schiff (reste incolore)."
+    },
+    {
+     "k": "book",
+     "src": "p. 36, ex. 5",
+     "q": "A : CH₃–CHOH–CH₂–CH₃. 1) Nom et classe. 2) Réaction avec l’acide éthanoïque : équation, caractéristiques, nom du produit. 3) Carbone asymétrique. 4) Produit d’oxydation ménagée.",
+     "a": "1) Butan-2-ol, alcool secondaire.\n2) CH₃COOH + C₄H₉OH ⇌ CH₃COO–CH(CH₃)–C₂H₅ + H₂O : estérification lente, limitée, athermique ; éthanoate de 1-méthylpropyle.\n3) Le carbone 2 (lié à H, OH, CH₃ et C₂H₅) : deux énantiomères images l’un de l’autre dans un miroir.\n4) Butanone CH₃–CO–CH₂–CH₃."
+    },
+    {
+     "k": "book",
+     "src": "p. 37, ex. 8",
+     "q": "Un alcool A réagit avec un excès de sodium ; le sel obtenu contient 23,96 % de sodium. 1) Équation (formules générales). 2) Formule brute de A. 3) A est optiquement actif : nom.",
+     "a": "1) 2R–OH + 2Na → 2R–ONa + H₂.\n2) M(RONa) = 23/0,2396 ≈ 96 g/mol ⇒ M(R) = 96 − 39 = 57 : C₄H₉ ; A = C₄H₁₀O.\n3) Le seul alcool C₄H₁₀O chiral est le butan-2-ol."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Écrire l’équation de la déshydratation intramoléculaire de l’éthanol (vers 170 °C, H₂SO₄) et celle de la déshydratation intermoléculaire (vers 140 °C).",
+     "a": "CH₃–CH₂OH → CH₂=CH₂ + H₂O (éthylène) ; 2CH₃–CH₂OH → CH₃–CH₂–O–CH₂–CH₃ + H₂O (éthoxyéthane)."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Un contrôle d’alcoolémie : l’éthanol de l’haleine est oxydé par le dichromate (orange) en acide éthanoïque, et le dichromate devient Cr³⁺ (vert).\n1) Écrire les demi-équations et l’équation bilan (couples Cr₂O₇²⁻/Cr³⁺ et CH₃COOH/C₂H₅OH).\n2) Pourquoi la couleur du test indique-t-elle la présence d’alcool ?",
+     "a": "1) Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O ; C₂H₅OH + H₂O → CH₃COOH + 4H⁺ + 4e⁻. Bilan : 2Cr₂O₇²⁻ + 3C₂H₅OH + 16H⁺ → 4Cr³⁺ + 3CH₃COOH + 11H₂O.\n2) Plus il y a d’éthanol, plus de dichromate orange est transformé en ions Cr³⁺ verts."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre II : Chlorures d’acyle et anhydrides d’acide",
+   "match": [
+    "Chlorures d’acyle et anhydrides d’acide"
+   ],
+   "pages": [
+    39,
+    44
+   ],
+   "objectives": [
+    "Reconnaître et nommer chlorures d’acyle et anhydrides.",
+    "Écrire leurs réactions d’obtention."
+   ],
+   "intro": "Pourquoi remplace-t-on souvent l’acide par un chlorure d’acyle pour fabriquer un ester ?",
+   "summary": "Les dérivés des acides carboxyliques R–COOH s’obtiennent en remplaçant le groupe –OH. Chlorure d’acyle R–COCl (formule brute CnH2n−1OCl) : on remplace « acide … -oïque » par « chlorure de … -oyle » (chlorure d’éthanoyle). Obtention : action du chlorure de thionyle R–COOH + SOCl2 → R–COCl + HCl + SO2, ou du pentachlorure de phosphore R–COOH + PCl5 → R–COCl + POCl3 + HCl. Anhydride d’acide (R–CO)2O (CnH2n−2O3) : pour un anhydride symétrique, le mot « acide » est remplacé par « anhydride » (anhydride éthanoïque) ; pour un anhydride mixte : « anhydride alcanoïque alcanoïque » dans l’ordre alphabétique. Obtention : déshydratation intermoléculaire de deux molécules d’acide par un déshydratant fort (P4O10) et chauffage. Ces dérivés sont plus réactifs que l’acide.",
+   "points": [
+    "Chlorure d’acyle R–COCl.",
+    "SOCl2 ou PCl5.",
+    "Anhydride (R–CO)2O.",
+    "Déshydratation de deux acides.",
+    "Plus réactifs que l’acide."
+   ],
+   "application": {
+    "q": "Nom de CH3–COCl ?",
+    "a": "Chlorure d’éthanoyle."
+   },
+   "applications": [
+    {
+     "q": "Formule de l’anhydride éthanoïque ?",
+     "a": "(CH3–CO)2O."
+    },
+    {
+     "q": "Formule brute d’un chlorure d’acyle à 3 carbones ?",
+     "a": "C3H5OCl."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "L’acide carboxylique réagit lentement et de façon limitée avec un alcool. Peut-on le transformer en un composé plus réactif ?"
+     ]
+    },
+    {
+     "h": "I. Dérivés des acides carboxyliques",
+     "lines": [
+      "Les acides carboxyliques R−COOH sont des acides faibles.",
+      "On peut les transformer en dérivés : esters, chlorures d’acyle, anhydrides d’acide, amides, nitriles."
+     ]
+    },
+    {
+     "h": "II. Les chlorures d’acyle",
+     "lines": [
+      "Formule générale : R−COCl ; formule brute : CₙH₂ₙ₋₁OCl.",
+      "Nom : « acide …oïque » devient « chlorure de …oyle ».",
+      "Exemples : CH₃−COCl : chlorure d’éthanoyle ; CH₃−CH₂−COCl : chlorure de propanoyle.",
+      "Obtention avec le chlorure de thionyle : R−COOH + SOCl₂ → R−COCl + SO₂ + HCl.",
+      "Ou avec le pentachlorure de phosphore : R−COOH + PCl₅ → R−COCl + POCl₃ + HCl.",
+      "Ils ont une odeur irritante et sont hydrolysés par l’eau : R−COCl + H₂O → R−COOH + HCl."
+     ]
+    },
+    {
+     "h": "III. Les anhydrides d’acide",
+     "lines": [
+      "Formule générale : R₁−CO−O−CO−R₂ ; formule brute (symétrique) : CₙH₂ₙ₋₂O₃.",
+      "Symétrique : « acide » est remplacé par « anhydride » : CH₃−CO−O−CO−CH₃ : anhydride éthanoïque (acétique).",
+      "Mixte : anhydride + noms des deux acides dans l’ordre alphabétique : CH₃−CO−O−CO−C₂H₅ : anhydride éthanoïque propanoïque.",
+      "Obtention : déshydratation de deux molécules d’acide (déshydratant, chauffage) : 2 R−COOH → R−CO−O−CO−R + H₂O."
+     ]
+    },
+    {
+     "h": "IV. Estérification par un dérivé d’acide",
+     "lines": [
+      "Chlorure d’acyle + alcool → ester + HCl : réaction rapide, totale et très exothermique.",
+      "Ex. : CH₃COCl + CH₃CH₂CH₂CH₂OH → CH₃COOCH₂CH₂CH₂CH₃ + HCl.",
+      "Anhydride + alcool → ester + acide : réaction totale, exothermique, à température modérée (≈ 50 °C).",
+      "Ex. : (CH₃CO)₂O + CH₃OH → CH₃COOCH₃ + CH₃COOH."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Chlorure d’acyle R−COCl (chlorure de …oyle) ; anhydride R−CO−O−CO−R’.",
+      "Avec un alcool, ils donnent un ester par une réaction totale (contrairement à l’acide)."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Nommer : a) CH₃−CH₂−CH₂−COCl ; b) C₂H₅−CO−O−CO−C₂H₅.",
+      "Solution : a) chlorure de butanoyle ; b) anhydride propanoïque."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Écrire la préparation du chlorure d’éthanoyle à partir de l’acide éthanoïque par SOCl₂.",
+      "Solution : CH₃−COOH + SOCl₂ → CH₃−COCl + SO₂ + HCl (deux produits gazeux s’éliminent)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On fait réagir le chlorure de propanoyle avec l’éthanol. Écrire l’équation, nommer l’ester et donner les caractéristiques de la réaction.",
+      "Solution : CH₃−CH₂−COCl + CH₃−CH₂−OH → CH₃−CH₂−COO−CH₂−CH₃ + HCl ; propanoate d’éthyle ; réaction rapide, totale et exothermique."
+     ]
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre II : Estérification, hydrolyse et saponification",
+   "match": [
+    "Estérification, hydrolyse et saponification"
+   ],
+   "pages": [
+    44,
+    54
+   ],
+   "objectives": [
+    "Écrire les réactions d’estérification et d’hydrolyse ; connaître leurs caractères.",
+    "Calculer K et le rendement ; déplacer l’équilibre.",
+    "Écrire une estérification totale (chlorure, anhydride) et une saponification."
+   ],
+   "intro": "Comment obtenir un meilleur rendement en ester ?",
+   "summary": "Estérification : R–COOH + R’–OH ⇌ R–COO–R’ + H2O ; elle est lente, limitée et athermique ; son inverse est l’hydrolyse de l’ester. Les deux aboutissent au même équilibre de constante K = [ester][eau]/([acide][alcool]) (K ≈ 4 pour un alcool primaire avec un mélange équimolaire, rendement 67 %). Rendement : r = n(ester)éq / n°(réactif limitant). Pour améliorer le rendement : introduire l’un des réactifs en excès, extraire l’ester ou l’eau au fur et à mesure, ou remplacer l’acide par un chlorure d’acyle ou un anhydride (réaction rapide et totale). Saponification : action d’une base forte sur un ester : R–COO–R’ + OH⁻ → R–COO⁻ + R’–OH, réaction lente et totale ; avec les corps gras, elle donne le savon et le glycérol.",
+   "points": [
+    "Estérification : lente, limitée, athermique.",
+    "K = [ester][eau]/([acide][alcool]).",
+    "r = n(ester)éq/n°(limitant).",
+    "Excès d’un réactif ou élimination d’un produit.",
+    "Saponification : totale ; savon."
+   ],
+   "application": {
+    "q": "1 mol d’acide éthanoïque + 1 mol d’éthanol, K = 4 : composition à l’équilibre ?",
+    "a": "x²/(1 − x)² = 4 ⇒ x = 2/3 mol d’ester et d’eau ; 1/3 mol d’acide et d’alcool ; r ≈ 67 %."
+   },
+   "applications": [
+    {
+     "q": "Nom de l’ester CH3–COO–CH2–CH3 ?",
+     "a": "Éthanoate d’éthyle."
+    },
+    {
+     "q": "Pourquoi la saponification est-elle totale ?",
+     "a": "L’ion carboxylate formé ne réagit pas avec l’alcool : la réaction inverse n’a pas lieu."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Les esters donnent leur odeur aux fruits et les huiles servent à faire du savon. Comment fabrique-t-on un ester et un savon ?"
+     ]
+    },
+    {
+     "h": "I. Estérification et hydrolyse",
+     "lines": [
+      "Estérification : acide + alcool ⇄ ester + eau : R−COOH + R’−OH ⇄ R−COO−R’ + H₂O.",
+      "Hydrolyse de l’ester : réaction inverse : R−COO−R’ + H₂O ⇄ R−COOH + R’−OH.",
+      "Les deux réactions se limitent mutuellement : on obtient un équilibre chimique dynamique où les quatre corps coexistent.",
+      "Les esters sont des liquides volatils, à odeur fruitée, peu solubles dans l’eau."
+     ]
+    },
+    {
+     "h": "II. Lois des équilibres",
+     "lines": [
+      "Loi de modération (Le Chatelier) : le système évolue dans le sens qui s’oppose à la perturbation subie.",
+      "Loi d’action de masse : à l’équilibre, K = [C]ᶜ[D]ᵈ / ([A]ᵃ[B]ᵇ) est constante.",
+      "Estérification : K = n(ester)·n(eau) / (n(acide)·n(alcool)) ; K(hydrolyse) = 1/K(estérification).",
+      "On compare Q (rapport dans l’état actuel) à K pour prévoir le sens d’évolution."
+     ]
+    },
+    {
+     "h": "III. Rendement et caractéristiques",
+     "lines": [
+      "Rendement : r = n(ester)éq / n₀(réactif limitant).",
+      "Mélange équimolaire (n₀ de chaque) : K = x_f² / (n₀ − x_f)².",
+      "Estérification et hydrolyse sont lentes, limitées et athermiques.",
+      "Rendement (équimolaire) : alcool primaire 67 % ; secondaire 60 % ; tertiaire 5 %."
+     ]
+    },
+    {
+     "h": "IV. Facteurs et déplacement de l’équilibre",
+     "lines": [
+      "Température et catalyseur (H⁺, acide sulfurique) : la réaction est plus rapide, mais la composition à l’équilibre ne change pas.",
+      "Excès d’un réactif : le rendement augmente (5 mol d’acide pour 1 mol d’alcool : 95 %).",
+      "Éliminer l’ester ou l’eau au fur et à mesure déplace l’équilibre vers l’ester.",
+      "Remplacer l’acide par un chlorure d’acyle ou un anhydride : réaction totale."
+     ]
+    },
+    {
+     "h": "V. La saponification",
+     "lines": [
+      "Ester + base forte → ion carboxylate (savon) + alcool : R−COO−R’ + (Na⁺ + OH⁻) → (R−COO⁻ + Na⁺) + R’−OH.",
+      "Ex. : CH₃−COO−C₂H₅ + (Na⁺ + OH⁻) → (CH₃COO⁻ + Na⁺) + C₂H₅OH.",
+      "Les corps gras sont des triesters du glycérol ; leur saponification donne du glycérol et du savon.",
+      "Caractéristiques : totale, lente, exothermique.",
+      "Rendement : r = n(savon) / (3 n₀(triester)).",
+      "Préparation : huile + soude concentrée + éthanol, chauffage à reflux 20 min, puis relargage dans l’eau salée et filtration."
+     ],
+     "fig": {
+      "page": 47,
+      "rect": [
+       0.14,
+       0.16,
+       0.9,
+       0.26
+      ],
+      "caption": "Saponification d’un triester par la soude"
+     }
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Estérification / hydrolyse : lentes, limitées, athermiques ; K = n(ester)·n(eau)/(n(acide)·n(alcool)).",
+      "Saponification : totale, lente, exothermique ; elle donne un savon.",
+      "Meilleur rendement : excès d’un réactif, élimination d’un produit, dérivé d’acide."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "On mélange 1 mol d’acide éthanoïque et 1 mol d’éthanol. À l’équilibre il reste 1/3 mol d’acide. Calculer x_f, le rendement et K.",
+      "Solution : x_f = 1 − 1/3 = 2/3 mol ; r = 2/3 ≈ 67 % ; K = (2/3)² / (1/3)² = 4."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "On hydrolyse 1 mol d’éthanoate de butyle avec 1 mol d’eau ; K(hydrolyse) = 0,25. Calculer x_f et le rendement.",
+      "Solution : x_f² / (1 − x_f)² = 0,25 ⇒ x_f/(1 − x_f) = 0,5 ⇒ x_f = 1/3 ≈ 0,33 mol ; r ≈ 33 %."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On saponifie 80,6 g de palmitine (M = 806 g·mol⁻¹) par la soude en excès ; on obtient 69,5 g de savon C₁₅H₃₁COONa (M = 278 g·mol⁻¹). Calculer le rendement.",
+      "Solution : n(triester) = 80,6/806 = 0,1 mol ; n(savon) = 69,5/278 = 0,25 mol ; r = 0,25/(3 × 0,1) ≈ 0,83 = 83 % (pertes lors de l’extraction et de la purification)."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 51, ex. 1",
+     "q": "On porte à 100 °C 7,2 g d’eau et 40,8 g d’ester CH₃–COO–CH(CH₃)–CH₃ (Correction : le manuel l’appelle « éthanoate de méthyle » ; c’est l’éthanoate de 1-méthyléthyle). 1) Quantités initiales. 2) Équation et produits. 3) À l’équilibre il reste 24,48 g d’ester : composition, constante K, rendement. 4) Effet d’un ajout d’eau.",
+     "a": "1) M(ester) = 102 g/mol : 0,40 mol ; eau 0,40 mol.\n2) CH₃COOCH(CH₃)₂ + H₂O ⇌ CH₃COOH + (CH₃)₂CHOH : acide éthanoïque et propan-2-ol (hydrolyse). La température accélère la réaction mais ne déplace pas l’équilibre (réaction athermique).\n3) Ester restant 0,24 mol : 0,24 mol d’eau, 0,16 mol d’acide et 0,16 mol d’alcool. K = 0,16²/0,24² ≈ 0,44 ; rendement de l’hydrolyse 40 %.\n4) L’équilibre se déplace dans le sens de l’hydrolyse."
+    },
+    {
+     "k": "book",
+     "src": "p. 52, ex. 2",
+     "q": "A et B (C, H, O ; chaînes saturées) ont la même masse molaire et des formules différentes. L’oxydation ménagée de A donne C (DNPH +, Fehling −). A et B donnent un ester D de masse molaire 130 g/mol. Identifier A, B, C, D et l’alcène A′ dont l’hydratation donne A.",
+     "a": "C est une cétone donc A est un alcool secondaire ; B est un acide carboxylique. D : CₙH₂ₙO₂, 14n + 32 = 130 ⇒ n = 7. Même masse molaire : alcool C₄H₁₀O (74) et acide C₃H₆O₂ (74). A = butan-2-ol ; B = acide propanoïque ; C = butanone ; D = CH₃–CH₂–COO–CH(CH₃)–CH₂–CH₃ (propanoate de 1-méthylpropyle). A′ : but-1-ène ou but-2-ène."
+    },
+    {
+     "k": "book",
+     "src": "p. 52, ex. 3 (4)",
+     "q": "1 mol de chlorure de propanoyle réagit avec 1 mol d’un alcool R–OH. 1) Équation. 2) La réaction est-elle limitée ? 3) On obtient 102 g d’ester : formules et noms de l’ester et de l’alcool.",
+     "a": "1) CH₃CH₂COCl + R–OH → CH₃CH₂COOR + HCl.\n2) Non : avec un chlorure d’acyle la réaction est rapide et totale.\n3) M(ester) = 102 g/mol : C₅H₁₀O₂ ⇒ R = C₂H₅ : propanoate d’éthyle CH₃CH₂COOCH₂CH₃ ; l’alcool est l’éthanol."
+    },
+    {
+     "k": "book",
+     "src": "p. 182, ex. 1",
+     "q": "On chauffe 2,3 g d’acide méthanoïque et 1,6 g de méthanol ; à l’équilibre il reste 0,76 g d’acide. 1) Équation et caractéristiques. 2) Rendement. 3) Synthèse avec l’anhydride méthanoïque : équation, masse maximale d’ester et masse d’anhydride nécessaire.",
+     "a": "1) HCOOH + CH₃OH ⇌ HCOOCH₃ + H₂O : lente, limitée, athermique.\n2) 0,050 mol de chaque réactif ; acide restant 0,0165 mol ⇒ ester 0,0335 mol : rendement ≈ 67 %.\n3) (HCO)₂O + CH₃OH → HCOOCH₃ + HCOOH, rapide et totale. Ester maximal 0,050 mol = 3,0 g ; anhydride 0,050 mol × 74 = 3,7 g."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On saponifie 8,8 g d’éthanoate d’éthyle par un excès de soude. Équation, nom des produits et masse d’éthanoate de sodium obtenue.",
+     "a": "CH₃COOC₂H₅ + Na⁺ + HO⁻ → CH₃COO⁻ + Na⁺ + C₂H₅OH (totale). n = 8,8/88 = 0,10 mol ⇒ 0,10 mol d’éthanoate de sodium (82 g/mol) : 8,2 g."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Un savonnier traite 890 kg de trioléine (triester du glycérol et de l’acide oléique, M = 884 g/mol) par la soude.\n1) Écrire l’équation générale de la saponification d’un triglycéride.\n2) Quelle masse de savon (oléate de sodium, M = 304 g/mol) obtient-on au maximum ?",
+     "a": "1) Triglycéride + 3(Na⁺ + HO⁻) → glycérol + 3(RCOO⁻ + Na⁺).\n2) n ≈ 890 000/884 ≈ 1007 mol ⇒ 3021 mol de savon ≈ 918 kg."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre III : Les amides",
+   "match": [
+    "Les amides"
+   ],
+   "pages": [
+    55,
+    62
+   ],
+   "objectives": [
+    "Reconnaître et nommer les amides (non substitués, N-substitués, N,N-disubstitués).",
+    "Écrire les réactions d’obtention d’un amide."
+   ],
+   "intro": "Comment fabriquer le propanamide à partir du propan-1-ol ?",
+   "summary": "Les amides ont pour formule générale R–CO–NR1R2 (formule brute CnH2n+1ON pour les amides saturés) : non substitués R–CO–NH2, monosubstitués R–CO–NH–R1 (N-substitués), disubstitués R–CO–NR1R2 (N,N-disubstitués). Nom : on remplace la terminaison « -oïque » de l’acide par « -amide » et on enlève le mot acide (éthanamide) ; les groupes portés par l’azote sont précédés de N et cités dans l’ordre alphabétique (N-méthylpropanamide). Obtention : à partir d’un acide et d’une amine, on obtient d’abord un sel (carboxylate d’alkylammonium) qui, chauffé, se déshydrate en amide ; avec un chlorure d’acyle : R–COCl + 2 R’–NH–R’’ → R–CO–NR’R’’ + chlorure d’alkylammonium (il faut deux molécules d’amine) ; avec un anhydride : (R–CO)2O + R’–NH2 → R–CO–NH–R’ + R–COOH.",
+   "points": [
+    "R–CO–NH2, R–CO–NHR1, R–CO–NR1R2.",
+    "Nom : « -amide » ; préfixe N-.",
+    "Acide + amine → sel → amide (chauffage).",
+    "Chlorure d’acyle + 2 amines.",
+    "Anhydride + amine → amide + acide."
+   ],
+   "application": {
+    "q": "Synthèse du propanamide à partir du propan-1-ol ?",
+    "a": "Oxydation ménagée → acide propanoïque ; + NH3 → propanoate d’ammonium ; chauffage (déshydratation) → propanamide CH3–CH2–CO–NH2."
+   },
+   "applications": [
+    {
+     "q": "Que donne CH3–COCl + 2 NH3 ?",
+     "a": "CH3–CO–NH2 + NH4Cl."
+    },
+    {
+     "q": "Classe de l’amide CH3–CO–NH–C2H5 ?",
+     "a": "Amide N-substitué (N-éthyléthanamide)."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Les protéines de notre corps sont formées d’acides aminés reliés par des liaisons peptidiques. Quelle fonction chimique se cache derrière cette liaison ?"
+     ]
+    },
+    {
+     "h": "I. Structure des amides",
+     "lines": [
+      "Un amide dérive d’un acide carboxylique : un atome d’azote est lié au groupe carbonyle (−CO−N<).",
+      "La liaison amide est la liaison peptidique des protéines."
+     ]
+    },
+    {
+     "h": "II. Classes d’amides",
+     "lines": [
+      "Le classement dépend du nombre de groupes R−C=O liés à l’atome d’azote :",
+      "amide primaire : un seul groupe R−CO− lié à N ;",
+      "amide secondaire : deux groupes R−CO− liés à N ;",
+      "amide tertiaire : trois groupes R−CO− liés à N.",
+      "Les groupes alkyles portés par l’azote ne comptent pas dans la classe."
+     ]
+    },
+    {
+     "h": "III. Les amides primaires",
+     "lines": [
+      "Formule brute : CₙH₂ₙ₊₁ON ; formule générale : R−CO−NR’R’’ (R’, R’’ : H ou alkyles).",
+      "Non substitué : R−CO−NH₂ ; N-substitué : R−CO−NH−R₁ ; N,N-disubstitué : R−CO−NR₁R₂.",
+      "Nom : « acide …oïque » devient « …amide » : C₂H₅−CO−NH₂ : propanamide.",
+      "Substituants sur l’azote : lettre N + nom du groupe, dans l’ordre alphabétique : C₂H₅−CO−NH−C₂H₅ : N-éthylpropanamide ; C₂H₅−CO−N(CH₃)(C₂H₅) : N-éthyl-N-méthylpropanamide."
+     ]
+    },
+    {
+     "h": "IV. Obtention des amides",
+     "lines": [
+      "À partir d’un acide : réaction acide-base avec l’ammoniac ou une amine, puis déshydratation du sel par chauffage.",
+      "CH₃−COOH + NH₃ → CH₃−COO⁻ + NH₄⁺ (éthanoate d’ammonium) ; à 200 °C : CH₃COO⁻ + NH₄⁺ → CH₃−CO−NH₂ + H₂O (éthanamide).",
+      "À partir d’un chlorure d’acyle (rapide) : R−COCl + 2 R’−NH₂ → R−CO−NH−R’ + (R’−NH₃⁺ + Cl⁻).",
+      "Ex. : CH₃−COCl + NH₃ → CH₃−CO−NH₂ + HCl.",
+      "À partir d’un anhydride : (R−CO)₂O + R’−NH₂ → R−CO−NH−R’ + R−COOH."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Amide : R−CO−N< ; nom en « -amide », substituants de N précédés de « N- ».",
+      "Obtention : acide + amine (sel puis chauffage), chlorure d’acyle + amine, anhydride + amine."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Nommer : a) CH₃−CO−NH₂ ; b) CH₃−CH₂−CO−NH−CH₃ ; c) CH₃−CH₂−CO−NH−CH₂−CH₃.",
+      "Solution : a) éthanamide ; b) N-méthylpropanamide ; c) N-éthylpropanamide."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Compléter : a) CH₃−COCl + 2 CH₃−NH₂ → … ; b) (CH₃−CO)₂O + NH₃ → …",
+      "Solution : a) CH₃−CO−NH−CH₃ + (CH₃−NH₃⁺ + Cl⁻) ; b) CH₃−CO−NH₂ + CH₃−COOH."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "L’acide méthanoïque réagit avec une amine primaire E ; par chauffage du sel obtenu, on forme un amide F de formule C₃H₇ON. Trouver E et F.",
+      "Solution : F = H−CO−NH−R avec R = C₂H₅ : E est l’éthylamine C₂H₅−NH₂ ; HCOOH + C₂H₅NH₂ → HCOO⁻ + C₂H₅NH₃⁺ puis, par chauffage, H−CO−NH−C₂H₅ (N-éthylméthanamide) + H₂O."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 62, ex. 1",
+     "q": "On veut préparer le propanamide (A) à partir du propan-1-ol (B). 1) Formules et familles. 2) Oxydation de B en C, réaction de C avec l’ammoniac (produit D), puis déshydratation de D. 3) Utilisation d’un dérivé E de C (obtenu par PCl₅ ou SOCl₂).",
+     "a": "1) A : CH₃CH₂CONH₂ (amide) ; B : CH₃CH₂CH₂OH (alcool primaire).\n2) C : acide propanoïque CH₃CH₂COOH. C + NH₃ → CH₃CH₂COO⁻NH₄⁺ (D, propanoate d’ammonium) : réaction acide-base. Par chauffage : CH₃CH₂COONH₄ → CH₃CH₂CONH₂ + H₂O.\n3) E : chlorure de propanoyle CH₃CH₂COCl ; CH₃CH₂COCl + 2NH₃ → CH₃CH₂CONH₂ + NH₄Cl (rapide et totale)."
+    },
+    {
+     "k": "book",
+     "src": "p. 63, ex. 2 (4)",
+     "q": "L’acide propanoïque B réagit sur une amine secondaire E pour donner F contenant 14,16 % d’oxygène. Fonction et formule de F.",
+     "a": "F est un amide N,N-disubstitué de formule CₙH₂ₙ₊₁NO : M = 16/0,1416 ≈ 113 g/mol ⇒ 14n + 31 = 113 ⇒ n ≈ 6 (C₆H₁₃NO). Avec l’acide propanoïque (3 C), l’amine contient 3 C, par exemple la N-méthyléthanamine : F = CH₃CH₂CON(CH₃)C₂H₅ (N-éthyl-N-méthylpropanamide)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Nommer : a) CH₃CONH₂ ; b) CH₃CH₂CONHCH₃ ; c) HCON(CH₃)₂.",
+     "a": "a) Éthanamide. b) N-méthylpropanamide. c) N,N-diméthylméthanamide."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Écrire la réaction de l’anhydride éthanoïque avec la méthylamine. Quel est l’intérêt d’utiliser l’anhydride plutôt que l’acide ?",
+     "a": "(CH₃CO)₂O + 2CH₃NH₂ → CH₃CONHCH₃ + CH₃COO⁻ + CH₃NH₃⁺. La réaction est rapide et totale, alors qu’avec l’acide on forme d’abord un sel qu’il faut chauffer longtemps."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Le paracétamol est un amide obtenu à partir du 4-aminophénol (M = 109 g/mol) et de l’anhydride éthanoïque.\n1) Quel groupe du 4-aminophénol réagit ?\n2) Avec 10,9 g de 4-aminophénol et un rendement de 80 %, quelle masse de paracétamol (M = 151 g/mol) obtient-on ?",
+     "a": "1) Le groupe amino –NH₂, qui devient –NH–CO–CH₃.\n2) n = 0,100 mol ⇒ 0,080 mol de paracétamol ≈ 12,1 g."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre IV : Évolution quantitative d’un système chimique",
+   "match": [
+    "Évolution quantitative d’un système chimique"
+   ],
+   "pages": [
+    65,
+    78
+   ],
+   "objectives": [
+    "Distinguer réactions rapides, lentes, totales, réversibles.",
+    "Utiliser l’avancement x et le tableau d’avancement.",
+    "Déterminer le réactif limitant, xmax et xf."
+   ],
+   "intro": "Comment savoir quelle quantité de produit on obtiendra ?",
+   "summary": "Un système chimique est l’ensemble des espèces présentes lors de la transformation. Une réaction est rapide si l’évolution semble instantanée, lente si on peut suivre son évolution. Une réaction totale fait disparaître au moins un réactif ; une réaction réversible conduit à un équilibre chimique. L’avancement x mesure combien de fois la réaction s’est produite : pour aA + bB → cC + dD, n(A) = n°(A) − ax, n(B) = n°(B) − bx, n(C) = cx, n(D) = dx. Le réactif limitant est celui qui disparaît totalement ; l’avancement maximal xmax correspond à sa disparition ; l’avancement final xf est celui mesuré quand le système n’évolue plus (xf = xmax pour une réaction totale, xf < xmax pour une réaction limitée).",
+   "points": [
+    "Rapide / lente ; totale / réversible.",
+    "n(A) = n°(A) − ax ; n(C) = cx.",
+    "Réactif limitant.",
+    "xmax ; xf.",
+    "Totale : xf = xmax."
+   ],
+   "application": {
+    "q": "H2O2 + 2H⁺ + 2I⁻ → 2H2O + I2 avec n°(H2O2) = 0,28 mmol, n°(I⁻) = 1,0 mmol, n°(H⁺) = 0,60 mmol : réactif limitant ?",
+    "a": "xmax = min(0,28 ; 0,50 ; 0,30) = 0,28 mmol : H2O2 est limitant."
+   },
+   "applications": [
+    {
+     "q": "Qu’est-ce que la trempe ?",
+     "a": "Un refroidissement brutal (eau glacée) qui bloque la réaction pour la doser."
+    },
+    {
+     "q": "Réaction totale : relation entre xf et xmax ?",
+     "a": "xf = xmax."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Certaines réactions sont instantanées, d’autres durent des jours. Comment suivre la quantité de produit formé au cours d’une réaction ?"
+     ]
+    },
+    {
+     "h": "I. Système et transformation chimique",
+     "lines": [
+      "Système chimique : ensemble des espèces présentes pendant la transformation.",
+      "Réactifs : espèces qui disparaissent (totalement ou en partie) ; produits : espèces qui apparaissent.",
+      "Les atomes sont réorganisés mais conservés."
+     ]
+    },
+    {
+     "h": "II. Classification selon la vitesse",
+     "lines": [
+      "Rapide (instantanée) : soude + ions Cu²⁺, Pb²⁺, Fe²⁺ : précipité immédiat.",
+      "Lente : on peut suivre son évolution : 2 MnO₄⁻ + 6 H₃O⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 14 H₂O + 10 CO₂ (la couleur violette disparaît en quelques minutes).",
+      "Très lente : plusieurs heures ou jours (estérification).",
+      "Infiniment lente : évolution non observable, système cinétiquement inerte (N₂ + 3 H₂ → 2 NH₃ sans catalyseur)."
+     ],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.39,
+       0.77,
+       0.74,
+       0.88
+      ],
+      "caption": "Réaction lente : la couleur violette des ions MnO₄⁻ disparaît peu à peu"
+     }
+    },
+    {
+     "h": "III. Réaction totale ou réversible",
+     "lines": [
+      "Totale : au moins un réactif disparaît complètement.",
+      "Réversible : les produits réagissent pour redonner les réactifs ; on atteint un équilibre αA + βB ⇄ δC + λD.",
+      "À l’équilibre : K = [C]^δ [D]^λ / ([A]^α [B]^β) (constante d’équilibre)."
+     ],
+     "fig": {
+      "page": 67,
+      "rect": [
+       0.55,
+       0.32,
+       0.84,
+       0.46
+      ],
+      "caption": "Courbes de formation d’un produit et de disparition d’un réactif"
+     }
+    },
+    {
+     "h": "IV. Avancement et tableau d’avancement",
+     "lines": [
+      "Pour aA + bB → cC + dD : quand l’avancement vaut x, il a disparu a·x mol de A et b·x mol de B et il est apparu c·x mol de C et d·x mol de D.",
+      "n(A) = n₀(A) − a x ; n(B) = n₀(B) − b x ; n(C) = c x ; n(D) = d x.",
+      "x = (n₀(A) − n(A))/a = (n₀(B) − n(B))/b = n(C)/c = n(D)/d (en mol).",
+      "Le tableau d’avancement donne les quantités à l’état initial, en cours (x) et à l’état final (x_f)."
+     ]
+    },
+    {
+     "h": "V. Avancement maximal et réactif limitant",
+     "lines": [
+      "Réactif limitant : celui qui disparaît totalement ; x_max = plus petite des valeurs n₀(A)/a et n₀(B)/b.",
+      "Mélange stœchiométrique : n₀(A)/a = n₀(B)/b ; les deux réactifs sont limitants.",
+      "Réaction totale : x_f = x_max ; réaction limitée : x_f < x_max.",
+      "Taux d’avancement final : τ_f = x_f / x_max (0 ≤ τ_f ≤ 1) ; τ_f = 1 : réaction totale.",
+      "Avancement volumique : y = x / V (mol·L⁻¹) ; [A] = [A]₀ − a y ; [C] = c y."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "n(A) = n₀(A) − a x ; n(C) = c x.",
+      "x_max : avec le réactif limitant ; τ_f = x_f / x_max.",
+      "Réaction totale : τ_f = 1 ; limitée : τ_f < 1 (équilibre, constante K)."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "On fait réagir 0,3 mol de N₂ et 0,6 mol de H₂ selon N₂ + 3 H₂ → 2 NH₃. Trouver le réactif limitant, x_max et la quantité maximale de NH₃.",
+      "Solution : n₀(N₂)/1 = 0,3 ; n₀(H₂)/3 = 0,2 ⇒ H₂ limitant, x_max = 0,2 mol ; n(NH₃)max = 2 x_max = 0,4 mol ; il reste 0,1 mol de N₂."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Pour l’estérification équimolaire (1 mol d’acide + 1 mol d’alcool), on trouve x_f = 0,67 mol. Calculer τ_f. La réaction est-elle totale ?",
+      "Solution : x_max = 1 mol ; τ_f = 0,67/1 = 67 % < 100 % : réaction limitée (équilibre)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Dans V = 100 mL, on mélange 2·10⁻³ mol de MnO₄⁻ et 2·10⁻³ mol d’acide oxalique en excès d’ions H₃O⁺ (2 MnO₄⁻ + 6 H₃O⁺ + 5 H₂C₂O₄ → …). Trouver le réactif limitant et x_max.",
+      "Solution : 2·10⁻³/2 = 10⁻³ ; 2·10⁻³/5 = 4·10⁻⁴ ⇒ H₂C₂O₄ limitant ; x_max = 4·10⁻⁴ mol ; y_max = x_max/V = 4·10⁻³ mol·L⁻¹."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 103, ex. 1",
+     "q": "Décomposition de l’eau oxygénée : 2H₂O₂ → 2H₂O + O₂ ; à t = 0 on a 0,06 mol de H₂O₂ dans 1 L. On mesure le volume V de dioxygène formé. 1) n(O₂) en fonction de V et Vm. 2) Quantité de H₂O₂ disparue et concentration c restante.",
+     "a": "1) n(O₂) = V/Vm.\n2) n(H₂O₂) disparu = 2V/Vm ; c = 0,06 − 2V/Vm (mol/L, volume 1 L)."
+    },
+    {
+     "k": "book",
+     "src": "p. 104, ex. 4 (1, 2)",
+     "q": "On mélange 50 mL de peroxodisulfate (5 × 10⁻² mol/L) et 50 mL d’iodure de potassium (16 × 10⁻² mol/L). Équation, tableau d’avancement, réactif limitant et concentration finale en diiode.",
+     "a": "S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂. n(S₂O₈²⁻) = 2,5 × 10⁻³ mol ; n(I⁻) = 8,0 × 10⁻³ mol (xmax = 4 × 10⁻³). S₂O₈²⁻ est limitant : xmax = 2,5 × 10⁻³ mol ; [I₂]final = 2,5 × 10⁻³/0,100 = 2,5 × 10⁻² mol/L."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Définir l’avancement volumique y. Pour la réaction précédente, exprimer [I⁻] en fonction de [I⁻]₀ et de y.",
+     "a": "y = x/V (mol/L). [I⁻] = [I⁻]₀ − 2y."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On dose le diiode formé par le thiosulfate : I₂ + 2S₂O₃²⁻ → 2I⁻ + S₄O₆²⁻. Un prélèvement de 10 mL nécessite 12 mL de thiosulfate à 0,02 mol/L. Concentration du diiode ?",
+     "a": "n(I₂) = ½ × 0,02 × 0,012 = 1,2 × 10⁻⁴ mol ⇒ [I₂] = 1,2 × 10⁻² mol/L."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Un comprimé effervescent contient 1,7 g d’hydrogénocarbonate de sodium (M = 84 g/mol) qui réagit avec un excès d’acide : HCO₃⁻ + H⁺ → CO₂ + H₂O (Vm = 24 L/mol).\n1) Quel volume de gaz se dégage au maximum ?\n2) On mesure 300 mL au bout de 30 s : quel est l’avancement à cet instant ?",
+     "a": "1) n = 1,7/84 ≈ 0,020 mol ⇒ V ≈ 0,49 L.\n2) x = 0,300/24 = 0,0125 mol (environ 62 % de l’avancement maximal)."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre V : Vitesses de réaction et temps de demi-réaction",
+   "match": [
+    "Vitesses de réaction et temps de demi-réaction"
+   ],
+   "pages": [
+    79,
+    90
+   ],
+   "objectives": [
+    "Définir les vitesses moyennes et instantanées (réaction, formation, disparition).",
+    "Distinguer vitesse molaire et vitesse volumique.",
+    "Déterminer graphiquement une vitesse et le temps de demi-réaction."
+   ],
+   "intro": "Comment mesurer la rapidité d’une réaction à un instant donné ?",
+   "summary": "Vitesse moyenne de réaction entre t1 et t2 : Vm = Δx/Δt ; de formation d’un produit : Δn(P)/Δt ; de disparition d’un réactif : −Δn(R)/Δt. Vitesse instantanée : V = dx/dt, coefficient directeur de la tangente à la courbe x(t) ; V(P) = dn(P)/dt ; V(R) = −dn(R)/dt ; au même instant, V = V(R)/a = V(P)/c (division par les coefficients stœchiométriques). Vitesse volumique : Vv = (1/V)·dx/dt = dy/dt avec y = x/V (mol·L⁻¹·s⁻¹). La vitesse diminue en général au cours du temps (consommation des réactifs). Le temps de demi-réaction t1/2 est la durée au bout de laquelle x = xf/2 (pour une réaction totale, la moitié du réactif limitant a disparu).",
+   "points": [
+    "Vm = Δx/Δt.",
+    "V = dx/dt (pente de la tangente).",
+    "V = V(R)/a = V(P)/c.",
+    "Vv = (1/V)dx/dt.",
+    "t1/2 : x = xf/2."
+   ],
+   "application": {
+    "q": "2H2O2 → 2H2O + O2 : relation entre la vitesse de disparition de H2O2 et la vitesse de réaction ?",
+    "a": "V(H2O2) = 2V ; V(O2) = V."
+   },
+   "applications": [
+    {
+     "q": "Comment déterminer graphiquement t1/2 ?",
+     "a": "On lit sur la courbe x(t) l’instant où x = xf/2."
+    },
+    {
+     "q": "Pourquoi la vitesse diminue-t-elle au cours du temps ?",
+     "a": "Parce que les concentrations des réactifs diminuent."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Une réaction va vite au début puis ralentit. Comment mesurer sa vitesse à un instant donné ?"
+     ]
+    },
+    {
+     "h": "I. Notion de vitesse",
+     "lines": [
+      "La vitesse d’une réaction est la quantité de réactif transformé (ou de produit formé) par unité de temps ; elle est positive.",
+      "Elle n’est pas constante : grande au début, elle diminue ensuite.",
+      "Vitesse molaire : à partir des quantités de matière ; vitesse volumique : à partir des concentrations."
+     ]
+    },
+    {
+     "h": "II. Vitesses moyennes molaires",
+     "lines": [
+      "Vitesse moyenne de la réaction entre t₁ et t₂ : V_m = Δx/Δt = (x₂ − x₁)/(t₂ − t₁) (mol·s⁻¹).",
+      "Formation d’un produit P : V_m(P) = Δn_P/Δt ; disparition d’un réactif R : V_m(R) = −Δn_R/Δt.",
+      "Graphiquement : coefficient directeur de la sécante entre les deux points de la courbe.",
+      "V_m = V_m(R)/coefficient de R = V_m(P)/coefficient de P."
+     ]
+    },
+    {
+     "h": "III. Vitesses instantanées",
+     "lines": [
+      "Vitesse de la réaction : V = dx/dt ; formation : V(P) = dn_P/dt ; disparition : V(R) = −dn_R/dt.",
+      "Graphiquement : coefficient directeur de la tangente à la courbe à l’instant t : V = (x_B − x_A)/(t_B − t_A) avec A et B sur la tangente.",
+      "À un même instant : V = dx/dt = V(R)/coef(R) = V(P)/coef(P)."
+     ],
+     "fig": {
+      "page": 82,
+      "rect": [
+       0.62,
+       0.07,
+       0.9,
+       0.23
+      ],
+      "caption": "Vitesse instantanée : pente de la tangente à x = f(t)"
+     }
+    },
+    {
+     "h": "IV. Vitesses volumiques",
+     "lines": [
+      "Avancement volumique y = x/V ; vitesse volumique : V_v = dy/dt = (1/V) dx/dt (mol·L⁻¹·s⁻¹).",
+      "Formation : V_v(P) = d[P]/dt ; disparition : V_v(R) = −d[R]/dt.",
+      "Relation : V_v = V / V_solution."
+     ]
+    },
+    {
+     "h": "V. Temps de demi-réaction",
+     "lines": [
+      "t₁/₂ : durée au bout de laquelle l’avancement atteint la moitié de sa valeur finale : x(t₁/₂) = x_f/2.",
+      "Pour un réactif : n_R(t₁/₂) = (n₀(R) + n_f(R))/2 ; pour un produit : n_P(t₁/₂) = n_Pf/2.",
+      "On le détermine graphiquement sur la courbe ; il s’exprime en secondes et renseigne sur la rapidité de la réaction."
+     ],
+     "fig": {
+      "page": 86,
+      "rect": [
+       0.09,
+       0.12,
+       0.9,
+       0.39
+      ],
+      "caption": "Détermination graphique du temps de demi-réaction"
+     }
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "V_m = Δx/Δt (sécante) ; V = dx/dt (tangente).",
+      "V(R) = −dn_R/dt ; V(P) = dn_P/dt ; V = V(R)/a = V(P)/c.",
+      "t₁/₂ : x = x_f/2."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "L’avancement d’une réaction vaut 2 mmol à t = 10 min et 5 mmol à t = 40 min. Calculer la vitesse moyenne.",
+      "Solution : V_m = (5 − 2)/(40 − 10) = 0,1 mmol·min⁻¹."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Pour 2 IO₃⁻ + 5 H₂O₂ + 2 H₃O⁺ → I₂ + 5 O₂ + 8 H₂O, la vitesse de la réaction est 2·10⁻⁵ mol·s⁻¹. Calculer la vitesse de disparition de H₂O₂ et de formation de O₂.",
+      "Solution : V(H₂O₂) = 5 V = 10⁻⁴ mol·s⁻¹ ; V(O₂) = 5 V = 10⁻⁴ mol·s⁻¹ ; V(I₂) = V = 2·10⁻⁵ mol·s⁻¹."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "L’avancement suit x(t) = x_f · t/(t + τ) avec x_f = 6 mmol et τ = 5 min. Trouver t₁/₂ et la vitesse initiale.",
+      "Solution : x = x_f/2 ⇒ t/(t + τ) = 1/2 ⇒ t₁/₂ = τ = 5 min. dx/dt = x_f τ/(t + τ)² ⇒ V₀ = x_f/τ = 6/5 = 1,2 mmol·min⁻¹."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 104, ex. 3",
+     "q": "Oxydation des ions iodure par S₂O₈²⁻ : on mélange 50 mL de S₂O₈²⁻ (C₁) et 50 mL de KI (0,1 mol/L). 1) [I⁻]₀ dans le mélange. 2) Montrer que la vitesse volumique s’écrit v = −½ d[I⁻]/dt. 3) Dosage par le thiosulfate : montrer que [I₂] = C·Véq/(2V₀).",
+     "a": "1) [I⁻]₀ = 0,1 × 50/100 = 0,05 mol/L ; [S₂O₈²⁻]₀ = C₁/2.\n2) v = dy/dt et [I⁻] = [I⁻]₀ − 2y ⇒ v = −½ d[I⁻]/dt.\n3) À l’équivalence n(I₂) = ½ n(S₂O₃²⁻) = C·Véq/2 ⇒ [I₂] = C·Véq/(2V₀)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Définir le temps de demi-réaction t½. Une réaction a pour avancement final 2,5 × 10⁻³ mol ; à quelle valeur de x correspond t½ ?",
+     "a": "t½ est la durée au bout de laquelle l’avancement atteint la moitié de sa valeur finale : x(t½) = 1,25 × 10⁻³ mol."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Comment détermine-t-on graphiquement la vitesse volumique à un instant t à partir de la courbe y = f(t) ? Comment évolue-t-elle au cours du temps et pourquoi ?",
+     "a": "C’est le coefficient directeur de la tangente à la courbe au point d’abscisse t. Elle diminue au cours du temps car la concentration des réactifs diminue."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "La concentration de diiode passe de 0 à 8 × 10⁻³ mol/L en 4 min puis à 1,2 × 10⁻² mol/L en 8 min. Calculer les vitesses moyennes sur [0 ; 4] et [4 ; 8] min. Conclusion ?",
+     "a": "2 × 10⁻³ puis 1 × 10⁻³ mol·L⁻¹·min⁻¹ : la réaction ralentit."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Le lait se conserve 3 jours à 4 °C mais aigrit en 12 heures à 30 °C.\n1) Quel facteur cinétique intervient ?\n2) Pourquoi conserve-t-on les aliments au réfrigérateur ?",
+     "a": "1) La température : la vitesse des réactions (ici les transformations dues aux bactéries) augmente avec la température.\n2) Le froid ralentit les réactions de dégradation."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre VI : Facteurs cinétiques et catalyse",
+   "match": [
+    "Facteurs cinétiques et catalyse"
+   ],
+   "pages": [
+    91,
+    114
+   ],
+   "objectives": [
+    "Étudier l’influence de la concentration et de la température.",
+    "Définir la catalyse homogène, hétérogène et enzymatique."
+   ],
+   "intro": "Pourquoi conserve-t-on les aliments au réfrigérateur ?",
+   "summary": "Les facteurs cinétiques sont les paramètres physiques ou chimiques qui influencent l’évolution d’une réaction. Concentration : la vitesse augmente quand les concentrations des réactifs augmentent (elle est donc maximale à t = 0 et diminue ensuite). Température : la vitesse augmente avec la température ; une diminution brutale de la température bloque la réaction : c’est la trempe. Un catalyseur est une espèce chimique qui accélère une réaction sans apparaître dans son équation-bilan ; il ne modifie pas l’état final. La catalyse est homogène si le catalyseur et les réactifs sont dans le même état physique (ions Fe³⁺ pour la décomposition de H2O2), hétérogène s’ils sont dans des états différents (platine), enzymatique si le catalyseur est une enzyme (catalase).",
+   "points": [
+    "Concentration ↑ ⇒ vitesse ↑.",
+    "Température ↑ ⇒ vitesse ↑.",
+    "Trempe : refroidissement brutal.",
+    "Catalyseur : accélère, absent du bilan.",
+    "Homogène, hétérogène, enzymatique."
+   ],
+   "application": {
+    "q": "On ajoute un catalyseur à la décomposition de H2O2 : la quantité finale de O2 change-t-elle ?",
+    "a": "Non : le catalyseur accélère la réaction mais ne modifie pas l’état final."
+   },
+   "applications": [
+    {
+     "q": "Citer deux facteurs cinétiques.",
+     "a": "La température et la concentration des réactifs."
+    },
+    {
+     "q": "Rôle du réfrigérateur ?",
+     "a": "Abaisser la température ralentit les réactions de dégradation."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Pourquoi conserve-t-on les aliments au réfrigérateur, et pourquoi la salive rend-elle le pain sucré quand on le mâche longtemps ?"
+     ]
+    },
+    {
+     "h": "I. Facteurs cinétiques",
+     "lines": [
+      "Ce sont les paramètres qui modifient la vitesse d’une réaction : concentrations (quantités) des réactifs, température, catalyseur."
+     ]
+    },
+    {
+     "h": "1. Influence des concentrations",
+     "lines": [
+      "Réaction : S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂ (le diiode colore la solution en jaune-brun).",
+      "Trois béchers avec [I⁻]₀ = 0,2 ; 0,4 ; 0,8 mol·L⁻¹ et la même [S₂O₈²⁻]₀ : la coloration est plus intense là où [I⁻]₀ est plus grande.",
+      "Interprétation : plus la concentration est grande, plus les chocs entre réactifs sont nombreux.",
+      "Conclusion : la vitesse augmente quand les concentrations des réactifs augmentent ; elle est maximale à t = 0 puis diminue."
+     ],
+     "fig": {
+      "page": 92,
+      "rect": [
+       0.28,
+       0.65,
+       0.7,
+       0.81
+      ],
+      "caption": "Plus [I⁻]₀ est grande, plus la solution se colore vite"
+     }
+    },
+    {
+     "h": "2. Influence de la température",
+     "lines": [
+      "Réaction : 2 MnO₄⁻ + 6 H⁺ + 5 H₂C₂O₄ → 2 Mn²⁺ + 8 H₂O + 10 CO₂.",
+      "Durée de décoloration : 3 h 30 min à 0 °C ; 13 min à 28 °C ; 1 min 30 s à 70 °C.",
+      "Interprétation : l’agitation des particules et le nombre de chocs efficaces augmentent avec la température.",
+      "Conclusion : la vitesse augmente avec la température. La trempe (refroidissement brutal) bloque une réaction."
+     ]
+    },
+    {
+     "h": "II. La catalyse",
+     "lines": [
+      "Catalyseur : espèce chimique qui accélère une réaction possible sans être consommée ; il n’apparaît pas dans l’équation-bilan.",
+      "Il ne change pas l’état final : on l’atteint plus vite.",
+      "Catalyse homogène : catalyseur et réactifs dans une seule phase ; hétérogène : plusieurs phases (souvent catalyseur solide) ; enzymatique : le catalyseur est une enzyme (protéine).",
+      "La température et la lumière ne sont pas des catalyseurs (ce ne sont pas des espèces chimiques)."
+     ]
+    },
+    {
+     "h": "1. Catalyse homogène",
+     "lines": [
+      "Avec quelques gouttes d’ions Fe²⁺, le diiode apparaît en 10 s au lieu de 134 s.",
+      "Mécanisme : S₂O₈²⁻ + 2 Fe²⁺ → 2 SO₄²⁻ + 2 Fe³⁺ puis 2 Fe³⁺ + 2 I⁻ → 2 Fe²⁺ + I₂.",
+      "Bilan : S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂ : le catalyseur remplace une réaction lente par plusieurs réactions rapides ; il est consommé puis régénéré."
+     ]
+    },
+    {
+     "h": "2. Catalyse hétérogène",
+     "lines": [
+      "Un mélange H₂/O₂ ne réagit pas à froid ; avec de la mousse de platine, de la buée apparaît (formation d’eau).",
+      "Oxydation ménagée de l’éthanol sur un fil de cuivre chaud : CH₃CH₂OH + ½ O₂ → CH₃CHO + H₂O, puis CH₃CHO + ½ O₂ → CH₃COOH ; la chaleur dégagée maintient le cuivre incandescent."
+     ],
+     "fig": {
+      "page": 96,
+      "rect": [
+       0.51,
+       0.35,
+       0.88,
+       0.57
+      ],
+      "caption": "La mousse de platine catalyse la réaction H₂ + O₂"
+     }
+    },
+    {
+     "h": "3. Catalyse enzymatique",
+     "lines": [
+      "L’amylase de la salive catalyse l’hydrolyse de l’amidon en glucose : (C₆H₁₀O₅)ₙ + n H₂O → n C₆H₁₂O₆.",
+      "Le glucose est mis en évidence par la liqueur de Fehling (précipité rouge brique de Cu₂O)."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Vitesse ↗ si concentrations ↗, température ↗ ou catalyseur.",
+      "Le catalyseur accélère sans changer l’état final ; il est régénéré.",
+      "Catalyse homogène, hétérogène, enzymatique."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Pourquoi place-t-on un prélèvement du milieu réactionnel dans l’eau glacée avant de le doser ?",
+      "Solution : le refroidissement brutal (trempe) et la dilution font fortement baisser la vitesse : la réaction est pratiquement arrêtée pendant le dosage."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Deux expériences identiques sont faites à 20 °C et à 40 °C. Comparer les vitesses initiales, les temps de demi-réaction et les avancements finaux.",
+      "Solution : à 40 °C la vitesse initiale est plus grande et t₁/₂ plus petit ; l’avancement final est le même si la réaction est totale (la température ne change pas la quantité de réactif limitant)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Montrer que les ions Fe³⁺ peuvent aussi catalyser la réaction entre I⁻ et S₂O₈²⁻.",
+      "Solution : 2 Fe³⁺ + 2 I⁻ → 2 Fe²⁺ + I₂ puis S₂O₈²⁻ + 2 Fe²⁺ → 2 SO₄²⁻ + 2 Fe³⁺ ; Fe³⁺ est régénéré et le bilan reste S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 103, ex. 2",
+     "q": "On mélange de l’eau oxygénée et des ions dichromate en milieu acide (réaction totale). 1) Demi-équations et équation bilan (Cr₂O₇²⁻/Cr³⁺ ; O₂/H₂O₂). 2) Définir un catalyseur. 3) Comment reconnaître, sur la courbe n(H₂O₂) = f(t), l’expérience réalisée avec catalyseur ?",
+     "a": "1) Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O ; H₂O₂ → O₂ + 2H⁺ + 2e⁻. Bilan : Cr₂O₇²⁻ + 3H₂O₂ + 8H⁺ → 2Cr³⁺ + 3O₂ + 7H₂O.\n2) Une substance qui accélère une réaction sans être consommée et sans modifier l’état final.\n3) La courbe décroît plus vite mais atteint la même valeur finale."
+    },
+    {
+     "k": "book",
+     "src": "p. 104, ex. 4",
+     "q": "Dans le mélange peroxodisulfate/iodure, on prélève 10 mL qu’on verse dans de l’eau glacée avant de doser le diiode. Pourquoi ? Quel rôle joue l’empois d’amidon ?",
+     "a": "L’eau glacée refroidit et dilue : la réaction est pratiquement stoppée (trempe), ce qui permet de doser la quantité de diiode présente à la date du prélèvement. L’empois d’amidon colore en bleu nuit le diiode : sa disparition repère l’équivalence."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Citer trois facteurs cinétiques et donner un exemple de chacun dans la vie courante.",
+     "a": "Température (cuisson plus rapide en autocuiseur), concentration des réactifs (un détartrant concentré agit plus vite), catalyseur (pot catalytique, enzymes de la digestion). On peut aussi citer la surface de contact (sucre en poudre qui se dissout plus vite)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Distinguer catalyse homogène, hétérogène et enzymatique, avec un exemple pour chacune.",
+     "a": "Homogène : catalyseur et réactifs dans la même phase (ions Fe²⁺ pour l’oxydation des iodures par S₂O₈²⁻). Hétérogène : phases différentes (platine du pot catalytique). Enzymatique : catalyseur biologique (catalase qui décompose l’eau oxygénée)."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "L’eau oxygénée d’une pharmacie se décompose lentement : 2H₂O₂ → 2H₂O + O₂. Sur une plaie, elle mousse immédiatement.\n1) Quel est le rôle du sang dans cette observation ?\n2) Pourquoi conserve-t-on l’eau oxygénée dans un flacon opaque, au frais ?",
+     "a": "1) Le sang contient une enzyme, la catalase, qui catalyse la décomposition : le dioxygène se dégage très vite.\n2) La lumière et la chaleur accélèrent la décomposition."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre VII : Solutions acides et basiques — pH, acides et bases forts",
+   "match": [
+    "Solutions acides et basiques — pH, acides et bases forts"
+   ],
+   "pages": [
+    117,
+    133
+   ],
+   "objectives": [
+    "Connaître l’autoprotolyse de l’eau et Ke ; calculer un pH.",
+    "Utiliser l’électroneutralité et la conservation de la matière.",
+    "Calculer le pH d’un acide fort, d’une base forte et de leurs mélanges."
+   ],
+   "intro": "Le pH d’une solution d’acide chlorhydrique à 0,01 mol/L ?",
+   "summary": "L’eau subit une autoprotolyse : 2H2O ⇌ H3O⁺ + OH⁻ ; à 25 °C, dans l’eau pure, [H3O⁺] = [OH⁻] = 10⁻⁷ mol/L et dans toute solution aqueuse Ke = [H3O⁺][OH⁻] = 10⁻¹⁴. pH = −log[H3O⁺] = 14 + log[OH⁻] ; [H3O⁺] = 10⁻ᵖᴴ, [OH⁻] = 10^(pH−14). Électroneutralité : somme des concentrations des charges positives = somme des charges négatives ; conservation de la matière : n0 = n(restante) + n(disparue). Un acide fort réagit totalement avec l’eau : HA + H2O → H3O⁺ + A⁻ ; pH = −log C (solutions de pH ≤ 6). Une base forte libère totalement OH⁻ ; pH = 14 + log C (pH ≥ 8). Mélange de deux acides forts : [H3O⁺] = (C1V1 + C2V2)/(V1 + V2) ; mélange d’un acide fort et d’une base forte : si CaVa > CbVb, [H3O⁺] = (CaVa − CbVb)/(Va + Vb).",
+   "points": [
+    "Ke = [H3O⁺][OH⁻] = 10⁻¹⁴ (25 °C).",
+    "pH = −log[H3O⁺].",
+    "Acide fort : pH = −log C.",
+    "Base forte : pH = 14 + log C.",
+    "Électroneutralité, conservation de la matière."
+   ],
+   "application": {
+    "q": "pH d’une solution de soude à 10⁻² mol/L ?",
+    "a": "pH = 14 + log 10⁻² = 12."
+   },
+   "applications": [
+    {
+     "q": "pH de HCl à 0,01 mol/L ?",
+     "a": "2."
+    },
+    {
+     "q": "[OH⁻] dans une solution de pH = 3 ?",
+     "a": "10⁻¹¹ mol/L."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Le jus de citron, l’eau pure et l’eau de Javel n’ont pas le même pH. Que mesure le pH et comment le calcule-t-on ?"
+     ]
+    },
+    {
+     "h": "I. L’eau et son autoprotolyse",
+     "lines": [
+      "La molécule d’eau est coudée (angle ≈ 105°) et polaire : l’eau est un solvant polaire.",
+      "L’eau pure conduit très faiblement le courant : elle contient des ions.",
+      "Autoprotolyse : 2 H₂O ⇄ H₃O⁺ + OH⁻ (réaction limitée, équilibre).",
+      "Produit ionique : Ke = [H₃O⁺]·[OH⁻] = 10⁻¹⁴ à 25 °C ; pKe = 14.",
+      "Dans l’eau pure à 25 °C : [H₃O⁺] = [OH⁻] = 10⁻⁷ mol·L⁻¹."
+     ]
+    },
+    {
+     "h": "II. Le pH",
+     "lines": [
+      "pH = −log[H₃O⁺] ⇔ [H₃O⁺] = 10⁻ᵖᴴ mol·L⁻¹ (grandeur sans unité, valable pour les solutions diluées).",
+      "À 25 °C : solution neutre pH = 7 ; acide pH < 7 ; basique pH > 7.",
+      "En solution basique : pH = pKe + log[OH⁻] = 14 + log[OH⁻].",
+      "Mesure : papier pH (approximatif), indicateurs colorés (zone de virage), pH-mètre (précis)."
+     ],
+     "fig": {
+      "page": 120,
+      "rect": [
+       0.14,
+       0.31,
+       0.85,
+       0.49
+      ],
+      "caption": "Échelle de pH et concentration en ions H₃O⁺"
+     }
+    },
+    {
+     "h": "Indicateurs colorés",
+     "lines": [
+      "Hélianthine : rouge / jaune, zone de virage 3,2 – 4,4.",
+      "Bleu de bromothymol (BBT) : jaune / bleu, 6,0 – 7,6.",
+      "Phénolphtaléine : incolore / rose, 8,2 – 10,0."
+     ],
+     "fig": {
+      "page": 121,
+      "rect": [
+       0.13,
+       0.06,
+       0.86,
+       0.29
+      ],
+      "caption": "Couleurs et zones de virage des principaux indicateurs"
+     }
+    },
+    {
+     "h": "III. Lois de conservation",
+     "lines": [
+      "Électroneutralité : somme des concentrations des cations = somme des concentrations des anions (ions monochargés). Ex. NaCl : [H₃O⁺] + [Na⁺] = [OH⁻] + [Cl⁻].",
+      "Conservation de la matière : C = [forme dissociée] + [forme non dissociée] (ex. C = [CH₃COO⁻] + [CH₃COOH])."
+     ]
+    },
+    {
+     "h": "IV. Acide fort : l’acide chlorhydrique",
+     "lines": [
+      "HCl + H₂O → H₃O⁺ + Cl⁻.",
+      "Solution à 10⁻² mol·L⁻¹ : pH = 2 ⇒ [H₃O⁺] = 10⁻² = C : la réaction avec l’eau est totale ([HCl] = 0).",
+      "Un acide fort réagit totalement avec l’eau : HA + H₂O → H₃O⁺ + A⁻ (ex. HNO₃, HBr, HI).",
+      "pH = −log Cₐ (si pH < 6)."
+     ]
+    },
+    {
+     "h": "V. Base forte : la soude",
+     "lines": [
+      "NaOH → Na⁺ + OH⁻ (dissolution totale).",
+      "Solution à 10⁻³ mol·L⁻¹ : pH = 11 ⇒ [OH⁻] = 10⁻³ = C : base forte.",
+      "Une base forte réagit totalement avec l’eau en donnant OH⁻ (ex. KOH).",
+      "pH = 14 + log C_b (si pH > 8)."
+     ]
+    },
+    {
+     "h": "VI. Mélanges d’acides et de bases forts",
+     "lines": [
+      "Deux acides forts : [H₃O⁺] = (C₁V₁ + C₂V₂)/(V₁ + V₂).",
+      "Deux bases fortes : [OH⁻] = (C₁V₁ + C₂V₂)/(V₁ + V₂).",
+      "Acide fort + base forte : si nₐ > n_b, solution acide : [H₃O⁺] = (CₐVₐ − C_bV_b)/(Vₐ + V_b) ; si nₐ = n_b : neutre, pH = 7 ; si n_b > nₐ : basique, [OH⁻] = (C_bV_b − CₐVₐ)/(Vₐ + V_b)."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Ke = [H₃O⁺][OH⁻] = 10⁻¹⁴ ; pH = −log[H₃O⁺].",
+      "Acide fort : pH = −log Cₐ ; base forte : pH = 14 + log C_b.",
+      "Électroneutralité et conservation de la matière."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Calculer le pH d’une solution d’acide nitrique à 5·10⁻³ mol·L⁻¹ et d’une solution de potasse à 2·10⁻² mol·L⁻¹.",
+      "Solution : pH = −log(5·10⁻³) ≈ 2,3 ; pH = 14 + log(2·10⁻²) ≈ 14 − 1,7 = 12,3."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Une solution a pH = 11,8. Calculer [H₃O⁺] et [OH⁻].",
+      "Solution : [H₃O⁺] = 10⁻¹¹·⁸ ≈ 1,6·10⁻¹² mol·L⁻¹ ; [OH⁻] = Ke/[H₃O⁺] = 10⁻¹⁴/1,6·10⁻¹² ≈ 6,3·10⁻³ mol·L⁻¹."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On mélange 20 mL d’acide chlorhydrique à 0,1 mol·L⁻¹ et 10 mL de soude à 0,1 mol·L⁻¹. Calculer le pH du mélange.",
+      "Solution : nₐ = 2·10⁻³ mol > n_b = 10⁻³ mol ⇒ mélange acide ; [H₃O⁺] = (2·10⁻³ − 10⁻³)/0,030 ≈ 3,3·10⁻² mol·L⁻¹ ; pH ≈ 1,5."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 132, ex. 1",
+     "q": "Une solution d’acide chlorhydrique a pH = 2,1. 1) Équation de dissolution de HCl. 2) Quantité d’ions H₃O⁺ dans 1 L. 3) Volume de gaz dissous (Vm = 24 L/mol).",
+     "a": "1) HCl + H₂O → H₃O⁺ + Cl⁻ (totale).\n2) n = 10⁻²·¹ ≈ 7,9 × 10⁻³ mol.\n3) V ≈ 0,19 L."
+    },
+    {
+     "k": "book",
+     "src": "p. 132, ex. 2",
+     "q": "Un flacon d’acide nitrique (densité 1,2) contient 76 % en masse de HNO₃. 1) Concentration C. 2) Volume à prélever pour 2 L de solution de pH 1,5.",
+     "a": "1) 1 L pèse 1200 g dont 912 g de HNO₃ (63 g/mol) : C ≈ 14,5 mol/L.\n2) n = 2 × 10⁻¹·⁵ ≈ 6,3 × 10⁻² mol ⇒ V ≈ 4,4 mL."
+    },
+    {
+     "k": "book",
+     "src": "p. 132, ex. 3",
+     "q": "On dissout 0,2 g de NaOH dans 200 cm³ d’eau. 1) pH. 2) Volume d’eau à ajouter à 20 mL pour obtenir pH = 11.",
+     "a": "1) c = 0,005/0,2 = 0,025 mol/L ; pH = 14 + log 0,025 ≈ 12,4.\n2) Il faut diviser par 25 : volume final 500 mL, soit 480 mL d’eau."
+    },
+    {
+     "k": "book",
+     "src": "p. 133, ex. 5",
+     "q": "Solution A d’acide chlorhydrique de pH 1,3. 1) Concentrations des espèces. 2) Volume de HCl gazeux (CNTP, 22,4 L/mol) pour 500 mL. 3) Volume de A et d’eau pour 1 L de solution B de pH 2.",
+     "a": "1) [H₃O⁺] = [Cl⁻] ≈ 5,0 × 10⁻² mol/L ; [HO⁻] ≈ 2 × 10⁻¹³ mol/L.\n2) n = 2,5 × 10⁻² mol ⇒ V ≈ 0,56 L.\n3) n = 0,01 mol ⇒ VA = 0,2 L et 0,8 L d’eau."
+    },
+    {
+     "k": "book",
+     "src": "p. 133, ex. 6 (5, 6)",
+     "q": "1) On mélange 20 mL d’acide chlorhydrique à 0,01 mol/L et 8 mL de soude à 5 × 10⁻³ mol/L : pH du mélange. 2) Quel volume de soude faut-il pour obtenir pH = 7 ?",
+     "a": "1) n(H₃O⁺) = 2 × 10⁻⁴ mol ; n(HO⁻) = 4 × 10⁻⁵ mol ; il reste 1,6 × 10⁻⁴ mol dans 28 mL : [H₃O⁺] ≈ 5,7 × 10⁻³ mol/L, pH ≈ 2,2.\n2) Équivalence : Vb = 2 × 10⁻⁴/5 × 10⁻³ = 40 mL."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Montrer que la dilution d’un facteur 10 d’un acide fort augmente le pH d’une unité (tant que pH < 6).",
+     "a": "pH = −log c ; après dilution c′ = c/10 ⇒ pH′ = −log c + 1."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Un aquarium de 100 L doit avoir un pH de 7 ; l’eau est à pH 8. Le vendeur propose une solution d’acide chlorhydrique à 0,1 mol/L.\n1) Pourquoi ne peut-on pas simplement calculer le volume d’acide comme pour une solution sans tampon ?\n2) Quelle précaution prendre ?",
+     "a": "1) L’eau naturelle contient des espèces (hydrogénocarbonates) qui consomment l’acide (effet tampon) : le calcul simple sous-estime la quantité nécessaire.\n2) Ajouter l’acide progressivement en contrôlant le pH, sans dépasser la valeur voulue (danger pour les poissons)."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre VIII : Couples acide/base, Ka et pKa",
+   "match": [
+    "Couples acide/base, Ka et pKa"
+   ],
+   "pages": [
+    134,
+    158
+   ],
+   "objectives": [
+    "Définir acide faible et base faible ; le coefficient d’ionisation.",
+    "Utiliser Ka, pKa et la relation de Henderson.",
+    "Comparer la force des acides et des bases ; diagramme de prédominance."
+   ],
+   "intro": "Pourquoi le vinaigre, à concentration égale, est-il moins acide que l’acide chlorhydrique ?",
+   "summary": "Un acide faible AH réagit partiellement avec l’eau : AH + H2O ⇌ A⁻ + H3O⁺ ; une base faible B réagit partiellement : B + H2O ⇌ BH⁺ + OH⁻. Le coefficient d’ionisation α est le pourcentage de molécules ionisées. Constante d’acidité du couple AH/A⁻ : Ka = [A⁻][H3O⁺]/[AH] ; pKa = −log Ka. Relation de Henderson : pH = pKa + log([base]/[acide]). Un acide faible est faiblement ionisé si [A⁻]/[AH] ≤ 0,1 (pH ≤ pKa − 1) : alors pH = ½(pKa − log Ca) ; pour une base faiblement ionisée : pH = ½(pKa + log Cb + 14). Plus Ka est grand (pKa petit), plus l’acide est fort et sa base conjuguée faible ; à concentrations égales, l’acide le plus fort donne le pH le plus petit. Si pH < pKa, la forme acide prédomine ; si pH > pKa, la forme basique prédomine.",
+   "points": [
+    "Acide faible : réaction partielle.",
+    "Ka = [A⁻][H3O⁺]/[AH] ; pKa = −log Ka.",
+    "pH = pKa + log([A⁻]/[AH]).",
+    "Faiblement ionisé : pH = ½(pKa − log C).",
+    "pH < pKa : forme acide prédomine."
+   ],
+   "application": {
+    "q": "Acide éthanoïque (pKa = 4,8) à 0,1 mol/L : pH ?",
+    "a": "pH = ½(4,8 + 1) = 2,9."
+   },
+   "applications": [
+    {
+     "q": "pH d’un mélange équimolaire CH3COOH/CH3COO⁻ (pKa = 4,8) ?",
+     "a": "pH = pKa = 4,8."
+    },
+    {
+     "q": "NH4⁺/NH3 (pKa = 9,2) à pH = 7 : espèce prédominante ?",
+     "a": "NH4⁺."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Le vinaigre et l’acide chlorhydrique de même concentration n’ont pas le même pH. Pourquoi le vinaigre est-il moins acide ?"
+     ]
+    },
+    {
+     "h": "I. Acide faible",
+     "lines": [
+      "Un acide faible réagit partiellement avec l’eau : AH + H₂O ⇄ A⁻ + H₃O⁺.",
+      "Coefficient d’ionisation : α = [A⁻]/C (fraction des molécules ionisées).",
+      "Couple acide/base conjugués : AH/A⁻.",
+      "Constante d’acidité : Ka = [H₃O⁺][A⁻]/[AH] ; pKa = −log Ka.",
+      "Relation de Henderson : pH = pKa + log([A⁻]/[AH]).",
+      "Taux d’avancement final : τ_f = x_f/x_max = 10⁻ᵖᴴ/C."
+     ]
+    },
+    {
+     "h": "Exemple : l’acide éthanoïque",
+     "lines": [
+      "CH₃COOH + H₂O ⇄ CH₃COO⁻ + H₃O⁺.",
+      "Solution à 10⁻² mol·L⁻¹ : pH = 3,4 ⇒ [H₃O⁺] = [CH₃COO⁻] ≈ 4·10⁻⁴ mol·L⁻¹ ; [CH₃COOH] ≈ 9,6·10⁻³ mol·L⁻¹.",
+      "α = 4·10⁻⁴/10⁻² = 4 % : l’acide éthanoïque est un acide faible.",
+      "La dilution augmente α (déplacement de l’équilibre)."
+     ]
+    },
+    {
+     "h": "II. Base faible",
+     "lines": [
+      "Une base faible réagit partiellement avec l’eau : B + H₂O ⇄ BH⁺ + OH⁻ ; couple BH⁺/B.",
+      "Ka = [H₃O⁺][B]/[BH⁺] ; pH = pKa + log([B]/[BH⁺]).",
+      "Exemple : NH₃ + H₂O ⇄ NH₄⁺ + OH⁻ ; solution à 10⁻² mol·L⁻¹ : pH = 10,6 ⇒ [OH⁻] = [NH₄⁺] ≈ 4·10⁻⁴ mol·L⁻¹ ; α = 4 % : base faible.",
+      "Couple NH₄⁺/NH₃ : NH₄Cl donne une solution acide : NH₄⁺ + H₂O ⇄ NH₃ + H₃O⁺."
+     ]
+    },
+    {
+     "h": "III. Force relative des acides et des bases",
+     "lines": [
+      "Pour un acide faible : Ka = C α²/(1 − α).",
+      "Un acide est d’autant plus fort que son Ka est grand (pKa petit) ; à même concentration, la solution la plus acide (pH le plus petit) correspond à l’acide le plus fort.",
+      "Une base est d’autant plus forte que le pKa de son couple est grand.",
+      "La base conjuguée de l’acide le plus fort est la plus faible."
+     ],
+     "fig": {
+      "page": 143,
+      "rect": [
+       0.12,
+       0.2,
+       0.85,
+       0.42
+      ],
+      "caption": "Classement des couples acide/base selon leur pKa"
+     }
+    },
+    {
+     "h": "IV. Influence de la structure",
+     "lines": [
+      "Effet inductif attracteur (atomes électronégatifs F, Cl, Br…) : il facilite la rupture de O−H : l’acide devient plus fort (acide chloroéthanoïque pKa = 2,9 ; dichloro 1,3 ; trichloro 0,7).",
+      "Effet inductif répulsif (groupes alkyles) : l’acide devient plus faible (méthanoïque 3,8 ; éthanoïque 4,8 ; propanoïque 4,9).",
+      "Pour les bases azotées, un groupe alkyle renforce la basicité (NH₃ pKa = 9,2 ; méthylamine 10,6 ; éthylamine 10,8)."
+     ],
+     "fig": {
+      "page": 144,
+      "rect": [
+       0.08,
+       0.08,
+       0.88,
+       0.24
+      ],
+      "caption": "Effet inductif attracteur des atomes de chlore"
+     }
+    },
+    {
+     "h": "V. Domaines de prédominance",
+     "lines": [
+      "D’après pH = pKa + log([B]/[A]) :",
+      "si pH < pKa, la forme acide prédomine ; si pH = pKa, [A] = [B] ; si pH > pKa, la forme basique prédomine.",
+      "Une espèce est majoritaire à plus de 90 % si |pH − pKa| ≥ 1."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Ka = [H₃O⁺][Base]/[Acide] ; pKa = −log Ka ; pH = pKa + log([Base]/[Acide]).",
+      "Plus le pKa est petit, plus l’acide est fort et sa base conjuguée faible.",
+      "pH < pKa : acide prédominant ; pH > pKa : base prédominante."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "Une solution d’acide méthanoïque à 0,1 mol·L⁻¹ a pH = 2,4. Montrer que l’acide est faible et calculer α et pKa.",
+      "Solution : [H₃O⁺] = 10⁻²·⁴ ≈ 4·10⁻³ < 0,1 : acide faible ; α = 4·10⁻³/0,1 = 4 % ; Ka = (4·10⁻³)²/(0,1 − 0,004) ≈ 1,67·10⁻⁴ ⇒ pKa ≈ 3,8."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Classer du plus fort au plus faible les acides : CH₃COOH (pKa 4,8), HCOOH (3,8), NH₄⁺ (9,2). Classer leurs bases conjuguées.",
+      "Solution : acides : HCOOH > CH₃COOH > NH₄⁺ ; bases : NH₃ > CH₃COO⁻ > HCOO⁻."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Une solution contient le couple CH₃COOH/CH₃COO⁻ (pKa = 4,8) à pH = 5,8. Quelle espèce prédomine ? Calculer le rapport [CH₃COO⁻]/[CH₃COOH].",
+      "Solution : pH > pKa : CH₃COO⁻ prédomine ; [CH₃COO⁻]/[CH₃COOH] = 10^(pH − pKa) = 10¹ = 10."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 153, ex. 2",
+     "q": "Calculer Ka et pKa d’un monoacide faible AH à 0,10 mol/L dont la solution a un pH de 3,6.",
+     "a": "[H₃O⁺] = [A⁻] ≈ 2,5 × 10⁻⁴ mol/L ; [AH] ≈ 0,10 mol/L ; Ka = [H₃O⁺]²/[AH] ≈ 6,3 × 10⁻⁷ ; pKa ≈ 6,2."
+    },
+    {
+     "k": "book",
+     "src": "p. 153, ex. 3",
+     "q": "Une solution d’ammoniac a pH = 11,2 ; pKa(NH₄⁺/NH₃) = 9,2. Espèces présentes et concentration initiale en ammoniac.",
+     "a": "[HO⁻] = 10⁻²·⁸ ≈ 1,6 × 10⁻³ mol/L = [NH₄⁺] ; [H₃O⁺] ≈ 6,3 × 10⁻¹² mol/L. [NH₃] = [NH₄⁺] × 10^(pH − pKa) = 1,6 × 10⁻³ × 100 ≈ 0,16 mol/L ; c₀ ≈ 0,16 mol/L."
+    },
+    {
+     "k": "book",
+     "src": "p. 153, ex. 4",
+     "q": "Acide formique à 10⁻² mol/L : pH = 2,9 ; après dilution par 10 : pH = 3,4. 1) Acide fort ? 2) Coefficients d’ionisation α₁ et α₂. Conclusion.",
+     "a": "1) Non : un acide fort aurait pH = 2 puis 3.\n2) α₁ = 10⁻²·⁹/10⁻² ≈ 0,13 ; α₂ = 10⁻³·⁴/10⁻³ ≈ 0,40. La dilution augmente l’ionisation d’un acide faible."
+    },
+    {
+     "k": "book",
+     "src": "p. 154, ex. 7",
+     "q": "Acide méthanoïque à 0,1 mol/L : pH = 2,4. 1) Concentrations, Ka, pKa, α. 2) Un mélange de 50 mL de cet acide et 50 mL de méthanoate de sodium à 0,2 mol/L a pH = 4,1 : retrouver le pKa.",
+     "a": "1) [H₃O⁺] = [HCOO⁻] ≈ 4,0 × 10⁻³ mol/L ; [HCOOH] ≈ 0,096 mol/L ; Ka ≈ 1,65 × 10⁻⁴ ; pKa ≈ 3,8 ; α ≈ 4 %.\n2) [HCOOH] ≈ 0,05 et [HCOO⁻] ≈ 0,1 mol/L ; pKa = pH − log([HCOO⁻]/[HCOOH]) = 4,1 − 0,3 = 3,8."
+    },
+    {
+     "k": "book",
+     "src": "p. 154, ex. 8",
+     "q": "Deux acides A₁H et A₂H ont pH = 3 ; après dilution par 10 : pH = 3,5 et pH = 4. 1) Lequel est fort ? Concentration. 2) 20 cm³ de l’acide faible sont dosés par 11,5 cm³ de soude à 0,1 mol/L : concentration.",
+     "a": "1) A₂H (le pH augmente d’une unité) : c = 10⁻³ mol/L.\n2) c = 0,1 × 11,5/20 ≈ 5,75 × 10⁻² mol/L."
+    },
+    {
+     "k": "book",
+     "src": "p. 154, ex. 6",
+     "q": "On dissout 2,46 g d’éthanoate de sodium dans 0,3 L ; pH = 8,9. Concentration ; base forte ou faible ? Équation avec l’eau.",
+     "a": "c = 2,46/82/0,3 = 0,10 mol/L. Une base forte donnerait pH = 13 : c’est une base faible. CH₃COO⁻ + H₂O ⇌ CH₃COOH + HO⁻ (couples CH₃COOH/CH₃COO⁻ et H₂O/HO⁻)."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Le vinaigre contient de l’acide éthanoïque (pKa = 4,8). Son pH est 2,4.\n1) Quelle espèce prédomine dans le vinaigre : CH₃COOH ou CH₃COO⁻ ?\n2) Dans l’intestin (pH 8), quelle est l’espèce prédominante ?",
+     "a": "1) pH < pKa : CH₃COOH prédomine ([CH₃COO⁻]/[CH₃COOH] = 10⁻²·⁴).\n2) pH > pKa : l’ion éthanoate prédomine (rapport 10³·²)."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
+  },
+  {
+   "title": "Chimie – Chapitre IX : Dosages acido-basiques et solutions tampons",
+   "match": [
+    "Dosages acido-basiques et solutions tampons"
+   ],
+   "pages": [
+    159,
+    196
+   ],
+   "objectives": [
+    "Réaliser et exploiter un dosage pH-métrique ou colorimétrique.",
+    "Déterminer l’équivalence et la concentration inconnue ; choisir un indicateur.",
+    "Utiliser la demi-équivalence (pH = pKa) ; définir une solution tampon."
+   ],
+   "intro": "Comment déterminer la concentration exacte d’un vinaigre ?",
+   "summary": "Doser une solution, c’est déterminer sa concentration à l’aide d’une solution titrante de concentration connue. À l’équivalence, les réactifs ont été mélangés dans les proportions stœchiométriques : CaVa = CbVbéq. Dosage acide fort / base forte : H3O⁺ + OH⁻ → 2H2O, pH = 7 à l’équivalence. Dosage d’un acide faible par une base forte : AH + OH⁻ → A⁻ + H2O (totale) ; à l’équivalence la solution est basique (pH > 7, présence de A⁻) ; à la demi-équivalence (Vb = Vbéq/2), pH = pKa. Dosage d’une base faible par un acide fort : B + H3O⁺ → BH⁺ + H2O ; équivalence acide (pH < 7) ; demi-équivalence pH = pKa. L’équivalence se repère par la méthode des tangentes parallèles ou par un indicateur coloré dont la zone de virage contient le pH d’équivalence. Une solution tampon est un mélange équimolaire d’un acide faible et de sa base conjuguée : son pH varie peu par ajout modéré d’acide fort, de base forte ou par dilution.",
+   "points": [
+    "Équivalence : CaVa = CbVbéq.",
+    "AF/BF : pH = 7.",
+    "Acide faible/BF : pH > 7 ; demi-équivalence pH = pKa.",
+    "Base faible/AF : pH < 7.",
+    "Tampon : pH stable."
+   ],
+   "application": {
+    "q": "10 mL de vinaigre dilué dosés par la soude à 0,1 mol/L : Vbéq = 12 mL. Concentration ?",
+    "a": "Ca = 0,1 × 12/10 = 0,12 mol/L."
+   },
+   "applications": [
+    {
+     "q": "Quel indicateur pour un dosage acide fort/base forte ?",
+     "a": "Le bleu de bromothymol (zone de virage autour de 7)."
+    },
+    {
+     "q": "Que vaut le pH à la demi-équivalence d’un acide faible ?",
+     "a": "pH = pKa."
+    }
+   ],
+   "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Comment vérifier le degré d’acidité d’un vinaigre, c’est-à-dire trouver la concentration exacte de l’acide qu’il contient ?"
+     ]
+    },
+    {
+     "h": "I. Principe du dosage",
+     "lines": [
+      "Doser une solution, c’est déterminer sa concentration à l’aide d’une solution titrante de concentration connue (versée à la burette).",
+      "Équivalence : les réactifs sont dans les proportions stœchiométriques.",
+      "Dosage colorimétrique : un indicateur dont la zone de virage contient le pH à l’équivalence.",
+      "Dosage pH-métrique : on trace pH = f(V) et on cherche l’équivalence par la méthode des tangentes parallèles."
+     ]
+    },
+    {
+     "h": "II. Acide fort par base forte",
+     "lines": [
+      "Réaction : H₃O⁺ + OH⁻ → 2 H₂O (rapide, totale, exothermique).",
+      "À l’équivalence : Cₐ·Vₐ = C_b·V_bE ; la solution est neutre : pH_E = 7 à 25 °C ; indicateur : BBT (6,0 – 7,6).",
+      "Courbe : début presque rectiligne, deux concavités, un seul point d’inflexion (l’équivalence E).",
+      "pH initial = −log Cₐ ; loin après l’équivalence, pH → 14 + log C_b.",
+      "Exemple : 20 mL de HCl dosés par la soude à 2·10⁻² mol·L⁻¹ ; V_bE = 10 mL ⇒ Cₐ = 10⁻² mol·L⁻¹."
+     ],
+     "fig": {
+      "page": 162,
+      "rect": [
+       0.39,
+       0.45,
+       0.91,
+       0.79
+      ],
+      "caption": "Courbe pH = f(V_b) et méthode des tangentes parallèles"
+     }
+    },
+    {
+     "h": "III. Base forte par acide fort",
+     "lines": [
+      "Même réaction H₃O⁺ + OH⁻ → 2 H₂O ; à l’équivalence C_b·V_b = Cₐ·VₐE et pH_E = 7.",
+      "pH initial = 14 + log C_b ; la courbe est décroissante avec un seul point d’inflexion."
+     ]
+    },
+    {
+     "h": "IV. Acide faible par base forte",
+     "lines": [
+      "Réaction : AH + OH⁻ → A⁻ + H₂O (totale).",
+      "Courbe : début curviligne, trois concavités, deux points d’inflexion : la demi-équivalence et l’équivalence.",
+      "Équivalence : Cₐ·Vₐ = C_b·V_bE ; la solution est basique (pH_E > 7) à cause de la base A⁻ ; indicateur : phénolphtaléine (8,2 – 10).",
+      "Demi-équivalence (V_b = V_bE/2) : [AH] = [A⁻] ⇒ pH = pKa : méthode pour mesurer le pKa.",
+      "Exemple : acide éthanoïque dosé par la soude : pH_E = 8,3 ; pH à la demi-équivalence = 4,8 = pKa."
+     ],
+     "fig": {
+      "page": 166,
+      "rect": [
+       0.09,
+       0.06,
+       0.9,
+       0.4
+      ],
+      "caption": "Dosage de l’acide éthanoïque par la soude : dispositif et courbe"
+     }
+    },
+    {
+     "h": "V. Base faible par acide fort",
+     "lines": [
+      "Réaction : B + H₃O⁺ → BH⁺ + H₂O.",
+      "À l’équivalence la solution est acide (pH_E < 7) à cause de BH⁺ ; indicateur : rouge de méthyle (4,2 – 6,3).",
+      "À la demi-équivalence : pH = pKa du couple BH⁺/B (ex. NH₄⁺/NH₃ : 9,2)."
+     ]
+    },
+    {
+     "h": "VI. Solution tampon",
+     "lines": [
+      "Mélange équimolaire d’un acide faible et de sa base conjuguée : son pH = pKa.",
+      "Son pH varie peu par ajout modéré d’un acide fort, d’une base forte ou par dilution.",
+      "Préparation : x mol d’acide faible + x mol de sa base conjuguée, ou y mol d’acide faible + y/2 mol de base forte (c’est le mélange à la demi-équivalence)."
+     ]
+    },
+    {
+     "h": "À retenir",
+     "lines": [
+      "Équivalence : Cₐ·Vₐ = C_b·V_bE.",
+      "Fort/fort : pH_E = 7 ; acide faible/base forte : pH_E > 7 ; base faible/acide fort : pH_E < 7.",
+      "Demi-équivalence : pH = pKa ; solution tampon : pH = pKa."
+     ]
+    },
+    {
+     "h": "Application 1",
+     "lines": [
+      "On dose 20 mL d’acide chlorhydrique par la soude à 0,05 mol·L⁻¹ ; l’équivalence est obtenue pour 16 mL. Calculer Cₐ et le pH initial.",
+      "Solution : Cₐ = C_b·V_bE/Vₐ = 0,05 × 16/20 = 0,04 mol·L⁻¹ ; pH₀ = −log 0,04 ≈ 1,4."
+     ]
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "On dose 10 mL d’un acide faible AH par la soude à 0,1 mol·L⁻¹ : V_bE = 12 mL et pH = 4,2 pour V_b = 6 mL. Trouver Cₐ et le pKa. Quel indicateur choisir ?",
+      "Solution : Cₐ = 0,1 × 12/10 = 0,12 mol·L⁻¹ ; 6 mL = V_bE/2 ⇒ pKa = 4,2 (acide benzoïque par exemple) ; pH_E > 7 : phénolphtaléine."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On veut préparer une solution tampon de pH = 4,8 avec l’acide éthanoïque (pKa = 4,8). On dispose de 0,02 mol d’acide. Quelle quantité de soude faut-il ajouter ?",
+      "Solution : il faut [CH₃COOH] = [CH₃COO⁻] : on ajoute 0,01 mol de soude (y/2) ; il se forme 0,01 mol de CH₃COO⁻ et il reste 0,01 mol de CH₃COOH ⇒ pH = pKa = 4,8."
+     ]
+    }
+   ],
+   "series": [
+    {
+     "k": "book",
+     "src": "p. 183, ex. 2",
+     "q": "On mélange 0,50 mol d’acide éthanoïque et 0,50 mol de propan-1-ol (ρ = 0,80 g/mL). Le contenu d’un erlenmeyer est dilué à 100 mL ; 5 mL sont titrés par la soude à 1 mol/L : Véq = 14,2 mL. 1) Volume d’alcool. 2) Constante de la réaction de titrage (pKa = 4,8). 3) Acide restant et ester formé.",
+     "a": "1) V = 0,50 × 60/0,80 = 37,5 mL.\n2) K = Ka/Ke = 10⁹·² : réaction totale.\n3) 5 mL contiennent 1,42 × 10⁻² mol d’acide ⇒ 0,284 mol dans l’erlenmeyer ; ester formé 0,216 mol."
+    },
+    {
+     "k": "book",
+     "src": "p. 184, ex. 3",
+     "q": "On mélange 36 g de propan-1-ol et 36 g d’acide éthanoïque (K = 4). 1) Quantités initiales. 2) Composition à l’équilibre. 3) Quantité X de propan-1-ol à ajouter pour obtenir 0,56 mol d’ester.",
+     "a": "1) 0,60 mol de chaque.\n2) Mélange équimolaire avec K = 4 : 2/3 d’estérification : 0,40 mol d’ester et d’eau, 0,20 mol d’acide et d’alcool.\n3) 0,56²/(0,04 × (0,04 + X)) = 4 ⇒ X ≈ 1,92 mol."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On dose 20 mL d’acide éthanoïque par la soude à 0,10 mol/L ; Véq = 16 mL. 1) Concentration de l’acide. 2) pH à la demi-équivalence. 3) Le pH à l’équivalence est-il égal, inférieur ou supérieur à 7 ? Indicateur adapté ?",
+     "a": "1) c = 0,10 × 16/20 = 0,080 mol/L.\n2) pH = pKa = 4,8.\n3) Supérieur à 7 (il reste des ions éthanoate, basiques) : la phénolphtaléine convient."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Qu’est-ce qu’une solution tampon ? Comment préparer 100 mL d’une solution tampon de pH 4,8 avec de l’acide éthanoïque et de l’éthanoate de sodium à 0,1 mol/L ?",
+     "a": "Une solution dont le pH varie peu par ajout modéré d’acide, de base ou par dilution. Il faut [CH₃COOH] = [CH₃COO⁻] : on mélange 50 mL de chaque solution."
+    },
+    {
+     "k": "int",
+     "src": "",
+     "q": "Pour contrôler un vinaigre « 6° » (6 g d’acide éthanoïque pour 100 g, ρ ≈ 1), on dilue 10 fois le vinaigre puis on dose 10 mL de la solution diluée par la soude à 0,10 mol/L ; Véq = 10 mL.\n1) Concentration de la solution diluée puis du vinaigre.\n2) Le vinaigre est-il conforme à l’étiquette ?",
+     "a": "1) c = 0,10 × 10/10 = 0,10 mol/L ; vinaigre : 1,0 mol/L, soit 60 g/L.\n2) 60 g/L correspond à 6 g pour 100 mL (≈ 100 g) : il est conforme."
+    }
+   ],
+   "book": "books/PC_7CD_CHI.pdf",
+   "bookTitle": "Chimie 7ème"
   }
  ],
  "level": "7D"
