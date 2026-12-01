@@ -126,7 +126,7 @@ def load_boards(name, lessons, pages):
             if f:
                 r = f["rect"]
                 assert 1 <= f["page"] <= pages and 0 <= r[0] < r[2] <= 1 and 0 <= r[1] < r[3] <= 1, f"{name}: رسم خاطئ في سبورة {t}"
-            apps += s["h"].startswith(("Application", "تطبيق", "Exercice d’application"))
+            apps += s["h"].startswith(("Application", "تطبيق", "Exercice d’application", "Practice"))
         assert apps >= 2, f"{name}: أقل من تطبيقين في سبورة {t}"
     return m.BOARDS
 
