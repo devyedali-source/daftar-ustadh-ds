@@ -44,115 +44,64 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment le testicule produit-il des millions de spermatozoïdes chaque jour ?"
+      "Un homme produit des millions de spermatozoïdes chaque jour pendant toute sa vie adulte. Où et comment sont-ils fabriqués ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Anatomie de l’appareil génital mâle",
      "lines": [
-      "L’appareil génital de l’homme comprend : les gonades (deux testicules ovoïdes de 4 à 5 cm logés dans les bourses), les voies génitales (épididymes, canal de 6 m pelotonné ; canaux déférents ; urètre commun au sperme et à l’urine), les glandes annexes (vésicules séminales, prostate, glandes de Cowper) qui produisent le liquide séminal (fructose, ions, pH favorable à la mobilité) et le pénis, formé de deux corps caverneux et d’un corps spongieux.",
-      "Le testicule est formé de tubes séminifères (0,2 mm de diamètre, 400 à 1 000 mm de long) ; entre les tubes, un tissu conjonctif contient des capillaires et les cellules interstitielles de Leydig.",
-      "Le testicule est une glande mixte.",
-      "La spermatogenèse est centripète : multiplication (mitoses des spermatogonies), accroissement (spermatocytes I), maturation ou méiose (spermatocytes II puis spermatides) et différenciation ou spermiogenèse (spermatides → spermatozoïdes).",
-      "Elle dure 74 ± 4 jours chez l’Homme ; une spermatogonie donne 32 spermatozoïdes (3 mitoses goniales puis méiose).",
-      "Les cellules de Sertoli assurent la cohésion du tube, coordonnent la spermatogenèse et nourrissent les cellules germinales.",
-      "Les spermatozoïdes deviennent mobiles et féconds lors de la traversée de l’épididyme (6 m en une douzaine de jours).",
-      "Le spermatozoïde (tête avec acrosome, pièce intermédiaire riche en mitochondries, flagelle) est haploïde : n = 23 chromosomes."
+      "Gonades : deux testicules (4 à 5 cm) logés dans les bourses (température plus basse que le corps).",
+      "Voies génitales : épididymes (canal pelotonné de 6 m, maturation des spermatozoïdes), canaux déférents, urètre (commun au sperme et à l’urine).",
+      "Glandes annexes : vésicules séminales, prostate, glandes de Cowper : liquide séminal (fructose, ions, pH favorable).",
+      "Pénis : deux corps caverneux et un corps spongieux (érection)."
      ]
     },
     {
-     "h": "Appareil génital de l’homme",
-     "lines": [],
-     "table": [
-      [
-       "Partie",
-       "Organes",
-       "Rôle"
-      ],
-      [
-       "Gonades",
-       "2 testicules dans les bourses",
-       "spermatozoïdes et testostérone"
-      ],
-      [
-       "Voies génitales",
-       "épididymes, canaux déférents, urètre",
-       "maturation, stockage, conduction"
-      ],
-      [
-       "Glandes annexes",
-       "vésicules séminales, prostate, Cowper",
-       "liquide séminal (fructose, pH)"
-      ],
-      [
-       "Organe copulateur",
-       "pénis (2 corps caverneux, 1 corps spongieux)",
-       "dépôt du sperme"
-      ]
+     "h": "II. Structure du testicule",
+     "lines": [
+      "Tubes séminifères (lieu de la spermatogenèse) entourés de tissu conjonctif.",
+      "Entre les tubes : cellules de Leydig (sécrètent la testostérone) et capillaires.",
+      "Dans la paroi des tubes : cellules de Sertoli (nourrissent et protègent les cellules germinales)."
      ]
     },
     {
-     "h": "Étapes de la spermatogenèse",
-     "lines": [],
-     "table": [
-      [
-       "Phase",
-       "Cellules",
-       "Division"
-      ],
-      [
-       "Multiplication",
-       "spermatogonies (2n)",
-       "mitoses"
-      ],
-      [
-       "Accroissement",
-       "spermatocytes I (2n)",
-       "—"
-      ],
-      [
-       "Maturation",
-       "spermatocytes II (n) → spermatides (n)",
-       "méiose"
-      ],
-      [
-       "Différenciation",
-       "spermatides → spermatozoïdes",
-       "spermiogenèse"
-      ]
+     "h": "III. La spermatogenèse",
+     "lines": [
+      "Se déroule de la périphérie vers la lumière du tube, de la puberté à la fin de la vie ; dure environ 74 jours.",
+      "Multiplication : spermatogonies (2n) par mitoses.",
+      "Accroissement : spermatocytes I (2n).",
+      "Maturation (méiose) : spermatocytes I → spermatocytes II (n) → spermatides (n).",
+      "Différenciation (spermiogenèse) : spermatide → spermatozoïde (tête avec noyau et acrosome, pièce intermédiaire riche en mitochondries, flagelle).",
+      "Un spermatocyte I donne 4 spermatozoïdes."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "La température plus basse des bourses favorise la spermatogenèse.",
-      "Production continue, émission discontinue : la queue de l’épididyme stocke les spermatozoïdes."
+      "Testicule : tubes séminifères (spermatozoïdes) + cellules de Leydig (testostérone).",
+      "Spermatogonie → spermatocyte I → spermatocyte II → spermatide → spermatozoïde.",
+      "Méiose : 2n → n."
      ]
     },
     {
-     "h": "À retenir",
+     "h": "Application 1",
      "lines": [
-      "Testicule : tubes séminifères + cellules de Leydig.",
-      "Spermatogenèse : multiplication, accroissement, méiose, spermiogenèse.",
-      "Durée : 74 ± 4 jours ; 32 spermatozoïdes par spermatogonie.",
-      "Sertoli : cohésion, coordination, nutrition.",
-      "Maturation et stockage dans l’épididyme."
+      "Combien de spermatozoïdes produisent 100 spermatocytes I ?",
+      "Solution : 100 × 4 = 400 spermatozoïdes."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 2",
      "lines": [
-      "Exemple 1 : Pourquoi les spermatocytes II sont-ils rares sur les coupes ?",
-      "→ Réponse : Parce que leur division en spermatides ne dure qu’environ 1 jour.",
-      "Exemple 2 : Quelles cellules du tube séminifère sont diploïdes ?",
-      "→ Réponse : Les spermatogonies et les spermatocytes I."
+      "Pourquoi les testicules sont-ils situés hors de l’abdomen ?",
+      "Solution : la spermatogenèse nécessite une température inférieure de 2 à 3 °C à celle du corps."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 3",
      "lines": [
-      "Combien de spermatozoïdes produit une spermatogonie souche après 3 mitoses et une méiose ?",
-      "→ Solution : 2³ = 8 spermatocytes I, chacun donne 4 spermatides : 8 × 4 = 32 spermatozoïdes."
+      "Quel est le rôle des mitochondries de la pièce intermédiaire du spermatozoïde ?",
+      "Solution : produire l’ATP nécessaire aux battements du flagelle (mobilité)."
      ]
     }
    ]
@@ -198,103 +147,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Qui commande le testicule et comment sa production reste-t-elle stable ?"
+      "Chez un homme castré, la barbe pousse moins et la voix change peu. Quelle substance produite par le testicule commande ces caractères ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Les hormones du testicule",
      "lines": [
-      "La testostérone, sécrétée par les cellules de Leydig, différencie les voies génitales mâles, développe les caractères sexuels primaires, fait apparaître et maintient les caractères sexuels secondaires et permet l’achèvement de la spermatogenèse.",
-      "Les cellules de Sertoli sécrètent l’AMH (inhibe la différenciation des voies génitales femelles) et l’inhibine (rétrocontrôle négatif sur l’hypophyse).",
-      "La castration provoque la régression des caractères sexuels secondaires, la stérilité et une hausse de FSH et LH ; l’ablation de l’antéhypophyse ou une lésion de l’hypothalamus provoque en plus l’atrophie des testicules.",
-      "L’hypothalamus sécrète la GnRH de façon pulsatile (une pulse toutes les 90 minutes) ; elle stimule l’antéhypophyse qui libère la LH et la FSH.",
-      "La LH agit sur les cellules de Leydig et stimule la sécrétion de testostérone ; la FSH agit sur les cellules de Sertoli (sécrétion d’ABP, indispensable à la réception de la testostérone) et active la spermatogenèse.",
-      "Les pulses de GnRH entraînent les pulses de LH qui entraînent ceux de la testostérone.",
-      "La testostérone exerce en permanence un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire (CHH), ce qui maintient son taux constant."
+      "Testostérone (cellules de Leydig) : différenciation des voies génitales mâles, développement des caractères sexuels primaires et secondaires (pilosité, voix, musculature), achèvement de la spermatogenèse.",
+      "Cellules de Sertoli : AMH (régression des voies génitales femelles chez l’embryon) et inhibine (freine la FSH).",
+      "Castration : régression des caractères sexuels secondaires, stérilité, hausse de FSH et LH."
      ]
     },
     {
-     "h": "Expériences",
-     "lines": [],
-     "table": [
-      [
-       "Expérience",
-       "Résultat",
-       "Conclusion"
-      ],
-      [
-       "Castration",
-       "régression des CSII, stérilité, FSH et LH ↑",
-       "le testicule maintient les CSII et freine le CHH"
-      ],
-      [
-       "Ablation de l’antéhypophyse",
-       "atrophie des testicules, FSH et LH ↓",
-       "l’hypophyse commande le testicule"
-      ],
-      [
-       "Lésion de l’hypothalamus",
-       "mêmes troubles ; extraits hypothalamiques : correction",
-       "l’hypothalamus commande l’hypophyse (GnRH)"
-      ]
-     ]
-    },
-    {
-     "h": "Action du CHH sur le testicule",
-     "lines": [],
-     "table": [
-      [
-       "Hormone",
-       "Origine",
-       "Rôle"
-      ],
-      [
-       "GnRH",
-       "hypothalamus",
-       "stimule la sécrétion de FSH et LH"
-      ],
-      [
-       "FSH",
-       "antéhypophyse",
-       "multiplication des gonies, sécrétion d’ABP"
-      ],
-      [
-       "LH (ICSH)",
-       "antéhypophyse",
-       "stimule la sécrétion de testostérone"
-      ]
-     ]
-    },
-    {
-     "h": "Remarque",
+     "h": "II. Contrôle par le complexe hypothalamo-hypophysaire",
      "lines": [
-      "(Correction : le tableau du manuel écrit pour la LH « stimule la sécrétion de LH » ; il faut lire « stimule la sécrétion de testostérone par les cellules de Leydig ».)"
+      "Hypothalamus : GnRH (pulsatile) → antéhypophyse : FSH et LH.",
+      "LH stimule les cellules de Leydig (testostérone).",
+      "FSH stimule les cellules de Sertoli et la spermatogenèse.",
+      "Ablation de l’hypophyse : atrophie des testicules."
+     ]
+    },
+    {
+     "h": "III. Rétrocontrôle négatif",
+     "lines": [
+      "La testostérone freine la sécrétion de GnRH et de LH ; l’inhibine freine la FSH.",
+      "Ce rétrocontrôle maintient un taux de testostérone à peu près constant."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Leydig → testostérone ; Sertoli → AMH, inhibine, ABP.",
-      "GnRH pulsatile → LH et FSH.",
-      "LH → Leydig → testostérone.",
-      "FSH → Sertoli → spermatogenèse.",
-      "Rétrocontrôle négatif de la testostérone et de l’inhibine."
+      "Leydig → testostérone ; Sertoli → inhibine, AMH.",
+      "GnRH → FSH, LH → testicule.",
+      "Testostérone et inhibine : rétrocontrôle négatif."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Que montre le décalage entre les pics de GnRH, de LH et de testostérone ?",
-      "→ Réponse : Une relation de causalité : GnRH → LH → testostérone.",
-      "Exemple 2 : Quelle hormone testiculaire freine surtout la FSH ?",
-      "→ Réponse : L’inhibine, sécrétée par les cellules de Sertoli."
+      "Pourquoi la castration augmente-t-elle les taux de FSH et LH ?",
+      "Solution : il n’y a plus de testostérone ni d’inhibine pour exercer le rétrocontrôle négatif."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Après castration, pourquoi les taux de FSH et LH augmentent-ils ?",
-      "→ Solution : La testostérone (et l’inhibine) ne freinent plus le CHH : le rétrocontrôle négatif est levé."
+      "Un homme sportif prend de fortes doses de testostérone. Que deviennent ses testicules ?",
+      "Solution : le rétrocontrôle négatif abaisse LH et FSH : les testicules s’atrophient et la spermatogenèse diminue."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle hormone hypophysaire agit sur les cellules de Leydig ?",
+      "Solution : la LH."
      ]
     }
    ]
@@ -340,87 +246,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi une femme naît-elle avec un stock d’ovocytes qui ne fait que diminuer ?"
+      "À la naissance, une fille possède déjà tous ses ovocytes, contrairement au garçon qui fabrique ses spermatozoïdes en continu. Comment se forment les gamètes femelles ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Anatomie",
      "lines": [
-      "L’appareil génital de la femme comprend deux ovaires (gonades), deux trompes de Fallope débutant par les pavillons (lieu de la fécondation), l’utérus (gestation), le vagin et la vulve, et des glandes annexes (Bartholin, glandes cervicales, utérines et mammaires).",
-      "L’ovaire est une glande mixte formée d’une zone corticale, qui contient les follicules à différents stades, et d’une zone médullaire riche en vaisseaux.",
-      "La folliculogenèse fait passer le follicule primordial (ovocyte I entouré de quelques cellules aplaties) au follicule primaire, puis secondaire ou plein (granulosa pluristratifiée, zone pellucide, thèques interne et externe), puis tertiaire ou cavitaire (antrum rempli de liquide folliculaire) et enfin au follicule mûr (de De Graaf).",
-      "L’ovogenèse commence pendant la vie embryonnaire : vers la 12e semaine, les ovogonies entrent en méiose et donnent des ovocytes I bloqués en prophase I.",
-      "Vers le 7e mois il y a environ 7 millions de follicules primordiaux, 2 millions à la naissance et environ 250 000 par ovaire après la puberté ; les autres dégénèrent (atrésie).",
-      "Juste avant l’ovulation, l’ovocyte I achève la première division (ovocyte II + 1er globule polaire) ; l’ovocyte II se bloque en métaphase II et ne termine la méiose qu’après la pénétration du spermatozoïde."
+      "Deux ovaires (gonades) ; deux trompes de Fallope commençant par les pavillons (lieu de la fécondation) ; l’utérus (gestation) ; le vagin ; la vulve.",
+      "Glandes annexes : glandes de Bartholin, glandes cervicales (glaire), glandes mammaires."
      ]
     },
     {
-     "h": "Comparaison",
-     "lines": [],
-     "table": [
-      [
-       "Phase",
-       "Spermatogenèse",
-       "Ovogenèse"
-      ],
-      [
-       "Multiplication",
-       "mitoses",
-       "mitoses"
-      ],
-      [
-       "Accroissement",
-       "faible",
-       "important"
-      ],
-      [
-       "Maturation",
-       "méiose continue (4 spermatides)",
-       "méiose bloquée en métaphase II"
-      ],
-      [
-       "Différenciation",
-       "importante",
-       "absente"
-      ]
-     ]
-    },
-    {
-     "h": "Folliculogenèse",
+     "h": "II. L’ovaire et la folliculogenèse",
      "lines": [
-      "Primordial → primaire → secondaire (granulosa, zone pellucide, thèques) → tertiaire (antrum) → follicule mûr → ovulation."
+      "Zone corticale (follicules) et zone médullaire (vaisseaux).",
+      "Follicule primordial (ovocyte I + cellules aplaties) → primaire → secondaire (granulosa pluristratifiée, zone pellucide, thèques) → cavitaire (antrum) → follicule mûr de De Graaf.",
+      "Après l’ovulation, le follicule devient corps jaune."
      ]
     },
     {
-     "h": "Évolution du stock",
+     "h": "III. L’ovogenèse",
      "lines": [
-      "7 millions (6e-7e mois fœtal) → 2 millions (naissance) → environ 250 000 par ovaire (puberté) → 0 vers 50 ans."
+      "Multiplication des ovogonies pendant la vie fœtale.",
+      "Les ovocytes I commencent la méiose et se bloquent en prophase I jusqu’à la puberté.",
+      "Avant l’ovulation : fin de la division I → ovocyte II + 1er globule polaire ; blocage en métaphase II.",
+      "La division II ne s’achève qu’en cas de fécondation (ovule + 2e globule polaire).",
+      "Un ovocyte I donne un seul gamète."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Ovaire : cortex (follicules) et médulla (vaisseaux).",
-      "Follicules : primordial, primaire, secondaire, tertiaire, mûr.",
-      "Ovocyte I bloqué en prophase I dès la vie fœtale.",
-      "Ovocyte II bloqué en métaphase II jusqu’à la fécondation.",
-      "L’atrésie est le destin normal des follicules."
+      "Ovaire : follicules → ovocyte ; corps jaune.",
+      "Ovocyte I bloqué en prophase I ; ovocyte II expulsé à l’ovulation.",
+      "Méiose achevée seulement si fécondation."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Où s’achève l’ovogenèse ?",
-      "→ Réponse : Hors de l’ovaire, dans la trompe, après la pénétration du spermatozoïde.",
-      "Exemple 2 : Quel rôle joue la zone pellucide ?",
-      "→ Réponse : Elle entoure l’ovocyte et porte les récepteurs qui reconnaissent les spermatozoïdes."
+      "Comparer le nombre de gamètes produits par un spermatocyte I et par un ovocyte I.",
+      "Solution : 4 spermatozoïdes contre 1 seul ovule (+ globules polaires)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Citer deux différences entre ovogenèse et spermatogenèse.",
-      "→ Solution : L’ovogenèse commence dès la vie fœtale, la spermatogenèse à la puberté ; la méiose de l’ovogenèse est bloquée et donne un seul gamète, celle de la spermatogenèse est continue et donne 4 spermatides."
+      "À quel stade se trouve le gamète femelle expulsé lors de l’ovulation ?",
+      "Solution : ovocyte II bloqué en métaphase II."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Où se produit la fécondation ?",
+      "Solution : dans le tiers supérieur de la trompe (ampoule)."
      ]
     }
    ]
@@ -466,87 +346,62 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi la température du matin monte-t-elle au milieu du cycle ?"
+      "Les règles reviennent environ tous les 28 jours. Que se passe-t-il dans l’ovaire et dans l’utérus pendant ce cycle ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Le cycle ovarien",
      "lines": [
-      "Le cycle sexuel dure en moyenne 28 jours et commence par les règles.",
-      "Le cycle ovarien comprend la phase folliculaire (un seul follicule devient mûr, les autres s’atrésient), l’ovulation vers le 14e jour (éclatement du follicule mûr et expulsion de l’ovocyte II entouré de la corona radiata, 14 jours avant la fin du cycle) et la phase lutéinique (le corps jaune se forme, atteint son maximum vers le 21e jour puis régresse en corps blanc).",
-      "Les œstrogènes sont faibles au début du cycle, présentent un pic à la veille de l’ovulation puis un second sommet plus discret au milieu de la phase lutéinique ; la progestérone, produite par le corps jaune, débute à l’ovulation et atteint son maximum au milieu de la phase lutéinique.",
-      "L’endomètre passe par la phase menstruelle (desquamation et saignement), la phase proliférative (sous l’effet de l’œstradiol) et la phase sécrétoire (épaississement jusqu’à 7-8 mm, glandes sinueuses à glycogène, artères spiralées : dentelle utérine).",
-      "La glaire cervicale devient abondante, filante et à mailles larges sous l’effet des œstrogènes au moment de l’ovulation ; la progestérone la rend épaisse.",
-      "La température reste un peu au-dessous de 37 °C en phase folliculaire et dépasse 37 °C en phase lutéale grâce à l’effet hyperthermisant de la progestérone."
+      "Phase folliculaire (J1 à J14) : croissance des follicules ; un seul devient mûr, les autres dégénèrent.",
+      "Ovulation (vers J14) : le follicule mûr éclate et libère l’ovocyte II ; elle a lieu 14 jours avant la fin du cycle.",
+      "Phase lutéinique (J14 à J28) : le follicule rompu devient corps jaune (maximum vers J21) puis régresse en l’absence de fécondation."
      ]
     },
     {
-     "h": "Les cycles",
-     "lines": [],
-     "table": [
-      [
-       "Organe",
-       "Phase folliculaire",
-       "Phase lutéale"
-      ],
-      [
-       "Ovaire",
-       "croissance d’un follicule",
-       "corps jaune"
-      ],
-      [
-       "Hormones",
-       "œstrogènes ↑ (pic avant J14)",
-       "progestérone + œstrogènes"
-      ],
-      [
-       "Endomètre",
-       "prolifération",
-       "dentelle utérine (sécrétion)"
-      ],
-      [
-       "Glaire",
-       "abondante, filante à l’ovulation",
-       "épaisse, peu abondante"
-      ],
-      [
-       "Température",
-       "< 37 °C",
-       "> 37 °C"
-      ]
-     ]
-    },
-    {
-     "h": "Rôles des hormones ovariennes",
+     "h": "II. Les hormones ovariennes",
      "lines": [
-      "Œstradiol : développe les caractères sexuels et l’endomètre, rend la glaire filante (hormone de la femme).",
-      "Progestérone : prépare le nid utérin, hyperthermie, inhibe le myomètre (hormone de la mère)."
+      "Œstrogènes (follicule) : faibles au début, pic juste avant l’ovulation, second sommet en phase lutéinique.",
+      "Progestérone (corps jaune) : seulement en phase lutéinique, maximum vers J21.",
+      "En fin de cycle, chute des deux hormones → règles."
+     ]
+    },
+    {
+     "h": "III. Le cycle utérin et autres modifications",
+     "lines": [
+      "Menstruation (J1 à J5) : élimination de la muqueuse utérine.",
+      "Phase proliférative : l’endomètre s’épaissit (œstrogènes).",
+      "Phase sécrétoire : glandes en tube de dentelle, dentelle utérine prête pour la nidation (progestérone).",
+      "Glaire cervicale : fluide et perméable à l’ovulation, épaisse ensuite.",
+      "Température : augmente de 0,3 à 0,5 °C après l’ovulation (progestérone)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Cycle ovarien : folliculaire, ovulation (J14), lutéinique.",
-      "Œstrogènes : pic avant l’ovulation ; progestérone : phase lutéale.",
-      "Endomètre : menstruelle, proliférative, sécrétoire (dentelle).",
-      "Glaire filante à l’ovulation (œstrogènes).",
-      "Hyperthermie de la phase lutéale (progestérone)."
+      "Phase folliculaire → ovulation (J14) → phase lutéinique.",
+      "Œstrogènes : follicule ; progestérone : corps jaune.",
+      "Chute hormonale → règles."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Que devient le follicule après l’ovulation ?",
-      "→ Réponse : Il se transforme en corps jaune qui sécrète progestérone et œstrogènes.",
-      "Exemple 2 : Pourquoi les règles surviennent-elles en fin de cycle ?",
-      "→ Réponse : La régression du corps jaune fait chuter les hormones ovariennes et l’endomètre se désagrège."
+      "Une femme a des cycles de 32 jours. À quel jour ovule-t-elle ?",
+      "Solution : 32 − 14 = J18."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Une courbe de température montre une hausse au 16e jour. Que peut-on en déduire ?",
-      "→ Solution : L’ovulation a eu lieu vers le 16e jour : la hausse est due à la progestérone du corps jaune."
+      "Pourquoi la température augmente-t-elle après l’ovulation ?",
+      "Solution : sous l’effet de la progestérone sécrétée par le corps jaune."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi les règles apparaissent-elles à la fin du cycle ?",
+      "Solution : le corps jaune régresse ; la chute des œstrogènes et de la progestérone provoque la destruction de l’endomètre."
      ]
     }
    ]
@@ -592,87 +447,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Qu’est-ce qui déclenche le pic de LH du 14e jour ?"
+      "Pourquoi les cycles de l’ovaire et de l’utérus sont-ils parfaitement synchronisés ? Qui commande l’ovaire ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Le complexe hypothalamo-hypophysaire",
      "lines": [
-      "L’hypothalamus sécrète la GnRH, libérée dans le système porte hypothalamo-hypophysaire ; l’antéhypophyse libère la FSH et la LH ; la posthypophyse libère l’ocytocine et l’ADH.",
-      "L’hypophysectomie d’une ratte pubère atrophie les ovaires et l’utérus ; la greffe d’hypophyse ou des injections d’extraits les restaurent ; chez une ratte hypophysectomisée et ovariectomisée, les extraits hypophysaires n’agissent pas sur l’utérus : l’hypophyse agit sur l’utérus par l’intermédiaire des ovaires.",
-      "La FSH stimule la croissance des follicules ; le pic de LH, accompagné d’une hausse de FSH, déclenche l’ovulation et la transformation du follicule en corps jaune.",
-      "L’ovariectomie fait monter FSH et LH.",
-      "De faibles doses d’œstradiol pendant longtemps les diminuent (rétrocontrôle négatif) ; une forte dose d’œstradiol en peu de temps provoque un pic de LH (rétrocontrôle positif) ; œstradiol et progestérone à fortes doses maintiennent LH et FSH à un taux faible.",
-      "En phase lutéale, la progestérone ralentit les pulses de GnRH ; en fin de cycle, la chute des hormones ovariennes lève le freinage et un nouveau cycle commence.",
-      "Les chocs émotionnels peuvent modifier ce fonctionnement."
+      "Hypothalamus : GnRH déversée dans le système porte vers l’antéhypophyse.",
+      "Antéhypophyse : FSH et LH ; posthypophyse : ocytocine et ADH.",
+      "Hypophysectomie d’une ratte : atrophie des ovaires et de l’utérus ; greffe d’hypophyse : restauration.",
+      "L’hypophyse agit sur l’utérus par l’intermédiaire des ovaires."
      ]
     },
     {
-     "h": "Synthèse des expériences",
-     "lines": [],
-     "table": [
-      [
-       "Expérience",
-       "Résultat",
-       "Interprétation"
-      ],
-      [
-       "Ablation de l’utérus",
-       "cycle ovarien normal",
-       "l’utérus ne contrôle pas l’ovaire"
-      ],
-      [
-       "Ablation des ovaires",
-       "arrêt du cycle utérin",
-       "l’ovaire contrôle l’utérus"
-      ],
-      [
-       "Greffe sous-cutanée d’un fragment d’utérus",
-       "il suit le cycle de l’utérus en place",
-       "contrôle à distance par voie sanguine"
-      ],
-      [
-       "Œstradiol à faible dose",
-       "FSH et LH ↓",
-       "rétrocontrôle négatif"
-      ],
-      [
-       "Forte dose d’œstradiol",
-       "pic de LH",
-       "rétrocontrôle positif"
-      ]
-     ]
-    },
-    {
-     "h": "Remarque",
+     "h": "II. Action des gonadostimulines",
      "lines": [
-      "(Correction : dans le tableau de synthèse le manuel écrit « greffe d’un fragment de l’ovaire » ; pour que le fragment subisse les mêmes transformations que l’utérus en place, il s’agit d’un fragment d’utérus.)"
+      "FSH : croissance des follicules et sécrétion d’œstrogènes.",
+      "Pic de LH (avec hausse de FSH) : déclenche l’ovulation (environ 36 h après).",
+      "LH : formation et entretien du corps jaune."
+     ]
+    },
+    {
+     "h": "III. Rétrocontrôles",
+     "lines": [
+      "Œstrogènes à faible dose et progestérone : rétrocontrôle négatif sur l’hypothalamus et l’hypophyse.",
+      "Œstrogènes à forte dose (pic préovulatoire) : rétrocontrôle positif → pic de LH → ovulation.",
+      "En phase lutéinique, le rétrocontrôle négatif bloque le développement de nouveaux follicules."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "GnRH → FSH et LH → ovaire → utérus.",
-      "FSH : croissance folliculaire ; pic de LH : ovulation.",
-      "Œstradiol faible : rétrocontrôle négatif.",
-      "Œstradiol élevé (avant J14) : rétrocontrôle positif → pic de LH.",
-      "Progestérone : rétrocontrôle toujours négatif."
+      "GnRH → FSH, LH → ovaire → œstrogènes, progestérone → utérus.",
+      "Pic d’œstrogènes → rétrocontrôle positif → pic de LH → ovulation.",
+      "Progestérone : rétrocontrôle négatif."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle partie de l’hypophyse libère FSH et LH ?",
-      "→ Réponse : L’antéhypophyse (adénohypophyse).",
-      "Exemple 2 : Quel est le rôle de la progestérone sur le CHH ?",
-      "→ Réponse : Elle exerce toujours un rétrocontrôle négatif : elle ralentit les pulses de GnRH."
+      "Que se passe-t-il chez une ratte hypophysectomisée et ovariectomisée à qui l’on injecte des extraits d’hypophyse ?",
+      "Solution : l’utérus ne se développe pas : l’hypophyse agit sur l’utérus par l’intermédiaire des ovaires."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi une ratte ovariectomisée a-t-elle des taux élevés de FSH et LH ?",
-      "→ Solution : Il n’y a plus d’œstradiol ni de progestérone pour freiner le CHH."
+      "Quelle hormone déclenche l’ovulation ?",
+      "Solution : le pic de LH."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi aucun nouveau follicule ne mûrit pendant la phase lutéinique ?",
+      "Solution : œstrogènes et progestérone exercent un rétrocontrôle négatif : FSH et LH restent basses."
      ]
     }
    ]
@@ -718,70 +547,55 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi un seul spermatozoïde sur des millions féconde-t-il l’ovocyte ?"
+      "Sur 300 millions de spermatozoïdes déposés, quelques centaines seulement atteignent l’ovocyte et un seul le féconde. Quelles sont les étapes de la fécondation ?"
      ]
     },
     {
-     "h": "Étapes",
+     "h": "I. Conditions",
      "lines": [
-      "1) Remontée et capacitation des spermatozoïdes.",
-      "2) Traversée de la corona radiata et fixation sur la zone pellucide (ZP3).",
-      "3) Réaction acrosomique et fusion des membranes.",
-      "4) Blocage de la polyspermie (dépolarisation, réaction corticale).",
-      "5) Fin de la méiose, 2e globule polaire.",
-      "6) Pronucléus, réplication, caryogamie → zygote."
+      "Lieu : tiers supérieur de la trompe.",
+      "Période fécondante : 3 à 4 jours avant l’ovulation (survie des spermatozoïdes) et 24 h après (survie de l’ovocyte).",
+      "La glaire cervicale filtre les spermatozoïdes (1 à 2 % passent) ; ils subissent la capacitation dans les voies génitales femelles."
      ]
     },
     {
-     "h": "Quantité d’ADN",
-     "lines": [],
-     "table": [
-      [
-       "Étape",
-       "Contenu nucléaire"
-      ],
-      [
-       "Ovocyte II",
-       "n chromosomes dupliqués"
-      ],
-      [
-       "Entrée du spermatozoïde",
-       "+ n chromosomes simples"
-      ],
-      [
-       "Expulsion du GP II",
-       "– n chromosomes simples"
-      ],
-      [
-       "Zygote",
-       "2n simples puis 2n dupliqués"
-      ]
+     "h": "II. Étapes",
+     "lines": [
+      "Traversée de la corona radiata.",
+      "Reconnaissance entre protéines du spermatozoïde et récepteurs de la zone pellucide (ZP3) → réaction acrosomique (enzymes).",
+      "Fusion des membranes ; un seul spermatozoïde pénètre.",
+      "Réaction corticale : exocytose des granules corticaux → durcissement de la zone pellucide : blocage de la polyspermie.",
+      "Activation de l’ovocyte II : fin de la méiose (2e globule polaire).",
+      "Formation des pronucléi mâle et femelle, réplication, puis caryogamie : zygote 2n."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Lieu : tiers supérieur de la trompe.",
-      "Reconnaissance ZP3 – spermatozoïde.",
-      "Réaction acrosomique (acrosine, Ca²⁺).",
-      "Dépolarisation + réaction corticale : monospermie.",
-      "Caryogamie : zygote 2n."
+      "Fécondation : dans la trompe.",
+      "Réaction acrosomique puis réaction corticale (anti-polyspermie).",
+      "Pronucléi → zygote 2n."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Combien de jours dure la période de fécondabilité dans un cycle de 28 jours ?",
-      "→ Réponse : Environ 5 jours.",
-      "Exemple 2 : Quel est le rôle de l’acrosine ?",
-      "→ Réponse : Hydrolyser la zone pellucide pour permettre au spermatozoïde de la traverser."
+      "Un rapport a lieu 6 jours avant l’ovulation. Peut-il être fécondant ? Pourquoi ?",
+      "Solution : non, en général : les spermatozoïdes ne survivent que 3 à 4 jours."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "La quantité d’ADN double dans les pronucléus avant la caryogamie. Pourquoi ?",
-      "→ Solution : Les chromosomes se répliquent pour que le zygote soit prêt à sa première mitose (2n chromosomes dupliqués)."
+      "Quel est le rôle de la réaction corticale ?",
+      "Solution : empêcher l’entrée d’autres spermatozoïdes (polyspermie)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quand l’ovocyte achève-t-il sa méiose ?",
+      "Solution : après la pénétration du spermatozoïde (expulsion du 2e globule polaire)."
      ]
     }
    ]
@@ -827,89 +641,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi les règles ne reviennent-elles pas pendant la grossesse ?"
+      "Un test de grossesse détecte une hormone dans l’urine dès les premiers jours. Quelle est cette hormone et comment la grossesse est-elle maintenue ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Début du développement et nidation",
      "lines": [
-      "Le zygote se segmente pendant sa descente dans la trompe : il atteint l’utérus vers le 4e jour au stade morula, devient blastocyste (trophoblaste, bouton embryonnaire, blastocœle) et s’implante dans l’endomètre vers le 7e jour : c’est la nidation.",
-      "Le trophoblaste sécrète l’HCG, dont l’action ressemble à celle de la LH : elle maintient le corps jaune, qui continue à produire œstrogènes et progestérone ; le placenta prend le relais vers la 11e semaine.",
-      "Ces hormones bloquent les cycles par rétrocontrôle négatif sur le CHH.",
-      "Le placenta assure les échanges (10 à 14 m² de surface) entre les sangs maternel et fœtal, qui restent séparés ; il peut laisser passer certains microbes (rubéole, toxoplasme, VIH).",
-      "Au terme, le fœtus mûr sécrète du cortisol, qui diminue la progestérone et augmente l’œstradiol : le myomètre reprend ses contractions ; l’ocytocine de la posthypophyse et les prostaglandines les amplifient (les contractions stimulent la sécrétion d’ocytocine).",
-      "L’accouchement comprend la dilatation du col, la rupture de la poche des eaux, l’expulsion du fœtus puis la délivrance du placenta.",
-      "Après la naissance, la prolactine de l’antéhypophyse déclenche la sécrétion de lait (colostrum les premiers jours) ; la succion du mamelon entretient la lactation par un réflexe neuro-hormonal qui lève l’inhibition hypothalamique de la prolactine, et l’ocytocine provoque l’éjection du lait."
+      "Segmentation du zygote dans la trompe ; morula vers J4 ; blastocyste (trophoblaste, bouton embryonnaire).",
+      "Nidation : implantation dans l’endomètre vers J7."
      ]
     },
     {
-     "h": "De l’œuf à l’embryon",
-     "lines": [],
-     "table": [
-      [
-       "Jour",
-       "Stade",
-       "Lieu"
-      ],
-      [
-       "0",
-       "zygote",
-       "tiers supérieur de la trompe"
-      ],
-      [
-       "≈ 4",
-       "morula",
-       "entrée de l’utérus"
-      ],
-      [
-       "5-6",
-       "blastocyste",
-       "cavité utérine"
-      ],
-      [
-       "≈ 7",
-       "nidation",
-       "endomètre"
-      ]
-     ]
-    },
-    {
-     "h": "Hormones de la gestation",
+     "h": "II. Maintien de la gestation",
      "lines": [
-      "HCG (trophoblaste) → corps jaune → œstrogènes + progestérone.",
-      "À partir de la 11e semaine : le placenta sécrète progestérone et œstrogènes."
+      "Le trophoblaste sécrète l’HCG (action proche de la LH) : maintient le corps jaune, qui continue à produire œstrogènes et progestérone.",
+      "Le placenta prend le relais vers la 11e semaine.",
+      "Ces hormones bloquent les cycles (rétrocontrôle négatif).",
+      "Placenta : échanges entre sang maternel et fœtal (O₂, nutriments, déchets) sans mélange ; barrière partielle (laisse passer alcool, drogues, certains virus)."
      ]
     },
     {
-     "h": "Lactation (expériences)",
+     "h": "III. Parturition et lactation",
      "lines": [
-      "Hypophysectomie → chute du lait ; section de la tige pituitaire → lait surabondant ; un extrait d’hypothalamus réduit la synthèse de prolactine : l’hypothalamus freine la prolactine."
+      "Accouchement : chute de la progestérone, contractions de l’utérus stimulées par l’ocytocine (réflexe neuro-hormonal) ; dilatation, expulsion, délivrance.",
+      "Lactation : prolactine (production du lait) et ocytocine (éjection) stimulées par la tétée."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Morula (J4), blastocyste, nidation (J7).",
-      "HCG → maintien du corps jaune.",
-      "Placenta : échanges et hormones dès la 11e semaine.",
-      "Cortisol fœtal → ocytocine et prostaglandines → accouchement.",
-      "Prolactine : sécrétion ; succion : entretien ; ocytocine : éjection."
+      "HCG → maintien du corps jaune ; test de grossesse.",
+      "Placenta : échanges et hormones.",
+      "Ocytocine : contractions et éjection du lait ; prolactine : sécrétion du lait."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle hormone inhibe les contractions de l’utérus pendant la grossesse ?",
-      "→ Réponse : La progestérone.",
-      "Exemple 2 : Que se passe-t-il si les tétées sont supprimées ?",
-      "→ Réponse : La production de lait diminue, car la succion entretient la sécrétion de prolactine."
+      "Pourquoi les règles ne surviennent-elles pas pendant la grossesse ?",
+      "Solution : l’HCG maintient le corps jaune puis le placenta sécrète progestérone et œstrogènes : l’endomètre est conservé."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi détecte-t-on la grossesse par la recherche d’HCG dans l’urine ?",
-      "→ Solution : Parce que l’HCG est sécrétée uniquement par le trophoblaste de l’embryon dès la nidation."
+      "Pourquoi une femme enceinte doit-elle éviter l’alcool ?",
+      "Solution : il traverse le placenta et peut nuire au développement du fœtus."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle de la tétée dans la lactation ?",
+      "Solution : elle stimule par voie nerveuse la sécrétion de prolactine et d’ocytocine."
      ]
     }
    ]
@@ -955,76 +739,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment les connaissances sur les hormones permettent-elles d’aider les couples ?"
+      "Comment un couple peut-il choisir le moment d’avoir un enfant, ou être aidé s’il n’y parvient pas ?"
      ]
     },
     {
-     "h": "Méthodes",
-     "lines": [],
-     "table": [
-      [
-       "Méthode",
-       "Niveau d’action"
-      ],
-      [
-       "Pilule combinée",
-       "CHH (pas d’ovulation), glaire, endomètre"
-      ],
-      [
-       "Préservatif, diaphragme",
-       "empêchent la rencontre des gamètes"
-      ],
-      [
-       "Stérilet",
-       "empêche la nidation"
-      ],
-      [
-       "RU486 + prostaglandines",
-       "contragestion (élimination de l’embryon)"
-      ]
-     ]
-    },
-    {
-     "h": "Étapes de la FIVETE",
+     "h": "I. Contraception (empêcher la conception)",
      "lines": [
-      "1) Analogue de GnRH puis FSH, puis LH ou HCG.",
-      "2) Ponction des ovocytes.",
-      "3) Préparation et capacitation des spermatozoïdes.",
-      "4) Fécondation in vitro.",
-      "5) Culture jusqu’à 2-4 cellules.",
-      "6) Transfert des embryons dans l’utérus."
+      "Méthodes naturelles (températures) : peu sûres.",
+      "Préservatif masculin : contraceptif et protection contre les IST (SIDA).",
+      "Diaphragme + spermicide.",
+      "Pilule combinée (œstrogène + progestatif) : rétrocontrôle négatif permanent → FSH et LH basses, pas de pic de LH, pas d’ovulation ; glaire épaisse, endomètre peu favorable.",
+      "Dispositif intra-utérin (stérilet) : empêche la nidation."
      ]
     },
     {
-     "h": "Remarque",
+     "h": "II. Contragestion (empêcher la gestation)",
      "lines": [
-      "(Correction : le manuel écrit « le préservatif féminin ou diaphragme » ; ce sont deux moyens différents : le diaphragme est une coupelle placée devant le col de l’utérus, le préservatif féminin une gaine placée dans le vagin.)"
+      "Pilule du lendemain (forte dose de progestatif).",
+      "Antiprogestérone (RU 486)."
+     ]
+    },
+    {
+     "h": "III. Aide à la procréation",
+     "lines": [
+      "Causes d’infertilité : trompes bouchées, absence d’ovulation, spermatozoïdes peu nombreux ou peu mobiles.",
+      "Stimulation ovarienne, insémination artificielle, fécondation in vitro avec transfert d’embryon (FIVETE), ICSI."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Contraception ≠ contragestion.",
-      "Pilule combinée : rétrocontrôle négatif → pas d’ovulation.",
-      "RU486 : anti-progestérone.",
-      "FIVETE : 6 étapes.",
-      "Échographie et amniocentèse."
+      "Pilule : rétrocontrôle négatif → pas d’ovulation.",
+      "Préservatif : seul moyen qui protège aussi des IST.",
+      "FIVETE : fécondation hors du corps puis transfert."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi la FSH est-elle injectée pendant plusieurs jours lors d’une FIVETE ?",
-      "→ Réponse : Pour faire croître et mûrir plusieurs follicules à la fois.",
-      "Exemple 2 : Quel examen permet d’établir le caryotype du fœtus ?",
-      "→ Réponse : L’amniocentèse (cellules fœtales du liquide amniotique)."
+      "Expliquer pourquoi la pilule combinée empêche l’ovulation.",
+      "Solution : les hormones de synthèse exercent un rétrocontrôle négatif : pas de pic de LH, donc pas d’ovulation."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi les règles surviennent-elles pendant les 7 jours d’arrêt de la pilule ?",
-      "→ Solution : L’arrêt de la prise fait chuter les hormones de synthèse : l’endomètre n’est plus maintenu et se désagrège."
+      "Quelle méthode utiliser pour éviter à la fois la grossesse et les IST ?",
+      "Solution : le préservatif."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pour une femme dont les trompes sont bouchées, quelle technique proposer ?",
+      "Solution : la fécondation in vitro avec transfert d’embryon."
      ]
     }
    ],
@@ -1114,112 +882,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Où se forment les gamètes d’une plante à fleurs ?"
+      "Le palmier dattier mâle ne donne pas de dattes, mais il est indispensable à la récolte. Quel est le rôle de la fleur dans la reproduction ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Organisation de la fleur",
      "lines": [
-      "Les fleurs peuvent être monosexuées (mâles ou femelles, comme chez le palmier dattier) ou bisexuées.",
-      "Une fleur complète comprend, insérés sur le réceptacle, de l’extérieur vers l’intérieur : le calice (sépales) et la corolle (pétales), qui forment le périanthe protecteur ; l’androcée, ensemble des étamines (filet + anthère où se forme le pollen) ; le gynécée ou pistil, ensemble des carpelles (stigmate, style, ovaire contenant les ovules).",
-      "L’anthère jeune montre quatre sacs polliniques avec l’assise mécanique, les assises nourricières et les cellules-mères du pollen ; dans l’anthère mûre le pollen est formé et l’assise mécanique est prête à s’ouvrir (déhiscence).",
-      "Microsporogenèse : chaque cellule-mère (2n) subit une méiose et donne une tétrade de quatre microspores (n) ; chaque microspore subit une mitose et donne le grain de pollen, gamétophyte mâle, formé d’une cellule végétative et d’une cellule reproductrice qui se divisera en deux gamètes mâles ; il est entouré de l’intine et de l’exine percée de pores.",
-      "L’ovule (funicule, hile, chalaze, deux téguments, micropyle, nucelle) peut être droit, recourbé ou renversé (le plus répandu).",
-      "Macrosporogenèse : la cellule-mère du sac embryonnaire subit une méiose ; trois macrospores dégénèrent ; la macrospore restante subit trois mitoses (8 noyaux) et donne le sac embryonnaire à 7 cellules (oosphère et deux synergides au micropyle, trois antipodes, cellule centrale à deux noyaux polaires) : c’est le gamétophyte femelle."
+      "Fleurs bisexuées (hermaphrodites) ou monosexuées (palmier dattier : pieds mâles et pieds femelles).",
+      "Sur le réceptacle, de l’extérieur vers l’intérieur : calice (sépales), corolle (pétales) = périanthe ; androcée (étamines = filet + anthère) ; gynécée ou pistil (carpelles : stigmate, style, ovaire avec ovules).",
+      "Formule florale et diagramme floral résument l’organisation."
      ]
     },
     {
-     "h": "Organisation de la fleur",
-     "lines": [],
-     "table": [
-      [
-       "Verticille",
-       "Pièces",
-       "Rôle"
-      ],
-      [
-       "Calice",
-       "sépales",
-       "protection"
-      ],
-      [
-       "Corolle",
-       "pétales",
-       "protection, attraction"
-      ],
-      [
-       "Androcée",
-       "étamines (filet, anthère)",
-       "pollen"
-      ],
-      [
-       "Gynécée (pistil)",
-       "carpelles (stigmate, style, ovaire)",
-       "ovules"
-      ]
-     ]
-    },
-    {
-     "h": "Formation des gamétophytes",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "Mâle",
-       "Femelle"
-      ],
-      [
-       "Lieu",
-       "sac pollinique",
-       "nucelle de l’ovule"
-      ],
-      [
-       "Méiose",
-       "4 microspores fertiles",
-       "1 macrospore fertile sur 4"
-      ],
-      [
-       "Mitoses",
-       "1 (+1 pour les gamètes)",
-       "3"
-      ],
-      [
-       "Gamétophyte",
-       "grain de pollen",
-       "sac embryonnaire"
-      ]
-     ]
-    },
-    {
-     "h": "Remarque",
+     "h": "II. Formation des grains de pollen",
      "lines": [
-      "(Correction : le manuel écrit « le carpelle est formé de trois parties : le style, l’ovaire, l’ovule et le stigmate » ; les trois parties sont le stigmate, le style et l’ovaire, qui contient les ovules.)"
+      "Anthère : 4 sacs polliniques ; cellules-mères (2n) → méiose → tétrades de microspores (n).",
+      "Chaque microspore → grain de pollen à 2 cellules : cellule végétative et cellule reproductrice (qui donnera 2 gamètes mâles).",
+      "Paroi : exine (externe) et intine (interne)."
+     ]
+    },
+    {
+     "h": "III. Formation du sac embryonnaire",
+     "lines": [
+      "Ovule : téguments, micropyle, nucelle.",
+      "Cellule-mère (2n) → méiose → 4 cellules dont 1 seule survit (macrospore n).",
+      "3 mitoses → sac embryonnaire à 7 cellules et 8 noyaux : oosphère (gamète femelle) + 2 synergides, 2 noyaux polaires (cellule centrale), 3 antipodes."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Fleur : calice, corolle, androcée, gynécée.",
-      "Étamine = filet + anthère ; carpelle = stigmate + style + ovaire.",
-      "Pollen : méiose puis mitose (gamétophyte mâle).",
-      "Sac embryonnaire : méiose puis 3 mitoses (8 noyaux, 7 cellules).",
-      "Oosphère = gamète femelle."
+      "Étamine → pollen (gamètes mâles) ; pistil → ovule (sac embryonnaire, oosphère).",
+      "Méiose dans l’anthère et dans l’ovule.",
+      "Sac embryonnaire : 8 noyaux."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce qu’une plante dioïque ?",
-      "→ Réponse : Une plante dont les fleurs mâles et les fleurs femelles sont portées par des pieds différents (palmier dattier).",
-      "Exemple 2 : Quel type d’ovule est le plus répandu ?",
-      "→ Réponse : L’ovule renversé (anatrope), avec un raphé."
+      "Pourquoi plante-t-on quelques palmiers mâles dans une palmeraie ?",
+      "Solution : le palmier est dioïque : le pollen des pieds mâles est nécessaire pour féconder les fleurs femelles."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Combien de grains de pollen donne une cellule-mère du pollen ?",
-      "→ Solution : Quatre : la méiose donne une tétrade de quatre microspores, chacune devenant un grain de pollen."
+      "Combien de noyaux contient le sac embryonnaire et combien de mitoses le forment ?",
+      "Solution : 8 noyaux, issus de 3 mitoses successives de la macrospore."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Une cellule-mère du pollen a 2n = 14. Combien de chromosomes dans un grain de pollen ?",
+      "Solution : n = 7."
      ]
     }
    ]
@@ -1265,74 +981,62 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi parle-t-on de « double » fécondation chez les plantes à fleurs ?"
+      "Une fleur de haricot devient une gousse remplie de graines. Que s’est-il passé entre la fleur et le fruit ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. La pollinisation",
      "lines": [
-      "La pollinisation est le transport du pollen d’une anthère jusqu’au stigmate.",
-      "Elle est directe (autogamie) sur la même fleur hermaphrodite, ou croisée (allogamie) quand le pollen vient d’une autre fleur, obligatoire pour les fleurs unisexuées (plante monoïque ou dioïque) ; le vent et les insectes transportent le pollen.",
-      "Sur le stigmate, le grain de pollen se réhydrate et germe : l’intine sort par un pore et forme le tube pollinique, dirigé par le noyau végétatif, qui progresse dans le style jusqu’au micropyle de l’ovule.",
-      "Le tube pénètre entre l’oosphère et une synergide et libère deux gamètes mâles.",
-      "L’un féconde l’oosphère et donne l’œuf principal (2n), à l’origine de l’embryon ; l’autre s’unit aux deux noyaux polaires et donne l’œuf accessoire triploïde (3n), à l’origine de l’albumen, tissu de réserves.",
-      "Les synergides et les antipodes dégénèrent.",
-      "L’ovule devient la graine (embryon avec radicule, tigelle, gemmule et un ou deux cotylédons ; albumen ; téguments durcis) et la paroi de l’ovaire devient le fruit ; sépales, pétales et étamines se fanent."
+      "Transport du pollen de l’anthère au stigmate.",
+      "Directe (autogamie) : même fleur ; croisée (allogamie) : autre fleur, obligatoire chez les plantes à fleurs unisexuées.",
+      "Agents : vent (anémogamie), insectes (entomogamie), homme (pollinisation artificielle du palmier)."
      ]
     },
     {
-     "h": "Double fécondation",
-     "lines": [],
-     "table": [
-      [
-       "Union",
-       "Produit",
-       "Devenir"
-      ],
-      [
-       "gamète mâle + oosphère (n + n)",
-       "œuf principal (2n)",
-       "embryon"
-      ],
-      [
-       "gamète mâle + 2 noyaux polaires (n + 2n)",
-       "œuf accessoire (3n)",
-       "albumen"
-      ]
-     ]
-    },
-    {
-     "h": "Transformations après fécondation",
+     "h": "II. La double fécondation",
      "lines": [
-      "Ovule → graine ; téguments → enveloppes de la graine.",
-      "Paroi de l’ovaire → fruit.",
-      "Synergides, antipodes, noyau végétatif → dégénèrent."
+      "Sur le stigmate, le grain de pollen germe : tube pollinique qui descend dans le style jusqu’au micropyle.",
+      "Il libère deux gamètes mâles (n) dans le sac embryonnaire.",
+      "1er gamète + oosphère (n) → zygote principal (2n) → embryon.",
+      "2e gamète + 2 noyaux polaires → zygote accessoire (3n) → albumen (réserves).",
+      "Double fécondation : caractéristique des Angiospermes."
+     ]
+    },
+    {
+     "h": "III. Formation de la graine et du fruit",
+     "lines": [
+      "Ovule → graine (téguments + embryon + réserves : albumen ou cotylédons).",
+      "Ovaire → fruit (paroi du fruit = péricarpe).",
+      "La graine se déshydrate et entre en vie ralentie."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Autogamie et allogamie.",
-      "Tube pollinique jusqu’au micropyle.",
-      "Gamète 1 + oosphère → œuf principal 2n → embryon.",
-      "Gamète 2 + 2 noyaux polaires → œuf accessoire 3n → albumen.",
+      "Pollinisation : pollen → stigmate.",
+      "Double fécondation : embryon (2n) + albumen (3n).",
       "Ovule → graine ; ovaire → fruit."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi la pollinisation est-elle obligatoirement croisée chez le palmier dattier ?",
-      "→ Réponse : Parce que ses fleurs sont unisexuées et portées par des pieds différents.",
-      "Exemple 2 : Quel est le rôle du noyau végétatif ?",
-      "→ Réponse : Il dirige la croissance du tube pollinique."
+      "Pour 2n = 20, combien de chromosomes dans l’embryon et dans l’albumen ?",
+      "Solution : embryon 20 (2n) ; albumen 30 (3n)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un noyau polaire possède 10 chromosomes. Combien en possède l’albumen ?",
-      "→ Solution : 3n = 30 chromosomes (2 noyaux polaires n + 1 gamète mâle n)."
+      "Une gousse contient 6 graines. Combien de grains de pollen au minimum ont été nécessaires ?",
+      "Solution : 6 (un tube pollinique par ovule)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Distinguer autogamie et allogamie.",
+      "Solution : autogamie : pollen de la même fleur ; allogamie : pollen d’une autre fleur."
      ]
     }
    ]
@@ -1378,77 +1082,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "De quoi une graine a-t-elle besoin pour germer ?"
+      "Des graines conservées des années dans un sac ne germent pas ; semées dans un sol humide, elles germent en quelques jours. Quelles conditions sont nécessaires ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Conditions de la germination",
      "lines": [
-      "On fait germer des graines (haricot, maïs, lentille) en ne faisant varier qu’un facteur : seules les graines arrosées germent ; à humidité convenable, seules celles placées à environ 20 °C germent ; elles germent aussi à l’obscurité.",
-      "Il faut donc de l’eau, une température convenable et de l’oxygène, et un état physiologique favorable (levée de la dormance, parfois par le froid).",
-      "Une graine de pois placée sur du coton humide augmente de masse en deux phases : l’imbibition, rapide et réversible, puis, après la sortie de la radicule, la croissance, irréversible.",
-      "La germination est la reprise du développement de l’embryon aux dépens des réserves : la graine passe de la vie ralentie à la vie active ; la plantule devient autonome quand ses racines absorbent l’eau et les ions et que ses feuilles font la photosynthèse.",
-      "La germination est épigée si les cotylédons sortent du sol (l’hypocotyle s’allonge, haricot) et hypogée s’ils restent dans le sol (hypocotyle court).",
-      "Le cycle de développement fait alterner le sporophyte (2n), plante feuillée qui porte les fleurs, et les gamétophytes (n), grain de pollen et sac embryonnaire, très réduits.",
-      "La méiose a lieu dans les sacs polliniques et les ovules, la fécondation rétablit la diploïdie : le cycle est haplo-diplophasique, à diplophase dominante."
+      "Externes : eau, oxygène, température convenable (≈ 20 °C) ; la lumière n’est pas nécessaire en général.",
+      "Internes : graine mûre, vivante, sortie de dormance (parfois levée par le froid)."
      ]
     },
     {
-     "h": "Expériences",
-     "lines": [],
-     "table": [
-      [
-       "Condition",
-       "Résultat",
-       "Conclusion"
-      ],
-      [
-       "Sans arrosage",
-       "pas de germination",
-       "l’eau est nécessaire"
-      ],
-      [
-       "Froid (coton humide)",
-       "pas de germination",
-       "température convenable nécessaire"
-      ],
-      [
-       "Obscurité",
-       "germination",
-       "la lumière n’est pas indispensable"
-      ]
-     ]
-    },
-    {
-     "h": "Cycle chromosomique",
+     "h": "II. Les étapes",
      "lines": [
-      "Sporophyte (2n) → méiose → microspores et macrospore (n) → grain de pollen et sac embryonnaire (n) → double fécondation → œuf (2n) → graine → nouveau sporophyte."
+      "Imbibition : absorption rapide et réversible d’eau, la graine gonfle.",
+      "Reprise de l’activité : respiration intense, hydrolyse des réserves (amidon → glucose par l’amylase).",
+      "Sortie de la radicule puis de la tigelle ; croissance irréversible.",
+      "Germination épigée (haricot : cotylédons sortis du sol) ou hypogée (pois, maïs : cotylédons dans le sol)."
+     ]
+    },
+    {
+     "h": "III. Cycle de développement d’une plante à fleurs",
+     "lines": [
+      "Plante 2n (sporophyte) → fleur → méiose → pollen et sac embryonnaire (gamétophytes n réduits) → double fécondation → graine → germination → nouvelle plante.",
+      "Cycle haplo-diplophasique à haplophase très réduite."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Conditions : eau, température, oxygène, levée de dormance.",
-      "Imbibition réversible, croissance irréversible.",
-      "Germination épigée / hypogée.",
-      "Sporophyte 2n dominant ; gamétophytes n réduits.",
-      "Cycle haplo-diplophasique."
+      "Germination : eau, O₂, température, graine vivante non dormante.",
+      "Imbibition puis croissance.",
+      "Cycle : diplophase dominante, haplophase réduite."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle différence entre germination épigée et hypogée ?",
-      "→ Réponse : Épigée : les cotylédons sortent du sol ; hypogée : ils restent dans le sol.",
-      "Exemple 2 : Quel est le gamétophyte femelle d’une angiosperme ?",
-      "→ Réponse : Le sac embryonnaire."
+      "Des graines arrosées placées à 4 °C ne germent pas, à 20 °C elles germent. Conclusion ?",
+      "Solution : une température convenable est nécessaire à la germination."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Dans une expérience, des graines placées à 20 °C sur du coton sec ne germent pas. Quel facteur manque ?",
-      "→ Solution : L’eau : sans humidité, l’imbibition et la reprise de la vie active sont impossibles."
+      "Pourquoi la masse sèche d’une graine diminue-t-elle au début de la germination ?",
+      "Solution : les réserves sont consommées par la respiration avant que la plantule ne fasse la photosynthèse."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Des graines placées dans l’eau bouillie (sans O₂) ne germent pas. Pourquoi ?",
+      "Solution : la germination nécessite de l’oxygène pour la respiration."
      ]
     }
    ],
@@ -1538,90 +1224,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment un caractère caché en F1 réapparaît-il en F2 ?"
+      "Deux souris grises ont des petits gris et des petits blancs. Comment des parents peuvent-ils avoir un enfant différent d’eux ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Vocabulaire",
      "lines": [
-      "Un gène est un fragment d’ADN qui détermine un caractère ; un allèle est l’une de ses versions ; il occupe un locus sur le chromosome.",
-      "Le génotype est la combinaison des allèles ; le phénotype est l’ensemble des caractères observables.",
-      "Un allèle dominant s’exprime à l’état homozygote ou hétérozygote ; un allèle récessif seulement à l’état homozygote ; deux allèles codominants s’expriment ensemble.",
-      "Mendel a travaillé sur des lignées pures de pois et a réalisé des fécondations croisées.",
-      "Chez la souris, le croisement de deux lignées pures (grise × blanche) donne une F1 uniforme grise (1re loi : uniformité des hybrides de F1) ; la F2 compte 198 grises et 72 blanches sur 270, soit environ 3/4 et 1/4 : le gris (G) domine le blanc (b).",
-      "Les allèles se séparent lors de la formation des gamètes (loi de la pureté des gamètes ou de la disjonction) : chaque gamète ne reçoit qu’un allèle.",
-      "Le test-cross croise l’individu de phénotype dominant avec un homozygote récessif : 100 % dominants s’il est homozygote, 50 % / 50 % s’il est hétérozygote."
+      "Gène : fragment d’ADN qui détermine un caractère ; locus : sa place sur le chromosome.",
+      "Allèles : versions d’un gène ; dominant (s’exprime toujours), récessif (seulement à l’état homozygote).",
+      "Homozygote (deux allèles identiques), hétérozygote (deux allèles différents).",
+      "Génotype : allèles possédés (ex. G//b) ; phénotype : caractère observé [G].",
+      "Lignée pure : homozygote pour le caractère étudié."
      ]
     },
     {
-     "h": "Croisement F1 × F1 (souris)",
-     "lines": [],
-     "table": [
-      [
-       "Gamètes",
-       "1/2 G",
-       "1/2 b"
-      ],
-      [
-       "1/2 G",
-       "G//G [G] 1/4",
-       "G//b [G] 1/4"
-      ],
-      [
-       "1/2 b",
-       "G//b [G] 1/4",
-       "b//b [b] 1/4"
-      ]
-     ]
-    },
-    {
-     "h": "Vérification",
+     "h": "II. Les lois de Mendel",
      "lines": [
-      "198/270 ≈ 3/4 et 72/270 ≈ 1/4 : résultats conformes à l’hypothèse."
+      "Croisement de deux lignées pures : F1 uniforme (1re loi : uniformité des hybrides).",
+      "F1 × F1 → F2 : 3/4 dominant, 1/4 récessif (2e loi : pureté des gamètes, chaque gamète reçoit un seul allèle).",
+      "Échiquier de croisement pour prévoir les résultats."
      ]
     },
     {
-     "h": "Test-cross",
-     "lines": [],
-     "table": [
-      [
-       "Individu testé",
-       "Descendance"
-      ],
-      [
-       "G//G × b//b",
-       "100 % [G]"
-      ],
-      [
-       "G//b × b//b",
-       "50 % [G], 50 % [b]"
-      ]
+     "h": "III. Le test-cross",
+     "lines": [
+      "Croisement d’un individu de phénotype dominant avec un homozygote récessif.",
+      "100 % dominant → l’individu est homozygote ; 50 % / 50 % → il est hétérozygote."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Gène, allèle, locus, génotype, phénotype.",
-      "1re loi : uniformité des hybrides de F1.",
-      "2e loi : pureté des gamètes (disjonction des allèles).",
-      "F2 : 3/4 dominants, 1/4 récessifs.",
-      "Test-cross : avec l’homozygote récessif."
+      "F1 uniforme ; F2 : 3/4 – 1/4.",
+      "Test-cross : 1/2 – 1/2 si hétérozygote.",
+      "Récessif : visible seulement si homozygote."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’appelle-t-on lignée pure ?",
-      "→ Réponse : Des individus homozygotes qui gardent les mêmes caractères génération après génération.",
-      "Exemple 2 : Pourquoi le testeur doit-il être homozygote récessif ?",
-      "→ Réponse : Il ne fournit qu’un seul type de gamète récessif, qui laisse s’exprimer l’allèle venant de l’individu testé."
+      "Souris grise (G) × blanche (b) de lignées pures. Donner F1 et F2.",
+      "Solution : F1 : 100 % G//b grises ; F2 : 1/4 G//G, 1/2 G//b (3/4 grises), 1/4 b//b blanches."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Une souris grise croisée avec une blanche donne 50 % grises et 50 % blanches. Génotype de la grise ?",
-      "→ Solution : Hétérozygote G//b : elle produit deux types de gamètes G et b en proportions égales."
+      "Une souris grise croisée avec une blanche donne 52 grises et 48 blanches. Génotype de la grise ?",
+      "Solution : hétérozygote G//b (test-cross 1/2 – 1/2)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Deux souris grises ont un petit blanc. Génotypes des parents ?",
+      "Solution : tous deux hétérozygotes G//b."
      ]
     }
    ]
@@ -1667,93 +1324,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi ne peut-on jamais obtenir une lignée pure de souris jaunes ?"
+      "Chez le muflier, rouge × blanc donne des fleurs roses. Et chez la souris jaune, on n’obtient jamais de lignée pure. Pourquoi ces résultats différents de Mendel ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Codominance",
      "lines": [
-      "Chez le muflier, rouge × blanc donne une F1 100 % rose ; la F2 donne 88 rouges, 182 roses et 90 blanches, soit 1/4, 1/2, 1/4 : les allèles sont codominants et l’hétérozygote a un phénotype intermédiaire.",
-      "Chez la souris, jaune × jaune donne 2/3 de jaunes et 1/3 de noires au lieu de 3/4 et 1/4 : l’allèle J du jaune est dominant pour la couleur mais létal à l’état homozygote ; les souris jaunes sont toutes J//n.",
-      "Un allèle létal ne tue que l’homozygote ; il peut être dominant ou récessif pour le phénotype.",
-      "La polyallélie existe quand un gène a plus de deux allèles, comme chez le lapin (chinchilla, himalayan, albinos), mais chaque individu n’en porte que deux.",
-      "Chez les abeilles, les ovules non fécondés donnent des mâles haploïdes (parthénogenèse) et les ovules fécondés des femelles diploïdes.",
-      "Chez les ovins, le gène des cornes est dominant chez le mâle et récessif chez la femelle : c’est un gène influencé par le sexe, porté par un autosome."
+      "Muflier : rouge × blanc → F1 100 % rose (phénotype intermédiaire).",
+      "F2 : 1/4 rouge, 1/2 rose, 1/4 blanc : chaque génotype a son propre phénotype.",
+      "Les deux allèles s’expriment (R = B)."
      ]
     },
     {
-     "h": "Muflier : codominance",
-     "lines": [],
-     "table": [
-      [
-       "Gamètes",
-       "1/2 R",
-       "1/2 B"
-      ],
-      [
-       "1/2 R",
-       "R//R rouge",
-       "R//B rose"
-      ],
-      [
-       "1/2 B",
-       "R//B rose",
-       "B//B blanc"
-      ]
-     ]
-    },
-    {
-     "h": "Souris jaunes : gène létal",
+     "h": "II. Gène létal",
      "lines": [
-      "J//n × J//n → 1/4 J//J (meurent), 1/2 J//n [jaune], 1/4 n//n [noir] → 2/3 jaunes, 1/3 noires."
+      "Souris jaune × jaune → 2/3 jaunes, 1/3 noires (au lieu de 3/4 – 1/4).",
+      "L’allèle J est dominant pour la couleur mais létal à l’état homozygote (J//J meurt avant la naissance).",
+      "Toutes les souris jaunes sont hétérozygotes J//n."
      ]
     },
     {
-     "h": "Cas particuliers",
-     "lines": [],
-     "table": [
-      [
-       "Cas",
-       "Caractéristique"
-      ],
-      [
-       "Polyallélie (lapin)",
-       "C > ch > c (chinchilla, himalayan, albinos)"
-      ],
-      [
-       "Abeilles",
-       "♂ haploïdes, ♀ diploïdes"
-      ],
-      [
-       "Cornes des ovins",
-       "dominant chez le mâle, récessif chez la femelle"
-      ]
+     "h": "III. Polyallélie",
+     "lines": [
+      "Un gène possède plus de deux allèles dans la population (chaque individu n’en porte que deux).",
+      "Lapin : C (sauvage) > ch (chinchilla) > h (himalayen) > c (albinos).",
+      "Groupes sanguins ABO : A = B > O : 6 génotypes, 4 phénotypes."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Codominance : F2 1/4, 1/2, 1/4.",
-      "Gène létal : 2/3, 1/3.",
-      "Polyallélie : plus de 2 allèles dans la population.",
-      "Abeilles : mâles haploïdes par parthénogenèse.",
-      "Gène influencé par le sexe : autosomal, expression selon le sexe."
+      "Codominance : F2 1/4 – 1/2 – 1/4.",
+      "Gène létal : 2/3 – 1/3.",
+      "Polyallélie : plus de deux allèles (ABO)."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quel rapport suggère un gène létal ?",
-      "→ Réponse : 2/3 – 1/3 au lieu de 3/4 – 1/4.",
-      "Exemple 2 : Pourquoi un mâle d’abeille transmet-il tous ses allèles à ses filles ?",
-      "→ Réponse : Il est haploïde : ses gamètes sont identiques et portent tous ses allèles."
+      "Muflier rose × rose : proportions des descendants ?",
+      "Solution : 1/4 rouge, 1/2 rose, 1/4 blanc."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un couple de chiens à queue courte donne 3 chiots sans queue, 6 à queue courte et 2 à queue longue. Interpréter.",
-      "→ Solution : Proportions proches de 1/4, 1/2, 1/4 : codominance ; les parents à queue courte sont hétérozygotes S//L."
+      "Souris jaune × noire : proportions ?",
+      "Solution : J//n × n//n → 1/2 jaunes, 1/2 noires."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un père de groupe A et une mère de groupe B ont un enfant de groupe O. Génotypes des parents ?",
+      "Solution : père A//O et mère B//O."
      ]
     }
    ]
@@ -1799,69 +1423,58 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi deux croisements réciproques donnent-ils des résultats différents ?"
+      "Chez la drosophile, le croisement femelle aux yeux rouges × mâle aux yeux blancs ne donne pas le même résultat que le croisement inverse. Pourquoi ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Chromosomes sexuels",
      "lines": [
-      "Chez les Mammifères et la drosophile, la femelle XX est homogamétique et le mâle XY hétérogamétique.",
-      "Chez la drosophile, un croisement femelle aux yeux rouges × mâle aux yeux blancs donne une F1 toute rouge, mais le croisement réciproque donne des mâles aux yeux blancs (comme leur mère) et des femelles aux yeux rouges (comme leur père) : les résultats différents des croisements réciproques indiquent une hérédité liée au sexe, et le gène est porté par le segment propre du chromosome X.",
-      "Le mâle ne possède qu’un seul allèle et exprime toujours celui de son X, reçu de sa mère.",
-      "Chez les oiseaux et les papillons, c’est l’inverse : le mâle est homogamétique (ZZ) et la femelle hétérogamétique (ZW).",
-      "Chez le pigeon, mâle bleu × femelle brune donne 100 % de bleus, mais mâle brun × femelle bleue donne des mâles bleus et des femelles brunes : le bleu (B) domine le brun (b) et le gène est porté par Z."
+      "Mammifères et drosophile : femelle XX (homogamétique), mâle XY (hétérogamétique).",
+      "Oiseaux et papillons : mâle ZZ, femelle ZW (hétérogamétique)."
      ]
     },
     {
-     "h": "Drosophile (gène porté par X)",
-     "lines": [],
-     "table": [
-      [
-       "Croisement",
-       "F1"
-      ],
-      [
-       "♀ X^R//X^R × ♂ X^b//Y",
-       "♀ X^R//X^b [R], ♂ X^R//Y [R]"
-      ],
-      [
-       "♀ X^b//X^b × ♂ X^R//Y",
-       "♀ X^R//X^b [R], ♂ X^b//Y [b]"
-      ]
-     ]
-    },
-    {
-     "h": "Pigeon (gène porté par Z)",
+     "h": "II. Gène porté par X",
      "lines": [
-      "Croisement 1 : ♂ ZB//ZB × ♀ Zb//W → 100 % [B].",
-      "Croisement 2 : ♂ Zb//Zb × ♀ ZB//W → ♂ [B], ♀ [b].",
-      "(Correction : pour la femelle du croisement 1, le manuel écrit « gamètes Zb et Y » ; il faut lire « Zb et W ».)"
+      "Femelle rouge X^R X^R × mâle blanc X^b Y → F1 : 100 % yeux rouges.",
+      "Croisement réciproque : femelle blanche X^b X^b × mâle rouge X^R Y → femelles rouges (X^R X^b), mâles blancs (X^b Y).",
+      "Résultats différents des croisements réciproques ⇒ gène lié au sexe, porté par le segment propre de X.",
+      "Le mâle n’a qu’un allèle : il exprime toujours celui de son X, reçu de sa mère."
+     ]
+    },
+    {
+     "h": "III. Gène porté par Z",
+     "lines": [
+      "Chez les oiseaux, c’est la femelle ZW qui n’a qu’un allèle et exprime toujours celui de son Z (reçu du père)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Croisements réciproques différents → gène lié au sexe.",
-      "Mammifères, drosophile : ♀ XX, ♂ XY.",
-      "Oiseaux, papillons : ♂ ZZ, ♀ ZW.",
-      "Le sexe hétérogamétique a un seul allèle.",
-      "Le fils reçoit son X de sa mère."
+      "Croisements réciproques différents ⇒ hérédité liée au sexe.",
+      "Mâle XY : un seul allèle, hérité de la mère.",
+      "Oiseaux : femelle ZW."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quel sexe est hétérogamétique chez les oiseaux ?",
-      "→ Réponse : La femelle (ZW).",
-      "Exemple 2 : Pourquoi un gène porté par X s’exprime-t-il plus souvent chez les mâles de drosophile ?",
-      "→ Réponse : Le mâle n’a qu’un X : un seul allèle récessif suffit pour s’exprimer."
+      "Femelle hétérozygote X^R X^b × mâle X^b Y : proportions ?",
+      "Solution : femelles : 1/2 rouges, 1/2 blanches ; mâles : 1/2 rouges, 1/2 blancs."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pigeon : mâle Zb//Zb × femelle ZB//W. Descendance ?",
-      "→ Solution : Mâles ZB//Zb bleus ; femelles Zb//W brunes : 50 % de mâles bleus, 50 % de femelles brunes."
+      "Pourquoi un fils daltonien a-t-il reçu cet allèle de sa mère ?",
+      "Solution : le fils reçoit son X de sa mère et son Y de son père."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Chez une poule, l’allèle B (barré) est dominant et porté par Z. Coq non barré Z^b Z^b × poule barrée Z^B W : descendants ?",
+      "Solution : mâles Z^B Z^b barrés ; femelles Z^b W non barrées."
      ]
     }
    ]
@@ -1907,71 +1520,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment apparaissent des phénotypes que n’avaient ni les parents ni la F1 ?"
+      "Mendel croise des pois lisses et jaunes avec des pois ridés et verts. Les deux caractères se transmettent-ils ensemble ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Expérience de Mendel",
      "lines": [
-      "Mendel croise des pois lisses et jaunes avec des pois ridés et verts (lignées pures) : la F1 est toute lisse et jaune ; la F2 donne 9/16 lisses-jaunes, 3/16 lisses-verts, 3/16 ridés-jaunes et 1/16 ridés-verts.",
-      "Pour chaque caractère pris seul on retrouve 3/4 – 1/4 : les deux couples d’allèles se séparent indépendamment, car ils sont portés par deux paires de chromosomes différentes.",
-      "L’hybride F1 produit quatre types de gamètes équiprobables (1/4 chacun) et deux phénotypes recombinés apparaissent.",
-      "Chez la souris (gris uniforme × noir panaché), la F2 donne 559, 187, 188 et 63 souris sur 997, proches de 9/16, 3/16, 3/16, 1/16 ; le test-cross F1 × double récessif donne 142, 144, 143 et 139 sur 568, soit 1/4 de chaque phénotype.",
-      "Si l’un des gènes est codominant (lapin : gris × blanc donne tacheté, long domine court), la F2 compte 6 phénotypes : 6/16, 3/16, 3/16, 2/16, 1/16, 1/16."
+      "Parents (lignées pures) : lisse-jaune × ridé-vert.",
+      "F1 : 100 % lisse-jaune (L et J dominants).",
+      "F2 : 9/16 lisse-jaune, 3/16 lisse-vert, 3/16 ridé-jaune, 1/16 ridé-vert.",
+      "Pour chaque caractère seul : 3/4 – 1/4."
      ]
     },
     {
-     "h": "Gamètes de la F1 (L//r ; J//v)",
+     "h": "II. Interprétation",
      "lines": [
-      "L J, L v, r J, r v : 1/4 chacun (brassage interchromosomique)."
+      "Les deux gènes sont portés par deux paires de chromosomes différentes : ils sont indépendants.",
+      "En anaphase I, les chromosomes se répartissent au hasard : l’hybride F1 donne 4 types de gamètes équiprobables (1/4 chacun) : LJ, Lv, rJ, rv.",
+      "Apparition de phénotypes recombinés (lisse-vert, ridé-jaune) : brassage interchromosomique."
      ]
     },
     {
-     "h": "Résultats",
-     "lines": [],
-     "table": [
-      [
-       "Croisement",
-       "Proportions"
-      ],
-      [
-       "F1 × F1",
-       "9/16 [LJ], 3/16 [Lv], 3/16 [rJ], 1/16 [rv]"
-      ],
-      [
-       "F1 × double récessif",
-       "1/4 de chacun des 4 phénotypes"
-      ],
-      [
-       "Lapin (codominance + dominance)",
-       "6/16, 3/16, 3/16, 2/16, 1/16, 1/16"
-      ]
+     "h": "III. Test-cross",
+     "lines": [
+      "F1 × double récessif → 4 phénotypes en proportions égales (1/4 chacun) ⇒ gènes indépendants."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Gènes indépendants : sur deux paires de chromosomes.",
-      "F1 → 4 gamètes à 1/4.",
-      "F2 : 9/16, 3/16, 3/16, 1/16.",
-      "Test-cross : 4 phénotypes à 1/4.",
-      "Avec codominance : 6 phénotypes."
+      "Gènes indépendants : F2 9/3/3/1 ; test-cross 1/4 × 4.",
+      "Brassage interchromosomique.",
+      "Hybride : 4 gamètes équiprobables."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Combien de génotypes différents en F2 avec deux gènes indépendants à dominance ?",
-      "→ Réponse : 9 génotypes (3 × 3) pour 4 phénotypes.",
-      "Exemple 2 : Pour obtenir 25 % de chaque phénotype, quel croisement faut-il réaliser ?",
-      "→ Réponse : Un test-cross : la F1 dihybride × le double homozygote récessif."
+      "Sur 556 graines de F2, combien de ridées-vertes attend-on ?",
+      "Solution : 556/16 ≈ 35."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Vérifier les résultats de la F2 des souris : 559 + 187 + 188 + 63.",
-      "→ Solution : Total 997 ; 559/997 ≈ 0,56 ≈ 9/16 ; 187/997 ≈ 188/997 ≈ 0,19 ≈ 3/16 ; 63/997 ≈ 0,06 ≈ 1/16 : gènes indépendants."
+      "Test-cross d’un hybride L//r J//v : phénotypes et proportions ?",
+      "Solution : 1/4 lisse-jaune, 1/4 lisse-vert, 1/4 ridé-jaune, 1/4 ridé-vert."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi parle-t-on de gènes indépendants ?",
+      "Solution : ils sont sur des chromosomes différents et se répartissent indépendamment lors de la méiose."
      ]
     }
    ]
@@ -2017,83 +1618,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi un test-cross donne-t-il 41,5 % – 41,5 % – 8,5 % – 8,5 % au lieu de 4 × 25 % ?"
+      "Chez la drosophile, un test-cross donne quatre phénotypes mais pas en proportions égales. Que signifie ce résultat ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Liaison absolue",
      "lines": [
-      "Chez la drosophile, le croisement gris-ailes longues × noir-ailes vestigiales donne une F1 grise à ailes longues ; le test-cross mâle F1 × femelle double récessive ne donne que deux phénotypes parentaux à 50 % : les gènes sont portés par le même chromosome et la liaison est absolue (chez le mâle de drosophile il n’y a jamais de crossing-over).",
-      "Le test-cross femelle F1 × mâle double récessif donne 41,5 % et 41,5 % de phénotypes parentaux et 8,5 % et 8,5 % de phénotypes recombinés : la liaison est partielle ; lors de la méiose de la femelle, un crossing-over (enjambement) entre chromatides homologues produit des gamètes recombinés.",
-      "On parle de liaison CIS si les allèles dominants sont sur le même chromosome et TRANS sinon.",
-      "Le pourcentage de recombinaison P = (effectifs recombinés / effectif total) × 100 mesure la distance entre les gènes : 1 % de recombinaison = 1 centimorgan (cM).",
-      "Pour les gènes du corps et des soies (n, e), P = 15 % : distance de 15 cM.",
-      "Les distances entre plusieurs gènes permettent de dessiner une carte factorielle (génétique)."
+      "Gris-longues × noir-vestigiales (lignées pures) → F1 gris-longues.",
+      "Test-cross mâle F1 × femelle double récessive : seulement 2 phénotypes parentaux (50 % / 50 %).",
+      "Les gènes sont sur le même chromosome ; chez le mâle drosophile il n’y a pas de crossing-over."
      ]
     },
     {
-     "h": "Comparer les test-cross",
-     "lines": [],
-     "table": [
-      [
-       "Situation",
-       "Gamètes de l’hybride",
-       "Descendance"
-      ],
-      [
-       "Gènes indépendants",
-       "4 types à 1/4",
-       "4 × 25 %"
-      ],
-      [
-       "Liaison absolue",
-       "2 types parentaux à 1/2",
-       "2 × 50 %"
-      ],
-      [
-       "Liaison partielle",
-       "2 parentaux (1–P)/2, 2 recombinés P/2",
-       "parentaux majoritaires"
-      ]
-     ]
-    },
-    {
-     "h": "Calcul",
+     "h": "II. Liaison partielle",
      "lines": [
-      "P = (somme des recombinés / somme totale) × 100 ; distance (cM) = P.",
-      "Exemple drosophile ailes-corps : 8,5 + 8,5 = 17 % → 17 cM."
+      "Test-cross femelle F1 × mâle double récessif : 41,5 % + 41,5 % parentaux ; 8,5 % + 8,5 % recombinés.",
+      "Phénotypes parentaux majoritaires ⇒ gènes liés ; recombinés dus au crossing-over en prophase I (brassage intrachromosomique)."
      ]
     },
     {
-     "h": "Maïs (liaison absolue TRANS)",
+     "h": "III. Carte factorielle",
      "lines": [
-      "F2 : [Pc] 150, [PN] 317, [dN] 160 sur 627 ≈ 1/4, 1/2, 1/4."
+      "Fréquence de recombinaison = recombinés / total × 100.",
+      "Distance entre deux gènes : 1 % de recombinés = 1 centimorgan (cM).",
+      "Plus les gènes sont éloignés, plus le crossing-over est fréquent.",
+      "Avec trois gènes, on les place sur une ligne (les distances s’additionnent)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Liaison absolue : 2 phénotypes à 50 %.",
-      "Liaison partielle : parentaux > recombinés.",
-      "Crossing-over pendant la prophase I.",
-      "P = recombinés / total × 100.",
-      "1 % = 1 cM ; carte factorielle."
+      "Parentaux > recombinés ⇒ gènes liés.",
+      "Distance (cM) = % de recombinés.",
+      "Crossing-over : prophase I."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi le test-cross se fait-il avec une femelle F1 pour étudier le crossing-over chez la drosophile ?",
-      "→ Réponse : Parce que le mâle de drosophile ne fait jamais de crossing-over.",
-      "Exemple 2 : Trois gènes A, B, C : A–B = 10 cM, B–C = 4 cM, A–C = 14 cM. Ordre ?",
-      "→ Réponse : A – B – C, car A–C = A–B + B–C."
+      "Calculer la distance entre les gènes dans l’exemple de la liaison partielle.",
+      "Solution : 8,5 + 8,5 = 17 % ⇒ 17 cM."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Test-cross : 42,5 % [n+e+], 42,5 % [ne], 7,5 % [n+e], 7,5 % [ne+]. Distance entre les gènes ?",
-      "→ Solution : P = 7,5 + 7,5 = 15 % : distance de 15 cM."
+      "Distances : a–b = 12 cM, b–c = 7 cM, a–c = 19 cM. Ordre des gènes ?",
+      "Solution : a – b – c (12 + 7 = 19)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un test-cross donne 1/4 de chaque phénotype. Gènes liés ou indépendants ?",
+      "Solution : indépendants."
      ]
     }
    ]
@@ -2139,106 +1717,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment savoir si une maladie héréditaire est dominante ou récessive, autosomique ou liée à X ?"
+      "On ne peut pas faire de croisements chez l’Homme. Comment étudier la transmission d’une maladie héréditaire ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Méthodes",
      "lines": [
-      "L’étude de l’hérédité humaine est difficile : 2n = 46, croisements impossibles à imposer, génération longue et peu de descendants.",
-      "On utilise l’arbre généalogique (pedigree), les statistiques sur plusieurs familles, le caryotype et l’électrophorèse.",
-      "Une maladie est récessive si deux parents sains ont un enfant atteint (saut de génération) : c’est le cas de l’albinisme et de la mucoviscidose ; si une fille est atteinte alors que son père est sain, le gène n’est pas lié à X : il est autosomique (mucoviscidose : chromosome 7 ; aussi phénylcétonurie, drépanocytose).",
-      "Une maladie est dominante si tout sujet atteint a au moins un parent atteint, sans saut de génération (chorée de Huntington, héméralopie congénitale, polydactylie).",
-      "Une maladie récessive liée à X touche surtout les garçons, nés de mères conductrices (myopathie de Duchenne, protéine dystrophine ; hémophilie, daltonisme).",
-      "Le système ABO est un cas de polyallélie avec codominance : A et B codominants, dominants sur O ; le sérum contient naturellement les agglutinines contre les antigènes absents des hématies.",
-      "Le rhésus : Rh+ domine Rh– ; combiné à ABO, il donne 8 groupes."
+      "Difficultés : 2n = 46, pas de croisements dirigés, génération longue, peu de descendants.",
+      "Outils : arbre généalogique (pedigree), statistiques familiales, caryotype, électrophorèse, analyse de l’ADN."
      ]
     },
     {
-     "h": "Lire un pedigree",
-     "lines": [],
-     "table": [
-      [
-       "Observation",
-       "Conclusion"
-      ],
-      [
-       "Parents sains, enfant atteint",
-       "allèle récessif"
-      ],
-      [
-       "Tout atteint a un parent atteint",
-       "allèle dominant"
-      ],
-      [
-       "Fille atteinte, père sain (récessif)",
-       "pas lié à X → autosomique"
-      ],
-      [
-       "Garçons atteints seulement, pères sains",
-       "lié à X probable"
-      ],
-      [
-       "Les deux sexes atteints",
-       "pas lié à Y"
-      ]
+     "h": "II. Analyse d’un arbre généalogique",
+     "lines": [
+      "Maladie récessive : deux parents sains ont un enfant atteint (saut de génération) ; parents hétérozygotes.",
+      "Maladie dominante : tout enfant atteint a au moins un parent atteint ; pas de saut de génération.",
+      "Autosomique ou liée à X : si une fille atteinte (récessif) a un père sain, le gène n’est pas lié à X ; un gène récessif lié à X touche surtout les garçons (fils atteint d’une mère conductrice).",
+      "Gène porté par Y : transmis de père en fils uniquement."
      ]
     },
     {
-     "h": "Groupes sanguins ABO",
-     "lines": [],
-     "table": [
-      [
-       "Groupe",
-       "Génotypes",
-       "Agglutinines du sérum"
-      ],
-      [
-       "A",
-       "A//A, A//O",
-       "anti-B"
-      ],
-      [
-       "B",
-       "B//B, B//O",
-       "anti-A"
-      ],
-      [
-       "AB",
-       "A//B",
-       "aucune"
-      ],
-      [
-       "O",
-       "O//O",
-       "anti-A et anti-B"
-      ]
+     "h": "III. Exemples",
+     "lines": [
+      "Autosomiques récessives : albinisme, mucoviscidose (chromosome 7), drépanocytose, phénylcétonurie.",
+      "Liées à X récessives : hémophilie, daltonisme, myopathie de Duchenne.",
+      "Autosomique dominante : polydactylie, chorée de Huntington.",
+      "Conseil génétique et diagnostic prénatal."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Pedigree : outil principal.",
-      "Récessif : parents sains, enfant atteint.",
-      "Dominant : pas de saut de génération.",
-      "Lié à X récessif : surtout des garçons, mères conductrices.",
-      "ABO : A = B > O ; Rh+ > Rh–."
+      "Parents sains, enfant atteint ⇒ récessif.",
+      "Fille atteinte, père sain ⇒ pas lié à X (récessif).",
+      "Récessif lié à X : surtout des garçons."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi un fils hémophile ne tient-il jamais l’allèle de son père ?",
-      "→ Réponse : Il reçoit de son père le chromosome Y ; son X vient de sa mère.",
-      "Exemple 2 : Quelle est la probabilité qu’un couple de conducteurs de la mucoviscidose ait un enfant malade ?",
-      "→ Réponse : 1/4 (enfant m//m)."
+      "Deux parents sains ont un enfant albinos. Probabilité qu’un 2e enfant soit albinos ?",
+      "Solution : parents a//A × A//a ⇒ 1/4."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Deux parents A//O et B//O. Groupes possibles des enfants ?",
-      "→ Solution : AB (A//B), A (A//O), B (B//O) et O (O//O), chacun avec une probabilité de 1/4."
+      "Une femme conductrice de l’hémophilie et un homme sain : risque pour leurs fils ?",
+      "Solution : X^H X^h × X^H Y ⇒ 1/2 des fils hémophiles ; aucune fille malade."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Dans une famille, une fille malade a des parents sains. Mode de transmission ?",
+      "Solution : autosomique récessif."
      ]
     }
    ]
@@ -2284,84 +1817,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment un enfant peut-il avoir 47 chromosomes ?"
+      "Un enfant atteint de trisomie 21 a 47 chromosomes. D’où vient le chromosome en trop ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Anomalies de nombre",
      "lines": [
-      "Une anomalie chromosomique touche soit le nombre de chromosomes du caryotype (monosomie, trisomie), soit la structure d’un chromosome.",
-      "La trisomie 21 : le caryotype présente trois chromosomes 21 (47 chromosomes) ; elle résulte de la non-disjonction des chromosomes 21 lors de la méiose chez l’un des parents, qui produit un gamète à n + 1 = 24 chromosomes.",
-      "Les trisomies 13 et 18 entraînent rapidement la mort de l’enfant ; la plupart des trisomies conduisent à des avortements spontanés.",
-      "Le syndrome de Turner (44 autosomes + X, 45 chromosomes) touche des femmes de petite taille, stériles, aux caractères sexuels secondaires peu développés.",
-      "Le syndrome de Klinefelter (44 autosomes + XXY, 47 chromosomes) touche des hommes stériles, présentant parfois un développement des seins.",
-      "Les anomalies de structure : la délétion est la perte d’un fragment (ex. chromosome 5 : syndrome du cri du chat) et entraîne la perte de gènes ; la translocation est le déplacement d’un fragment sur un autre chromosome (ex.",
-      "21 sur 14) ; elle est équilibrée si rien n’est perdu ni gagné, et le porteur est alors sain."
+      "Trisomie : 3 chromosomes au lieu de 2 (47) ; monosomie : 1 seul (45).",
+      "Trisomie 21 (syndrome de Down) : retard mental, traits caractéristiques ; risque croissant avec l’âge de la mère.",
+      "Trisomies 13 et 18 : mort rapide de l’enfant.",
+      "Syndrome de Turner (45, X0) : femme de petite taille, stérile.",
+      "Syndrome de Klinefelter (47, XXY) : homme stérile, grand."
      ]
     },
     {
-     "h": "Anomalies de nombre",
-     "lines": [],
-     "table": [
-      [
-       "Anomalie",
-       "Formule",
-       "Sexe"
-      ],
-      [
-       "Trisomie 21",
-       "45 A + XX ou XY (47)",
-       "les deux sexes"
-      ],
-      [
-       "Turner",
-       "44 A + X (45)",
-       "féminin"
-      ],
-      [
-       "Klinefelter",
-       "44 A + XXY (47)",
-       "masculin"
-      ]
-     ]
-    },
-    {
-     "h": "Origine",
+     "h": "II. Origine : la non-disjonction",
      "lines": [
-      "Non-disjonction d’une paire de chromosomes homologues en méiose I, ou des chromatides en méiose II → gamète n + 1 et gamète n – 1."
+      "Lors de la méiose (anaphase I ou II), deux chromosomes homologues ou deux chromatides ne se séparent pas.",
+      "Gamète à n + 1 (24) et gamète à n − 1 (22).",
+      "Gamète n + 1 + gamète normal n → zygote 2n + 1 (trisomie)."
      ]
     },
     {
-     "h": "Anomalies de structure",
+     "h": "III. Anomalies de structure et dépistage",
      "lines": [
-      "Délétion : perte d’un fragment (chromosome 5).",
-      "Translocation : fragment fixé sur un autre chromosome (21 sur 14)."
+      "Délétion, duplication, inversion, translocation d’un fragment de chromosome.",
+      "Dépistage : caryotype fœtal (amniocentèse, biopsie du trophoblaste)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Anomalie de nombre : monosomie, trisomie.",
-      "Trisomie 21 : non-disjonction méiotique.",
-      "Turner : 45, X ; Klinefelter : 47, XXY.",
-      "Délétion : perte de gènes.",
-      "Translocation équilibrée : porteur sain."
+      "Trisomie 21 : 47 chromosomes.",
+      "Non-disjonction à la méiose → gamète n + 1.",
+      "Turner : 45, X ; Klinefelter : 47, XXY."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quel examen permet de diagnostiquer une trisomie avant la naissance ?",
-      "→ Réponse : Le caryotype des cellules fœtales obtenues par amniocentèse.",
-      "Exemple 2 : Pourquoi un porteur d’une translocation équilibrée est-il sain ?",
-      "→ Réponse : Il n’a ni perdu ni gagné de matériel génétique."
+      "Expliquer la formation d’un enfant trisomique 21.",
+      "Solution : non-disjonction des chromosomes 21 chez un parent → gamète à 24 chromosomes ; fécondé par un gamète normal (23) → 47 chromosomes."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Écrire la formule chromosomique d’un garçon trisomique 21 et des gamètes possibles à son origine.",
-      "→ Solution : 2n + 1 = 45 autosomes + XY ; gamètes : (23 autosomes + Y) × (22 autosomes + X) ou (22 autosomes + Y) × (23 autosomes + X)."
+      "Quel est le caryotype d’une femme atteinte du syndrome de Turner ?",
+      "Solution : 44 autosomes + X (45, X)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi propose-t-on une amniocentèse aux femmes enceintes de plus de 38 ans ?",
+      "Solution : le risque de non-disjonction (trisomie 21) augmente avec l’âge de la mère."
      ]
     }
    ],
@@ -2463,97 +1973,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi un nerf sectionné dégénère-t-il d’un côté seulement ?"
+      "On retire la main d’un objet brûlant avant même de sentir la douleur. Quels organes interviennent ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Organisation",
      "lines": [
-      "On distingue le système nerveux somatique (cérébro-spinal), qui contrôle la vie de relation, et le système autonome (végétatif), qui contrôle le milieu intérieur de façon involontaire et comprend le sympathique et le parasympathique.",
-      "Le système nerveux central (encéphale et moelle épinière) est protégé par les os du crâne et les vertèbres, par les trois méninges (dure-mère, arachnoïde, pie-mère) et par le liquide céphalo-rachidien.",
-      "La moelle épinière est un cordon blanc qui se termine au niveau de la 2e vertèbre lombaire ; sa substance grise en forme de papillon (cornes dorsales, latérales, ventrales) est entourée de substance blanche formée de voies ascendantes et descendantes.",
-      "Un nerf est formé de fibres nerveuses, avec ou sans myéline, groupées en faisceaux entourés de périnèvre, cloisonnés par l’endonèvre et entourés de l’épinèvre ; il peut être sensitif, moteur ou mixte.",
-      "Après section d’un nerf, le bout séparé du corps cellulaire dégénère (dégénérescence wallérienne) et le bout relié au corps cellulaire survit : les fibres sont des prolongements de corps cellulaires.",
-      "Le neurone comprend un corps cellulaire (noyau, corps de Nissl), des dendrites et un axone ; la substance grise contient les corps cellulaires et la substance blanche les fibres myélinisées.",
-      "Les neurones communiquent par des synapses, chimiques le plus souvent ou électriques."
+      "Système nerveux somatique (cérébro-spinal) : vie de relation, volontaire.",
+      "Système autonome (végétatif) : sympathique et parasympathique, involontaire (cœur, digestion…).",
+      "Système nerveux central : encéphale (cerveau, cervelet, tronc cérébral) et moelle épinière, protégés par os, méninges (dure-mère, arachnoïde, pie-mère) et liquide céphalo-rachidien.",
+      "Système nerveux périphérique : nerfs crâniens et rachidiens, ganglions."
      ]
     },
     {
-     "h": "Organisation",
-     "lines": [],
-     "table": [
-      [
-       "Système",
-       "Composition",
-       "Rôle"
-      ],
-      [
-       "Central",
-       "encéphale + moelle épinière",
-       "intégration et commande"
-      ],
-      [
-       "Périphérique",
-       "nerfs crâniens et rachidiens, ganglions",
-       "conduction"
-      ],
-      [
-       "Autonome",
-       "sympathique, parasympathique",
-       "milieu intérieur"
-      ]
+     "h": "II. La moelle épinière",
+     "lines": [
+      "Substance grise centrale en papillon (cornes dorsales sensitives, ventrales motrices) ; substance blanche périphérique (fibres).",
+      "31 paires de nerfs rachidiens, chacun formé d’une racine dorsale (avec ganglion spinal) et d’une racine ventrale."
      ]
     },
     {
-     "h": "Expériences de section",
-     "lines": [],
-     "table": [
-      [
-       "Section",
-       "Fibres dégénérées",
-       "Corps cellulaires"
-      ],
-      [
-       "Nerf rachidien",
-       "portion séparée du centre",
-       "du côté central"
-      ],
-      [
-       "Racine postérieure, au-delà du ganglion",
-       "côté moelle",
-       "dans le ganglion spinal (sensitifs)"
-      ],
-      [
-       "Racine antérieure",
-       "côté périphérique",
-       "corne antérieure (moteurs)"
-      ]
+     "h": "III. Le neurone et le nerf",
+     "lines": [
+      "Neurone : corps cellulaire (noyau), dendrites (reçoivent), axone (conduit) terminé par des arborisations ; gaine de myéline (cellules de Schwann, nœuds de Ranvier).",
+      "Le neurone ne se divise pas.",
+      "Nerf : faisceaux de fibres nerveuses (axones) entourés de tissu conjonctif ; nerf mixte (fibres sensitives et motrices)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Système somatique et système autonome.",
-      "Méninges et LCR protègent le SNC.",
-      "Nerf : faisceaux de fibres et gaines conjonctives.",
-      "Dégénérescence wallérienne : le bout sans noyau dégénère.",
-      "Neurone : corps cellulaire, dendrites, axone."
+      "SNC : encéphale + moelle ; SNP : nerfs.",
+      "Neurone : dendrites, corps cellulaire, axone.",
+      "Substance grise : corps cellulaires ; blanche : fibres."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle méninge est mince et nourricière ?",
-      "→ Réponse : La pie-mère.",
-      "Exemple 2 : Que contient la substance grise ?",
-      "→ Réponse : Les corps cellulaires des neurones, des fibres nues, la névroglie et des capillaires."
+      "Pourquoi une lésion de la moelle épinière peut-elle paralyser les jambes ?",
+      "Solution : les messages du cerveau ne parviennent plus aux muscles situés sous la lésion."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "On sectionne la racine antérieure d’un nerf rachidien. Quelles fibres dégénèrent ?",
-      "→ Solution : Les fibres situées au-delà de la section, côté périphérique : leurs corps cellulaires sont dans la corne antérieure de la moelle (neurones moteurs)."
+      "Quelle partie du neurone conduit le message vers d’autres cellules ?",
+      "Solution : l’axone."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi les neurones détruits ne sont-ils pas remplacés ?",
+      "Solution : les neurones ne se divisent pas."
      ]
     }
    ]
@@ -2599,75 +2072,53 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi une excitation trop faible ou trop brève ne produit-elle aucune réponse ?"
+      "Sur une préparation nerf-muscle de grenouille, une petite décharge électrique sur le nerf fait contracter le muscle. Quelles propriétés du nerf cela révèle-t-il ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Excitabilité",
      "lines": [
-      "Sur une préparation nerf sciatique – muscle de grenouille, une excitation efficace du nerf provoque la contraction du muscle : le nerf est excitable et conducteur ; le potentiel d’action est la traduction électrique de son excitation.",
-      "Pour être efficace, un excitant doit avoir une intensité minimale (seuil ; la rhéobase pour un temps long), une durée minimale (temps utile, de l’ordre de la milliseconde) et s’établir brusquement ; il faut un couple intensité-temps convenable.",
-      "La chronaxie est le temps utile correspondant à une intensité double de la rhéobase.",
-      "La vitesse de l’influx se mesure en plaçant les électrodes réceptrices à deux distances d1 et d2 : V = (d1 – d2) / Δt, Δt étant le décalage entre les deux potentiels d’action.",
-      "La vitesse augmente avec la température, avec le diamètre de la fibre et avec la présence de myéline.",
-      "Dans une fibre isolée, l’influx déclenché expérimentalement se propage dans les deux sens ; d’un neurone à l’autre, à travers une synapse, il ne passe que dans un seul sens."
+      "Le nerf réagit à un excitant (électrique, mécanique, chimique, thermique) en produisant un influx nerveux.",
+      "Excitant efficace : intensité supérieure au seuil, durée suffisante, établissement brusque.",
+      "Rhéobase : intensité minimale efficace pour un temps long.",
+      "Chronaxie : temps utile correspondant à une intensité égale à 2 fois la rhéobase ; mesure l’excitabilité (plus elle est courte, plus le tissu est excitable)."
      ]
     },
     {
-     "h": "Conditions d’une excitation efficace",
+     "h": "II. Conductibilité",
      "lines": [
-      "Intensité ≥ seuil.",
-      "Durée ≥ temps utile.",
-      "Établissement brusque.",
-      "Chronaxie : temps utile pour 2 × rhéobase."
-     ]
-    },
-    {
-     "h": "Facteurs de la vitesse",
-     "lines": [],
-     "table": [
-      [
-       "Facteur",
-       "Effet"
-      ],
-      [
-       "Diamètre de la fibre ↑",
-       "vitesse ↑"
-      ],
-      [
-       "Gaine de myéline",
-       "vitesse ↑ (conduction saltatoire)"
-      ],
-      [
-       "Température ↑",
-       "vitesse ↑"
-      ]
+      "L’influx se propage le long du nerf.",
+      "Vitesse = distance entre deux points d’excitation / différence des temps de latence.",
+      "Plus rapide dans les fibres myélinisées (conduction saltatoire de nœud en nœud) et de gros diamètre."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Excitabilité et conductibilité.",
-      "Seuil (rhéobase), temps utile, chronaxie.",
-      "Variation brutale nécessaire.",
-      "V = Δd / Δt.",
-      "Vitesse ↑ avec diamètre, myéline, température."
+      "Excitant efficace : intensité ≥ seuil, durée suffisante.",
+      "Chronaxie : temps utile pour 2 × rhéobase.",
+      "v = d / Δt."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’appelle-t-on rhéobase ?",
-      "→ Réponse : L’intensité minimale efficace pour un temps de passage long.",
-      "Exemple 2 : L’influx passe-t-il dans les deux sens au niveau d’une synapse ?",
-      "→ Réponse : Non, la synapse est unidirectionnelle."
+      "Le muscle se contracte 4 ms après une excitation à 6 cm du muscle, et 3 ms à 2 cm. Vitesse de l’influx ?",
+      "Solution : v = 0,04 m / 0,001 s = 40 m/s."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Les électrodes réceptrices sont à 6 cm puis à 2 cm de la cathode ; le décalage est de 1 ms. Vitesse ?",
-      "→ Solution : V = (0,06 – 0,02) / 0,001 = 40 m/s."
+      "Rhéobase = 2 V. Quelle intensité utilise-t-on pour mesurer la chronaxie ?",
+      "Solution : 4 V."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi l’influx est-il plus rapide dans une fibre myélinisée ?",
+      "Solution : il saute de nœud de Ranvier en nœud (conduction saltatoire)."
      ]
     }
    ]
@@ -2713,105 +2164,62 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment une fibre nerveuse produit-elle un signal électrique ?"
+      "Le message nerveux est électrique. Comment une fibre au repos est-elle polarisée et comment naît un signal ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Potentiel de repos",
      "lines": [
-      "L’oscilloscope cathodique amplifie et enregistre des variations de tension brèves (0,5 à 1 ms) et faibles.",
-      "Une microélectrode introduite dans l’axone indique une différence de potentiel constante d’environ –70 mV : c’est le potentiel de repos ; l’intérieur est négatif.",
-      "Il est dû aux canaux de fuite, beaucoup plus perméables au K⁺ qu’au Na⁺, et à la pompe Na⁺/K⁺ (ATPase) qui maintient l’inégalité des concentrations en expulsant 3 Na⁺ contre 2 K⁺ entrants.",
-      "Le potentiel d’action monophasique comprend une dépolarisation, une repolarisation, une hyperpolarisation puis le retour au repos ; il naît quand la dépolarisation atteint le seuil (environ –50 mV).",
-      "La dépolarisation est due à l’ouverture des canaux Na⁺ voltage-dépendants (entrée de Na⁺) ; la repolarisation à leur inactivation et à l’ouverture retardée des canaux K⁺ voltage-dépendants (sortie de K⁺) ; l’hyperpolarisation au retard de fermeture des canaux K⁺.",
-      "Une fibre isolée obéit à la loi du tout ou rien ; dans un nerf l’amplitude augmente avec l’intensité, car le nombre de fibres excitées augmente (recrutement).",
-      "La propagation est continue (de proche en proche) dans les fibres sans myéline et saltatoire (de nœud de Ranvier en nœud de Ranvier) dans les fibres myélinisées ; la période réfractaire empêche le retour en arrière.",
-      "Le message est codé en fréquence de PA ; au niveau du récepteur, le potentiel de récepteur est codé en amplitude."
+      "Une microélectrode dans l’axone mesure une différence de potentiel constante d’environ −70 mV : intérieur négatif.",
+      "Inégalité des ions : K⁺ plus concentré à l’intérieur, Na⁺ à l’extérieur.",
+      "Dû aux canaux de fuite (très perméables au K⁺) et à la pompe Na⁺/K⁺ (3 Na⁺ sortent, 2 K⁺ entrent, consomme de l’ATP)."
      ]
     },
     {
-     "h": "Phases du PA et ions",
-     "lines": [],
-     "table": [
-      [
-       "Phase",
-       "Canaux",
-       "Mouvement d’ions"
-      ],
-      [
-       "Dépolarisation",
-       "Na⁺ voltage-dépendants ouverts",
-       "entrée de Na⁺"
-      ],
-      [
-       "Repolarisation",
-       "Na⁺ inactivés, K⁺ ouverts",
-       "sortie de K⁺"
-      ],
-      [
-       "Hyperpolarisation",
-       "K⁺ encore ouverts",
-       "sortie de K⁺"
-      ],
-      [
-       "Repos",
-       "pompe Na⁺/K⁺, canaux de fuite",
-       "3 Na⁺ sortent, 2 K⁺ entrent"
-      ]
-     ]
-    },
-    {
-     "h": "Fibre et nerf",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "Fibre isolée",
-       "Nerf"
-      ],
-      [
-       "Réponse",
-       "tout ou rien",
-       "amplitude graduée"
-      ],
-      [
-       "Explication",
-       "PA d’amplitude constante",
-       "recrutement de fibres"
-      ]
-     ]
-    },
-    {
-     "h": "Codage",
+     "h": "II. Potentiel d’action",
      "lines": [
-      "Récepteur : potentiel de récepteur codé en amplitude.",
-      "Fibre : message codé en fréquence de potentiels d’action."
+      "Naît si la stimulation atteint le seuil ; réponse en « tout ou rien », d’amplitude constante (≈ +30 mV au sommet).",
+      "Dépolarisation : ouverture des canaux Na⁺ voltage-dépendants, entrée de Na⁺.",
+      "Repolarisation : fermeture des canaux Na⁺, ouverture des canaux K⁺, sortie de K⁺.",
+      "Hyperpolarisation brève, puis retour au repos.",
+      "Période réfractaire : la fibre est momentanément inexcitable."
+     ]
+    },
+    {
+     "h": "III. Codage et propagation",
+     "lines": [
+      "Le message nerveux est codé en fréquence de potentiels d’action (plus la stimulation est forte, plus la fréquence est élevée).",
+      "Un nerf (plusieurs fibres) répond de façon graduée (recrutement des fibres).",
+      "Le PA se propage de proche en proche par des courants locaux."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Potentiel de repos ≈ –70 mV (fuite de K⁺, pompe Na⁺/K⁺).",
-      "PA : dépolarisation, repolarisation, hyperpolarisation.",
-      "Na⁺ entre puis K⁺ sort (canaux voltage-dépendants).",
-      "Fibre : tout ou rien ; nerf : recrutement.",
-      "Codage en fréquence ; propagation saltatoire si myéline."
+      "Repos : −70 mV ; pompe Na⁺/K⁺.",
+      "PA : entrée de Na⁺ puis sortie de K⁺ ; tout ou rien.",
+      "Codage : fréquence des PA."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Que devient le potentiel de repos si la cellule meurt ?",
-      "→ Réponse : Il disparaît, car il exige une dépense d’énergie (ATP de la pompe).",
-      "Exemple 2 : Pourquoi enregistre-t-on plusieurs pics loin du point de stimulation d’un nerf ?",
-      "→ Réponse : Les fibres de diamètres différents conduisent à des vitesses différentes (potentiel complexe)."
+      "Pourquoi le potentiel de repos disparaît-il si on bloque la production d’ATP ?",
+      "Solution : la pompe Na⁺/K⁺ s’arrête ; les concentrations s’égalisent."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi l’amplitude d’un potentiel de nerf augmente-t-elle avec l’intensité de stimulation ?",
-      "→ Solution : Le nerf contient des fibres à seuils différents : plus l’intensité augmente, plus de fibres sont recrutées."
+      "On augmente l’intensité de stimulation d’une fibre isolée au-dessus du seuil : que devient l’amplitude du PA ? Sa fréquence ?",
+      "Solution : amplitude constante (tout ou rien) ; la fréquence augmente."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel ion entre lors de la dépolarisation ?",
+      "Solution : le Na⁺."
      ]
     }
    ]
@@ -2857,70 +2265,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment un neurone « décide »-t-il d’émettre ou non un message ?"
+      "Comment le message passe-t-il d’un neurone à un autre alors qu’ils ne se touchent pas ?"
      ]
     },
     {
-     "h": "Étapes de la transmission",
+     "h": "I. Structure de la synapse chimique",
      "lines": [
-      "1) PA dans la terminaison présynaptique.",
-      "2) Ouverture des canaux Ca²⁺ et entrée de Ca²⁺.",
-      "3) Exocytose du neurotransmetteur.",
-      "4) Fixation sur les récepteurs postsynaptiques.",
-      "5) PPSE ou PPSI.",
-      "6) Élimination du neurotransmetteur."
+      "Élément présynaptique (bouton terminal avec vésicules de neurotransmetteur), fente synaptique (≈ 20 nm), élément postsynaptique (récepteurs).",
+      "Synapse asymétrique : transmission dans un seul sens, avec un retard synaptique (≈ 0,5 ms)."
      ]
     },
     {
-     "h": "Synapses excitatrice et inhibitrice",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "Excitatrice",
-       "Inhibitrice"
-      ],
-      [
-       "Exemple de médiateur",
-       "acétylcholine",
-       "GABA"
-      ],
-      [
-       "Ions",
-       "entrée de Na⁺",
-       "entrée de Cl⁻ ou sortie de K⁺"
-      ],
-      [
-       "Potentiel",
-       "PPSE (dépolarisation)",
-       "PPSI (hyperpolarisation)"
-      ]
+     "h": "II. Fonctionnement",
+     "lines": [
+      "Les PA ouvrent des canaux Ca²⁺ ; le Ca²⁺ entre et provoque l’exocytose du neurotransmetteur.",
+      "Le neurotransmetteur se fixe sur des récepteurs-canaux de la membrane postsynaptique.",
+      "Synapse excitatrice (acétylcholine) : entrée de Na⁺ → PPSE (dépolarisation).",
+      "Synapse inhibitrice (GABA) : entrée de Cl⁻ → PPSI (hyperpolarisation).",
+      "Le neurotransmetteur est ensuite dégradé (acétylcholinestérase) ou recapté.",
+      "Message codé en concentration de neurotransmetteur."
+     ]
+    },
+    {
+     "h": "III. Intégration",
+     "lines": [
+      "Le neurone postsynaptique additionne les PPSE et PPSI : sommation spatiale (plusieurs synapses en même temps) et temporelle (stimulations rapprochées d’une même synapse).",
+      "Si le seuil est atteint au cône axonique, un PA naît."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Synapse : présynaptique, fente (20 nm), postsynaptique.",
-      "PA → Ca²⁺ → exocytose du neurotransmetteur.",
-      "PPSE (Na⁺) et PPSI (Cl⁻ ou K⁺).",
-      "Sommation temporelle et spatiale.",
-      "Plaque motrice : acétylcholine."
+      "Ca²⁺ → exocytose → récepteurs postsynaptiques.",
+      "PPSE (excitateur) / PPSI (inhibiteur).",
+      "Sommation spatiale et temporelle."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Qu’est-ce que la sommation spatiale ?",
-      "→ Réponse : L’addition de potentiels postsynaptiques venant de synapses différentes en même temps.",
-      "Exemple 2 : Où s’effectue l’intégration ?",
-      "→ Réponse : Au niveau du cône axonique (segment initial) du neurone postsynaptique."
+      "Pourquoi le message ne traverse-t-il la synapse que dans un sens ?",
+      "Solution : seul l’élément présynaptique libère le neurotransmetteur et seul l’élément postsynaptique a des récepteurs."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un neurone reçoit simultanément un PPSE de +12 mV et un PPSI de –5 mV ; seuil à +15 mV au-dessus du repos. PA ?",
-      "→ Solution : Somme algébrique : +7 mV < 15 mV : pas de potentiel d’action."
+      "Un PPSE de +6 mV et un PPSI de −4 mV arrivent ensemble ; seuil +15 mV au-dessus du repos. Un PA naît-il ?",
+      "Solution : +6 − 4 = +2 mV < 15 mV : non."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Effet d’un produit qui bloque l’acétylcholinestérase ?",
+      "Solution : l’acétylcholine reste dans la fente : stimulation prolongée du neurone ou du muscle (contractions, paralysie)."
      ]
     }
    ]
@@ -2966,106 +2365,65 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi retire-t-on la main d’un objet brûlant avant même de sentir la douleur ?"
+      "Quand le médecin frappe sous le genou, la jambe se lève toute seule. Quel circuit nerveux produit ce mouvement ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Caractères du réflexe",
      "lines": [
-      "Une grenouille spinale (encéphale détruit) dont on pince la peau d’une patte fléchit cette patte : c’est un réflexe, réponse involontaire, rapide, prévisible et identique chez tous les individus de l’espèce.",
-      "Le réflexe disparaît si l’on anesthésie la peau (récepteur), si l’on coupe le nerf sciatique (conducteur), si l’on détruit la moelle épinière (centre) ou si l’on sectionne le muscle (effecteur).",
-      "Les expériences de Magendie (1820) sur les racines des nerfs rachidiens et les sections suivies de dégénérescence montrent que la racine postérieure est sensitive (corps cellulaires dans le ganglion spinal) et la racine antérieure motrice (corps cellulaires dans la corne antérieure ; la poliomyélite les détruit).",
-      "L’arc réflexe est le trajet : récepteur → neurone sensitif → centre médullaire → neurone moteur → effecteur.",
-      "Le réflexe myotatique (achilléen, rotulien) est la contraction d’un muscle en réponse à son propre étirement ; les fuseaux neuromusculaires en sont les récepteurs ; il est monosynaptique pour le muscle étiré et, par un interneurone inhibiteur, relâche le muscle antagoniste (innervation réciproque) ; il maintient le tonus et la posture.",
-      "Le réflexe de flexion (de retrait), déclenché par les nocicepteurs, est polysynaptique, donc plus lent."
+      "Réponse involontaire, rapide, prévisible, identique chez tous les individus d’une espèce (inné).",
+      "Grenouille spinale : pincement de la patte → flexion de la patte."
      ]
     },
     {
-     "h": "Éléments de l’arc réflexe",
-     "lines": [],
-     "table": [
-      [
-       "Élément",
-       "Exemple",
-       "Expérience de vérification"
-      ],
-      [
-       "Récepteur",
-       "peau, fuseau neuromusculaire",
-       "anesthésie de la peau"
-      ],
-      [
-       "Conducteur sensitif",
-       "racine postérieure",
-       "section du nerf"
-      ],
-      [
-       "Centre",
-       "moelle épinière",
-       "destruction de la moelle"
-      ],
-      [
-       "Conducteur moteur",
-       "racine antérieure",
-       "section du nerf"
-      ],
-      [
-       "Effecteur",
-       "muscle",
-       "section du muscle"
-      ]
+     "h": "II. L’arc réflexe",
+     "lines": [
+      "Récepteur (peau, fuseau neuromusculaire) → conducteur sensitif (fibre afférente) → centre nerveux (moelle épinière) → conducteur moteur (fibre efférente) → effecteur (muscle).",
+      "Le réflexe disparaît si l’on supprime l’un de ces éléments."
      ]
     },
     {
-     "h": "Comparaison",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "Myotatique",
-       "De flexion"
-      ],
-      [
-       "Stimulus",
-       "étirement du muscle",
-       "stimulus nociceptif"
-      ],
-      [
-       "Récepteur",
-       "fuseau neuromusculaire",
-       "nocicepteurs cutanés"
-      ],
-      [
-       "Synapses",
-       "monosynaptique (+ interneurone inhibiteur)",
-       "polysynaptique"
-      ]
+     "h": "III. Les racines des nerfs rachidiens (Magendie)",
+     "lines": [
+      "Racine dorsale (postérieure) : sensitive ; corps cellulaires dans le ganglion spinal.",
+      "Racine ventrale (antérieure) : motrice ; corps cellulaires dans la corne ventrale de la moelle.",
+      "Méthode de dégénérescence wallérienne : la partie séparée du corps cellulaire dégénère."
+     ]
+    },
+    {
+     "h": "IV. Réflexe myotatique",
+     "lines": [
+      "Étirement du muscle → fuseau neuromusculaire → neurone sensitif → motoneurone (synapse unique : monosynaptique) → contraction du muscle étiré.",
+      "Inhibition simultanée du muscle antagoniste par un interneurone inhibiteur (innervation réciproque)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Réflexe : involontaire, rapide, prévisible, inné.",
-      "5 éléments : récepteur, voie sensitive, centre, voie motrice, effecteur.",
-      "Racine postérieure sensitive, antérieure motrice.",
-      "Réflexe myotatique monosynaptique + innervation réciproque.",
-      "Réflexe de flexion polysynaptique."
+      "Arc réflexe : récepteur, voie sensitive, centre, voie motrice, effecteur.",
+      "Racine dorsale sensitive ; ventrale motrice.",
+      "Myotatique : monosynaptique + inhibition de l’antagoniste."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi le réflexe de flexion est-il plus lent que le réflexe myotatique ?",
-      "→ Réponse : Il est polysynaptique : chaque synapse ajoute un retard.",
-      "Exemple 2 : Quel est le rôle de l’interneurone inhibiteur dans le réflexe myotatique ?",
-      "→ Réponse : Il relâche le muscle antagoniste pendant la contraction du muscle étiré."
+      "On sectionne la racine dorsale d’un nerf rachidien. Conséquences ?",
+      "Solution : perte de la sensibilité et disparition du réflexe ; la motricité volontaire est conservée."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "On sectionne la racine postérieure d’un nerf rachidien d’une grenouille spinale. Résultat d’un pincement de la patte ?",
-      "→ Solution : Aucune réponse : le message sensitif ne parvient plus à la moelle."
+      "Pourquoi le réflexe myotatique est-il si rapide ?",
+      "Solution : il ne comporte qu’une seule synapse entre neurone sensitif et motoneurone."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pendant le réflexe rotulien, que devient le muscle fléchisseur de la jambe ?",
+      "Solution : il est relâché (inhibé par un interneurone)."
      ]
     }
    ]
@@ -3111,71 +2469,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi une drogue crée-t-elle une dépendance ?"
+      "Pourquoi certaines substances procurent-elles un plaisir intense au début puis rendent dépendant ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Mode d’action",
      "lines": [
-      "La cocaïne, principal alcaloïde de la feuille de coca, stimule la libération et bloque la recapture de la dopamine, de la noradrénaline et de la sérotonine dans la fente synaptique : les neurotransmetteurs restent plus longtemps actifs et le système de récompense est suractivé (euphorie, excitation).",
-      "Une drogue est toute substance naturelle ou de synthèse qui modifie l’état de conscience et le fonctionnement du cerveau, donnant euphorie et plaisir avec déconnexion de la réalité.",
-      "Sa consommation répétée conduit à la toxicomanie : dépendance psychique, voire physique, avec tolérance (il faut des doses de plus en plus fortes) et syndrome de manque à l’arrêt.",
-      "La nicotine du tabac augmente le rythme cardiaque et la pression artérielle, donne une euphorie transitoire et une impression d’énergie, diminue l’appétit et le stress ressentis ; elle entraîne une tolérance et des dépendances psychique et physique très fortes."
+      "Les drogues agissent sur les synapses : elles imitent un neurotransmetteur, augmentent sa libération ou bloquent sa recapture.",
+      "Cocaïne : bloque la recapture de la dopamine (et noradrénaline, sérotonine) : le neurotransmetteur reste actif plus longtemps, le système de récompense est suractivé (euphorie).",
+      "Héroïne, morphine : imitent les endorphines.",
+      "Cannabis (THC), alcool, tabac (nicotine imite l’acétylcholine)."
      ]
     },
     {
-     "h": "Mode d’action de la cocaïne",
+     "h": "II. Effets",
      "lines": [
-      "Libération ↑ et recapture bloquée : dopamine, noradrénaline, sérotonine.",
-      "Les récepteurs postsynaptiques sont stimulés en permanence → suractivation du circuit de la récompense."
+      "Drogue : substance qui modifie la conscience et le fonctionnement du cerveau.",
+      "Tolérance : il faut des doses de plus en plus fortes.",
+      "Dépendance psychique et physique ; syndrome de manque à l’arrêt.",
+      "Conséquences : troubles de la mémoire, de l’attention, accidents, maladies (SIDA par seringues), problèmes sociaux et scolaires."
      ]
     },
     {
-     "h": "Notions",
-     "lines": [],
-     "table": [
-      [
-       "Notion",
-       "Définition"
-      ],
-      [
-       "Tolérance",
-       "il faut augmenter la dose pour le même effet"
-      ],
-      [
-       "Dépendance",
-       "besoin psychique ou physique de la drogue"
-      ],
-      [
-       "Manque",
-       "troubles à l’arrêt de la consommation"
-      ]
+     "h": "III. Prévention",
+     "lines": [
+      "Information, refus de la première prise, aide médicale et psychologique aux personnes dépendantes."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Cocaïne : bloque la recapture de la dopamine.",
-      "Drogue : modifie la conscience.",
-      "Toxicomanie : dépendance psychique et physique.",
-      "Tolérance : doses croissantes.",
-      "Nicotine : cœur, pression, dépendance forte."
+      "Les drogues perturbent la transmission synaptique.",
+      "Tolérance, dépendance, manque.",
+      "Prévention : ne pas commencer."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Citer deux effets physiologiques de la nicotine.",
-      "→ Réponse : Elle augmente le rythme cardiaque et la pression artérielle.",
-      "Exemple 2 : Qu’appelle-t-on toxicomanie ?",
-      "→ Réponse : La dépendance psychologique voire physique à une ou plusieurs drogues."
+      "Expliquer comment la cocaïne prolonge l’action de la dopamine.",
+      "Solution : elle bloque les transporteurs de recapture : la dopamine reste dans la fente et stimule plus longtemps les récepteurs."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi le blocage de la recapture de la dopamine prolonge-t-il l’effet du message ?",
-      "→ Solution : La dopamine reste dans la fente synaptique et continue à se fixer sur les récepteurs postsynaptiques."
+      "Qu’est-ce que la tolérance ?",
+      "Solution : la diminution de l’effet d’une même dose, qui pousse à augmenter les doses."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi la nicotine agit-elle sur le système nerveux ?",
+      "Solution : sa forme ressemble à celle de l’acétylcholine : elle se fixe sur ses récepteurs."
      ]
     }
    ],
@@ -3259,98 +2606,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi un cœur isolé continue-t-il à battre ?"
+      "Un cœur de grenouille isolé, placé dans un liquide physiologique, continue de battre. D’où vient ce rythme ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Organisation du cœur",
      "lines": [
-      "Le cœur humain, entouré du péricarde, a quatre cavités (deux oreillettes, deux ventricules) ; le ventricule gauche a la paroi la plus épaisse.",
-      "Le cœur de grenouille a deux oreillettes, un seul ventricule, un sinus veineux et un bulbe artériel, sans vaisseaux coronaires.",
-      "Le myocarde est formé de cellules musculaires striées à un noyau central, reliées entre elles.",
-      "Chez la grenouille, les contractions se succèdent dans l’ordre sinus → oreillettes → ventricule → bulbe.",
-      "Le cardiogramme comprend un ressaut (systole auriculaire), une partie ascendante (début de la systole ventriculaire, contraction isométrique), un palier (éjection, contraction isotonique) et une partie descendante (diastole générale).",
-      "L’électrocardiogramme montre les ondes P (dépolarisation auriculaire), QRS (ventriculaire) et T.",
-      "La fréquence cardiaque d’un adulte au repos est de 50 à 80 battements par minute ; le volume d’éjection systolique de 70 mL au repos à 150 mL à l’effort ; débit cardiaque = VES × FC.",
-      "Un cœur de grenouille dont les centres nerveux sont détruits, ou isolé dans du liquide de Ringer, continue à battre : c’est l’automatisme cardiaque.",
-      "Les ligatures de Stannius montrent que le centre principal est le sinus veineux, et qu’un centre secondaire plus lent existe à la jonction oreillettes-ventricule.",
-      "Chez les Mammifères, l’automatisme est dû au tissu nodal : nœud sinusal (rythme imposé), nœud septal (auriculo-ventriculaire), faisceau de His et réseau de Purkinje ; la section du faisceau de His dissocie le rythme des oreillettes et des ventricules (rythme idio-ventriculaire lent)."
+      "Cœur humain : 2 oreillettes, 2 ventricules ; le ventricule gauche a la paroi la plus épaisse ; valvules ; vaisseaux coronaires.",
+      "Cœur de grenouille : 2 oreillettes, 1 ventricule, sinus veineux, bulbe artériel.",
+      "Myocarde : cellules musculaires striées à un noyau central, reliées par des disques intercalaires."
      ]
     },
     {
-     "h": "Ligatures de Stannius (grenouille)",
-     "lines": [],
-     "table": [
-      [
-       "Ligature",
-       "Résultat",
-       "Conclusion"
-      ],
-      [
-       "Sinus / oreillettes",
-       "le sinus bat, le reste s’arrête puis reprend lentement",
-       "le sinus est le centre principal"
-      ],
-      [
-       "Oreillettes / ventricule",
-       "le ventricule reprend un rythme propre lent",
-       "centre secondaire à la jonction"
-      ]
-     ]
-    },
-    {
-     "h": "Hiérarchie des centres (Homme)",
-     "lines": [],
-     "table": [
-      [
-       "Centre",
-       "Rythme propre (battements/min)"
-      ],
-      [
-       "Nœud sinusal",
-       "120 à 130 (cœur énervé)"
-      ],
-      [
-       "Nœud septal",
-       "40 à 60"
-      ],
-      [
-       "Ventricules (idio-ventriculaire)",
-       "25 à 35"
-      ]
-     ]
-    },
-    {
-     "h": "Remarque",
+     "h": "II. Le cycle cardiaque",
      "lines": [
-      "(Correction : chez l’Homme, le palier correspond à l’éjection du sang dans l’aorte et l’artère pulmonaire ; le manuel écrit « dans le bulbe », qui n’existe que chez la grenouille.)",
-      "(Correction : la précharge est le degré d’étirement du myocarde en fin de diastole, et non « en fin de systole ».)"
+      "Systole auriculaire → systole ventriculaire → diastole générale.",
+      "Cardiogramme : enregistrement des contractions (ressaut, montée, plateau, descente).",
+      "Électrocardiogramme (ECG) : ondes P (oreillettes), QRS (ventricules), T (repolarisation)."
+     ]
+    },
+    {
+     "h": "III. L’automatisme cardiaque",
+     "lines": [
+      "Le cœur isolé bat seul : il est automatique (myogène).",
+      "Tissu nodal : nœud sinusal (pacemaker, rythme principal), nœud auriculo-ventriculaire, faisceau de His, réseau de Purkinje.",
+      "Ligatures de Stannius (grenouille) : le sinus veineux impose le rythme ; les autres régions ont un rythme propre plus lent.",
+      "Période réfractaire longue : pas de tétanos cardiaque."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Cœur humain 4 cavités ; grenouille : 1 ventricule.",
-      "Cardiogramme : ressaut, montée, palier, descente.",
-      "DC = VES × FC.",
-      "Automatisme : le cœur isolé bat.",
-      "Tissu nodal : nœud sinusal → nœud septal → His → Purkinje."
+      "Cœur automatique : tissu nodal.",
+      "Nœud sinusal = pacemaker.",
+      "Systole auriculaire → systole ventriculaire → diastole."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Que se passe-t-il chez l’Homme si le faisceau de His est altéré (maladie de Stokes-Adams) ?",
-      "→ Réponse : Les ventricules battent à leur propre rythme lent, indépendamment des oreillettes.",
-      "Exemple 2 : Quelle cavité a la paroi la plus épaisse ?",
-      "→ Réponse : Le ventricule gauche, qui envoie le sang dans tout le corps."
+      "Pourquoi le cœur continue-t-il de battre après section de tous ses nerfs ?",
+      "Solution : il est automatique : le tissu nodal génère lui-même les contractions."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "FC = 70 battements/min et VES = 70 mL. Débit cardiaque ?",
-      "→ Solution : DC = 70 × 70 = 4 900 mL/min, environ 5 L/min."
+      "Un ECG montre 75 complexes QRS par minute. Durée d’un cycle cardiaque ?",
+      "Solution : 60/75 = 0,8 s."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi le ventricule gauche a-t-il la paroi la plus épaisse ?",
+      "Solution : il propulse le sang dans toute la grande circulation (pression plus élevée)."
      ]
     }
    ]
@@ -3396,90 +2706,58 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment le cœur accélère-t-il pendant un effort ?"
+      "Pendant une course ou une frayeur, le cœur s’accélère. Qui modifie son rythme ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Double innervation",
      "lines": [
-      "Le cœur reçoit une double innervation du système végétatif.",
-      "Le centre parasympathique bulbaire (cardiomodérateur), situé dans le bulbe rachidien, agit par les nerfs pneumogastriques (nerfs X) : leur stimulation ralentit le cœur (bradycardie), leur section l’accélère.",
-      "Le centre sympathique médullaire (cardioaccélérateur) agit par les nerfs sympathiques cardiaques : leur stimulation accélère et renforce les contractions (tachycardie).",
-      "Les barorécepteurs de la crosse aortique et des sinus carotidiens, sensibles à l’étirement de la paroi, envoient des messages aux centres par les nerfs de Cyon-Ludwig et de Héring.",
-      "Les chémorécepteurs sont sensibles au CO₂ et aux métabolites acides produits pendant l’effort.",
-      "Les nerfs agissent par des médiateurs chimiques (expérience de Loewi) : acétylcholine pour le parasympathique, noradrénaline pour le sympathique.",
-      "L’adrénaline de la médullosurrénale, libérée lors d’une émotion ou d’un stress, accélère le cœur (régulation hormonale cardioaccélératrice).",
-      "À tout instant, le rythme est la résultante de ces systèmes ; le système nerveux central les module (une émotion violente l’accélère)."
+      "Parasympathique : centre cardiomodérateur bulbaire, nerfs pneumogastriques (X) ; stimulation → ralentissement (bradycardie) ; section → accélération (tonus modérateur permanent).",
+      "Sympathique : centre cardioaccélérateur médullaire, nerfs sympathiques ; stimulation → accélération (tachycardie) et contractions plus fortes.",
+      "Neurotransmetteurs : acétylcholine (X), noradrénaline (sympathique)."
      ]
     },
     {
-     "h": "Systèmes régulateurs",
-     "lines": [],
-     "table": [
-      [
-       "Système",
-       "Récepteurs",
-       "Voie sensitive",
-       "Centre",
-       "Voie motrice",
-       "Effet"
-      ],
-      [
-       "Parasympathique",
-       "sinus carotidien, crosse aortique",
-       "nerfs de Héring et de Cyon",
-       "bulbaire",
-       "nerf X",
-       "bradycardie"
-      ],
-      [
-       "Orthosympathique",
-       "—",
-       "—",
-       "médullaire",
-       "nerfs cardiaques",
-       "tachycardie"
-      ],
-      [
-       "Hormonal",
-       "—",
-       "—",
-       "médullosurrénale",
-       "adrénaline (sang)",
-       "tachycardie"
-      ]
-     ]
-    },
-    {
-     "h": "Expérience de Loewi",
+     "h": "II. Contrôle réflexe",
      "lines": [
-      "Le liquide d’un cœur dont on stimule le nerf X ralentit un second cœur : le nerf agit par une substance chimique, l’acétylcholine."
+      "Barorécepteurs de la crosse aortique et des sinus carotidiens, sensibles à l’étirement de la paroi.",
+      "Nerfs de Cyon-Ludwig et de Hering → centres bulbaires.",
+      "Pression élevée → stimulation du parasympathique → ralentissement du cœur."
+     ]
+    },
+    {
+     "h": "III. Contrôle hormonal",
+     "lines": [
+      "Adrénaline (médullosurrénales) : accélère et renforce le cœur (stress, effort)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Parasympathique (nerf X) : cardiomodérateur.",
-      "Sympathique : cardioaccélérateur.",
-      "Barorécepteurs : crosse aortique, sinus carotidiens.",
-      "Médiateurs : acétylcholine, noradrénaline.",
-      "Adrénaline : accélération hormonale."
+      "Parasympathique (X) : ralentit ; sympathique : accélère.",
+      "Barorécepteurs → centres bulbaires.",
+      "Adrénaline : accélère."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quels nerfs portent les messages des barorécepteurs ?",
-      "→ Réponse : Les nerfs de Héring (sinus carotidiens) et de Cyon (crosse aortique).",
-      "Exemple 2 : Pourquoi une émotion violente accélère-t-elle le cœur ?",
-      "→ Réponse : Elle provoque une décharge d’adrénaline par la médullosurrénale."
+      "On sectionne les deux nerfs X d’un chien. Effet sur le cœur ? Conclusion ?",
+      "Solution : le cœur s’accélère : les nerfs X exercent un freinage permanent."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Chez un animal, la section des deux nerfs X accélère le cœur. Que peut-on conclure ?",
-      "→ Solution : Les nerfs X exercent en permanence un freinage sur le cœur (tonus cardiomodérateur)."
+      "Pourquoi le cœur s’accélère-t-il lors d’une frayeur ?",
+      "Solution : stimulation du sympathique et libération d’adrénaline."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Où sont situés les barorécepteurs ?",
+      "Solution : dans la paroi de la crosse aortique et des sinus carotidiens."
      ]
     }
    ]
@@ -3525,88 +2803,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Que fait l’organisme quand la pression artérielle baisse après une hémorragie ?"
+      "Le médecin annonce « 12/8 ». Que signifient ces chiffres et comment la pression reste-t-elle stable ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. La pression artérielle",
      "lines": [
-      "La pression artérielle (PA) est la force exercée par le sang sur la paroi des artères ; elle dépend du débit cardiaque et de la résistance des vaisseaux (PA = DC × R) et de la volémie.",
-      "Elle oscille entre la pression systolique (maximale, contraction du ventricule gauche) et la pression diastolique (minimale).",
-      "Elle se mesure directement par un cathéter relié à un manomètre, ou indirectement avec un sphygmomanomètre et un stéthoscope sur l’artère brachiale.",
-      "Elle varie avec l’effort, le sommeil, le stress, la position, l’excès de sel, les hémorragies, mais les perturbations sont vite corrigées.",
-      "La stimulation du bulbe provoque une bradycardie et une hypotension ; la stimulation de la moelle une tachycardie, une hypertension et une vasoconstriction.",
-      "Une ligature des carotides sous le sinus (hypotension sinusale) accélère le cœur et augmente la PA ; une hypertension du sinus ralentit le cœur et abaisse la PA.",
-      "Correction d’une hypertension : l’étirement des barorécepteurs augmente la fréquence des PA dans les nerfs de Héring et de Cyon ; le centre bulbaire stimule le nerf X et inhibe le centre sympathique (par un neurone inhibiteur) : bradycardie et vasodilatation ramènent la PA à la normale.",
-      "Correction d’une hypotension : la baisse de stimulation des barorécepteurs lève l’inhibition du centre vasomoteur et diminue l’activité du nerf X : tachycardie et vasoconstriction.",
-      "C’est une boucle réflexe : capteurs, centre intégrateur, effecteurs."
+      "Force exercée par le sang sur la paroi des artères.",
+      "Pression systolique (maximale, contraction du ventricule gauche) / diastolique (minimale) ; 12/8 en cm Hg.",
+      "PA = débit cardiaque × résistance des vaisseaux ; dépend aussi de la volémie.",
+      "Mesure : sphygmomanomètre et stéthoscope sur l’artère brachiale."
      ]
     },
     {
-     "h": "Expériences",
-     "lines": [],
-     "table": [
-      [
-       "Expérience",
-       "Résultat",
-       "Conclusion"
-      ],
-      [
-       "Ligature des carotides sous le sinus",
-       "tachycardie, PA ↑",
-       "la baisse de pression sinusale déclenche une hausse"
-      ],
-      [
-       "Pression augmentée dans le sinus",
-       "bradycardie, PA ↓",
-       "le sinus contient des barorécepteurs"
-      ],
-      [
-       "Stimulation du bulbe",
-       "bradycardie, hypotension",
-       "centre cardiomodérateur"
-      ],
-      [
-       "Stimulation de la moelle",
-       "tachycardie, hypertension",
-       "centre accélérateur et vasoconstricteur"
-      ]
-     ]
-    },
-    {
-     "h": "Boucle réflexe",
+     "h": "II. Régulation nerveuse (réflexe barorécepteur)",
      "lines": [
-      "Capteurs : barorécepteurs.",
-      "Voies afférentes : nerfs de Héring et de Cyon.",
-      "Centre : bulbe rachidien.",
-      "Voies efférentes : nerf X, nerfs sympathiques.",
-      "Effecteurs : cœur, vaisseaux."
+      "Hausse de PA → barorécepteurs stimulés → centres bulbaires → parasympathique activé et sympathique inhibé → ralentissement du cœur et vasodilatation → baisse de PA.",
+      "Baisse de PA → effet inverse : accélération du cœur, vasoconstriction → hausse de PA.",
+      "Centre vasomoteur : contrôle le diamètre des artérioles par le sympathique."
+     ]
+    },
+    {
+     "h": "III. Hypertension",
+     "lines": [
+      "PA trop élevée de façon durable : risques d’AVC, d’infarctus, d’atteinte rénale.",
+      "Facteurs : sel, obésité, stress, tabac, sédentarité."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "PA = DC × R ; systolique et diastolique.",
-      "Mesure au sphygmomanomètre.",
-      "Barorécepteurs → nerfs de Héring et de Cyon → bulbe.",
-      "Hypertension → nerf X activé, sympathique inhibé.",
-      "Hypotension → tachycardie + vasoconstriction."
+      "PA = DC × R.",
+      "Barorécepteurs → bulbe → cœur et vaisseaux.",
+      "Système à rétroaction négative."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Que représente une PA de 12/8 ?",
-      "→ Réponse : Pression systolique de 12 cm Hg (120 mm Hg) et diastolique de 8 cm Hg (80 mm Hg).",
-      "Exemple 2 : Quel est l’effet de l’anesthésie de la zone dorsale du bulbe ?",
-      "→ Réponse : Une tachycardie et une augmentation de la PA (le frein disparaît)."
+      "Après une hémorragie, la PA baisse. Réaction de l’organisme ?",
+      "Solution : les barorécepteurs sont moins stimulés : le sympathique accélère le cœur et contracte les vaisseaux."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Après une petite hémorragie, la fréquence cardiaque augmente. Expliquer.",
-      "→ Solution : La PA baisse ; les barorécepteurs sont moins étirés, le nerf X est moins actif et le sympathique est levé d’inhibition : tachycardie et vasoconstriction."
+      "On comprime les carotides au-dessus des sinus : que se passe-t-il ?",
+      "Solution : la pression dans les sinus baisse : réflexe d’accélération du cœur et hausse de PA."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Citer deux conseils pour prévenir l’hypertension.",
+      "Solution : réduire le sel et pratiquer une activité physique régulière."
      ]
     }
    ]
@@ -3652,73 +2902,53 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi l’obstruction d’une artère rénale provoque-t-elle une hypertension ?"
+      "Un rein mal irrigué peut provoquer une hypertension. Comment un rein agit-il sur la pression ?"
      ]
     },
     {
-     "h": "Données du malade (rénine, unités arbitraires)",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "Rein droit",
-       "Rein gauche (artère obstruée)",
-       "Rein normal"
-      ],
-      [
-       "Artère",
-       "6",
-       "6",
-       "4"
-      ],
-      [
-       "Veine",
-       "6",
-       "12",
-       "5"
-      ]
-     ]
-    },
-    {
-     "h": "Système rénine-angiotensine-aldostérone",
+     "h": "I. Le système rénine-angiotensine-aldostérone",
      "lines": [
-      "Baisse de la PA rénale → rein → rénine.",
-      "Angiotensinogène (foie) → angiotensine.",
-      "Angiotensine → vasoconstriction + corticosurrénale → aldostérone.",
-      "Aldostérone → réabsorption de Na⁺ et d’eau → volémie ↑ → PA ↑."
+      "Baisse de pression dans l’artère rénale → le rein sécrète la rénine.",
+      "Rénine : angiotensinogène (foie) → angiotensine.",
+      "Angiotensine : vasoconstriction, stimulation des centres cardioaccélérateur et vasoconstricteur, sécrétion d’aldostérone.",
+      "Aldostérone (corticosurrénales) : réabsorption du Na⁺ par le rein → rétention d’eau → hausse de volémie et de PA."
      ]
     },
     {
-     "h": "Autres hormones",
+     "h": "II. Autres hormones",
      "lines": [
-      "Adrénaline : accélération cardiaque, vasoconstriction (court terme).",
-      "ADH : diurèse ↓, vasoconstriction."
+      "ADH (hormone antidiurétique, posthypophyse) : réabsorption d’eau → hausse de volémie.",
+      "Adrénaline : accélère le cœur et contracte les vaisseaux.",
+      "Facteur natriurétique auriculaire (oreillettes) : élimination de Na⁺ et d’eau → baisse de PA."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Rein mal irrigué → rénine ↑.",
-      "Rénine : angiotensinogène → angiotensine.",
-      "Angiotensine : vasoconstriction + aldostérone.",
-      "Aldostérone : réabsorption de Na⁺ → volémie ↑.",
-      "Adrénaline (court terme), ADH (eau)."
+      "Rénine → angiotensine → aldostérone → Na⁺ et eau retenus → PA ↑.",
+      "ADH : rétention d’eau.",
+      "FNA : baisse de PA."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle glande sécrète l’aldostérone ?",
-      "→ Réponse : La corticosurrénale.",
-      "Exemple 2 : Pourquoi l’ADH est-elle dite hypertensive ?",
-      "→ Réponse : Elle réduit l’élimination d’eau par le rein (volémie ↑) et resserre les vaisseaux."
+      "Un malade a l’artère rénale gauche obstruée et une hypertension. Expliquer.",
+      "Solution : le rein mal irrigué sécrète beaucoup de rénine → angiotensine (vasoconstriction) et aldostérone (rétention de Na⁺) → hausse de PA."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi la rénine est-elle plus abondante dans la veine du rein gauche du malade ?",
-      "→ Solution : Le rein gauche, dont l’artère est obstruée, reçoit peu de sang et sécrète beaucoup de rénine."
+      "Pourquoi certains médicaments contre l’hypertension bloquent-ils la formation d’angiotensine ?",
+      "Solution : pour supprimer la vasoconstriction et la sécrétion d’aldostérone."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi une tumeur des corticosurrénales provoque-t-elle une hypertension ?",
+      "Solution : excès d’aldostérone : rétention de Na⁺ et d’eau."
      ]
     }
    ],
@@ -3808,84 +3038,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment un vaccin protège-t-il contre une maladie ?"
+      "Une personne vaccinée contre le tétanos ne tombe pas malade. Quelles défenses le vaccin a-t-il préparées ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Deux types de réponses",
      "lines": [
-      "Une souris témoin meurt après injection de toxine tétanique ; une souris vaccinée par l’anatoxine survit ; le sérum d’une souris vaccinée protège une souris neuve : c’est la réponse immunitaire à médiation humorale (RIMH), transférable par le sérum (anticorps).",
-      "Chez le cobaye, l’immunité contre le bacille de Koch, obtenue par le BCG, se transfère par les lymphocytes et non par le sérum : c’est la réponse immunitaire à médiation cellulaire (RIMC).",
-      "L’immunité spécifique est spécifique d’un antigène, acquise, transférable et dotée de mémoire.",
-      "La RIMH, contre les agresseurs extracellulaires (bactéries, toxines), fait intervenir les lymphocytes B ; la RIMC, contre les cellules infectées et cancéreuses, les lymphocytes T.",
-      "Un antigène est une substance reconnue comme étrangère ; la partie reconnue est le déterminant antigénique ou épitope, dont le nombre fixe la valence.",
-      "Un anticorps (immunoglobuline) est une protéine en forme de Y formée de deux chaînes lourdes et deux chaînes légères liées par des ponts disulfure ; ses régions variables forment deux sites de liaison complémentaires de l’épitope ; la région constante permet la liaison aux phagocytes et au complément.",
-      "Il existe cinq classes : IgG (75 %, seule à traverser le placenta), IgA (sécrétions), IgM, IgD et IgE."
+      "Souris vaccinée par l’anatoxine tétanique : survit ; son sérum protège une souris neuve : réponse à médiation humorale (RIMH), transférable par le sérum (anticorps).",
+      "Cobaye immunisé contre le bacille de Koch (BCG) : immunité transférable par les lymphocytes et non par le sérum : réponse à médiation cellulaire (RIMC).",
+      "Immunité spécifique : dirigée contre un antigène, acquise, transférable, avec mémoire."
      ]
     },
     {
-     "h": "Deux types de réponse",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "RIMH",
-       "RIMC"
-      ],
-      [
-       "Agresseur",
-       "extracellulaire (bactérie, toxine)",
-       "cellule infectée, cancéreuse, greffon"
-      ],
-      [
-       "Cellules",
-       "lymphocytes B → plasmocytes",
-       "lymphocytes T8 → LTc"
-      ],
-      [
-       "Effecteurs",
-       "anticorps circulants",
-       "lymphocytes cytotoxiques"
-      ],
-      [
-       "Transfert",
-       "par le sérum",
-       "par les lymphocytes"
-      ]
-     ]
-    },
-    {
-     "h": "Structure d’un anticorps",
+     "h": "II. RIMH",
      "lines": [
-      "2 chaînes lourdes + 2 chaînes légères, ponts disulfure, charnière.",
-      "Régions variables (côté NH₂) : 2 sites de fixation de l’antigène.",
-      "Région constante : fixation aux phagocytes, activation du complément."
+      "Contre les antigènes extracellulaires (bactéries, toxines, virus libres).",
+      "Effecteurs : anticorps sécrétés par les plasmocytes (issus des LB).",
+      "Complexe immun antigène-anticorps : neutralisation puis phagocytose (rôle du complément)."
+     ]
+    },
+    {
+     "h": "III. RIMC",
+     "lines": [
+      "Contre les cellules infectées par un virus, les cellules cancéreuses, les greffons.",
+      "Effecteurs : lymphocytes T cytotoxiques (LTc, issus des LT8) qui reconnaissent l’antigène présenté par le CMH I et détruisent la cellule (perforine)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "RIMH : transférable par le sérum (anticorps).",
-      "RIMC : transférable par les lymphocytes T.",
-      "Spécificité, mémoire, transférabilité.",
-      "Épitope = déterminant antigénique.",
-      "Anticorps : 2 chaînes lourdes + 2 légères, forme en Y."
+      "RIMH : anticorps (LB → plasmocytes), transfert par le sérum.",
+      "RIMC : LT cytotoxiques, transfert par les cellules.",
+      "Spécificité et mémoire."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle classe d’anticorps passe de la mère au fœtus ?",
-      "→ Réponse : Les IgG.",
-      "Exemple 2 : Qu’est-ce que la valence d’un antigène ?",
-      "→ Réponse : Le nombre de déterminants antigéniques qu’il porte."
+      "Le sérum d’une souris immunisée contre le tétanos protège une souris neuve. Type de réponse ?",
+      "Solution : réponse à médiation humorale (anticorps)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un sérum prélevé sur une souris vaccinée contre le tétanos protège-t-il contre la diphtérie ?",
-      "→ Solution : Non : les anticorps sont spécifiques de l’antigène qui a provoqué leur production."
+      "Pourquoi le sérum d’un cobaye immunisé contre le BK ne protège-t-il pas un autre cobaye ?",
+      "Solution : cette immunité est cellulaire : elle est portée par les lymphocytes T, pas par des anticorps."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Une souris protégée contre le tétanos l’est-elle contre la diphtérie ?",
+      "Solution : non, l’immunité est spécifique."
      ]
     }
    ]
@@ -3931,96 +3136,61 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi un rappel de vaccin donne-t-il une réponse plus rapide et plus forte ?"
+      "Pourquoi n’attrape-t-on la rougeole qu’une seule fois ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. Phase d’induction",
      "lines": [
-      "Quand un élément étranger franchit la peau et les muqueuses, la réaction inflammatoire non spécifique se produit d’abord, puis la réponse spécifique en trois phases.",
-      "Induction : les cellules présentatrices de l’antigène (macrophages, cellules dendritiques) captent l’antigène et migrent vers les ganglions ; les LB reconnaissent directement l’antigène, les LT4 le reconnaissent associé au CMH II et les LT8 associé au CMH I (double reconnaissance) ; la coopération cellulaire se fait par contact et par les interleukines (IL1, IL2).",
-      "Amplification et différenciation : les lymphocytes sélectionnés et activés par l’IL2 des LT4 se multiplient (clones) ; les LB deviennent des plasmocytes (beaucoup de REG et d’appareil de Golgi) qui sécrètent des anticorps ; les LT4 deviennent des LT auxiliaires ; les LT8 deviennent des LT cytotoxiques (perforines).",
-      "Phase effectrice : les anticorps forment des complexes immuns qui neutralisent l’antigène, activent le complément (lyse) et favorisent la phagocytose (opsonisation) ; les LTc se fixent sur les cellules infectées et libèrent des perforines qui forment des pores et font éclater la cellule.",
-      "La mémoire repose sur les LB et LT mémoires à longue durée de vie : la réponse primaire est tardive, faible et brève ; la réponse secondaire est rapide, intense, durable et plus affine (surtout des IgG)."
+      "Cellules présentatrices (macrophages, cellules dendritiques) captent l’antigène et le présentent dans les ganglions.",
+      "LB : reconnaissent directement l’antigène (anticorps membranaires).",
+      "LT4 : reconnaissent l’antigène associé au CMH II ; LT8 : associé au CMH I (double reconnaissance).",
+      "Sélection clonale : seuls les lymphocytes spécifiques sont activés."
      ]
     },
     {
-     "h": "Les trois phases",
-     "lines": [],
-     "table": [
-      [
-       "Phase",
-       "Événements"
-      ],
-      [
-       "Induction",
-       "présentation par les CPA ; reconnaissance par LB, LT4 (CMH II), LT8 (CMH I)"
-      ],
-      [
-       "Amplification-différenciation",
-       "multiplication clonale ; plasmocytes, LTa, LTc, cellules mémoires"
-      ],
-      [
-       "Effectrice",
-       "anticorps (neutralisation, complément, opsonisation) ; LTc (perforines)"
-      ]
+     "h": "II. Amplification et différenciation",
+     "lines": [
+      "Les LT4 activés sécrètent des interleukines (IL2) qui stimulent la multiplication des LB et des LT8 (coopération cellulaire).",
+      "LB → plasmocytes (anticorps) + LB mémoire.",
+      "LT8 → LT cytotoxiques + LT mémoire."
      ]
     },
     {
-     "h": "Réponses primaire et secondaire",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "Primaire",
-       "Secondaire"
-      ],
-      [
-       "Délai",
-       "long",
-       "court"
-      ],
-      [
-       "Intensité",
-       "faible",
-       "forte"
-      ],
-      [
-       "Durée",
-       "brève",
-       "longue"
-      ],
-      [
-       "Anticorps",
-       "surtout IgM",
-       "surtout IgG, plus affins"
-      ]
+     "h": "III. Phase effectrice et mémoire",
+     "lines": [
+      "Anticorps : complexes immuns éliminés par phagocytose ; LTc : lyse des cellules infectées.",
+      "Réponse primaire (1er contact) : lente, faible.",
+      "Réponse secondaire (2e contact) : plus rapide, plus forte, plus durable grâce aux cellules mémoires (base de la vaccination)."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Induction : CPA, reconnaissance, coopération (IL).",
-      "Amplification : clones ; LB → plasmocytes.",
-      "Effectrice : complexes immuns, complément, opsonisation.",
-      "LTc : perforines.",
-      "Mémoire : réponse secondaire rapide et forte."
+      "Induction → amplification → effection.",
+      "LT4 : chef d’orchestre (interleukines).",
+      "Cellules mémoires : réponse secondaire rapide et forte."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle molécule permet au LTc de détruire une cellule infectée ?",
-      "→ Réponse : La perforine, qui forme un canal dans sa membrane.",
-      "Exemple 2 : Qu’est-ce que l’opsonisation ?",
-      "→ Réponse : La fixation des complexes immuns sur les phagocytes par la région constante des anticorps, ce qui facilite la phagocytose."
+      "Pourquoi le SIDA, qui détruit les LT4, affaiblit-il les deux types de réponses ?",
+      "Solution : sans LT4 (et IL2), ni les LB ni les LT8 ne se multiplient et ne se différencient."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi une souris sans thymus produit-elle peu d’anticorps contre la plupart des antigènes ?",
-      "→ Solution : Sans LT4, il n’y a pas d’interleukine 2 pour activer et multiplier les LB : la coopération cellulaire est impossible."
+      "Comparer réponses primaire et secondaire.",
+      "Solution : la secondaire est plus rapide, plus intense et plus durable (cellules mémoires)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Qu’est-ce que la double reconnaissance ?",
+      "Solution : le LT reconnaît à la fois l’antigène et la molécule du CMH qui le présente."
      ]
     }
    ]
@@ -4066,85 +3236,60 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Comment un virus peut-il détruire le système immunitaire lui-même ?"
+      "Pourquoi certaines personnes éternuent-elles au contact du pollen, alors que le pollen est inoffensif ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. L’allergie",
      "lines": [
-      "Le système immunitaire peut réagir de façon excessive ou insuffisante.",
-      "L’allergie est une réaction excessive à un allergène (pollen, poussières, acariens, aliments, médicaments, venins…) : lors du premier contact, des IgE se fixent sur les mastocytes ; au contact suivant, l’allergène relie les IgE et les mastocytes libèrent de l’histamine (urticaire, asthme, rhume, œdème).",
-      "Il existe une allergie humorale (hypersensibilité immédiate) et une allergie cellulaire (retardée).",
-      "Une maladie auto-immune survient quand le système immunitaire ne tolère plus le soi et détruit ses propres cellules (auto-anticorps) : diabète insulino-dépendant (cellules β du pancréas), sclérose en plaques (myéline), myasthénie (synapse neuromusculaire), anémie pernicieuse, polyarthrite rhumatoïde.",
-      "Les déficits congénitaux apparaissent après 6 mois, quand les anticorps maternels disparaissent (absence de LB, de thymus ou de cellules souches : enfants conservés dans des « bulles » stériles).",
-      "Le VIH, rétrovirus à ARN avec transcriptase inverse, intégrase et protéase, entouré d’une enveloppe portant la gp120, se fixe sur la protéine CD4 des LT4 et des macrophages ; son ARN est rétrotranscrit en ADN intégré au chromosome.",
-      "L’infection comprend la primo-infection (charge virale élevée, signes grippaux), une phase asymptomatique longue (séropositivité), puis la chute des LT4 et le SIDA avec des maladies opportunistes.",
-      "Il se transmet par voie sexuelle (80 % des cas), par le sang et de la mère à l’enfant."
+      "Réaction excessive à un allergène (pollen, acariens, poussières, aliments, médicaments, venins).",
+      "1er contact (sensibilisation) : production d’IgE qui se fixent sur les mastocytes.",
+      "Contact suivant : l’allergène relie les IgE → les mastocytes libèrent l’histamine → urticaire, asthme, rhinite, œdème, parfois choc anaphylactique.",
+      "Traitement : antihistaminiques, éviction de l’allergène, désensibilisation."
      ]
     },
     {
-     "h": "Dysfonctionnements",
-     "lines": [],
-     "table": [
-      [
-       "Type",
-       "Exemple",
-       "Mécanisme"
-      ],
-      [
-       "Hyperfonctionnement",
-       "allergie",
-       "IgE, histamine des mastocytes"
-      ],
-      [
-       "Auto-immunité",
-       "diabète insulino-dépendant",
-       "destruction des cellules β"
-      ],
-      [
-       "Déficit congénital",
-       "enfants « bulles »",
-       "absence de lignées immunitaires"
-      ],
-      [
-       "Déficit acquis",
-       "SIDA",
-       "destruction des LT4 par le VIH"
-      ]
-     ]
-    },
-    {
-     "h": "Évolution de l’infection par le VIH",
+     "h": "II. Les maladies auto-immunes",
      "lines": [
-      "Primo-infection : charge virale ↑, anticorps anti-VIH apparaissent.",
-      "Phase asymptomatique : séropositivité, LT4 diminuent lentement.",
-      "SIDA : LT4 très bas, maladies opportunistes."
+      "Le système immunitaire ne tolère plus le soi et détruit ses propres cellules.",
+      "Ex : diabète de type 1 (cellules β), sclérose en plaques (myéline), polyarthrite rhumatoïde."
+     ]
+    },
+    {
+     "h": "III. Les déficits immunitaires : le SIDA",
+     "lines": [
+      "VIH : rétrovirus qui infecte les LT4 (et macrophages).",
+      "Phases : primo-infection, phase asymptomatique (séropositivité), SIDA déclaré (chute des LT4, maladies opportunistes).",
+      "Transmission : sexuelle, sanguine, mère-enfant ; prévention : préservatif, matériel stérile, dépistage ; traitement : antirétroviraux."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Allergie : IgE, mastocytes, histamine.",
-      "Auto-immunité : destruction du soi.",
-      "Déficits congénitaux et acquis.",
-      "VIH : cible les LT4 (CD4).",
-      "Phases : primo-infection, asymptomatique, SIDA."
+      "Allergie : IgE + mastocytes → histamine.",
+      "Auto-immunité : attaque du soi.",
+      "VIH : destruction des LT4 → SIDA."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Quelle protéine des LT4 le VIH reconnaît-il ?",
-      "→ Réponse : La protéine CD4, grâce à sa protéine d’enveloppe gp120.",
-      "Exemple 2 : Citer trois modes de transmission du VIH.",
-      "→ Réponse : Rapports sexuels, sang contaminé (seringues, objets tranchants), de la mère à l’enfant."
+      "Pourquoi l’allergie ne se manifeste-t-elle pas au premier contact ?",
+      "Solution : le premier contact sert à la sensibilisation (production d’IgE fixées sur les mastocytes)."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Pourquoi la destruction des LT4 par le VIH affaiblit-elle à la fois la RIMH et la RIMC ?",
-      "→ Solution : Les LT4 sécrètent l’interleukine 2 qui active la multiplication des LB et des LT8 : sans eux, les deux réponses s’effondrent."
+      "Pourquoi un malade du SIDA meurt-il d’infections banales ?",
+      "Solution : la destruction des LT4 effondre ses défenses immunitaires (maladies opportunistes)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Citer deux moyens de prévention du VIH.",
+      "Solution : préservatif ; seringues et matériel stériles (et dépistage)."
      ]
     }
    ]
@@ -4190,114 +3335,59 @@
     {
      "h": "Situation de départ",
      "lines": [
-      "Pourquoi injecte-t-on un sérum, et non un vaccin, à un blessé non vacciné contre le tétanos ?"
+      "Après une morsure de serpent, on injecte un sérum ; pour un enfant, on fait des vaccins. Quelle différence ?"
      ]
     },
     {
-     "h": "Cours",
+     "h": "I. La vaccination (immunité active)",
      "lines": [
-      "La vaccination injecte un antigène rendu inoffensif (anatoxine, microbe atténué ou tué) : elle déclenche une réponse primaire et la formation de cellules mémoires ; c’est une immunité active, lente à s’installer mais durable ; les rappels entretiennent la mémoire.",
-      "La sérothérapie injecte des anticorps tout faits (sérum d’origine animale, peu coûteux mais antigénique, ou d’origine humaine, mieux toléré) : c’est une immunité passive, immédiate mais de courte durée, utilisée en urgence (tétanos, rage, venin de serpent) ou en prévention (rubéole chez la femme enceinte, anti-Rh).",
-      "La sérovaccination associe les deux.",
-      "Les greffes : autogreffe (même individu) et isogreffe (même génotype) sont acceptées ; allogreffe (génotypes différents) et xénogreffe (espèces différentes) sont rejetées.",
-      "La réussite exige la meilleure histocompatibilité (antigènes du CMH proches) et un traitement immunosuppresseur (la ciclosporine inhibe l’activité des LTc), qui augmente le risque d’infections.",
-      "La greffe de moelle osseuse traite certains déficits ; la greffe du thymus traite l’aplasie thymique.",
-      "Les immunomodulateurs (interleukines) stimulent les défenses.",
-      "Contre le VIH, les antirétroviraux associés en trithérapie ralentissent la maladie sans éliminer le virus.",
-      "La chimiothérapie anticancéreuse peut affaiblir l’immunité."
+      "Injection d’un antigène rendu inoffensif (anatoxine, microbe atténué ou tué).",
+      "Déclenche une réponse primaire et la formation de cellules mémoires.",
+      "Lente à s’installer mais durable ; rappels nécessaires ; préventive."
      ]
     },
     {
-     "h": "Vaccination et sérothérapie",
-     "lines": [],
-     "table": [
-      [
-       "",
-       "Vaccination",
-       "Sérothérapie"
-      ],
-      [
-       "Produit injecté",
-       "antigène inoffensif",
-       "anticorps"
-      ],
-      [
-       "Immunité",
-       "active",
-       "passive"
-      ],
-      [
-       "Délai",
-       "quelques semaines",
-       "immédiat"
-      ],
-      [
-       "Durée",
-       "longue (mémoire)",
-       "courte"
-      ],
-      [
-       "Usage",
-       "prévention",
-       "urgence"
-      ]
+     "h": "II. La sérothérapie (immunité passive)",
+     "lines": [
+      "Injection d’anticorps tout faits (sérum animal ou humain).",
+      "Action immédiate mais de courte durée (pas de mémoire) ; curative (tétanos, rage, venins) ou préventive (anti-Rh).",
+      "Sérovaccination : sérum + vaccin (tétanos après blessure)."
      ]
     },
     {
-     "h": "Types de greffes",
-     "lines": [],
-     "table": [
-      [
-       "Greffe",
-       "Donneur",
-       "Résultat"
-      ],
-      [
-       "Autogreffe",
-       "le même individu",
-       "acceptée"
-      ],
-      [
-       "Isogreffe",
-       "même génotype (vrais jumeaux)",
-       "acceptée"
-      ],
-      [
-       "Allogreffe",
-       "même espèce, génotype différent",
-       "rejetée sans traitement"
-      ],
-      [
-       "Xénogreffe",
-       "autre espèce",
-       "rejetée"
-      ]
+     "h": "III. Autres aides",
+     "lines": [
+      "Greffe de moelle osseuse (déficits immunitaires) ; compatibilité HLA ; immunosuppresseurs contre le rejet.",
+      "Antibiotiques (bactéries) et antiviraux."
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Vaccination : active, lente, durable, mémoire.",
-      "Sérothérapie : passive, immédiate, brève.",
-      "Autogreffe, isogreffe acceptées ; allogreffe, xénogreffe rejetées.",
-      "Histocompatibilité + immunosuppresseurs.",
-      "Trithérapie contre le VIH."
+      "Vaccin : actif, lent, durable, mémoire.",
+      "Sérum : passif, immédiat, court.",
+      "Sérovaccination : les deux."
      ]
     },
     {
-     "h": "Exemples",
+     "h": "Application 1",
      "lines": [
-      "Exemple 1 : Pourquoi un sérum d’origine animale peut-il provoquer une réaction allergique ?",
-      "→ Réponse : Ses anticorps sont eux-mêmes des antigènes pour le receveur.",
-      "Exemple 2 : Quelles greffes ont le meilleur taux de réussite ?",
-      "→ Réponse : Les autogreffes et les isogreffes."
+      "Un blessé non vacciné risque le tétanos. Que lui injecter ? Pourquoi ?",
+      "Solution : sérum (protection immédiate) + vaccin (protection durable) : sérovaccination."
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 2",
      "lines": [
-      "Un blessé non vacciné reçoit sérum et vaccin antitétaniques. Pourquoi les deux ?",
-      "→ Solution : Le sérum le protège immédiatement ; le vaccin installe une protection durable avant que les anticorps du sérum disparaissent."
+      "Pourquoi faut-il des rappels de vaccin ?",
+      "Solution : pour entretenir et renforcer la mémoire immunitaire (réponse secondaire)."
+     ]
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi la protection par un sérum est-elle de courte durée ?",
+      "Solution : les anticorps injectés sont dégradés et l’organisme n’a pas fabriqué de cellules mémoires."
      ]
     }
    ],
