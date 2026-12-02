@@ -117,6 +117,7 @@ class RecordImporter(private val db: DaftarDatabase) {
     }
 
     private fun exportedKey(classId: String, subject: String) = "record_exported|$classId|$subject"
+    private fun recordTimesKey(classId: String, subject: String) = "record_times|$classId|$subject"
 
     /**
      * فصل السجل: الفصل الذي اختاره الأستاذ عند الرفع إن عُرف، وإلا آخر فصل وصلت امتحاناته في السجل.
@@ -155,7 +156,14 @@ class RecordImporter(private val db: DaftarDatabase) {
         // لا يمحوها سجل يصل بعد ذلك من الأستاذ، حتى لو أعاد إرسال سجل الفصل نفسه
         // (السجل السابق من أستاذ؛ أما الإدخال اليدوي في الإدارة فيحلّ محله سجل الأستاذ حين يصل)
         val prevReceived = gradeDao.getRecord(c.id, file.subjectCode)?.takeIf { it.teacherName.isNotBlank() }?.receivedAt
-        fun editedByAdmin(g: GradeEntity?) = g != null && prevReceived != null && g.updatedAt > prevReceived
+        // أوقات كل السجلات التي رُفعت لهذه المادة في هذا القسم: النقطة التي كتبها سجل أستاذ تحمل وقت رفعه بالضبط،
+        // وما عداها كتبته الإدارة بيدها. (المقارنة بآخر سجل وحده كانت تُرجع تصحيح الإدارة لاختبار الفصل الأول
+        // إلى 0 حين يصل السجل الأخير الذي يحمل كل الاختبارات، لأن سجل الفصل الثاني وصل بعد التصحيح.)
+        val timesKey = recordTimesKey(c.id, file.subjectCode)
+        val times = db.appMetaDao().get(timesKey).orEmpty().split(',').mapNotNull { it.toLongOrNull() }.toSet()
+        val tracked = times.minOrNull()
+        fun editedByAdmin(g: GradeEntity?) = g != null && prevReceived != null &&
+            (if (tracked != null && g.updatedAt >= tracked) g.updatedAt !in times else g.updatedAt > prevReceived)
         file.students.forEach { s ->
             val sid = target(s.id) ?: return@forEach
             val mine = existing[sid].orEmpty()
@@ -167,6 +175,8 @@ class RecordImporter(private val db: DaftarDatabase) {
                     gradeDao.save(GradeEntity(sid, c.id, file.subjectCode, slot, v, now, s.marks[slot]))
             }
         }
+        // وقت هذا الرفع (آخر 60 رفعًا تكفي لسنة دراسية)
+        db.appMetaDao().put(com.elyedali.daftarustadh.data.AppMetaEntity(timesKey, (times.sorted() + now).takeLast(60).joinToString(",")))
         if (file.exportedAt > 0) {
             val key = exportedKey(c.id, file.subjectCode)
             val prev = db.appMetaDao().get(key)?.toLongOrNull() ?: 0L

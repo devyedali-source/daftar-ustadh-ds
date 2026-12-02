@@ -30,8 +30,12 @@ import com.elyedali.daftarustadh.data.GradeMark
 import com.elyedali.daftarustadh.data.GradeSlot
 import com.elyedali.daftarustadh.data.StudentEntity
 
-/** هل الخانة من خانات هذا الفصل (امتحانه أو أحد اختباراته)؟ */
-fun slotInTerm(slot: String, term: Int): Boolean = slot == GradeSlot.exam(term) || GradeSlot.testTerm(slot) == term
+/**
+ * هل الخانة تدخل في كشف هذا الفصل؟ ف1: امتحانه واختباراته؛ ف2 كذلك؛
+ * الكشف السنوي (3): كل الخانات، لأن معدله يجمع امتحانات الفصول الثلاثة وكل الاختبارات.
+ */
+fun slotInTerm(slot: String, term: Int): Boolean =
+    term >= 3 || slot == GradeSlot.exam(term) || GradeSlot.testTerm(slot) == term
 
 /** نقاط الغياب بدون تبرير (0) في هذا الفصل، مرتبة حسب القسم والمادة ورقم النداء. */
 fun unjustifiedZeros(grades: List<GradeEntity>, term: Int): List<GradeEntity> =
@@ -67,8 +71,10 @@ fun UnjustifiedZerosCard(
             Text(stringResource(R.string.az_hint), fontSize = 12.sp)
             (if (all) sorted else sorted.take(6)).forEach { g ->
                 val st = studentOf[g.studentId]
-                val slotName = if (g.slot == GradeSlot.exam(term)) examLabel else
-                    testLabel + (GradeSlot.testIndex(g.slot).takeIf { it > 1 }?.let { " $it" } ?: "")
+                // في الكشف السنوي تُذكر خانة الفصل: «امتحان ف1»، «اختبار ف2»...
+                val termTag = if (term >= 3) " " + (if (g.slot.startsWith("E")) g.slot.drop(1) else (GradeSlot.testTerm(g.slot) ?: "").toString()).let { "($it)" } else ""
+                val slotName = (if (g.slot.startsWith("E")) examLabel else
+                    testLabel + (GradeSlot.testIndex(g.slot).takeIf { it > 1 }?.let { " $it" } ?: "")) + termTag
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Text(
                         (if (showClass) (classOf[g.classId]?.name.orEmpty() + " — ") else "") + subjectLabel(g.subjectCode) + " — " +
