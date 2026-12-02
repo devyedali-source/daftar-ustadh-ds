@@ -31,6 +31,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un grille-pain (ou une image) et je demande : « Qu’est-ce qui entre dans cet objet ? Qu’est-ce qui en sort ? »"
+     ]
+    },
+    {
      "h": "Définition",
      "lines": [
       "Un système technique est un ensemble organisé d’éléments qui interagissent pour remplir une fonction ou répondre à un besoin.",
@@ -156,11 +162,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Donne l’intrant et l’extrant d’une lampe de poche."
+      "Donne l’intrant et l’extrant d’une lampe de poche.",
+      "Solution : Intrant : énergie électrique des piles. Extrant : lumière."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Complète le diagramme fonctionnel du grille-pain : … + énergie électrique → … → pain grillé.",
+      "Solution : Pain + énergie électrique → éléments chauffants et minuterie → pain grillé."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite trois types d’intrants d’un système.",
+      "Solution : La matière, l’énergie et l’information."
+     ],
+     "app": true
     }
    ]
   },
@@ -191,6 +214,12 @@
     "a": "Parce que c’est un métal très bon conducteur de l’électricité."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi une casserole est-elle en métal et son manche en plastique ou en bois ? »"
+     ]
+    },
     {
      "h": "Caractéristiques physiques",
      "lines": [],
@@ -308,11 +337,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi utilise-t-on le cuivre dans les fils électriques ?"
+      "Pourquoi utilise-t-on le cuivre dans les fils électriques ?",
+      "Solution : Parce que c’est un métal très bon conducteur de l’électricité."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Classe dans sa famille : verre, bois, aluminium, béton.",
+      "Solution : Verre et béton : céramiques ; bois : organique ; aluminium : métallique."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi le manche d’une casserole est-il souvent en plastique ou en bois ?",
+      "Solution : Parce que ce sont des matériaux organiques isolants : ils ne conduisent pas la chaleur."
+     ],
+     "app": true
     }
    ]
   },
@@ -342,6 +388,12 @@
     "a": "Le paratonnerre ; le fusible ou le disjoncteur."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Que se passe-t-il dans la maison quand il y a un court-circuit ? Qu’est-ce qui coupe le courant ? »"
+     ]
+    },
     {
      "h": "Fonction de protection",
      "lines": [
@@ -395,11 +447,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel dispositif protège une maison contre la foudre ? Et contre un court-circuit ?"
+      "Quel dispositif protège une maison contre la foudre ? Et contre un court-circuit ?",
+      "Solution : Le paratonnerre ; le fusible ou le disjoncteur."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel dispositif protège les personnes contre les chocs électriques ?",
+      "Solution : La mise à la masse."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel effet utile produisent : l’ampoule, le fer à repasser ?",
+      "Solution : Ampoule : lumière ; fer à repasser : chaleur."
+     ],
+     "app": true
     }
    ]
   },
@@ -429,6 +498,12 @@
     "a": "Mine de fer : primaire. Laiterie : secondaire. Banque : tertiaire."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je cite SNIM, TOPLAIT et MAURITEL et je demande : « Que produit ou que fournit chacune de ces entreprises ? »"
+     ]
+    },
     {
      "h": "L’entreprise",
      "lines": [
@@ -489,11 +564,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe par secteur : une mine de fer, une laiterie, une banque."
+      "Classe par secteur : une mine de fer, une laiterie, une banque.",
+      "Solution : Mine de fer : primaire. Laiterie : secondaire. Banque : tertiaire."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne la définition d’une entreprise.",
+      "Solution : Une organisation qui produit des biens ou des services pour les vendre sur un marché afin de réaliser un profit."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux rôles de l’entreprise dans l’économie.",
+      "Solution : Elle crée des emplois et produit des richesses (elle paie aussi des impôts et innove)."
+     ],
+     "app": true
     }
    ]
   },
@@ -524,6 +616,12 @@
     "a": "Économie circulaire : réutilisation des déchets ; biodiversité : ensemble des espèces vivantes ; énergie renouvelable : énergie propre et inépuisable."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je donne une liste d’actions (sac réutilisable, piles jetées à la poubelle…) et je demande : « Lesquelles protègent la planète ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -587,11 +685,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Associe : économie circulaire – biodiversité – énergie renouvelable."
+      "Associe : économie circulaire – biodiversité – énergie renouvelable.",
+      "Solution : Économie circulaire : réutilisation des déchets ; biodiversité : ensemble des espèces vivantes ; énergie renouvelable : énergie propre et inépuisable."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois piliers du développement durable.",
+      "Solution : L’écologie (environnement), l’économie et le social."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Donne deux gestes quotidiens pour le développement durable.",
+      "Solution : Trier ses déchets et composter (utiliser les énergies renouvelables)."
+     ],
+     "app": true
     }
    ]
   },
@@ -621,6 +736,12 @@
     "a": "Faux : ce sont surtout les activités humaines (transports, industrie, déforestation)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Il fait de plus en plus chaud chaque année. Pourquoi ? »"
+     ]
+    },
     {
      "h": "Le changement climatique",
      "lines": [
@@ -693,11 +814,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Vrai ou faux : « Les volcans sont les principaux responsables du réchauffement climatique. »"
+      "Vrai ou faux : « Les volcans sont les principaux responsables du réchauffement climatique. »",
+      "Solution : Faux : ce sont surtout les activités humaines (transports, industrie, déforestation)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite trois gaz à effet de serre.",
+      "Solution : Le dioxyde de carbone (CO₂), le méthane (CH₄) et le protoxyde d’azote (N₂O)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi la déforestation aggrave-t-elle le réchauffement ?",
+      "Solution : Parce qu’il y a moins d’arbres pour absorber le CO₂."
+     ],
+     "app": true
     }
    ]
   },
@@ -728,6 +866,12 @@
     "a": "Éteindre les lumières inutiles, marcher ou prendre le bus, planter des arbres."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre des photos de glaciers fondus, d’inondations et de forêts brûlées et je demande : « Quel lien avec le climat ? »"
+     ]
+    },
     {
      "h": "Conséquences principales",
      "lines": [
@@ -765,11 +909,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Propose trois gestes pour limiter le réchauffement climatique."
+      "Propose trois gestes pour limiter le réchauffement climatique.",
+      "Solution : Éteindre les lumières inutiles, marcher ou prendre le bus, planter des arbres."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle est la conséquence de la fonte des glaces ?",
+      "Solution : L’élévation du niveau de la mer."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux conséquences humaines du réchauffement.",
+      "Solution : Le manque d’eau et de nourriture, les maladies (et les migrations climatiques)."
+     ],
+     "app": true
     }
    ]
   },
@@ -800,6 +961,12 @@
     "a": "Éolienne : vent ; barrage : eau ; panneau photovoltaïque : soleil."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre des images d’un panneau solaire, d’un barrage et d’une éolienne et je demande : « Quelle source naturelle utilise chacun ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -861,11 +1028,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Associe : éolienne, barrage, panneau photovoltaïque → leur source d’énergie."
+      "Associe : éolienne, barrage, panneau photovoltaïque → leur source d’énergie.",
+      "Solution : Éolienne : vent ; barrage : eau ; panneau photovoltaïque : soleil."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Explique comment fonctionne une éolienne.",
+      "Solution : Le vent fait tourner les pales, qui entraînent un générateur électrique."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux caractéristiques des énergies renouvelables.",
+      "Solution : Elles sont durables (inépuisables) et émettent peu de gaz à effet de serre."
+     ],
+     "app": true
     }
    ]
   }

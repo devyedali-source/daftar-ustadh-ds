@@ -31,6 +31,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je fais brûler un morceau de charbon et je demande : « Le charbon disparaît : que devient-il ? »"
+     ]
+    },
+    {
      "h": "Expérience",
      "lines": [
       "On fait brûler un petit morceau de papier : il disparaît, il se forme de la cendre et il se dégage de la fumée.",
@@ -83,11 +89,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Dans la combustion du carbone, quels sont les réactifs et le produit ?"
+      "Dans la combustion du carbone, quels sont les réactifs et le produit ?",
+      "Solution : Réactifs : carbone et dioxygène. Produit : dioxyde de carbone."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qu’une réaction chimique ?",
+      "Solution : Une transformation de la matière au cours de laquelle les espèces chimiques sont modifiées."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment appelle-t-on les espèces qui disparaissent ? Celles qui se forment ?",
+      "Solution : Les réactifs ; les produits."
+     ],
+     "app": true
     }
    ]
   },
@@ -118,6 +141,12 @@
     "a": "M(H₂O) = 2 × 1 + 16 = 18 g/mol ; n = 36 / 18 = 2 mol."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Le fer d’un clou et le fer de la rouille : est-ce le même élément ? »"
+     ]
+    },
     {
      "h": "L’atome",
      "lines": [
@@ -247,11 +276,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule la masse molaire de H₂O (H = 1 g/mol, O = 16 g/mol) et la quantité de matière dans 36 g d’eau."
+      "Calcule la masse molaire de H₂O (H = 1 g/mol, O = 16 g/mol) et la quantité de matière dans 36 g d’eau.",
+      "Solution : M(H₂O) = 2 × 1 + 16 = 18 g/mol ; n = 36 / 18 = 2 mol."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Calcule la masse molaire de CO₂ (C = 12 g/mol, O = 16 g/mol).",
+      "Solution : M(CO₂) = 12 + 2 × 16 = 44 g/mol."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle quantité de matière contiennent 88 g de CO₂ ?",
+      "Solution : n = m / M = 88 / 44 = 2 mol."
+     ],
+     "app": true
     }
    ]
   },
@@ -282,6 +328,12 @@
     "a": "CH₄ + 2 O₂ → CO₂ + 2 H₂O."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’écris C + O₂ → CO₂ puis H₂ + O₂ → H₂O et je demande : « Compte les atomes de chaque côté. Que remarques-tu ? »"
+     ]
+    },
     {
      "h": "Combustion du carbone",
      "lines": [
@@ -363,11 +415,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Équilibre : CH₄ + O₂ → CO₂ + H₂O."
+      "Équilibre : CH₄ + O₂ → CO₂ + H₂O.",
+      "Solution : CH₄ + 2 O₂ → CO₂ + 2 H₂O."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qui se conserve au cours d’une réaction chimique ?",
+      "Solution : La nature et le nombre des atomes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Équilibre : C + O₂ → CO ; Fe + O₂ → Fe₃O₄.",
+      "Solution : 2 C + O₂ → 2 CO ; 3 Fe + 2 O₂ → Fe₃O₄."
+     ],
+     "app": true
     }
    ]
   },
@@ -399,6 +468,12 @@
     "a": "Cm = 10 / 0,5 = 20 g/L."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je dissous du sucre dans un verre d’eau et je demande : « Où est passé le sucre ? Comment savoir si l’eau est très sucrée ? »"
+     ]
+    },
     {
      "h": "Définitions",
      "lines": [
@@ -453,11 +528,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "On dissout 10 g de sel dans de l’eau pour obtenir 0,5 L de solution. Calcule Cm."
+      "On dissout 10 g de sel dans de l’eau pour obtenir 0,5 L de solution. Calcule Cm.",
+      "Solution : Cm = 10 / 0,5 = 20 g/L."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’appelle-t-on solution aqueuse ?",
+      "Solution : Une solution dont le solvant est l’eau."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle masse de sucre faut-il pour préparer 250 mL d’une solution à 40 g/L ?",
+      "Solution : m = Cm × V = 40 × 0,25 = 10 g."
+     ],
+     "app": true
     }
    ]
   },
@@ -491,6 +583,12 @@
     "a": "V₀ = (2 × 100) / 10 = 20 mL."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je verse de l’eau dans un sirop et je demande : « Le sirop est-il plus ou moins concentré ? La quantité de sucre a-t-elle changé ? »"
+     ]
+    },
     {
      "h": "Solution saturée et solubilité",
      "lines": [
@@ -539,11 +637,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "On veut 100 mL d’une solution à 2 g/L à partir d’une solution mère à 10 g/L. Quel volume prélever ?"
+      "On veut 100 mL d’une solution à 2 g/L à partir d’une solution mère à 10 g/L. Quel volume prélever ?",
+      "Solution : V₀ = (2 × 100) / 10 = 20 mL."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que devient la masse de soluté lors d’une dilution ? Et la concentration ?",
+      "Solution : La masse de soluté ne change pas ; la concentration diminue."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quand dit-on qu’une solution est saturée ?",
+      "Solution : Lorsque le solvant ne peut plus dissoudre de soluté."
+     ],
+     "app": true
     }
    ]
   },
@@ -575,6 +690,12 @@
     "a": "Acide : jus de citron. Neutre : eau pure. Basique : eau de javel."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre du jus de citron, de l’eau et de l’eau savonneuse et je demande : « Comment savoir si une solution est acide ? »"
+     ]
+    },
     {
      "h": "Notion de pH",
      "lines": [
@@ -645,11 +766,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe : jus de citron (pH = 2), eau pure (pH = 7), eau de javel (pH = 12)."
+      "Classe : jus de citron (pH = 2), eau pure (pH = 7), eau de javel (pH = 12).",
+      "Solution : Acide : jus de citron. Neutre : eau pure. Basique : eau de javel."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Une solution a un pH = 9. Est-elle acide, neutre ou basique ?",
+      "Solution : Basique (pH > 7)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Avec quoi mesure-t-on le pH ?",
+      "Solution : Le papier pH ou, plus précisément, le pH-mètre."
+     ],
+     "app": true
     }
    ]
   },
@@ -678,6 +816,12 @@
     "a": "Non : en diluant un acide, le pH augmente mais reste inférieur à 7."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je mesure le pH d’un vinaigre, puis du même vinaigre dilué avec de l’eau, et je demande : « Que devient le pH ? »"
+     ]
+    },
     {
      "h": "Dilution d’une solution acide",
      "lines": [
@@ -750,11 +894,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Une solution a un pH de 3. Après dilution, son pH peut-il être 9 ? Pourquoi ?"
+      "Une solution a un pH de 3. Après dilution, son pH peut-il être 9 ? Pourquoi ?",
+      "Solution : Non : en diluant un acide, le pH augmente mais reste inférieur à 7."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment varie le pH d’une solution basique quand on la dilue ?",
+      "Solution : Il diminue et se rapproche de 7."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "La dilution d’une solution neutre change-t-elle son pH ?",
+      "Solution : Non, le pH reste 7."
+     ],
+     "app": true
     }
    ]
   },
@@ -785,6 +946,12 @@
     "a": "Parce qu’un liquide n’a pas de forme propre : il prend celle du récipient."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un glaçon, de l’eau et de la vapeur et je demande : « Est-ce la même matière ? Sous quels états ? »"
+     ]
+    },
     {
      "h": "Trois états physiques",
      "lines": [
@@ -840,11 +1007,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi l’eau versée dans une bouteille prend-elle la forme de la bouteille ?"
+      "Pourquoi l’eau versée dans une bouteille prend-elle la forme de la bouteille ?",
+      "Solution : Parce qu’un liquide n’a pas de forme propre : il prend celle du récipient."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois états de la matière avec un exemple chacun.",
+      "Solution : Solide (glace), liquide (eau), gazeux (vapeur d’eau)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment est la surface libre d’un liquide au repos ?",
+      "Solution : Plane et horizontale."
+     ],
+     "app": true
     }
    ]
   },
@@ -874,6 +1058,12 @@
     "a": "Solide compact : glace. Solide divisé : farine. Gaz : air. Liquide : huile."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une datte, du sable et un ballon gonflé et je demande : « Lesquels ont une forme propre ? »"
+     ]
+    },
     {
      "h": "Les solides compacts",
      "lines": [
@@ -953,11 +1143,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe : glace, farine, air, huile."
+      "Classe : glace, farine, air, huile.",
+      "Solution : Solide compact : glace. Solide divisé : farine. Gaz : air. Liquide : huile."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Un solide compact a-t-il une forme propre et un volume propre ?",
+      "Solution : Oui, les deux."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux propriétés des gaz.",
+      "Solution : Ils sont compressibles et expansibles (ni forme propre ni volume propre)."
+     ],
+     "app": true
     }
    ]
   },
@@ -988,6 +1195,12 @@
     "a": "La liquéfaction."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je chauffe un glaçon dans une casserole et je demande : « Que se passe-t-il successivement ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1054,11 +1267,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment s’appelle le passage de la vapeur d’eau à l’eau liquide sur une vitre froide ?"
+      "Comment s’appelle le passage de la vapeur d’eau à l’eau liquide sur une vitre froide ?",
+      "Solution : La liquéfaction."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Nomme : solide → liquide ; liquide → gaz.",
+      "Solution : Fusion ; vaporisation."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "À quelle température l’eau pure bout-elle sous la pression normale ?",
+      "Solution : À 100 °C."
+     ],
+     "app": true
     }
    ]
   },
@@ -1092,6 +1322,12 @@
     "a": "En gelant, l’eau garde la même masse mais son volume augmente, ce qui fait éclater la bouteille."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je pèse une bouteille d’eau, je la mets au congélateur, puis je la pèse à nouveau : « La masse a-t-elle changé ? Et le volume ? »"
+     ]
+    },
     {
      "h": "Conservation de la masse",
      "lines": [
@@ -1166,11 +1402,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Une bouteille pleine d’eau fermée éclate au congélateur. Explique."
+      "Une bouteille pleine d’eau fermée éclate au congélateur. Explique.",
+      "Solution : En gelant, l’eau garde la même masse mais son volume augmente, ce qui fait éclater la bouteille."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que devient la masse lors d’un changement d’état ?",
+      "Solution : Elle se conserve."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment varie la température pendant la fusion de la glace pure ?",
+      "Solution : Elle reste constante (0 °C)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1200,6 +1453,12 @@
     "a": "ρ = 7,7 kg / 0,001 m³ = 7700 kg/m³."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un kilo de coton et un kilo de fer et je demande : « Lequel est le plus lourd ? Lequel prend le plus de place ? »"
+     ]
+    },
     {
      "h": "La masse",
      "lines": [
@@ -1270,11 +1529,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Un cube d’acier de 1 dm³ a une masse de 7,7 kg. Calcule sa masse volumique en kg/m³."
+      "Un cube d’acier de 1 dm³ a une masse de 7,7 kg. Calcule sa masse volumique en kg/m³.",
+      "Solution : ρ = 7,7 kg / 0,001 m³ = 7700 kg/m³."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Convertis : 1 L en dm³ ; 1 dm³ en m³.",
+      "Solution : 1 L = 1 dm³ ; 1 dm³ = 0,001 m³."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un liquide de 200 g occupe 250 cm³. Calcule sa masse volumique en g/cm³.",
+      "Solution : ρ = 200 / 250 = 0,8 g/cm³."
+     ],
+     "app": true
     }
    ]
   },
@@ -1305,6 +1581,12 @@
     "a": "d = 920 / 1000 = 0,92 < 1 : elle flotte."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je mets un morceau de bois et un clou dans l’eau et je demande : « Pourquoi l’un flotte et l’autre coule ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1356,11 +1638,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "L’huile a une masse volumique de 920 kg/m³. Calcule sa densité. Flotte-t-elle sur l’eau ?"
+      "L’huile a une masse volumique de 920 kg/m³. Calcule sa densité. Flotte-t-elle sur l’eau ?",
+      "Solution : d = 920 / 1000 = 0,92 < 1 : elle flotte."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Le fer a une masse volumique de 7800 kg/m³. Calcule sa densité. Flotte-t-il ?",
+      "Solution : d = 7800 / 1000 = 7,8 > 1 : il coule."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Par rapport à quoi calcule-t-on la densité d’un gaz ?",
+      "Solution : Par rapport à l’air."
+     ],
+     "app": true
     }
    ]
   },
@@ -1390,6 +1689,12 @@
     "a": "Point d’application : centre de gravité du livre ; direction : verticale ; sens : vers le bas ; intensité : P en newtons."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je lâche une craie et je demande : « Pourquoi tombe-t-elle toujours vers le bas ? »"
+     ]
+    },
     {
      "h": "Mise en évidence",
      "lines": [
@@ -1451,11 +1756,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Donne les quatre caractéristiques du poids d’un livre posé sur une table."
+      "Donne les quatre caractéristiques du poids d’un livre posé sur une table.",
+      "Solution : Point d’application : centre de gravité du livre ; direction : verticale ; sens : vers le bas ; intensité : P en newtons."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que le poids d’un corps ?",
+      "Solution : La force d’attraction exercée par la Terre sur ce corps."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Avec quel appareil mesure-t-on le poids ? Unité ?",
+      "Solution : Le dynamomètre ; le newton (N)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1488,6 +1810,12 @@
     "a": "P = 25 × 10 = 250 N."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Un astronaute a une masse de 70 kg sur Terre. Sur la Lune, sa masse change-t-elle ? Et son poids ? »"
+     ]
+    },
     {
      "h": "Expérience",
      "lines": [
@@ -1573,11 +1901,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule le poids d’un sac de riz de 25 kg (g = 10 N/kg)."
+      "Calcule le poids d’un sac de riz de 25 kg (g = 10 N/kg).",
+      "Solution : P = 25 × 10 = 250 N."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Un objet pèse 30 N (g = 10 N/kg). Calcule sa masse.",
+      "Solution : m = P / g = 30 / 10 = 3 kg."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Lequel varie avec le lieu : la masse ou le poids ?",
+      "Solution : Le poids (car g dépend du lieu) ; la masse ne varie pas."
+     ],
+     "app": true
     }
    ]
   },
@@ -1609,6 +1954,12 @@
     "a": "g diminue, car le dénominateur (R + h)² augmente quand h augmente."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi la Lune tourne-t-elle autour de la Terre sans s’éloigner ? »"
+     ]
+    },
     {
      "h": "Une même cause",
      "lines": [
@@ -1663,11 +2014,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment varie g quand on monte en altitude ? Justifie avec la formule."
+      "Comment varie g quand on monte en altitude ? Justifie avec la formule.",
+      "Solution : g diminue, car le dénominateur (R + h)² augmente quand h augmente."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Écris l’expression de la force de gravitation entre deux corps.",
+      "Solution : F = G × m₁ × m₂ / d²."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que devient F si la distance d double ?",
+      "Solution : F est divisée par 4."
+     ],
+     "app": true
     }
    ]
   },
@@ -1699,6 +2067,12 @@
     "a": "U = R × I = 20 × 0,3 = 6 V."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’ajoute une résistance dans un circuit avec une lampe et je demande : « Que devient l’éclat de la lampe ? »"
+     ]
+    },
     {
      "h": "Appareils de mesure",
      "lines": [
@@ -1861,11 +2235,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Un conducteur ohmique de 20 Ω est traversé par un courant de 0,3 A. Calcule la tension à ses bornes."
+      "Un conducteur ohmique de 20 Ω est traversé par un courant de 0,3 A. Calcule la tension à ses bornes.",
+      "Solution : U = R × I = 20 × 0,3 = 6 V."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Énonce la loi d’Ohm.",
+      "Solution : U = R × I."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un conducteur ohmique a U = 12 V et I = 0,4 A. Calcule R.",
+      "Solution : R = U / I = 12 / 0,4 = 30 Ω."
+     ],
+     "app": true
     }
    ]
   },
@@ -1893,6 +2284,12 @@
     "a": "Req = 60 + 20 = 80 Ω."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je branche deux résistances l’une après l’autre et je mesure la résistance totale : « Comment se compare-t-elle aux deux résistances ? »"
+     ]
+    },
     {
      "h": "Résistances en série",
      "lines": [
@@ -1922,11 +2319,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule la résistance équivalente de R₁ = 60 Ω et R₂ = 20 Ω en série."
+      "Calcule la résistance équivalente de R₁ = 60 Ω et R₂ = 20 Ω en série.",
+      "Solution : Req = 60 + 20 = 80 Ω."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Calcule Req de 10 Ω, 22 Ω et 47 Ω en série.",
+      "Solution : Req = 10 + 22 + 47 = 79 Ω."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Compare Req en série à chacune des résistances.",
+      "Solution : Req est plus grande que chacune d’elles."
+     ],
+     "app": true
     }
    ]
   },
@@ -1956,6 +2370,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je branche deux résistances en parallèle et je demande : « La résistance totale augmente-t-elle ou diminue-t-elle ? »"
+     ]
+    },
+    {
      "h": "Résistances en parallèle",
      "lines": [
       "Les dipôles ont leurs bornes communes deux à deux : la tension est la même aux bornes de chacun.",
@@ -1984,11 +2404,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule la résistance équivalente de R₁ = 60 Ω et R₂ = 30 Ω en dérivation."
+      "Calcule la résistance équivalente de R₁ = 60 Ω et R₂ = 30 Ω en dérivation.",
+      "Solution : Req = (60 × 30) / (60 + 30) = 1800 / 90 = 20 Ω."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Calcule Req de deux résistances de 40 Ω en dérivation.",
+      "Solution : Req = (40 × 40) / (40 + 40) = 20 Ω."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Compare Req en dérivation à la plus petite résistance.",
+      "Solution : Req est plus petite que la plus petite des résistances."
+     ],
+     "app": true
     }
    ]
   },
@@ -2019,6 +2456,12 @@
     "a": "I = P / U = 100 / 220 ≈ 0,45 A."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre l’étiquette d’un fer à repasser (220 V – 1000 W) et je demande : « Que signifient ces indications ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -2093,11 +2536,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Une lampe 220 V – 100 W fonctionne normalement. Calcule l’intensité qui la traverse."
+      "Une lampe 220 V – 100 W fonctionne normalement. Calcule l’intensité qui la traverse.",
+      "Solution : I = P / U = 100 / 220 ≈ 0,45 A."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Un appareil reçoit U = 220 V et I = 5 A. Calcule sa puissance.",
+      "Solution : P = U × I = 220 × 5 = 1100 W."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Convertis 2,5 kW en W.",
+      "Solution : 2,5 kW = 2500 W."
+     ],
+     "app": true
     }
    ]
   },
@@ -2127,6 +2587,12 @@
     "a": "E = 0,1 kW × 3 h = 0,3 kWh."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une facture d’électricité et je demande : « Qu’est-ce qu’on paie : la puissance ou l’énergie ? En quelle unité ? »"
+     ]
+    },
     {
      "h": "Énergie électrique",
      "lines": [
@@ -2198,11 +2664,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Un téléviseur de 100 W fonctionne 3 h par jour. Calcule l’énergie consommée en un jour en kWh."
+      "Un téléviseur de 100 W fonctionne 3 h par jour. Calcule l’énergie consommée en un jour en kWh.",
+      "Solution : E = 0,1 kW × 3 h = 0,3 kWh."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Une lampe de 60 W fonctionne 10 s. Calcule l’énergie en joules.",
+      "Solution : E = P × t = 60 × 10 = 600 J."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Convertis 2 kWh en joules.",
+      "Solution : 2 × 3,6 × 10⁶ = 7,2 × 10⁶ J."
+     ],
+     "app": true
     }
    ]
   },
@@ -2232,6 +2715,12 @@
     "a": "r = i = 35°."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’éclaire un miroir avec une lampe torche et je demande : « Où va la lumière après avoir touché le miroir ? »"
+     ]
+    },
     {
      "h": "Deux types de réflexion",
      "lines": [
@@ -2335,11 +2824,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Un rayon arrive sur un miroir avec un angle d’incidence de 35°. Quel est l’angle de réflexion ?"
+      "Un rayon arrive sur un miroir avec un angle d’incidence de 35°. Quel est l’angle de réflexion ?",
+      "Solution : r = i = 35°."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle différence entre réflexion diffuse et réflexion spéculaire ?",
+      "Solution : Diffuse : lumière renvoyée dans toutes les directions (surface rugueuse) ; spéculaire : dans une direction privilégiée (surface polie)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Énonce la deuxième loi de Descartes pour la réflexion.",
+      "Solution : L’angle de réflexion est égal à l’angle d’incidence : r = i."
+     ],
+     "app": true
     }
    ]
   },
@@ -2371,6 +2877,12 @@
     "a": "sin i₂ = (1 × sin 30°) / 1,33 = 0,5 / 1,33 ≈ 0,376 (i₂ ≈ 22°)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je plonge une règle dans un verre d’eau et je demande : « Pourquoi la règle semble-t-elle cassée ? »"
+     ]
+    },
     {
      "h": "Notion de réfraction",
      "lines": [
@@ -2452,11 +2964,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Un rayon passe de l’air (n = 1) dans l’eau (n = 1,33) avec i₁ = 30°. Calcule sin i₂."
+      "Un rayon passe de l’air (n = 1) dans l’eau (n = 1,33) avec i₁ = 30°. Calcule sin i₂.",
+      "Solution : sin i₂ = (1 × sin 30°) / 1,33 = 0,5 / 1,33 ≈ 0,376 (i₂ ≈ 22°)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que la réfraction ?",
+      "Solution : Le changement de direction de la lumière quand elle passe d’un milieu transparent à un autre."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que fait un prisme à la lumière blanche ?",
+      "Solution : Il la décompose en couleurs (dispersion)."
+     ],
+     "app": true
     }
    ]
   }

@@ -33,6 +33,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre des images de tenues (mariage, fête religieuse, festivités nationales) et je demande : « Comment ces personnes sont-elles habillées ? À quelle occasion ? »"
+     ]
+    },
+    {
      "h": "Texte : la parure des femmes",
      "lines": [
       "Des femmes de tous les âges : grand-mères aux longs voiles noirs, jeunes filles aux longues nattes, jeunes femmes en boubou ample.",
@@ -152,11 +158,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Mets au superlatif : « L’été est la saison (chaud +) de l’année. »"
+      "Mets au superlatif : « L’été est la saison (chaud +) de l’année. »",
+      "Solution : L’été est la saison la plus chaude de l’année."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Mets au superlatif absolu : « Ces boubous sont beaux. »",
+      "Solution : Ces boubous sont très beaux."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Avec quoi les vêtements de fête sont-ils teints ?",
+      "Solution : Presque tous à l’indigo."
+     ],
+     "app": true
     }
    ]
   },
@@ -187,6 +210,12 @@
     "a": "Bien qu’il pleuve… ; … alors que (tandis que) Salma est studieuse."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quel métier voulez-vous exercer ? Pourquoi ? Quels outils utilise un médecin, un maçon ? »"
+     ]
+    },
     {
      "h": "Texte : Leïla et le médecin",
      "lines": [
@@ -317,11 +346,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Complète : ____ il pleuve, je vais me promener. Salek est actif, ____ Salma est studieuse."
+      "Complète : ____ il pleuve, je vais me promener. Salek est actif, ____ Salma est studieuse.",
+      "Solution : Bien qu’il pleuve… ; … alors que (tandis que) Salma est studieuse."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Associe chaque outil à son métier : stéthoscope, truelle.",
+      "Solution : Stéthoscope : médecin ; truelle : maçon."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Complète avec un mot d’opposition : Le jour est chaud, … la nuit est fraîche.",
+      "Solution : alors que (tandis que)."
+     ],
+     "app": true
     }
    ]
   }

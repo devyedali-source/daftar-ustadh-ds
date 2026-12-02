@@ -32,6 +32,12 @@
    },
    "board": [
     {
+     "h": "Warm-up",
+     "lines": [
+      "I show a photo of a person and ask: “Who is this? What does he look like? What is he wearing? What is he like?”"
+     ]
+    },
+    {
      "h": "Dialogue",
      "lines": [
       "The teacher: Look at the picture, who is the boy in it? — Student: Harouna.",
@@ -81,11 +87,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: The girl ____ shirt is yellow is my friend. The boy ____ is standing is my brother."
+      "Complete: The girl ____ shirt is yellow is my friend. The boy ____ is standing is my brother.",
+      "Answer: whose – who."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Describe Harouna’s physical appearance.",
+      "Answer: He is handsome, with black curly hair and brown skin."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Give three qualities of the student of the year.",
+      "Answer: Hardworking, polite and reliable (cooperative, sociable, humble)."
+     ],
+     "app": true
     }
    ]
   },
@@ -116,6 +139,12 @@
     "a": "Scientists worked with simple tools. They didn’t have computers."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “What did you do last weekend? Where did you go?”"
+     ]
+    },
     {
      "h": "Text",
      "lines": [
@@ -192,11 +221,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Put into the past: Scientists (work) with simple tools. They (not / have) computers."
+      "Put into the past: Scientists (work) with simple tools. They (not / have) computers.",
+      "Answer: Scientists worked with simple tools. They didn’t have computers."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "What did Galileo do in 1609?",
+      "Answer: He observed the stars with his first telescope."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Give the past of: observe, write, search.",
+      "Answer: observed, wrote, searched."
+     ],
+     "app": true
     }
    ]
   },
@@ -226,6 +272,12 @@
     "a": "When the phone rang, I was sleeping."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “What were you doing yesterday at 8 p.m.? What was your brother doing at the same time?”"
+     ]
+    },
     {
      "h": "Dialogue",
      "lines": [
@@ -270,11 +322,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Rewrite with when: I was sleeping. The phone rang."
+      "Rewrite with when: I was sleeping. The phone rang.",
+      "Answer: When the phone rang, I was sleeping."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Complete with while: ___ I was reading, my sister was cooking.",
+      "Answer: While I was reading, my sister was cooking."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "When do we use while?",
+      "Answer: For two long actions happening at the same time."
+     ],
+     "app": true
     }
    ]
   },
@@ -304,6 +373,12 @@
     "a": "She won’t start a new job next week. Will she start a new job next week?"
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “What will you do after the exams? What will you be in the future?”"
+     ]
+    },
     {
      "h": "Dialogue",
      "lines": [
@@ -346,11 +421,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Make negative and interrogative: She will start a new job next week."
+      "Make negative and interrogative: She will start a new job next week.",
+      "Answer: She won’t start a new job next week. Will she start a new job next week?"
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "What will SNIM modernize?",
+      "Answer: The railway between Zouerate and Nouadhibou."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Make a suggestion with shall: we / go to the beach.",
+      "Answer: Shall we go to the beach?"
+     ],
+     "app": true
     }
    ]
   },
@@ -380,6 +472,12 @@
     "a": "If you speak English every day, you will improve quickly."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “What will your parents do if you pass your exam?”"
+     ]
+    },
     {
      "h": "Dialogue",
      "lines": [
@@ -427,11 +525,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: If you speak English every day, you ____ (improve) quickly."
+      "Complete: If you speak English every day, you ____ (improve) quickly.",
+      "Answer: If you speak English every day, you will improve quickly."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Complete (zero conditional): If you heat water, it ___.",
+      "Answer: boils."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "What does the father promise his son?",
+      "Answer: If he passes, he will take him on a nice trip."
+     ],
+     "app": true
     }
    ]
   },
@@ -461,6 +576,12 @@
     "a": "the biggest – the most hardworking."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “What is the biggest city in Mauritania? Who is the tallest student in our class?”"
+     ]
+    },
     {
      "h": "Text",
      "lines": [
@@ -506,11 +627,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: Nouakchott is ____ (big) city in Mauritania. Fatima is ____ (hardworking) student."
+      "Complete: Nouakchott is ____ (big) city in Mauritania. Fatima is ____ (hardworking) student.",
+      "Answer: the biggest – the most hardworking."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Give the superlative of inferiority: careful.",
+      "Answer: the least careful."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Complete: Mariem is ___ (intelligent) girl in the class.",
+      "Answer: the most intelligent."
+     ],
+     "app": true
     }
    ]
   }

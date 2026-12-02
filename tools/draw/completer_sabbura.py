@@ -9,7 +9,7 @@ def toks(s):
 def board_text(b):
     return ' '.join(s['h'] + ' ' + ' '.join(s['lines']) + ' ' + ' '.join(' '.join(r) for r in s.get('table', [])) for s in b)
 stats = {}
-for path in sorted(glob.glob(D + '*.json')):
+for path in sorted(glob.glob(D + '*_[123]AS.json')):
     f = os.path.basename(path)[:-5]; subj = f.split('_')[0]; lang = LANG.get(subj, 'fr'); hr, ha = H[lang]
     d = json.load(open(path, encoding='utf-8')); na = nr = 0
     for l in d['lessons']:
@@ -24,7 +24,7 @@ for path in sorted(glob.glob(D + '*.json')):
             if T and len(T & B) / len(T) < 0.6 and p not in add:
                 add.append(p); B |= T
         if add: b.append({'h': hr, 'lines': add, 'auto': True}); nr += 1
-        q = l.get('application', {}).get('q', '').strip()
+        q = ''  # التطبيقات المحلولة يضعها tools/college/finish_board.py
         if q and q[:25] not in board_text(b):
             b.append({'h': ha, 'lines': [q], 'auto': True}); na += 1
     for l in d['lessons']:  # التطبيقات في آخر السبورة

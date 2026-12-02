@@ -31,6 +31,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi les êtres vivants doivent-ils se reproduire ? »"
+     ]
+    },
+    {
      "h": "Définition",
      "lines": [
       "La reproduction est une fonction vitale qui permet aux êtres vivants de former de nouveaux individus pour assurer la survie de leur espèce."
@@ -65,11 +71,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle est la différence entre reproduction asexuée et sexuée ?"
+      "Quelle est la différence entre reproduction asexuée et sexuée ?",
+      "Solution : L’asexuée fait intervenir un seul individu (clones) ; la sexuée un mâle et une femelle qui produisent des gamètes."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne la définition de la reproduction.",
+      "Solution : Une fonction vitale qui permet de former de nouveaux individus pour assurer la survie de l’espèce."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment appelle-t-on les individus issus de la reproduction asexuée ?",
+      "Solution : Des clones."
+     ],
+     "app": true
     }
    ]
   },
@@ -100,6 +123,12 @@
     "a": "L’amibe et la paramécie."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre l’image d’une paramécie qui se divise et je demande : « Combien d’individus obtient-on ? »"
+     ]
+    },
     {
      "h": "La scissiparité",
      "lines": [
@@ -137,11 +166,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux animaux qui se reproduisent par scissiparité."
+      "Cite deux animaux qui se reproduisent par scissiparité.",
+      "Solution : L’amibe et la paramécie."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que la scissiparité ?",
+      "Solution : Le parent se scinde en deux individus de même taille qui régénèrent la partie manquante."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite un animal qui se reproduit par bourgeonnement.",
+      "Solution : L’hydre (aussi : coraux, éponges)."
+     ],
+     "app": true
     }
    ]
   },
@@ -171,6 +217,12 @@
     "a": "Les spermatozoïdes dans les testicules, les ovules dans les ovaires."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pour avoir un poussin, faut-il un coq et une poule ? Pourquoi ? »"
+     ]
+    },
     {
      "h": "Les gamètes",
      "lines": [],
@@ -228,11 +280,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Où sont produits les spermatozoïdes et les ovules ?"
+      "Où sont produits les spermatozoïdes et les ovules ?",
+      "Solution : Les spermatozoïdes dans les testicules, les ovules dans les ovaires."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que la fécondation ? Que forme-t-elle ?",
+      "Solution : La rencontre d’un spermatozoïde et d’un ovule ; elle forme une cellule-œuf (zygote)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Compare le spermatozoïde et l’ovule (taille, mobilité).",
+      "Solution : Spermatozoïde : petit et mobile ; ovule : gros et immobile."
+     ],
+     "app": true
     }
    ]
   },
@@ -262,6 +331,12 @@
     "a": "Externe : le mâle libère son sperme sur les œufs pondus dans l’eau."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un œuf et je demande : « D’où vient le poussin qui sort de cet œuf ? »"
+     ]
+    },
     {
      "h": "Chez la volaille",
      "lines": [
@@ -323,11 +398,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "La fécondation chez la grenouille est-elle interne ou externe ? Justifie."
+      "La fécondation chez la grenouille est-elle interne ou externe ? Justifie.",
+      "Solution : Externe : le mâle libère son sperme sur les œufs pondus dans l’eau."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Où a lieu la fécondation chez la poule ?",
+      "Solution : Dans l’oviducte (fécondation interne)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Combien de jours dure l’incubation de l’œuf de poule ?",
+      "Solution : 21 jours."
+     ],
+     "app": true
     }
    ]
   },
@@ -357,6 +449,12 @@
     "a": "Chez le vivipare, l’embryon se développe dans l’utérus ; chez l’ovovivipare, il se développe dans un œuf gardé dans le corps de la femelle."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « La vache pond-elle des œufs ? Comment naît le veau ? »"
+     ]
+    },
     {
      "h": "Appareils génitaux (taureau, vache)",
      "lines": [],
@@ -412,11 +510,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle est la différence entre un vivipare et un ovovivipare ?"
+      "Quelle est la différence entre un vivipare et un ovovivipare ?",
+      "Solution : Chez le vivipare, l’embryon se développe dans l’utérus ; chez l’ovovivipare, il se développe dans un œuf gardé dans le corps de la femelle."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment s’appelle le développement de l’embryon dans l’utérus ?",
+      "Solution : La gestation."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite un exemple de vivipare et d’ovovivipare.",
+      "Solution : Vivipare : la vache ; ovovivipare : certains serpents."
+     ],
+     "app": true
     }
    ]
   },
@@ -446,6 +561,12 @@
     "a": "C’est souder une portion de plante (greffon) sur une autre plante (porte-greffe) qui lui fournit la sève."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une tige plantée dans la terre et je demande : « Peut-elle donner une nouvelle plante sans graine ? »"
+     ]
+    },
     {
      "h": "Multiplication végétative",
      "lines": [
@@ -515,11 +636,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Qu’est-ce que le greffage ?"
+      "Qu’est-ce que le greffage ?",
+      "Solution : C’est souder une portion de plante (greffon) sur une autre plante (porte-greffe) qui lui fournit la sève."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que le bouturage ?",
+      "Solution : Planter un fragment de plante (tige, feuille ou racine) dans un milieu favorable."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment s’appelle la partie de la plante qui forme des racines avant d’être séparée ?",
+      "Solution : La marcotte (marcottage)."
+     ],
+     "app": true
     }
    ]
   },
@@ -548,6 +686,12 @@
     "a": "L’étamine ; son anthère produit le pollen."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une fleur et je demande : « Quelles parties pouvez-vous reconnaître ? »"
+     ]
+    },
     {
      "h": "Les pièces florales",
      "lines": [],
@@ -596,11 +740,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel est l’organe mâle de la fleur ? Que produit-il ?"
+      "Quel est l’organe mâle de la fleur ? Que produit-il ?",
+      "Solution : L’étamine ; son anthère produit le pollen."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois parties du pistil.",
+      "Solution : Le stigmate, le style et l’ovaire."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que forment le calice et la corolle ?",
+      "Solution : Le périanthe."
+     ],
+     "app": true
     }
    ]
   },
@@ -630,6 +791,12 @@
     "a": "Le vent et les insectes (abeilles, papillons)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi voit-on les abeilles se poser sur les fleurs ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -671,11 +838,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux agents de la pollinisation."
+      "Cite deux agents de la pollinisation.",
+      "Solution : Le vent et les insectes (abeilles, papillons)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle différence entre autopollinisation et pollinisation croisée ?",
+      "Solution : Autopollinisation : par le pollen de la même fleur ; croisée : par le pollen d’une autre plante."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quand a lieu la pollinisation ?",
+      "Solution : Quand la fleur s’épanouit et que les anthères libèrent le pollen."
+     ],
+     "app": true
     }
    ]
   },
@@ -705,6 +889,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « D’où vient la graine qu’on trouve dans un fruit ? »"
+     ]
+    },
+    {
      "h": "La fécondation",
      "lines": [
       "Union d’un gamète mâle (anthérozoïde, issu du grain de pollen) et d’un gamète femelle (oosphère, dans l’ovule).",
@@ -731,11 +921,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment s’appelle le gamète femelle chez la plante à fleurs ? Où se trouve-t-il ?"
+      "Comment s’appelle le gamète femelle chez la plante à fleurs ? Où se trouve-t-il ?",
+      "Solution : L’oosphère ; elle se trouve dans l’ovule."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment s’appelle le gamète mâle ? D’où provient-il ?",
+      "Solution : L’anthérozoïde ; il provient du grain de pollen."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que donne l’œuf issu de la fécondation ?",
+      "Solution : Le germe de la graine, qui deviendra la nouvelle plante."
+     ],
+     "app": true
     }
    ]
   },
@@ -765,6 +972,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre l’image d’une algue brune et je demande : « Elle n’a pas de fleurs. Comment se reproduit-elle ? »"
+     ]
+    },
+    {
      "h": "Reproduction du Fucus",
      "lines": [
       "Il existe des pieds mâles et des pieds femelles.",
@@ -783,11 +996,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "La fécondation du Fucus est-elle interne ou externe ?"
+      "La fécondation du Fucus est-elle interne ou externe ?",
+      "Solution : Externe : les gamètes se rencontrent dans l’eau de mer."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Combien d’anthérozoïdes contient une anthéridie ? Combien d’oosphères une oogone ?",
+      "Solution : 64 anthérozoïdes ; 8 oosphères."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que donne le zygote du Fucus ?",
+      "Solution : Un nouveau Fucus."
+     ],
+     "app": true
     }
    ]
   },
@@ -816,6 +1046,12 @@
     "a": "Les globules blancs défendent l’organisme ; les plaquettes interviennent dans la coagulation."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quand on se coupe, du sang coule. De quoi est-il composé ? »"
+     ]
+    },
     {
      "h": "Un tissu liquide",
      "lines": [],
@@ -865,11 +1101,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel est le rôle des globules blancs ? Et des plaquettes ?"
+      "Quel est le rôle des globules blancs ? Et des plaquettes ?",
+      "Solution : Les globules blancs défendent l’organisme ; les plaquettes interviennent dans la coagulation."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne les proportions du plasma et des éléments figurés.",
+      "Solution : Plasma : 55 % ; éléments figurés : 45 %."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle des globules rouges ?",
+      "Solution : Transporter l’oxygène."
+     ],
+     "app": true
     }
    ]
   },
@@ -899,6 +1152,12 @@
     "a": "Le groupe O est donneur universel ; le groupe AB est receveur universel."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi le médecin demande-t-il le groupe sanguin avant une transfusion ? »"
+     ]
+    },
     {
      "h": "Le système ABO",
      "lines": [],
@@ -960,11 +1219,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel groupe est donneur universel ? Lequel est receveur universel ?"
+      "Quel groupe est donneur universel ? Lequel est receveur universel ?",
+      "Solution : Le groupe O est donneur universel ; le groupe AB est receveur universel."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les quatre groupes sanguins.",
+      "Solution : A, B, AB et O."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Sur quoi repose la classification des groupes sanguins ?",
+      "Solution : Sur la présence ou l’absence des antigènes A et B sur les globules rouges."
+     ],
+     "app": true
     }
    ]
   },
@@ -997,6 +1273,12 @@
     "a": "Du ventricule droit, par l’artère pulmonaire, aux poumons, puis retour à l’oreillette gauche par les veines pulmonaires."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande aux élèves de poser la main sur la poitrine : « Qu’est-ce qui bat ? À quoi sert-il ? »"
+     ]
+    },
     {
      "h": "Structure du cœur",
      "lines": [
@@ -1067,11 +1349,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel est le trajet de la petite circulation ?"
+      "Quel est le trajet de la petite circulation ?",
+      "Solution : Du ventricule droit, par l’artère pulmonaire, aux poumons, puis retour à l’oreillette gauche par les veines pulmonaires."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "De quoi est formé le cœur ?",
+      "Solution : De deux oreillettes en haut et deux ventricules en bas (muscle : myocarde)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle différence entre artère et veine ?",
+      "Solution : L’artère va du cœur vers les organes ; la veine va des organes vers le cœur."
+     ],
+     "app": true
     }
    ]
   },
@@ -1102,6 +1401,12 @@
     "a": "Systole auriculaire, systole ventriculaire, diastole générale."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Le cœur bat même pendant le sommeil. Qui le commande ? »"
+     ]
+    },
     {
      "h": "L’automatisme cardiaque",
      "lines": [
@@ -1151,11 +1456,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite dans l’ordre les trois phases de la révolution cardiaque."
+      "Cite dans l’ordre les trois phases de la révolution cardiaque.",
+      "Solution : Systole auriculaire, systole ventriculaire, diastole générale."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que l’automatisme cardiaque ?",
+      "Solution : Le cœur se contracte de façon spontanée et rythmée, même isolé."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que se passe-t-il pendant la systole ventriculaire ?",
+      "Solution : Les ventricules se contractent et propulsent le sang dans les artères."
+     ],
+     "app": true
     }
    ]
   },
@@ -1185,6 +1507,12 @@
     "a": "Le tabagisme et la sédentarité ; faire du sport et ne pas fumer."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi dit-on que le tabac est mauvais pour le cœur ? »"
+     ]
+    },
     {
      "h": "Facteurs défavorables",
      "lines": [
@@ -1218,11 +1546,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux facteurs défavorables au cœur et deux mesures d’hygiène."
+      "Cite deux facteurs défavorables au cœur et deux mesures d’hygiène.",
+      "Solution : Le tabagisme et la sédentarité ; faire du sport et ne pas fumer."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelles maladies peut causer l’excès de sucre ?",
+      "Solution : L’obésité et le diabète."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite trois mesures pour préserver le cœur.",
+      "Solution : Faire une activité physique régulière, manger sainement, ne pas fumer."
+     ],
+     "app": true
     }
    ]
   },
@@ -1251,6 +1596,12 @@
     "a": "Elle indique le diabète."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi le médecin demande-t-il parfois une analyse d’urine ? »"
+     ]
+    },
     {
      "h": "Constituants normaux",
      "lines": [
@@ -1308,11 +1659,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Que signifie la présence de glucose dans l’urine ?"
+      "Que signifie la présence de glucose dans l’urine ?",
+      "Solution : Elle indique le diabète."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les constituants normaux de l’urine.",
+      "Solution : L’eau, les sels minéraux, l’urée et l’acide urique."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "D’où provient l’urée ?",
+      "Solution : Des protéines (c’est un déchet transporté par le sang)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1341,6 +1709,12 @@
     "a": "L’uretère."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quel chemin suit l’urine avant de sortir du corps ? »"
+     ]
+    },
     {
      "h": "Organisation",
      "lines": [],
@@ -1392,11 +1766,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel organe conduit l’urine du rein à la vessie ?"
+      "Quel organe conduit l’urine du rein à la vessie ?",
+      "Solution : L’uretère."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel est le rôle de la vessie ?",
+      "Solution : C’est le réservoir d’urine."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Par quel conduit l’urine est-elle évacuée vers l’extérieur ?",
+      "Solution : L’urètre."
+     ],
+     "app": true
     }
    ]
   },
@@ -1426,6 +1817,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une coupe de rein et je demande : « Où l’urine est-elle fabriquée ? »"
+     ]
+    },
+    {
      "h": "Unité de base du rein",
      "lines": [
       "Corpuscule rénal : glomérule + capsule de Bowman.",
@@ -1444,11 +1841,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite les deux parties du corpuscule rénal."
+      "Cite les deux parties du corpuscule rénal.",
+      "Solution : Le glomérule et la capsule de Bowman."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que le néphron ?",
+      "Solution : L’unité de base du rein."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite les trois parties du système tubulaire.",
+      "Solution : Le tube contourné proximal, l’anse de Henlé et le tube contourné distal."
+     ],
+     "app": true
     }
    ]
   },
@@ -1478,6 +1892,12 @@
     "a": "L’urine primitive."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « L’urine vient du sang. Comment le rein la fabrique-t-il ? »"
+     ]
+    },
     {
      "h": "Formation de l’urine",
      "lines": [
@@ -1519,11 +1939,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment s’appelle le liquide obtenu après la filtration du sang ?"
+      "Comment s’appelle le liquide obtenu après la filtration du sang ?",
+      "Solution : L’urine primitive."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois étapes de la formation de l’urine définitive.",
+      "Solution : Filtration, réabsorption, sécrétion."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "L’urine définitive normale contient-elle du glucose ?",
+      "Solution : Non, ni glucose ni protéines."
+     ],
+     "app": true
     }
    ]
   },
@@ -1553,6 +1990,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi faut-il boire assez d’eau chaque jour ? »"
+     ]
+    },
+    {
      "h": "Pour préserver les reins",
      "lines": [
       "Boire suffisamment d’eau (éviter calculs et infections).",
@@ -1569,11 +2012,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux mesures pour protéger les reins."
+      "Cite deux mesures pour protéger les reins.",
+      "Solution : Boire suffisamment d’eau et éviter l’excès de sel."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que provoque le mauvais fonctionnement des reins ?",
+      "Solution : L’accumulation de déchets toxiques dans le sang."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi faut-il boire suffisamment d’eau ?",
+      "Solution : Pour éviter les calculs et les infections."
+     ],
+     "app": true
     }
    ]
   },
@@ -1603,6 +2063,12 @@
     "a": "Les producteurs, les consommateurs et les décomposeurs."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Dans une forêt, qui vit avec qui ? De quoi dépendent-ils ? »"
+     ]
+    },
     {
      "h": "L’écosystème",
      "lines": [
@@ -1666,11 +2132,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite les trois catégories d’êtres vivants d’une biocénose."
+      "Cite les trois catégories d’êtres vivants d’une biocénose.",
+      "Solution : Les producteurs, les consommateurs et les décomposeurs."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "De quoi est formé un écosystème ?",
+      "Solution : D’un biotope (milieu physique) et d’une biocénose (êtres vivants)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle est la source principale d’énergie d’un écosystème ?",
+      "Solution : Le soleil."
+     ],
+     "app": true
     }
    ]
   },
@@ -1699,6 +2182,12 @@
     "a": "En 1976 ; les Imraguen."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Connaissez-vous un parc national en Mauritanie ? Pourquoi le protège-t-on ? »"
+     ]
+    },
     {
      "h": "Les deux parcs nationaux",
      "lines": [],
@@ -1755,11 +2244,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "En quelle année a été créé le PNBA ? Quelle communauté y pêche ?"
+      "En quelle année a été créé le PNBA ? Quelle communauté y pêche ?",
+      "Solution : En 1976 ; les Imraguen."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle superficie couvre le PNBA ?",
+      "Solution : 12 000 km², soit un tiers du littoral mauritanien."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Où se trouve le Parc du Diawling ? Quand a-t-il été créé ?",
+      "Solution : Dans le bas delta du fleuve Sénégal ; en 1991."
+     ],
+     "app": true
     }
    ]
   },
@@ -1789,6 +2295,12 @@
     "a": "L’abreuvement du bétail et l’agriculture en saison humide."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Que se passe-t-il dans certaines dépressions pendant la saison des pluies ? »"
+     ]
+    },
     {
      "h": "Deux zones humides temporaires (Brakna)",
      "lines": [],
@@ -1834,11 +2346,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux utilisations du lac d’Aleg par les populations."
+      "Cite deux utilisations du lac d’Aleg par les populations.",
+      "Solution : L’abreuvement du bétail et l’agriculture en saison humide."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Dans quelle région se trouvent les lacs d’Aleg et de Mâl ?",
+      "Solution : Au Brakna."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quand se remplissent-ils ?",
+      "Solution : Surtout pendant la saison des pluies."
+     ],
+     "app": true
     }
    ]
   },
@@ -1868,6 +2397,12 @@
     "a": "La gazelle."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « L’herbe, la gazelle, le lion : qui mange qui ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1915,11 +2450,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Dans la chaîne herbe → gazelle → lion, quel est le consommateur primaire ?"
+      "Dans la chaîne herbe → gazelle → lion, quel est le consommateur primaire ?",
+      "Solution : La gazelle."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qu’une chaîne alimentaire ?",
+      "Solution : Une suite d’êtres vivants où chacun se nourrit du précédent et sert de nourriture au suivant."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle des décomposeurs ?",
+      "Solution : Transformer les déchets en matière minérale."
+     ],
+     "app": true
     }
    ]
   },
@@ -1948,6 +2500,12 @@
     "a": "Un ensemble de chaînes alimentaires reliées entre elles dans un écosystème."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Le lion mange-t-il seulement la gazelle ? Que se passe-t-il si plusieurs chaînes se croisent ? »"
+     ]
+    },
     {
      "h": "Le réseau trophique",
      "lines": [
@@ -2023,11 +2581,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Qu’est-ce qu’un réseau trophique ?"
+      "Qu’est-ce qu’un réseau trophique ?",
+      "Solution : Un ensemble de chaînes alimentaires reliées entre elles dans un écosystème."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle différence entre interactions intraspécifiques et interspécifiques ?",
+      "Solution : Intraspécifiques : même espèce ; interspécifiques : espèces différentes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite trois interactions interspécifiques.",
+      "Solution : Le parasitisme, la symbiose (mutualisme) et le commensalisme."
+     ],
+     "app": true
     }
    ]
   },
@@ -2056,6 +2631,12 @@
     "a": "Elles sont exogènes, stratifiées et fossilifères."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre du sable et un morceau de calcaire et je demande : « Comment ces roches se sont-elles formées ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -2103,11 +2684,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite les trois caractéristiques des roches sédimentaires."
+      "Cite les trois caractéristiques des roches sédimentaires.",
+      "Solution : Elles sont exogènes, stratifiées et fossilifères."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qu’un sédiment ?",
+      "Solution : Un petit fragment de roche transporté par l’eau, le vent ou la glace, qui se dépose en couches."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite les trois origines des roches sédimentaires.",
+      "Solution : Détritique, chimique et biologique."
+     ],
+     "app": true
     }
    ]
   },
@@ -2138,6 +2736,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment des grains de sable peuvent-ils devenir une roche dure ? »"
+     ]
+    },
+    {
      "h": "Le processus sédimentaire",
      "lines": [
       "1) Altération : les roches sont usées.",
@@ -2158,11 +2762,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Range dans l’ordre : dépôt, altération, diagenèse, transport."
+      "Range dans l’ordre : dépôt, altération, diagenèse, transport.",
+      "Solution : Altération, transport, dépôt, diagenèse."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que la diagenèse ?",
+      "Solution : Le compactage des couches de sédiments qui se transforment en roche."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle étape arrache les particules des roches ?",
+      "Solution : L’érosion."
+     ],
+     "app": true
     }
    ]
   },
@@ -2192,6 +2813,12 @@
     "a": "Non, car il est formé de silice (quartz), sauf s’il est calcaire."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je verse quelques gouttes d’acide chlorhydrique dilué sur du sable et je demande : « Se passe-t-il quelque chose ? »"
+     ]
+    },
     {
      "h": "Le sable",
      "lines": [
@@ -2247,11 +2874,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Le sable fait-il effervescence avec l’acide chlorhydrique ? Pourquoi ?"
+      "Le sable fait-il effervescence avec l’acide chlorhydrique ? Pourquoi ?",
+      "Solution : Non, car il est formé de silice (quartz), sauf s’il est calcaire."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "De quoi est composé surtout le sable ?",
+      "Solution : De grains de quartz (silice)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment sont les grains de sable des dunes ?",
+      "Solution : Ronds et mats."
+     ],
+     "app": true
     }
    ]
   },
@@ -2281,6 +2925,12 @@
     "a": "Parce qu’elle forme avec l’eau une pâte plastique qui durcit à la cuisson."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je mouille un peu d’argile et je demande : « Que peut-on fabriquer avec cette pâte ? »"
+     ]
+    },
     {
      "h": "Propriétés de l’argile",
      "lines": [
@@ -2326,11 +2976,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi utilise-t-on l’argile pour fabriquer des poteries ?"
+      "Pourquoi utilise-t-on l’argile pour fabriquer des poteries ?",
+      "Solution : Parce qu’elle forme avec l’eau une pâte plastique qui durcit à la cuisson."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que devient l’argile quand elle absorbe l’eau ?",
+      "Solution : Elle devient imperméable."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Fait-elle effervescence avec l’acide ?",
+      "Solution : Non."
+     ],
+     "app": true
     }
    ]
   },
@@ -2360,6 +3027,12 @@
     "a": "Il fait effervescence avec l’acide chlorhydrique."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je verse quelques gouttes d’acide sur un morceau de calcaire et je demande : « Que voyez-vous ? »"
+     ]
+    },
     {
      "h": "Propriétés",
      "lines": [
@@ -2406,11 +3079,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment reconnaître un calcaire avec de l’acide ?"
+      "Comment reconnaître un calcaire avec de l’acide ?",
+      "Solution : Il fait effervescence avec l’acide chlorhydrique."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "De quoi est formé le calcaire ?",
+      "Solution : Principalement de carbonate de calcium."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que donne le calcaire chauffé ?",
+      "Solution : De la chaux."
+     ],
+     "app": true
     }
    ]
   },
@@ -2440,6 +3130,12 @@
     "a": "Il donne du plâtre."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une rose de sable et je demande : « Comment cette roche s’est-elle formée ? »"
+     ]
+    },
     {
      "h": "Les évaporites",
      "lines": [
@@ -2516,11 +3212,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Que donne le gypse quand on le chauffe ?"
+      "Que donne le gypse quand on le chauffe ?",
+      "Solution : Il donne du plâtre."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment se forment les évaporites ?",
+      "Solution : Par l’évaporation d’une eau riche en sels."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Compare la solubilité du gypse et du sel gemme.",
+      "Solution : Gypse : légèrement soluble ; sel gemme : très soluble."
+     ],
+     "app": true
     }
    ]
   },
@@ -2551,6 +3264,12 @@
     "a": "Le gaz en haut, le pétrole au milieu, l’eau en bas."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « D’où vient l’essence que l’on met dans les voitures ? »"
+     ]
+    },
     {
      "h": "Le pétrole",
      "lines": [
@@ -2600,11 +3319,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Dans un gisement, dans quel ordre se placent le gaz, le pétrole et l’eau ?"
+      "Dans un gisement, dans quel ordre se placent le gaz, le pétrole et l’eau ?",
+      "Solution : Le gaz en haut, le pétrole au milieu, l’eau en bas."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "De quoi est formé le pétrole ?",
+      "Solution : D’hydrocarbures (carbone + hydrogène)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi le pétrole reste-t-il piégé dans le gisement ?",
+      "Solution : Il est bloqué par une roche imperméable."
+     ],
+     "app": true
     }
    ]
   }

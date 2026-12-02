@@ -32,6 +32,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre des images de tenues (boubou, voile, caftan, wax) et je demande : « Quelle tenue préférez-vous porter le jour de la fête ? Pourquoi ? »"
+     ]
+    },
+    {
      "h": "Texte : la fête de l’Aïd el Kébir",
      "lines": [
       "Tout le monde portait une tenue neuve : les plus grands préfèrent le grand boubou, ceux de ma classe d’âge aiment le « Samandor Ganila » brodé, d’autres choisissent le « Wax » ou le « Tergal ».",
@@ -144,11 +150,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Mets à la forme négative : « J’aime le grand boubou et le caftan. »"
+      "Mets à la forme négative : « J’aime le grand boubou et le caftan. »",
+      "Solution : Je n’aime ni le grand boubou ni le caftan."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite quatre verbes qui expriment le goût ou le choix.",
+      "Solution : Aimer, adorer, préférer, détester (choisir)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Transforme en phrase interrogative : « Tu préfères le grand boubou. »",
+      "Solution : Préfères-tu le grand boubou ? / Est-ce que tu préfères le grand boubou ?"
+     ],
+     "app": true
     }
    ]
   },
@@ -178,6 +201,12 @@
     "a": "Exemple : Le boulanger fabrique le pain chaque jour. C’est un métier utile, mais il faut se lever très tôt…"
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quel métier voulez-vous exercer plus tard ? Pourquoi ? Qu’est-ce qui vous plaît et qu’est-ce qui ne vous plaît pas dans ce métier ? »"
+     ]
+    },
     {
      "h": "Les personnages",
      "lines": [
@@ -222,11 +251,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Présente en 5 lignes un métier de ton quartier : ce qu’il apporte et ses difficultés."
+      "Présente en 5 lignes un métier de ton quartier : ce qu’il apporte et ses difficultés.",
+      "Solution : Exemple : Le boulanger fabrique le pain chaque jour. C’est un métier utile, mais il faut se lever très tôt…"
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel est le point commun entre les métiers de Hafsa et de Nafi ?",
+      "Solution : Les deux aident les personnes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi Nafi n’a-t-elle pas choisi le métier d’infirmière ?",
+      "Solution : Parce qu’elle n’aime pas la dimension soin."
+     ],
+     "app": true
     }
    ]
   }

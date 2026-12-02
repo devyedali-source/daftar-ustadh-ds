@@ -34,6 +34,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une plante, un insecte et une roche, puis je demande : « Quelle science étudie chacun de ces objets ? »"
+     ]
+    },
+    {
      "h": "Définition",
      "lines": [
       "Les Sciences de la Vie et de la Terre (SVT) sont une discipline scientifique qui étudie les êtres vivants, la Terre et ses phénomènes."
@@ -83,11 +89,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle branche étudie les fossiles ? Que forme une biocénose avec son biotope ?"
+      "Quelle branche étudie les fossiles ? Que forme une biocénose avec son biotope ?",
+      "Solution : La paléontologie étudie les fossiles. Une biocénose et son biotope forment un écosystème."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que étudie la biologie ? Cite ses deux branches.",
+      "Solution : Les êtres vivants ; la zoologie (animaux) et la botanique (plantes)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que étudie la géologie ?",
+      "Solution : La structure, la composition et l’évolution de la Terre."
+     ],
+     "app": true
     }
    ]
   },
@@ -117,6 +140,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une roche et une plante en pot, puis je demande : « Lequel est vivant ? Comment le savez-vous ? »"
+     ]
+    },
+    {
      "h": "Critères du vivant",
      "lines": [
       "Les fonctions vitales — alimentation, respiration, croissance, reproduction — marquent la différence entre le vivant et le non-vivant.",
@@ -136,11 +165,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe en vivant ou non vivant : un caillou, un arbre, une chèvre, une cuillère."
+      "Classe en vivant ou non vivant : un caillou, un arbre, une chèvre, une cuillère.",
+      "Solution : Vivant : l’arbre, la chèvre. Non vivant : le caillou, la cuillère."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les quatre fonctions vitales.",
+      "Solution : L’alimentation, la respiration, la croissance et la reproduction."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "De quoi tous les êtres vivants sont-ils composés ?",
+      "Solution : D’au moins une cellule."
+     ],
+     "app": true
     }
    ]
   },
@@ -167,6 +213,12 @@
     "a": "C’est un végétal : il est fixé au sol et n’a pas d’organes de sens."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « La chèvre et l’arbre sont vivants. Qu’est-ce qui les différencie ? »"
+     ]
+    },
     {
      "h": "Animal ou végétal ?",
      "lines": [],
@@ -205,11 +257,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Le palmier est-il un animal ou un végétal ? Justifie."
+      "Le palmier est-il un animal ou un végétal ? Justifie.",
+      "Solution : C’est un végétal : il est fixé au sol et n’a pas d’organes de sens."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite deux caractères des animaux.",
+      "Solution : Ils se déplacent activement et possèdent des organes de sens."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Classe : chameau, acacia, criquet, mil.",
+      "Solution : Animaux : chameau, criquet. Végétaux : acacia, mil."
+     ],
+     "app": true
     }
    ]
   },
@@ -239,6 +308,12 @@
     "a": "Règne, classe, famille, espèce."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment ranger en groupes tous les êtres vivants que vous connaissez ? »"
+     ]
+    },
     {
      "h": "La cellule",
      "lines": [
@@ -288,11 +363,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Range dans l’ordre : famille, règne, espèce, classe."
+      "Range dans l’ordre : famille, règne, espèce, classe.",
+      "Solution : Règne, classe, famille, espèce."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois parties d’une cellule.",
+      "Solution : La membrane, le noyau et le cytoplasme."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle différence entre unicellulaire et pluricellulaire ?",
+      "Solution : Unicellulaire : une seule cellule ; pluricellulaire : plusieurs cellules."
+     ],
+     "app": true
     }
    ]
   },
@@ -323,6 +415,12 @@
     "a": "La chèvre est onguligrade ; l’homme est plantigrade et bipède."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi les animaux se déplacent-ils ? Quels organes utilisez-vous pour marcher ? »"
+     ]
+    },
     {
      "h": "Pourquoi les animaux se déplacent",
      "lines": [
@@ -405,11 +503,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "La chèvre marche sur des sabots : comment l’appelle-t-on ? Et l’homme ?"
+      "La chèvre marche sur des sabots : comment l’appelle-t-on ? Et l’homme ?",
+      "Solution : La chèvre est onguligrade ; l’homme est plantigrade et bipède."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quels sont les organes actifs et passifs du mouvement ?",
+      "Solution : Actifs : les muscles ; passifs : les os."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux raisons pour lesquelles les animaux se déplacent.",
+      "Solution : Rechercher leur nourriture et fuir un prédateur (se protéger, se reproduire)."
+     ],
+     "app": true
     }
    ]
   },
@@ -438,6 +553,12 @@
     "a": "Il contracte et allonge successivement les segments de son corps en s’accrochant à ses soies."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Le serpent n’a pas de pattes. Comment avance-t-il ? »"
+     ]
+    },
     {
      "h": "Chez les vertébrés",
      "lines": [
@@ -480,11 +601,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment se déplace le lombric ?"
+      "Comment se déplace le lombric ?",
+      "Solution : Il contracte et allonge successivement les segments de son corps en s’accrochant à ses soies."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment avance le serpent ?",
+      "Solution : Par ondulations et rétractions alternatives du corps."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel organe permet à l’escargot de se déplacer ?",
+      "Solution : Le pied musculaire, par des ondulations."
+     ],
+     "app": true
     }
    ]
   },
@@ -511,6 +649,12 @@
     "a": "Dorsale, caudale, pectorales : elles permettent de se soutenir, garder l’équilibre et avancer."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre l’image d’un poisson et je demande : « Quels organes lui permettent d’avancer dans l’eau ? »"
+     ]
+    },
     {
      "h": "Les organes de la nage",
      "lines": [
@@ -546,11 +690,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite trois nageoires du poisson et leur rôle général."
+      "Cite trois nageoires du poisson et leur rôle général.",
+      "Solution : Dorsale, caudale, pectorales : elles permettent de se soutenir, garder l’équilibre et avancer."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Où vivent les animaux adaptés à la nage ?",
+      "Solution : En milieu aquatique."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite les nageoires paires du poisson.",
+      "Solution : Les nageoires pectorales et pelviennes (abdominales)."
+     ],
+     "app": true
     }
    ]
   },
@@ -579,6 +740,12 @@
     "a": "Le plumage et le corps léger en forme de fuseau (aussi : sacs aériens)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quels organes permettent à l’oiseau de voler ? »"
+     ]
+    },
     {
      "h": "Adaptation au vol",
      "lines": [
@@ -615,11 +782,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux adaptations de l’oiseau au vol."
+      "Cite deux adaptations de l’oiseau au vol.",
+      "Solution : Le plumage et le corps léger en forme de fuseau (aussi : sacs aériens)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quels sont les instruments du vol ?",
+      "Solution : Les ailes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi dit-on que le corps de l’oiseau est aérodynamique ?",
+      "Solution : Parce qu’il est léger et en forme de fuseau."
+     ],
+     "app": true
     }
    ]
   },
@@ -648,6 +832,12 @@
     "a": "Constituants organiques, minéraux (sable, argile), gaz et solution du sol."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un peu de terre et je demande : « De quoi est formée cette terre ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -692,11 +882,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite les quatre types de constituants du sol."
+      "Cite les quatre types de constituants du sol.",
+      "Solution : Constituants organiques, minéraux (sable, argile), gaz et solution du sol."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne la définition du sol.",
+      "Solution : La couche superficielle de la croûte terrestre, issue de l’altération des roches et de l’activité des êtres vivants."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle du sol pour les plantes ?",
+      "Solution : Il leur sert de support."
+     ],
+     "app": true
     }
    ]
   },
@@ -726,6 +933,12 @@
     "a": "Le limbe, le pétiole et la base foliaire."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une plante entière et je demande : « Nommez ses différentes parties. »"
+     ]
+    },
     {
      "h": "Organisation",
      "lines": [
@@ -782,11 +995,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelles sont les trois parties d’une feuille ?"
+      "Quelles sont les trois parties d’une feuille ?",
+      "Solution : Le limbe, le pétiole et la base foliaire."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les organes de l’appareil végétatif.",
+      "Solution : Les racines, la tige et les feuilles."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle de la coiffe de la racine ?",
+      "Solution : Elle protège l’extrémité de la racine."
+     ],
+     "app": true
     }
    ]
   },
@@ -816,6 +1046,12 @@
     "a": "La sève brute : de l’eau et des sels minéraux."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Par où la plante prend-elle l’eau du sol ? »"
+     ]
+    },
     {
      "h": "L’absorption",
      "lines": [
@@ -848,11 +1084,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment s’appelle le liquide absorbé par les racines ? Que contient-il ?"
+      "Comment s’appelle le liquide absorbé par les racines ? Que contient-il ?",
+      "Solution : La sève brute : de l’eau et des sels minéraux."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quels éléments des racines absorbent l’eau et les minéraux ?",
+      "Solution : Les poils absorbants."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux rôles des racines.",
+      "Solution : Absorber l’eau et les sels minéraux ; fixer la plante au sol."
+     ],
+     "app": true
     }
    ]
   },
@@ -883,6 +1136,12 @@
     "a": "La lumière, le dioxyde de carbone et la chlorophylle."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une plante couverte d’un sac en plastique et je demande : « D’où viennent les gouttes d’eau sur le sac ? »"
+     ]
+    },
     {
      "h": "La transpiration",
      "lines": [
@@ -944,11 +1203,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelles sont les conditions nécessaires à la photosynthèse ?"
+      "Quelles sont les conditions nécessaires à la photosynthèse ?",
+      "Solution : La lumière, le dioxyde de carbone et la chlorophylle."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment s’appellent les pores par lesquels la feuille rejette la vapeur d’eau ?",
+      "Solution : Les stomates."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel test met en évidence l’amidon fabriqué par la feuille ?",
+      "Solution : Le test à l’eau iodée (coloration bleu-noir)."
+     ],
+     "app": true
     }
    ]
   },
@@ -976,6 +1252,12 @@
     "a": "Le phloème, des feuilles vers les organes de stockage ou de croissance."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment l’eau absorbée par les racines arrive-t-elle jusqu’aux feuilles ? »"
+     ]
+    },
     {
      "h": "Deux types de vaisseaux",
      "lines": [],
@@ -1022,11 +1304,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel vaisseau transporte la sève élaborée ? Dans quel sens ?"
+      "Quel vaisseau transporte la sève élaborée ? Dans quel sens ?",
+      "Solution : Le phloème, des feuilles vers les organes de stockage ou de croissance."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel vaisseau transporte la sève brute ? Dans quel sens ?",
+      "Solution : Le xylème, des racines vers les feuilles."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que contient la sève élaborée ?",
+      "Solution : Les sucres produits par la photosynthèse."
+     ],
+     "app": true
     }
    ]
   },
@@ -1056,6 +1355,12 @@
     "a": "La plante verte fabrique sa matière organique (autotrophe) ; le champignon la prend dans son milieu (hétérotrophe)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Le champignon n’est pas vert. Peut-il fabriquer sa nourriture comme la plante ? »"
+     ]
+    },
     {
      "h": "Une nutrition hétérotrophe",
      "lines": [
@@ -1113,11 +1418,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle est la différence entre la nutrition d’une plante verte et celle d’un champignon ?"
+      "Quelle est la différence entre la nutrition d’une plante verte et celle d’un champignon ?",
+      "Solution : La plante verte fabrique sa matière organique (autotrophe) ; le champignon la prend dans son milieu (hétérotrophe)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois modes de vie des champignons.",
+      "Solution : Saprophytes, parasites et symbiotiques."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel rôle jouent les champignons dans la nature ?",
+      "Solution : Ils recyclent les matières organiques."
+     ],
+     "app": true
     }
    ]
   },
@@ -1147,6 +1469,12 @@
     "a": "Bouche, pharynx, œsophage, jabot, gésier, intestin, anus."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Avec quoi la mouche prend-elle sa nourriture ? Et le ver de terre ? »"
+     ]
+    },
     {
      "h": "La mouche",
      "lines": [
@@ -1226,11 +1554,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite dans l’ordre les parties du tube digestif du lombric."
+      "Cite dans l’ordre les parties du tube digestif du lombric.",
+      "Solution : Bouche, pharynx, œsophage, jabot, gésier, intestin, anus."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment la mouche prend-elle sa nourriture ?",
+      "Solution : Elle l’aspire avec sa trompe terminée par deux coussinets munis de pores."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle du gésier du lombric ?",
+      "Solution : Le broyage des aliments."
+     ],
+     "app": true
     }
    ]
   },
@@ -1261,6 +1606,12 @@
     "a": "La panse, le bonnet, le feuillet et la caillette."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « La vache mâche longtemps même quand elle ne broute plus. Pourquoi ? »"
+     ]
+    },
     {
      "h": "La vache (ruminant)",
      "lines": [
@@ -1315,11 +1666,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite les quatre compartiments de l’estomac de la vache."
+      "Cite les quatre compartiments de l’estomac de la vache.",
+      "Solution : La panse, le bonnet, le feuillet et la caillette."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Pourquoi dit-on que la denture des végétariens est incomplète ?",
+      "Solution : Parce qu’ils n’ont pas de canines (ils ont une barre)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Où le pigeon broie-t-il les graines ?",
+      "Solution : Dans le gésier, grâce à ses muscles."
+     ],
+     "app": true
     }
    ]
   },
@@ -1349,6 +1717,12 @@
     "a": "Parce que la digestion de la viande est plus rapide que celle des végétaux."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment le chat attrape-t-il une souris ? Quelles dents utilise-t-il ? »"
+     ]
+    },
     {
      "h": "Le comportement de prédateur",
      "lines": [
@@ -1386,11 +1760,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi le tube digestif du chat est-il plus court que celui de la vache ?"
+      "Pourquoi le tube digestif du chat est-il plus court que celui de la vache ?",
+      "Solution : Parce que la digestion de la viande est plus rapide que celle des végétaux."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment est la denture du chat ?",
+      "Solution : Complète, avec des canines développées (crocs) et des molaires tranchantes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite trois manières de chasser des prédateurs.",
+      "Solution : À l’affût, à la course ou en maraude."
+     ],
+     "app": true
     }
    ]
   },
@@ -1419,6 +1810,12 @@
     "a": "Les incisives coupent ; les molaires broient."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « L’homme mange des végétaux et de la viande : comment l’appelle-t-on ? »"
+     ]
+    },
     {
      "h": "Un omnivore",
      "lines": [
@@ -1475,11 +1872,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel est le rôle des incisives et des molaires ?"
+      "Quel est le rôle des incisives et des molaires ?",
+      "Solution : Les incisives coupent ; les molaires broient."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Pourquoi l’homme est-il omnivore ?",
+      "Solution : Parce qu’il mange des aliments végétaux et animaux."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite dans l’ordre les organes du tube digestif.",
+      "Solution : Bouche, œsophage, estomac, intestin grêle, gros intestin, anus."
+     ],
+     "app": true
     }
    ]
   },
@@ -1509,6 +1923,12 @@
     "a": "Les nutriments."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Que devient le pain que nous mangeons ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1546,11 +1966,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment appelle-t-on les petits éléments solubles qui passent dans le sang ?"
+      "Comment appelle-t-on les petits éléments solubles qui passent dans le sang ?",
+      "Solution : Les nutriments."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que la digestion ?",
+      "Solution : La transformation des aliments dans le tube digestif grâce aux sécrétions des glandes digestives."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite les deux types de transformations des aliments.",
+      "Solution : Mécaniques (broyage) et chimiques (dissolution)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1580,6 +2017,12 @@
     "a": "La carie et la dysenterie ; se brosser les dents après chaque repas."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi faut-il se brosser les dents après chaque repas ? »"
+     ]
+    },
     {
      "h": "Quelques maladies",
      "lines": [],
@@ -1625,11 +2068,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux maladies de l’appareil digestif et une règle d’hygiène."
+      "Cite deux maladies de l’appareil digestif et une règle d’hygiène.",
+      "Solution : La carie et la dysenterie ; se brosser les dents après chaque repas."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle est la cause d’une intoxication alimentaire ?",
+      "Solution : Des aliments ou de l’eau contenant bactéries, parasites, virus ou poisons."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Combien de fois par an faut-il consulter un dentiste ?",
+      "Solution : Une fois par an."
+     ],
+     "app": true
     }
    ]
   },
@@ -1657,6 +2117,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Par où l’air entre-t-il dans notre corps ? Où va-t-il ? »"
+     ]
+    },
+    {
      "h": "Définition",
      "lines": [
       "L’appareil respiratoire est l’ensemble des organes permettant la circulation de l’air et les échanges gazeux entre l’organisme et le milieu extérieur.",
@@ -1681,11 +2147,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Où ont lieu les échanges gazeux dans le poumon ?"
+      "Où ont lieu les échanges gazeux dans le poumon ?",
+      "Solution : Au niveau des alvéoles pulmonaires."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite dans l’ordre le trajet de l’air.",
+      "Solution : Fosses nasales, pharynx, larynx, trachée-artère, bronches, bronchioles, alvéoles."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Qu’est-ce que l’appareil respiratoire ?",
+      "Solution : L’ensemble des organes qui permettent la circulation de l’air et les échanges gazeux."
+     ],
+     "app": true
     }
    ]
   },
@@ -1715,6 +2198,12 @@
     "a": "Parce que les organes ont plus besoin de dioxygène."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande aux élèves de poser la main sur la poitrine et de respirer : « Que remarquez-vous ? »"
+     ]
+    },
     {
      "h": "Inspiration et expiration",
      "lines": [],
@@ -1760,11 +2249,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi respire-t-on plus vite après une course ?"
+      "Pourquoi respire-t-on plus vite après une course ?",
+      "Solution : Parce que les organes ont plus besoin de dioxygène."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quels sont les deux mouvements de la ventilation ?",
+      "Solution : L’inspiration (entrée de l’air) et l’expiration (sortie de l’air)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle de la ventilation pulmonaire ?",
+      "Solution : Renouveler l’air des alvéoles et permettre les échanges gazeux."
+     ],
+     "app": true
     }
    ]
   },
@@ -1793,6 +2299,12 @@
     "a": "Il reçoit le dioxygène et rejette le dioxyde de carbone."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je souffle dans de l’eau de chaux avec une paille et je demande : « Pourquoi l’eau de chaux se trouble-t-elle ? »"
+     ]
+    },
     {
      "h": "Les poumons",
      "lines": [
@@ -1828,11 +2340,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quel gaz le sang reçoit-il dans les alvéoles ? Lequel rejette-t-il ?"
+      "Quel gaz le sang reçoit-il dans les alvéoles ? Lequel rejette-t-il ?",
+      "Solution : Il reçoit le dioxygène et rejette le dioxyde de carbone."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Combien de lobes ont le poumon droit et le poumon gauche ?",
+      "Solution : Droit : trois lobes ; gauche : deux lobes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi les alvéoles sont-elles adaptées aux échanges ?",
+      "Solution : Leur paroi est fine et très vascularisée."
+     ],
+     "app": true
     }
    ]
   },
@@ -1862,6 +2391,12 @@
     "a": "La tuberculose et la bronchite ; respirer par le nez et ne pas fumer."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi le tabac est-il dangereux pour les poumons ? »"
+     ]
+    },
     {
      "h": "Maladies et accidents",
      "lines": [
@@ -1895,11 +2430,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux maladies respiratoires et deux règles d’hygiène."
+      "Cite deux maladies respiratoires et deux règles d’hygiène.",
+      "Solution : La tuberculose et la bronchite ; respirer par le nez et ne pas fumer."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle est la cause principale du cancer du poumon ?",
+      "Solution : Le tabac."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi faut-il respirer par le nez ?",
+      "Solution : Pour le bon fonctionnement de l’appareil respiratoire (l’air est filtré et réchauffé)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1929,6 +2481,12 @@
     "a": "Les opercules s’abaissent."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Le poisson vit dans l’eau. Comment respire-t-il ? »"
+     ]
+    },
     {
      "h": "La branchie",
      "lines": [
@@ -1976,11 +2534,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Que se passe-t-il au niveau des opercules quand le poisson ouvre la bouche ?"
+      "Que se passe-t-il au niveau des opercules quand le poisson ouvre la bouche ?",
+      "Solution : Les opercules s’abaissent."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel est l’organe respiratoire du poisson ?",
+      "Solution : La branchie."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Pourquoi les filaments branchiaux augmentent-ils l’efficacité des échanges ?",
+      "Solution : Ils sont fins et très irrigués, ce qui augmente la surface d’échange."
+     ],
+     "app": true
     }
    ]
   },
@@ -2010,6 +2585,12 @@
     "a": "Les stigmates."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre l’image d’un criquet et je demande : « Il n’a ni poumons ni branchies. Par où entre l’air ? »"
+     ]
+    },
     {
      "h": "Les trachées",
      "lines": [
@@ -2052,11 +2633,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment s’appellent les orifices respiratoires du criquet ?"
+      "Comment s’appellent les orifices respiratoires du criquet ?",
+      "Solution : Les stigmates."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qui maintient les trachées ouvertes ?",
+      "Solution : Des spirales de chitine."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Qu’est-ce qui assure la circulation de l’air chez le criquet ?",
+      "Solution : Les mouvements rythmiques de l’abdomen."
+     ],
+     "app": true
     }
    ]
   },
@@ -2086,6 +2684,12 @@
     "a": "Parce qu’elle est fine et riche en vaisseaux sanguins."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « La grenouille reste longtemps sous l’eau. Comment respire-t-elle ? »"
+     ]
+    },
     {
      "h": "Deux respirations",
      "lines": [
@@ -2122,11 +2726,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi la peau de la grenouille permet-elle la respiration ?"
+      "Pourquoi la peau de la grenouille permet-elle la respiration ?",
+      "Solution : Parce qu’elle est fine et riche en vaisseaux sanguins."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment respire la grenouille hors de l’eau ?",
+      "Solution : Par ses poumons et par sa peau."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment respire-t-elle en hiver, enfouie dans la vase ?",
+      "Solution : Uniquement par la peau."
+     ],
+     "app": true
     }
    ]
   },
@@ -2156,6 +2777,12 @@
     "a": "Parce que le jour, la photosynthèse masque les échanges de la respiration."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Une plante respire-t-elle comme nous ? Comment le prouver ? »"
+     ]
+    },
     {
      "h": "La respiration",
      "lines": [
@@ -2190,11 +2817,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi place-t-on la plante à l’obscurité pour étudier sa respiration ?"
+      "Pourquoi place-t-on la plante à l’obscurité pour étudier sa respiration ?",
+      "Solution : Parce que le jour, la photosynthèse masque les échanges de la respiration."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel réactif met en évidence le CO₂ rejeté ?",
+      "Solution : L’eau de chaux, qui se trouble."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Les végétaux respirent-ils le jour, la nuit ou les deux ?",
+      "Solution : Le jour et la nuit."
+     ],
+     "app": true
     }
    ]
   },
@@ -2224,6 +2868,12 @@
     "a": "L’ostiole s’ouvre."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Par où les gaz entrent-ils et sortent-ils de la feuille ? »"
+     ]
+    },
     {
      "h": "Structure",
      "lines": [],
@@ -2272,11 +2922,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Que se passe-t-il quand le volume des cellules de garde augmente ?"
+      "Que se passe-t-il quand le volume des cellules de garde augmente ?",
+      "Solution : L’ostiole s’ouvre."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment s’appelle l’orifice du stomate ?",
+      "Solution : L’ostiole."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite les trois fonctions régulées par les stomates.",
+      "Solution : La respiration, la photosynthèse et la transpiration."
+     ],
+     "app": true
     }
    ]
   }

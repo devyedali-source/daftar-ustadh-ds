@@ -31,6 +31,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je verse du sel dans un verre d’eau et du sable dans un autre verre, puis je demande : « Que voyez-vous dans chaque verre ? »"
+     ]
+    },
+    {
      "h": "Définition",
      "lines": [
       "Un mélange est une association de deux ou plusieurs substances (solides, liquides ou gazeuses) qui n’interagissent pas chimiquement."
@@ -78,11 +84,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe : eau + sable ; eau + sucre ; eau + huile."
+      "Classe : eau + sable ; eau + sucre ; eau + huile.",
+      "Solution : Hétérogènes : eau + sable, eau + huile. Homogène : eau + sucre."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quand dit-on qu’un mélange est hétérogène ?",
+      "Solution : Quand on distingue à l’œil nu au moins deux constituants."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Classe : eau + sel ; eau + huile.",
+      "Solution : Eau + sel : homogène ; eau + huile : hétérogène."
+     ],
+     "app": true
     }
    ]
   },
@@ -111,6 +134,12 @@
     "a": "Décantation puis filtration ; le liquide obtenu est le filtrat."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre de l’eau boueuse et je demande : « Comment obtenir une eau claire ? »"
+     ]
+    },
     {
      "h": "La décantation",
      "lines": [
@@ -148,11 +177,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle méthode utiliser pour séparer le sable de l’eau ? Comment appelle-t-on le liquide obtenu après filtration ?"
+      "Quelle méthode utiliser pour séparer le sable de l’eau ? Comment appelle-t-on le liquide obtenu après filtration ?",
+      "Solution : Décantation puis filtration ; le liquide obtenu est le filtrat."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que la décantation ?",
+      "Solution : Laisser reposer un mélange : les corps lourds se déposent au fond et on récupère le liquide au-dessus."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que retient le filtre ?",
+      "Solution : Les particules solides plus grosses que ses trous."
+     ],
+     "app": true
     }
    ]
   },
@@ -182,6 +228,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « L’eau salée est limpide. Peut-on en retirer le sel par filtration ? »"
+     ]
+    },
+    {
      "h": "Principe",
      "lines": [
       "Elle sépare les constituants d’un mélange homogène de liquides dont les températures de vaporisation sont éloignées.",
@@ -207,11 +259,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment appelle-t-on l’eau obtenue par distillation ? Que reste-t-il dans le ballon ?"
+      "Comment appelle-t-on l’eau obtenue par distillation ? Que reste-t-il dans le ballon ?",
+      "Solution : L’eau distillée (le distillat) ; il reste les solides dissous (le sel)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel type de mélange sépare-t-on par distillation ?",
+      "Solution : Un mélange homogène."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle du réfrigérant ?",
+      "Solution : Refroidir la vapeur pour qu’elle se liquéfie."
+     ],
+     "app": true
     }
    ]
   },
@@ -245,6 +314,12 @@
     "a": "10 × 1,3 g = 13 g."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « L’air est-il un corps pur ou un mélange ? L’air a-t-il une masse ? »"
+     ]
+    },
     {
      "h": "Composition de l’air",
      "lines": [],
@@ -287,11 +362,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle est la masse de 10 L d’air dans les conditions normales ?"
+      "Quelle est la masse de 10 L d’air dans les conditions normales ?",
+      "Solution : 10 × 1,3 g = 13 g."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne les pourcentages de diazote et de dioxygène dans l’air.",
+      "Solution : Diazote : 78 % ; dioxygène : 21 %."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Convertis 1013 hPa en Pa. Avec quel appareil mesure-t-on la pression atmosphérique ?",
+      "Solution : 1013 hPa = 101 300 Pa ; avec un baromètre."
+     ],
+     "app": true
     }
    ]
   },
@@ -320,6 +412,12 @@
     "a": "Simples : O₂, N₂. Composés : H₂O, CO₂."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « L’eau distillée est-elle un mélange ? De quoi est formée sa molécule ? »"
+     ]
+    },
     {
      "h": "Le corps pur",
      "lines": [
@@ -358,11 +456,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe : O₂ ; H₂O ; N₂ ; CO₂."
+      "Classe : O₂ ; H₂O ; N₂ ; CO₂.",
+      "Solution : Simples : O₂, N₂. Composés : H₂O, CO₂."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qu’un corps pur composé ?",
+      "Solution : Un corps pur constitué de plusieurs sortes d’atomes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Classe : H₂ ; NaCl ; C₄H₁₀.",
+      "Solution : Simple : H₂ ; composés : NaCl, C₄H₁₀."
+     ],
+     "app": true
     }
    ]
   },
@@ -392,6 +507,12 @@
     "a": "Fe, Cu, Na, Au."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Si l’on coupait un morceau de fer en morceaux de plus en plus petits, jusqu’où pourrait-on aller ? »"
+     ]
+    },
     {
      "h": "L’atome",
      "lines": [
@@ -452,11 +573,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Donne le symbole de : fer, cuivre, sodium, or."
+      "Donne le symbole de : fer, cuivre, sodium, or.",
+      "Solution : Fe, Cu, Na, Au."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne le nom de l’élément : Ag, Cl, N.",
+      "Solution : Argent, chlore, azote."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Qu’est-ce qu’un élément chimique ?",
+      "Solution : L’ensemble des atomes identiques, qui possède un symbole."
+     ],
+     "app": true
     }
    ]
   },
@@ -486,6 +624,12 @@
     "a": "3 atomes : 1 atome de carbone et 2 atomes d’oxygène."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’écris H₂O au tableau et je demande : « Que signifient les lettres et le chiffre ? »"
+     ]
+    },
     {
      "h": "La molécule",
      "lines": [
@@ -538,11 +682,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Combien d’atomes et de quelles sortes dans la molécule CO₂ ?"
+      "Combien d’atomes et de quelles sortes dans la molécule CO₂ ?",
+      "Solution : 3 atomes : 1 atome de carbone et 2 atomes d’oxygène."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que nous indique la formule chimique d’une molécule ?",
+      "Solution : La nature et le nombre d’atomes liés entre eux."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Décris la molécule H₂O.",
+      "Solution : 3 atomes : 2 atomes d’hydrogène et 1 atome d’oxygène."
+     ],
+     "app": true
     }
    ]
   },
@@ -575,6 +736,12 @@
     "a": "Conducteurs : clou, fil de cuivre. Isolants : gomme, règle en plastique."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je donne une pile, une lampe et des fils et je demande : « Comment allumer la lampe ? »"
+     ]
+    },
     {
      "h": "Le circuit",
      "lines": [
@@ -645,11 +812,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe en conducteurs et isolants : clou, gomme, fil de cuivre, règle en plastique."
+      "Classe en conducteurs et isolants : clou, gomme, fil de cuivre, règle en plastique.",
+      "Solution : Conducteurs : clou, fil de cuivre. Isolants : gomme, règle en plastique."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle différence entre un circuit ouvert et un circuit fermé ?",
+      "Solution : Un circuit fermé est traversé par un courant ; un circuit ouvert ne l’est pas."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le générateur dans un circuit simple de classe ?",
+      "Solution : La pile."
+     ],
+     "app": true
     }
    ]
   },
@@ -682,6 +866,12 @@
     "a": "En dérivation, car si une lampe grille les autres continuent de fonctionner."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Si une lampe de la maison grille, pourquoi les autres restent-elles allumées ? »"
+     ]
+    },
     {
      "h": "Circuit en série",
      "lines": [
@@ -728,11 +918,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Les lampes d’une maison sont-elles montées en série ou en dérivation ? Justifie."
+      "Les lampes d’une maison sont-elles montées en série ou en dérivation ? Justifie.",
+      "Solution : En dérivation, car si une lampe grille les autres continuent de fonctionner."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Dans un circuit en série, que se passe-t-il si une lampe tombe en panne ?",
+      "Solution : Les autres ne fonctionnent plus."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment appelle-t-on la branche qui contient le générateur dans un circuit en dérivation ?",
+      "Solution : La branche principale (les autres sont les branches dérivées)."
+     ],
+     "app": true
     }
    ]
   },
@@ -762,6 +969,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment savoir si le courant qui traverse une lampe est fort ou faible ? »"
+     ]
+    },
+    {
      "h": "Mesure",
      "lines": [
       "L’intensité se mesure avec un ampèremètre (ou un multimètre, bornes COM et A ou mA) branché en série.",
@@ -780,11 +993,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment brancher un ampèremètre pour mesurer l’intensité qui traverse une lampe ?"
+      "Comment brancher un ampèremètre pour mesurer l’intensité qui traverse une lampe ?",
+      "Solution : En série avec la lampe."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle est l’unité de l’intensité du courant ?",
+      "Solution : L’ampère (A)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Par quelle borne le courant sort-il du générateur ?",
+      "Solution : Par la borne positive (+) ; il entre par la borne négative (–)."
+     ],
+     "app": true
     }
    ]
   },
@@ -817,6 +1047,12 @@
     "a": "I = I₁ + I₂ = 0,25 + 0,10 = 0,35 A."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je mesure l’intensité à plusieurs endroits d’un circuit série, puis dans les branches d’un circuit en dérivation, et je demande : « Que remarquez-vous ? »"
+     ]
+    },
     {
      "h": "Lois de l’intensité",
      "lines": [],
@@ -870,11 +1106,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Dans un circuit en dérivation, I₁ = 0,25 A et I₂ = 0,10 A. Calcule I dans la branche principale."
+      "Dans un circuit en dérivation, I₁ = 0,25 A et I₂ = 0,10 A. Calcule I dans la branche principale.",
+      "Solution : I = I₁ + I₂ = 0,25 + 0,10 = 0,35 A."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Énonce la loi d’unicité de l’intensité.",
+      "Solution : Dans un circuit en série, l’intensité est la même en tout point."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que se passe-t-il quand on court-circuite une lampe dans un circuit en série de deux lampes ?",
+      "Solution : Elle s’éteint et l’autre lampe brille plus fort (risque de griller)."
+     ],
+     "app": true
     }
    ]
   },
@@ -904,6 +1157,12 @@
     "a": "4500 mV = 4,5 V ; 2 kV = 2000 V."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une pile de 4,5 V et je demande : « Que signifie 4,5 V ? »"
+     ]
+    },
     {
      "h": "Définition et mesure",
      "lines": [
@@ -949,11 +1208,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Convertis : 4500 mV en V ; 2 kV en V."
+      "Convertis : 4500 mV en V ; 2 kV en V.",
+      "Solution : 4500 mV = 4,5 V ; 2 kV = 2000 V."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment branche-t-on un voltmètre ?",
+      "Solution : En dérivation aux bornes du dipôle."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Y a-t-il une tension aux bornes d’une lampe isolée ? D’une pile isolée ?",
+      "Solution : Lampe isolée : non ; pile isolée : oui."
+     ],
+     "app": true
     }
    ]
   },
@@ -980,6 +1256,12 @@
     "a": "U₂ = 4,5 – 1,8 = 2,7 V."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je mesure la tension aux bornes de la pile et de chaque dipôle d’un circuit série et je demande : « Quelle relation trouvez-vous ? »"
+     ]
+    },
     {
      "h": "Mesures",
      "lines": [],
@@ -1023,11 +1305,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Une pile de 4,5 V alimente en série une lampe (U₁ = 1,8 V) et un moteur. Calcule la tension U₂ du moteur."
+      "Une pile de 4,5 V alimente en série une lampe (U₁ = 1,8 V) et un moteur. Calcule la tension U₂ du moteur.",
+      "Solution : U₂ = 4,5 – 1,8 = 2,7 V."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Énonce la loi d’additivité des tensions.",
+      "Solution : Dans un circuit en série, U générateur = U₁ + U₂ + …"
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "U₁ = 2 V et U₂ = 2,5 V en série. Calcule U du générateur.",
+      "Solution : U = 2 + 2,5 = 4,5 V."
+     ],
+     "app": true
     }
    ]
   },
@@ -1056,6 +1355,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je mesure la tension aux bornes d’une lampe et d’un moteur montés en dérivation sur une pile de 4,5 V et je demande : « Que remarquez-vous ? »"
+     ]
+    },
+    {
      "h": "Loi d’unicité",
      "lines": [
       "Mesures : U(lampe) = U(moteur) = U(pile) = 4,5 V.",
@@ -1073,11 +1378,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Une lampe et un moteur sont montés en dérivation sur une pile de 4,5 V. Quelle est la tension aux bornes du moteur ?"
+      "Une lampe et un moteur sont montés en dérivation sur une pile de 4,5 V. Quelle est la tension aux bornes du moteur ?",
+      "Solution : 4,5 V (même tension que la pile)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Énonce la loi d’unicité des tensions.",
+      "Solution : Des dipôles en dérivation sont soumis à la même tension, celle du générateur."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Deux lampes en dérivation sur une pile de 6 V : quelles sont leurs tensions ?",
+      "Solution : 6 V chacune."
+     ],
+     "app": true
     }
    ]
   },
@@ -1107,6 +1429,12 @@
     "a": "Elle est en surtension : elle brille fort et risque de griller."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre le culot d’une lampe et je demande : « Que signifie l’inscription 6 V ? »"
+     ]
+    },
     {
      "h": "Tension nominale",
      "lines": [
@@ -1150,11 +1478,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Une lampe 3,5 V est branchée sur une pile de 9 V. Que se passe-t-il ?"
+      "Une lampe 3,5 V est branchée sur une pile de 9 V. Que se passe-t-il ?",
+      "Solution : Elle est en surtension : elle brille fort et risque de griller."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que la tension nominale d’une lampe ?",
+      "Solution : La tension sous laquelle elle fonctionne normalement (inscrite sur son culot)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Une lampe 6 V branchée sur une pile de 1,5 V : comment brille-t-elle ?",
+      "Solution : Faiblement : elle est en sous-tension."
+     ],
+     "app": true
     }
    ]
   },
@@ -1184,6 +1529,12 @@
     "a": "Ballon : effet dynamique. Boîte : effet statique."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je pousse un livre sur la table, puis j’écrase une balle en mousse, et je demande : « Qu’a produit mon action dans chaque cas ? »"
+     ]
+    },
     {
      "h": "Effets d’une force",
      "lines": [],
@@ -1228,11 +1579,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Indique l’effet : un joueur frappe un ballon ; on écrase une boîte en carton."
+      "Indique l’effet : un joueur frappe un ballon ; on écrase une boîte en carton.",
+      "Solution : Ballon : effet dynamique. Boîte : effet statique."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qu’une force ?",
+      "Solution : L’action mécanique d’un corps sur un autre."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quels sont les deux effets d’une force ?",
+      "Solution : L’effet dynamique (modifier le mouvement) et l’effet statique (déformer)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1260,6 +1628,12 @@
     "a": "Aimant : force à distance. Main : force de contact."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’approche un aimant d’un clou sans le toucher, puis je tire une chaise, et je demande : « Y a-t-il contact dans les deux cas ? »"
+     ]
+    },
     {
      "h": "Deux types de forces",
      "lines": [],
@@ -1299,11 +1673,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe : action d’un aimant sur un clou ; action d’une main qui pousse un chariot."
+      "Classe : action d’un aimant sur un clou ; action d’une main qui pousse un chariot.",
+      "Solution : Aimant : force à distance. Main : force de contact."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle différence entre force de contact et force à distance ?",
+      "Solution : Contact : l’auteur et le receveur se touchent ; à distance : ils ne sont pas forcément en contact."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Le poids d’un objet est-il une force de contact ou à distance ?",
+      "Solution : Une force à distance (attraction de la Terre)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1334,6 +1725,12 @@
     "a": "6 ÷ 2 = 3 cm."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je tire un chariot avec une corde et je demande : « Comment décrire complètement cette force ? »"
+     ]
+    },
     {
      "h": "Les quatre caractéristiques",
      "lines": [
@@ -1376,11 +1773,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Une force de 6 N est représentée à l’échelle 1 cm pour 2 N. Quelle est la longueur du vecteur ?"
+      "Une force de 6 N est représentée à l’échelle 1 cm pour 2 N. Quelle est la longueur du vecteur ?",
+      "Solution : 6 ÷ 2 = 3 cm."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les quatre caractéristiques d’une force.",
+      "Solution : Point d’application, direction, sens et intensité."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Avec quel appareil mesure-t-on l’intensité d’une force ? Unité ?",
+      "Solution : Le dynamomètre ; le newton (N)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1412,6 +1826,12 @@
     "a": "Primaires : Soleil, bougie allumée. Secondaires : Lune, cahier éclairé."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « La Lune brille la nuit. Produit-elle sa propre lumière ? »"
+     ]
+    },
     {
      "h": "Sources de lumière",
      "lines": [],
@@ -1486,11 +1906,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe : Soleil, Lune, bougie allumée, cahier éclairé."
+      "Classe : Soleil, Lune, bougie allumée, cahier éclairé.",
+      "Solution : Primaires : Soleil, bougie allumée. Secondaires : Lune, cahier éclairé."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qu’une source primaire de lumière ?",
+      "Solution : Un corps qui produit et émet de la lumière (Soleil, lampe, flamme)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux récepteurs de lumière.",
+      "Solution : L’œil et la cellule photoélectrique (pellicule, peau, plantes vertes)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1524,6 +1961,12 @@
     "a": "Transparent : verre. Translucide : papier calque. Opaque : carton."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’éclaire un peigne posé sur une feuille avec une lampe torche et je demande : « Comment se propage la lumière ? »"
+     ]
+    },
     {
      "h": "Rayons et faisceaux",
      "lines": [
@@ -1589,11 +2032,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe : verre, papier calque, carton."
+      "Classe : verre, papier calque, carton.",
+      "Solution : Transparent : verre. Translucide : papier calque. Opaque : carton."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment la lumière se propage-t-elle dans un milieu homogène et transparent ?",
+      "Solution : En ligne droite."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle est la vitesse de la lumière dans le vide ?",
+      "Solution : Environ 300 000 km/s."
+     ],
+     "app": true
     }
    ]
   },
@@ -1623,6 +2083,12 @@
     "a": "Parce que tous les rayons partent d’un seul point : une zone est soit éclairée, soit dans l’ombre."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’éclaire une balle avec une lampe et je demande : « Où voit-on l’ombre ? Est-elle partout aussi sombre ? »"
+     ]
+    },
     {
      "h": "Définitions",
      "lines": [
@@ -1665,11 +2131,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi une source ponctuelle ne donne-t-elle pas de pénombre ?"
+      "Pourquoi une source ponctuelle ne donne-t-elle pas de pénombre ?",
+      "Solution : Parce que tous les rayons partent d’un seul point : une zone est soit éclairée, soit dans l’ombre."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle différence entre ombre propre et ombre portée ?",
+      "Solution : Ombre propre : partie non éclairée de l’objet ; ombre portée : zone sombre sur l’écran."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment agrandir l’ombre portée ?",
+      "Solution : Rapprocher l’objet de la source ou éloigner l’écran."
+     ],
+     "app": true
     }
    ]
   },
@@ -1699,6 +2182,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une boîte fermée percée d’un petit trou et je demande : « Que verra-t-on sur la face opposée si l’on place une bougie devant le trou ? »"
+     ]
+    },
+    {
      "h": "Principe",
      "lines": [
       "Boîte fermée percée d’un petit trou : la lumière entre et projette une image inversée sur la face opposée.",
@@ -1726,11 +2215,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi l’image dans une chambre noire est-elle inversée ?"
+      "Pourquoi l’image dans une chambre noire est-elle inversée ?",
+      "Solution : Parce que les rayons lumineux se propagent en ligne droite et se croisent en passant par le trou."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Décris l’image obtenue dans une chambre noire.",
+      "Solution : Une image inversée et réduite de l’objet."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que devient l’image si on éloigne l’objet du trou ?",
+      "Solution : Elle devient plus petite."
+     ],
+     "app": true
     }
    ]
   }

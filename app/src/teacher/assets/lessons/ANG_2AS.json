@@ -32,6 +32,12 @@
    },
    "board": [
     {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “You are in a restaurant and you are hungry. What do you say to the waiter?” Then we read the dialogue between Houda, Yahya and the waiter."
+     ]
+    },
+    {
      "h": "Dialogue: at the restaurant",
      "lines": [
       "Waiter: Hello. Can I help you? — Houda: Yes, please. I’d like some lunch.",
@@ -90,11 +96,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: Waiter: What would you like for the main course? – You: ____"
+      "Complete: Waiter: What would you like for the main course? – You: ____",
+      "Answer: I’d like a plate of rice and fish, please."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "What did Houda and Yahya order as a starter?",
+      "Answer: A little salad and a little soup."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "How do we ask for the bill at the end of a meal?",
+      "Answer: Can I have the bill, please?"
+     ],
+     "app": true
     }
    ]
   },
@@ -125,6 +148,12 @@
     "a": "Would you mind opening the window? (or: Do you mind…)"
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask a student: “Can I borrow your pen?” He answers. Then I ask: “What did I ask for? Was I polite?”"
+     ]
+    },
     {
      "h": "Dialogue",
      "lines": [
@@ -192,11 +221,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: ____ you mind opening the window? – No, not at all."
+      "Complete: ____ you mind opening the window? – No, not at all.",
+      "Answer: Would you mind opening the window? (or: Do you mind…)"
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Why does Aly ask to borrow a book?",
+      "Answer: Because he forgot his English book at home."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Which is more formal: “Can I borrow your pen?” or “Could I borrow your pen?”",
+      "Answer: Could I borrow your pen?"
+     ],
+     "app": true
     }
    ]
   },
@@ -228,6 +274,12 @@
     "a": "How many eggs…? How much salt…?"
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I show a shopping list and ask: “How much sugar do we need? How many kilos of onions?”"
+     ]
+    },
     {
      "h": "Dialogue",
      "lines": [
@@ -282,11 +334,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete with many or much: How ____ eggs are there in your fridge? How ____ salt is there?"
+      "Complete with many or much: How ____ eggs are there in your fridge? How ____ salt is there?",
+      "Answer: How many eggs…? How much salt…?"
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "How much did the grandmother pay?",
+      "Answer: 2110 MRU."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Complete with a few or a little: I have ___ friends. There is ___ milk.",
+      "Answer: a few friends ; a little milk."
+     ],
+     "app": true
     }
    ]
   },
@@ -317,6 +386,12 @@
     "a": "Watermelons are bigger than melons. Plums are as tasty as pineapples."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I show a date and a carrot and ask: “Which is sweeter? Which is cheaper?”"
+     ]
+    },
     {
      "h": "Text",
      "lines": [
@@ -370,11 +445,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Give the comparative: Watermelons are (big) melons. Plums are (tasty – equality) pineapples."
+      "Give the comparative: Watermelons are (big) melons. Plums are (tasty – equality) pineapples.",
+      "Answer: Watermelons are bigger than melons. Plums are as tasty as pineapples."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Give the comparative: good, bad.",
+      "Answer: better, worse."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Complete: Dates are ___ (delicious) than carrots.",
+      "Answer: more delicious."
+     ],
+     "app": true
     }
    ]
   }

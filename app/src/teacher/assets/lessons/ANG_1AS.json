@@ -31,6 +31,12 @@
    },
    "board": [
     {
+     "h": "Warm-up",
+     "lines": [
+      "I enter the class and say: “Hello, students! How are you?” I wait for their answers, then I ask: “What do we say when we meet someone?”"
+     ]
+    },
+    {
      "h": "Dialogue",
      "lines": [
       "Mohamed: Hello, students, how are you?",
@@ -86,11 +92,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Rearrange: are / how / you / Brahim / ?"
+      "Rearrange: are / how / you / Brahim / ?",
+      "Answer: How are you, Brahim?"
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Complete with am, is or are: I ___ a student. She ___ my teacher. They ___ fine.",
+      "Answer: I am a student. She is my teacher. They are fine."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Answer: How are you?",
+      "Answer: I am fine, thank you."
+     ],
+     "app": true
     }
    ]
   },
@@ -120,6 +143,12 @@
     "a": "Good morning. Good afternoon. Goodbye / Bye-bye."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “What do you say to your friends when you leave school at the end of the day?”"
+     ]
+    },
     {
      "h": "Dialogues",
      "lines": [
@@ -165,11 +194,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "What do you say at 8 a.m.? At 4 p.m.? When you leave?"
+      "What do you say at 8 a.m.? At 4 p.m.? When you leave?",
+      "Answer: Good morning. Good afternoon. Goodbye / Bye-bye."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "What do you say when you meet someone for the first time? What does he answer?",
+      "Answer: Nice to meet you. – Nice to meet you, too."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "What do you say at 8 p.m. when you meet a friend?",
+      "Answer: Good evening."
+     ],
+     "app": true
     }
    ]
   },
@@ -200,6 +246,12 @@
     "a": "Fourteen, twenty-seven, fifty."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I write some numbers on the board (7, 13, 20, 45) and ask: “Who can read these numbers in English?”"
+     ]
+    },
     {
      "h": "Let’s count",
      "lines": [],
@@ -269,11 +321,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Write in letters: 14, 27, 50."
+      "Write in letters: 14, 27, 50.",
+      "Answer: Fourteen, twenty-seven, fifty."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Write in figures: thirty-three, nineteen, forty-one.",
+      "Answer: 33, 19, 41."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Answer: How old are you?",
+      "Answer: Example: I am thirteen years old."
+     ],
+     "app": true
     }
    ]
   },
@@ -305,6 +374,12 @@
     "a": "My name is Savia. I am from Mauritania and I live in Boutilimit."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I introduce myself: “Hello! My name is … I am from … I live in …”. Then I ask a student: “And you? What is your name?”"
+     ]
+    },
     {
      "h": "I look and read",
      "lines": [
@@ -398,11 +473,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: My ___ is Savia. I ___ from Mauritania and I ___ in Boutilimit."
+      "Complete: My ___ is Savia. I ___ from Mauritania and I ___ in Boutilimit.",
+      "Answer: My name is Savia. I am from Mauritania and I live in Boutilimit."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Ask the questions: My name is Ali. / I am from Rosso. / I live in Nouakchott.",
+      "Answer: What is your name? Where are you from? Where do you live?"
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Introduce your friend Ahmed.",
+      "Answer: This is my friend Ahmed. / Let me introduce you to Ahmed, my friend."
+     ],
+     "app": true
     }
    ]
   },
@@ -433,6 +525,12 @@
    },
    "board": [
     {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “How do you spell your name?” and I spell my own name letter by letter on the board."
+     ]
+    },
+    {
      "h": "Capital letters",
      "lines": [
       "A B C D E F G H I J K L M",
@@ -454,11 +552,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Spell your first name and your town."
+      "Spell your first name and your town.",
+      "Answer: Example: S-i-d-i, R-o-s-s-o."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "How many letters are there in the English alphabet?",
+      "Answer: 26 letters."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Write the capital form of: m, q, g.",
+      "Answer: M, Q, G."
+     ],
+     "app": true
     }
    ]
   },
@@ -488,6 +603,12 @@
     "a": "This is a fan. These are not pens. That is a lighter."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I hold a pen and say: “This is a pen.” Then I point to the door: “That is a door.” I ask: “What is this?”"
+     ]
+    },
     {
      "h": "Dialogue: at the market",
      "lines": [
@@ -548,11 +669,28 @@
      }
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Fill in with is / are: This ___ a fan. These ___ not pens. That ___ a lighter."
+      "Fill in with is / are: This ___ a fan. These ___ not pens. That ___ a lighter.",
+      "Answer: This is a fan. These are not pens. That is a lighter."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Which demonstratives do we use for close things? for far things?",
+      "Answer: This / these for close things ; that / those for far things."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Put in the plural: This is a book. That is a pen.",
+      "Answer: These are books. Those are pens."
+     ],
+     "app": true
     }
    ]
   },
@@ -580,6 +718,12 @@
     "a": "Don’t drink cold water!"
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I say: “Stand up! … Sit down! … Open your books!” and the students do the actions. Then I ask: “What did I do?”"
+     ]
+    },
     {
      "h": "Positive commands",
      "lines": [
@@ -620,11 +764,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Rearrange: cold / drink / water / don’t."
+      "Rearrange: cold / drink / water / don’t.",
+      "Answer: Don’t drink cold water!"
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Make negative: Sit on the table!",
+      "Answer: Don’t sit on the table!"
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Give two classroom instructions.",
+      "Answer: Listen carefully! Be on time!"
+     ],
+     "app": true
     }
    ]
   },
@@ -655,6 +816,12 @@
     "a": "It is seven-thirty (half past seven) in the morning. It is four o’clock in the afternoon."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I draw a clock on the board showing 8:00 and ask: “What time is it?”"
+     ]
+    },
     {
      "h": "Telling the time",
      "lines": [],
@@ -720,11 +887,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Write the time: 7:30 a.m. and 4:00 p.m."
+      "Write the time: 7:30 a.m. and 4:00 p.m.",
+      "Answer: It is seven-thirty (half past seven) in the morning. It is four o’clock in the afternoon."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Give two ways to ask the time.",
+      "Answer: What time is it? / What’s the time?"
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Write the time: 6:20 p.m.",
+      "Answer: It is twenty past six in the evening."
+     ],
+     "app": true
     }
    ]
   },
@@ -752,6 +936,12 @@
     "a": "Friday is the fifth day. Monday is the first day."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “What day is it today?” and I write the answer on the board."
+     ]
+    },
     {
      "h": "The days of the week",
      "lines": [
@@ -793,11 +983,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: ___ is the fifth day of the week. Monday is the ___ day of the week."
+      "Complete: ___ is the fifth day of the week. Monday is the ___ day of the week.",
+      "Answer: Friday is the fifth day. Monday is the first day."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "How many days are there in a week?",
+      "Answer: Seven days."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Which day comes after Wednesday?",
+      "Answer: Thursday."
+     ],
+     "app": true
     }
    ]
   },
@@ -829,6 +1036,12 @@
     "a": "August is the eighth month. Example: Today is Wednesday, November 4th."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I write today’s date on the board and ask: “What is the date today?”"
+     ]
+    },
     {
      "h": "The months of the year",
      "lines": [
@@ -881,11 +1094,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: ___ is the eighth month of the year. Write today’s date."
+      "Complete: ___ is the eighth month of the year. Write today’s date.",
+      "Answer: August is the eighth month. Example: Today is Wednesday, November 4th."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "How many months are there in a year? Which is the last?",
+      "Answer: Twelve ; December is the last (the twelfth)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Ask the date of today.",
+      "Answer: What is the date today?"
+     ],
+     "app": true
     }
    ]
   },
@@ -915,6 +1145,12 @@
     "a": "Example: My brother’s name is Ali. He is twelve years old. He lives in Kiffa."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I show a photo of a family and ask: “Who is this man? What is his name? Where does he live?”"
+     ]
+    },
     {
      "h": "Dialogue: a new friend",
      "lines": [
@@ -990,11 +1226,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Write three sentences about a member of your family."
+      "Write three sentences about a member of your family.",
+      "Answer: Example: My brother’s name is Ali. He is twelve years old. He lives in Kiffa."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Put the verb in the 3rd person: I live in Atar. → He ___ in Atar.",
+      "Answer: He lives in Atar."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Make negative: She has a car.",
+      "Answer: She doesn’t have a car."
+     ],
+     "app": true
     }
    ]
   },
@@ -1023,6 +1276,12 @@
     "a": "The man in a black suit … The boy with a cap …"
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I point to a student and ask: “Who is that boy in the blue shirt?”"
+     ]
+    },
     {
      "h": "Dialogue",
      "lines": [
@@ -1062,11 +1321,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Fill in with in / with: The man ___ a black suit is the headmaster. The boy ___ a cap is Samba."
+      "Fill in with in / with: The man ___ a black suit is the headmaster. The boy ___ a cap is Samba.",
+      "Answer: The man in a black suit … The boy with a cap …"
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Ask about a person: ___ is that girl in a red dress?",
+      "Answer: Who is that girl in a red dress?"
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Complete: The man ___ a mask is a doctor.",
+      "Answer: with."
+     ],
+     "app": true
     }
    ]
   },
@@ -1094,6 +1370,12 @@
     "a": "in front of; between."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I put a pen on the table, then under the table, and ask: “Where is the pen?”"
+     ]
+    },
     {
      "h": "I look and read",
      "lines": [
@@ -1127,11 +1409,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Complete: The teacher stands ___ the students. Fatimetou is ___ Demba and Sidi."
+      "Complete: The teacher stands ___ the students. Fatimetou is ___ Demba and Sidi.",
+      "Answer: in front of; between."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Complete: Salem is ___ the car (he is lying below it).",
+      "Answer: under."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Ask where your pen is.",
+      "Answer: Where is my pen?"
+     ],
+     "app": true
     }
    ]
   },
@@ -1161,6 +1460,12 @@
     "a": "Example: My schoolbag is big and blue."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I show a book and ask: “What colour is it? Is it big or small? Is it heavy?”"
+     ]
+    },
     {
      "h": "Possessive adjectives",
      "lines": [
@@ -1195,11 +1500,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Describe your schoolbag with two adjectives."
+      "Describe your schoolbag with two adjectives.",
+      "Answer: Example: My schoolbag is big and blue."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Correct the mistake: These are reds cars.",
+      "Answer: These are red cars (adjectives never take “s”)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Ask about the colour of a bag.",
+      "Answer: What colour is the bag? / What’s the colour of the bag?"
+     ],
+     "app": true
     }
    ]
   },
@@ -1228,6 +1550,12 @@
     "a": "Example: Salma is tall and thin. She has long hair."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I describe a student without saying his name: “He is tall, he has short hair, he is wearing a white shirt.” Who is it?"
+     ]
+    },
     {
      "h": "I look and read",
      "lines": [
@@ -1278,11 +1606,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Describe a classmate in two sentences."
+      "Describe a classmate in two sentences.",
+      "Answer: Example: Salma is tall and thin. She has long hair."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Ask a question about someone’s appearance.",
+      "Answer: What does he / she look like?"
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Complete: My father ___ got a beard. He ___ tall.",
+      "Answer: has ; is."
+     ],
+     "app": true
     }
    ]
   },
@@ -1311,6 +1656,12 @@
     "a": "Yes, I can. / No, I can’t."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “Can you swim? Can you speak English?” and students answer yes or no."
+     ]
+    },
     {
      "h": "Ability and inability",
      "lines": [
@@ -1342,11 +1693,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Answer: Can you speak Hassaniya? Can you fly with your arms?"
+      "Answer: Can you speak Hassaniya? Can you fly with your arms?",
+      "Answer: Yes, I can. / No, I can’t."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Make negative: Ali can swim.",
+      "Answer: Ali can’t swim."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Make a question: You can drive.",
+      "Answer: Can you drive?"
+     ],
+     "app": true
     }
    ]
   },
@@ -1376,6 +1744,12 @@
     "a": "Example: I always wake up at six. I usually eat breakfast. I never come late."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “What time do you wake up? What do you do before school?”"
+     ]
+    },
     {
      "h": "A typical day",
      "lines": [
@@ -1437,11 +1811,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Write three sentences about your morning routine."
+      "Write three sentences about your morning routine.",
+      "Answer: Example: I always wake up at six. I usually eat breakfast. I never come late."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Put the verb in the simple present: She (write) a letter every day.",
+      "Answer: She writes a letter every day."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Classify from most to least frequent: sometimes, always, never.",
+      "Answer: Always, sometimes, never."
+     ],
+     "app": true
     }
    ]
   },
@@ -1470,6 +1861,12 @@
    },
    "board": [
     {
+     "h": "Warm-up",
+     "lines": [
+      "I start writing on the board and ask: “What am I doing now?”"
+     ]
+    },
+    {
      "h": "What are they doing?",
      "lines": [
       "He is watching television. She is cooking. We are studying English.",
@@ -1496,11 +1893,28 @@
      ]
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Put the verb in the present continuous: Demba (pray). The teacher (write) a note."
+      "Put the verb in the present continuous: Demba (pray). The teacher (write) a note.",
+      "Answer: Demba is praying. The teacher is writing a note."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Write the -ing form: take, cut, begin.",
+      "Answer: taking, cutting, beginning."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Answer: What are you doing now?",
+      "Answer: Example: I am studying English."
+     ],
+     "app": true
     }
    ]
   },
@@ -1529,6 +1943,12 @@
     "a": "Example: I like reading and playing football. I don’t like hot weather."
    },
    "board": [
+    {
+     "h": "Warm-up",
+     "lines": [
+      "I ask: “Do you like football? What is your favourite sport?”"
+     ]
+    },
     {
      "h": "Dialogue",
      "lines": [
@@ -1569,11 +1989,28 @@
      "auto": true
     },
     {
-     "h": "Practice",
+     "h": "Practice 1",
      "lines": [
-      "Talk about two things you like and one thing you dislike."
+      "Talk about two things you like and one thing you dislike.",
+      "Answer: Example: I like reading and playing football. I don’t like hot weather."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Practice 2",
+     "lines": [
+      "Complete: I like ___ (read).",
+      "Answer: I like reading."
+     ],
+     "app": true
+    },
+    {
+     "h": "Practice 3",
+     "lines": [
+      "Ask your friend about his favourite sport.",
+      "Answer: What is your favourite sport? / Do you like football?"
+     ],
+     "app": true
     }
    ]
   }

@@ -34,6 +34,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "J’observe l’image de la cour du collège avec les élèves, puis je lis la présentation de Mohamed : « Salut, Youssouf ! Je m’appelle Mohamed. Je suis élève au collège Dar Naim 3. J’ai 13 ans… » Je demande : « Et toi, comment te présentes-tu ? »"
+     ]
+    },
+    {
      "h": "Se présenter",
      "lines": [
       "Salut, Youssouf ! Je m’appelle Mohamed.",
@@ -168,11 +174,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Complète par a ou à : Il … faim. Je vais … Kiffa. Complète par on ou ont : Ils … de vieux vélos."
+      "Complète par a ou à : Il … faim. Je vais … Kiffa. Complète par on ou ont : Ils … de vieux vélos.",
+      "Solution : Il a faim. Je vais à Kiffa. Ils ont de vieux vélos."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Pose trois questions pour t’informer sur un camarade.",
+      "Solution : Comment t’appelles-tu ? Quel âge as-tu ? Où habites-tu ?"
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Complète : Le frère de mon père est mon … ; le fils de ma sœur est mon … .",
+      "Solution : oncle ; neveu."
+     ],
+     "app": true
     }
    ]
   },
@@ -204,6 +227,12 @@
     "a": "Exemple : Au milieu, il y a les tables des élèves. À droite, il y a une grande fenêtre. Au fond, il y a une armoire."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’observe l’image d’une chambre à coucher avec les élèves : « Que présente cette image ? Quels matériels contient-elle ? » Puis nous lisons le texte « Ma chambre »."
+     ]
+    },
     {
      "h": "Texte : Ma chambre",
      "lines": [
@@ -323,11 +352,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Écris trois phrases pour décrire ta salle de classe avec : au milieu, à droite, au fond."
+      "Écris trois phrases pour décrire ta salle de classe avec : au milieu, à droite, au fond.",
+      "Solution : Exemple : Au milieu, il y a les tables des élèves. À droite, il y a une grande fenêtre. Au fond, il y a une armoire."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Souligne l’adjectif épithète : « une longue table », « ma grande sœur ».",
+      "Solution : longue ; grande."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Donne le contraire de : à droite, devant, au-dessus.",
+      "Solution : à gauche, derrière, au-dessous."
+     ],
+     "app": true
     }
    ]
   },
@@ -357,6 +403,12 @@
     "a": "La dégradation du couvert végétal. Les pluies d’hiver. Le mouvement des jeunes."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’observe avec les élèves l’image d’un paysage désertique : « Qu’est-ce que vous voyez ? Les hommes peuvent-ils vivre dans ce lieu ? Pourquoi ? » Puis nous lisons le texte « La désertification »."
+     ]
+    },
     {
      "h": "Texte : La désertification",
      "lines": [
@@ -441,11 +493,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Complète par du, de la, des ou d’ : La dégradation … couvert végétal. Les pluies … hiver. Le mouvement … jeunes."
+      "Complète par du, de la, des ou d’ : La dégradation … couvert végétal. Les pluies … hiver. Le mouvement … jeunes.",
+      "Solution : La dégradation du couvert végétal. Les pluies d’hiver. Le mouvement des jeunes."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Associe chaque saison à son climat : hiver, été.",
+      "Solution : L’hiver est froid ; l’été est très chaud."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Relève le complément du nom : « la boîte à outils ».",
+      "Solution : à outils."
+     ],
+     "app": true
     }
    ]
   }

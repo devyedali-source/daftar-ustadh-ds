@@ -32,6 +32,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « La température à Atar est de 8 °C le matin et de 3 degrés sous zéro dans un autre pays. Comment écrire cette température ? »"
+     ]
+    },
+    {
      "h": "Définition",
      "lines": [
       "Un entier relatif est un entier naturel précédé du signe + ou − ; l’ensemble est noté ℤ.",
@@ -97,20 +103,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule : (–7) + (+3) ; (–5) + (–4) ; (+6) – (–2)."
+      "Calcule : (–7) + (+3) ; (–5) + (–4) ; (+6) – (–2).",
+      "Solution : (–7) + (+3) = –4 ; (–5) + (–4) = –9 ; (+6) – (–2) = 6 + 2 = +8."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Donne l’opposé et la distance à zéro de chacun : −9 ; +14 ; 0. Range dans l’ordre croissant : −7 ; 3 ; −2 ; 0 ; −11.",
-      "2. Calcule : (−8) + (+5) ; (−6) + (−9) ; (+4) + (−4).",
-      "3. Calcule la somme algébrique : A = −7 + 12 − (−5) − 9."
+      "Donne l’opposé et la distance à zéro de chacun : −9 ; +14 ; 0. Range dans l’ordre croissant : −7 ; 3 ; −2 ; 0 ; −11.",
+      "Solution : Opposés : 9 ; −14 ; 0 ; distances à zéro : 9 ; 14 ; 0. −11 < −7 < −2 < 0 < 3."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calcule : (−8) + (+5) ; (−6) + (−9) ; (+4) + (−4).",
+      "Solution : −3 ; −15 ; 0."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -155,6 +169,12 @@
     "a": "(–2,5) × (–4) = +10 ; 45 300 = 4,53 × 10⁴."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Un commerçant a une dette de 2,5 milliers d’ouguiyas et gagne ensuite 4,75 milliers. Où en est-il ? »"
+     ]
+    },
     {
      "h": "Définition et ordre",
      "lines": [
@@ -216,20 +236,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule (–2,5) × (–4) et donne l’écriture scientifique de 45 300."
+      "Calcule (–2,5) × (–4) et donne l’écriture scientifique de 45 300.",
+      "Solution : (–2,5) × (–4) = +10 ; 45 300 = 4,53 × 10⁴."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Range dans l’ordre croissant : −2,5 ; −2,05 ; 1,3 ; −0,7.",
-      "2. Calcule : (−1,2) × (+3) ; (−4,5) ÷ (−1,5) ; (−2)³.",
-      "3. Donne l’écriture scientifique de 0,000 72 et de 3 450 000."
+      "Range dans l’ordre croissant : −2,5 ; −2,05 ; 1,3 ; −0,7.",
+      "Solution : −2,5 < −2,05 < −0,7 < 1,3."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calcule : (−1,2) × (+3) ; (−4,5) ÷ (−1,5) ; (−2)³.",
+      "Solution : −3,6 ; 3 ; −8."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -274,6 +302,12 @@
     "a": "2/5 = 14/35 et 3/7 = 15/35, donc 2/5 < 3/7. 2/5 + 3/7 = 29/35."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Ahmed a mangé 2/5 d’un gâteau et Sidi 3/7. Qui a mangé le plus ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -324,20 +358,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Compare 2/5 et 3/7, puis calcule 2/5 + 3/7."
+      "Compare 2/5 et 3/7, puis calcule 2/5 + 3/7.",
+      "Solution : 2/5 = 14/35 et 3/7 = 15/35, donc 2/5 < 3/7. 2/5 + 3/7 = 29/35."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Donne le signe puis simplifie : −18/24 ; 21/−35.",
-      "2. Compare −2/3 et −3/4.",
-      "3. Calcule : 5/6 − 3/4 ; (−2/5) × 15/4 ; 3/7 ÷ 9/14."
+      "Donne le signe puis simplifie : −18/24 ; 21/−35.",
+      "Solution : −18/24 = −3/4 ; 21/−35 = −3/5."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Compare −2/3 et −3/4.",
+      "Solution : −2/3 = −8/12 et −3/4 = −9/12, donc −2/3 > −3/4."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -382,6 +424,12 @@
     "a": "2(x + 3) = 2x + 6 ; 5x + 15 = 5(x + 3)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je dessine un rectangle de longueur x + 3 et de largeur 2 et je demande : « Comment écrire son aire ? »"
+     ]
+    },
     {
      "h": "Expression littérale",
      "lines": [
@@ -443,20 +491,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Développe 2(x + 3) puis factorise 5x + 15."
+      "Développe 2(x + 3) puis factorise 5x + 15.",
+      "Solution : 2(x + 3) = 2x + 6 ; 5x + 15 = 5(x + 3)."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Calcule la valeur de E = 3x² − 2x + 1 pour x = −2.",
-      "2. Réduis : A = 5x − (2x − 3) + (x + 4).",
-      "3. Développe puis factorise : B = (x + 4)(x − 1) ; C = 6x² + 9x."
+      "Calcule la valeur de E = 3x² − 2x + 1 pour x = −2.",
+      "Solution : E = 3 × 4 + 4 + 1 = 17."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Réduis : A = 5x − (2x − 3) + (x + 4).",
+      "Solution : A = 5x − 2x + 3 + x + 4 = 4x + 7."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -502,6 +558,12 @@
     "a": "AB = 5 – (–2) = 7 ; x_I = (–2 + 5)/2 = 1,5."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je trace une droite graduée et je place A d’abscisse –2 et B d’abscisse 5 ; je demande : « Quelle est la distance AB ? Où est le milieu de [AB] ? »"
+     ]
+    },
     {
      "h": "Repérage sur un axe",
      "lines": [
@@ -567,20 +629,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "A(–2) et B(5) sur un axe : calcule AB et l’abscisse du milieu I."
+      "A(–2) et B(5) sur un axe : calcule AB et l’abscisse du milieu I.",
+      "Solution : AB = 5 – (–2) = 7 ; x_I = (–2 + 5)/2 = 1,5."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Sur un axe (O, I), A(−3) et B(5). Calcule la mesure algébrique AB et l’abscisse du milieu K de [AB].",
-      "2. Simplifie à l’aide de la relation de Chasles : u⃗ = AB⃗ + BC⃗ + CD⃗.",
-      "3. ABCD est un parallélogramme. Écris AB⃗ + AD⃗ sous la forme d’un seul vecteur, et donne un vecteur égal à BC⃗."
+      "Sur un axe (O, I), A(−3) et B(5). Calcule la mesure algébrique AB et l’abscisse du milieu K de [AB].",
+      "Solution : AB = 5 − (−3) = 8 ; x_K = (−3 + 5)/2 = 1."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Simplifie à l’aide de la relation de Chasles : u⃗ = AB⃗ + BC⃗ + CD⃗.",
+      "Solution : u⃗ = AD⃗."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -625,6 +695,12 @@
     "a": "Les diagonales se coupent en leur milieu, donc AO = 8 ÷ 2 = 4 cm."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre des figures (triangle, carré, losange, trapèze, hexagone) et je demande : « Comment appelle-t-on une figure fermée formée de segments ? »"
+     ]
+    },
     {
      "h": "Droites remarquables du triangle",
      "lines": [
@@ -723,20 +799,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "ABCD est un parallélogramme de centre O avec AC = 8 cm. Calcule AO."
+      "ABCD est un parallélogramme de centre O avec AC = 8 cm. Calcule AO.",
+      "Solution : Les diagonales se coupent en leur milieu, donc AO = 8 ÷ 2 = 4 cm."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Calcule la somme des angles d’un hexagone, puis la mesure de chaque angle d’un hexagone régulier.",
-      "2. Un trapèze a des bases de 9 cm et 5 cm et une hauteur de 4 cm. Calcule son aire.",
-      "3. Dans un triangle ABC, G est le centre de gravité et AI la médiane issue de A, avec AI = 9 cm. Calcule AG."
+      "Calcule la somme des angles d’un hexagone, puis la mesure de chaque angle d’un hexagone régulier.",
+      "Solution : (6 − 2) × 180° = 720° ; 720° ÷ 6 = 120°."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un trapèze a des bases de 9 cm et 5 cm et une hauteur de 4 cm. Calcule son aire.",
+      "Solution : Aire = (9 + 5) × 4 / 2 = 28 cm²."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -780,6 +864,12 @@
     "a": "On trace la perpendiculaire à (D) passant par M ; elle coupe (D) en H. Si M ∈ (D), alors H = M et MH = 0."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je place une lampe au-dessus d’une règle et je demande : « Où arrive l’ombre d’un point de la règle sur la table ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -829,20 +919,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Construis le projeté orthogonal H d’un point M sur une droite (D). Que vaut MH si M est sur (D) ?"
+      "Construis le projeté orthogonal H d’un point M sur une droite (D). Que vaut MH si M est sur (D) ?",
+      "Solution : On trace la perpendiculaire à (D) passant par M ; elle coupe (D) en H. Si M ∈ (D), alors H = M et MH = 0."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Trace une droite (D) et trois points A, B, M hors de (D) avec M milieu de [AB]. Construis leurs projetés A′, B′, M′ sur (D). Que peux-tu dire de M′ ?",
-      "2. Un segment [AB] est perpendiculaire à (D). Quel est son projeté orthogonal sur (D) ?",
-      "3. Dans un repère orthonormé, place M(−2 ; 3). Donne les coordonnées de ses projetés sur l’axe des abscisses et sur l’axe des ordonnées."
+      "Trace une droite (D) et trois points A, B, M hors de (D) avec M milieu de [AB]. Construis leurs projetés A′, B′, M′ sur (D). Que peux-tu dire de M′ ?",
+      "Solution : M′ est le milieu de [A′B′] : la projection orthogonale conserve le milieu."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un segment [AB] est perpendiculaire à (D). Quel est son projeté orthogonal sur (D) ?",
+      "Solution : Il est réduit à un point : A et B ont le même projeté."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -886,6 +984,12 @@
     "a": "d = r = 3 cm, donc (D) est tangente au cercle (un seul point commun)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je trace un cercle et plusieurs droites qui le coupent, le touchent ou ne le rencontrent pas, et je demande : « Combien de points communs dans chaque cas ? »"
+     ]
+    },
     {
      "h": "Inégalité triangulaire",
      "lines": [
@@ -954,20 +1058,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Un cercle a pour rayon 3 cm ; la distance de son centre à une droite (D) est 3 cm. Quelle est la position de (D) ?"
+      "Un cercle a pour rayon 3 cm ; la distance de son centre à une droite (D) est 3 cm. Quelle est la position de (D) ?",
+      "Solution : d = r = 3 cm, donc (D) est tangente au cercle (un seul point commun)."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Peut-on construire un triangle de côtés 5 cm, 7 cm et 13 cm ? Et 5 cm, 7 cm et 10 cm ?",
-      "2. Un cercle de centre O a un rayon de 4 cm. Donne la position de la droite (d) si la distance de O à (d) vaut : 3 cm ; 4 cm ; 6 cm.",
-      "3. Un point M de la bissectrice d’un angle xÔy est à 2,5 cm de [Ox). À quelle distance est-il de [Oy) ?"
+      "Peut-on construire un triangle de côtés 5 cm, 7 cm et 13 cm ? Et 5 cm, 7 cm et 10 cm ?",
+      "Solution : Non : 13 > 5 + 7. Oui : 10 < 5 + 7."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un cercle de centre O a un rayon de 4 cm. Donne la position de la droite (d) si la distance de O à (d) vaut : 3 cm ; 4 cm ; 6 cm.",
+      "Solution : Sécante ; tangente ; extérieure (disjointe)."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -1012,6 +1124,12 @@
     "a": "O est le milieu de [AA’], donc AA’ = 2 × 4 = 8 cm."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un papillon et une frise et je demande : « Comment passe-t-on d’une moitié du papillon à l’autre ? D’un motif de la frise au suivant ? »"
+     ]
+    },
     {
      "h": "Symétrie centrale",
      "lines": [
@@ -1075,20 +1193,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "A’ est le symétrique de A par rapport à O. Si OA = 4 cm, combien mesure AA’ ?"
+      "A’ est le symétrique de A par rapport à O. Si OA = 4 cm, combien mesure AA’ ?",
+      "Solution : O est le milieu de [AA’], donc AA’ = 2 × 4 = 8 cm."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Construis le symétrique A′ de A par rapport à O, avec OA = 3,5 cm. Calcule AA′.",
-      "2. Une droite (d) passe par le centre O de symétrie : quelle est son image ? Et une droite (d′) ne passant pas par O ?",
-      "3. Construis l’image du triangle ABC par la translation de vecteur AB⃗. Quelle est l’image de A ?"
+      "Construis le symétrique A′ de A par rapport à O, avec OA = 3,5 cm. Calcule AA′.",
+      "Solution : O est le milieu de [AA′] : AA′ = 7 cm."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Une droite (d) passe par le centre O de symétrie : quelle est son image ? Et une droite (d′) ne passant pas par O ?",
+      "Solution : (d) est sa propre image ; l’image de (d′) est une droite parallèle à (d′)."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -1133,6 +1259,12 @@
     "a": "Moyenne = 55 ÷ 5 = 11 ; étendue = 13 – 8 = 5 ; médiane = 12."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je relève les notes d’un devoir de dix élèves de la classe et je demande : « Comment résumer ces notes en un seul nombre ? »"
+     ]
+    },
     {
      "h": "Vocabulaire",
      "lines": [
@@ -1213,20 +1345,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Notes : 8, 10, 12, 12, 13. Calcule la moyenne, l’étendue et la médiane."
+      "Notes : 8, 10, 12, 12, 13. Calcule la moyenne, l’étendue et la médiane.",
+      "Solution : Moyenne = 55 ÷ 5 = 11 ; étendue = 13 – 8 = 5 ; médiane = 12."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Série : 7 ; 9 ; 9 ; 10 ; 12 ; 14 ; 16. Calcule la moyenne, l’étendue et la médiane.",
-      "2. Valeurs 2 ; 4 ; 6 d’effectifs 5 ; 3 ; 2. Calcule la moyenne pondérée.",
-      "3. Avec la série précédente, donne les effectifs cumulés croissants."
+      "Série : 7 ; 9 ; 9 ; 10 ; 12 ; 14 ; 16. Calcule la moyenne, l’étendue et la médiane.",
+      "Solution : Moyenne = 77 ÷ 7 = 11 ; étendue = 16 − 7 = 9 ; médiane = 10 (4ᵉ valeur)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Valeurs 2 ; 4 ; 6 d’effectifs 5 ; 3 ; 2. Calcule la moyenne pondérée.",
+      "Solution : (10 + 12 + 12) ÷ 10 = 3,4."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -1271,6 +1411,12 @@
     "a": "V = π × 2² × 5 = 20π ≈ 62,8 cm³."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une boîte de conserve et un ballon et je demande : « Quelles formes ont ces objets ? Comment calculer la quantité qu’ils contiennent ? »"
+     ]
+    },
     {
      "h": "Cylindre de révolution",
      "lines": [
@@ -1337,20 +1483,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule le volume d’un cylindre de rayon 2 cm et de hauteur 5 cm (π ≈ 3,14)."
+      "Calcule le volume d’un cylindre de rayon 2 cm et de hauteur 5 cm (π ≈ 3,14).",
+      "Solution : V = π × 2² × 5 = 20π ≈ 62,8 cm³."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Un cylindre a un rayon de 3 cm et une hauteur de 8 cm. Calcule son aire latérale et son volume (π ≈ 3,14).",
-      "2. Calcule l’aire d’une sphère de rayon 5 cm (π ≈ 3,14).",
-      "3. Calcule le volume d’une boule de rayon 3 cm (π ≈ 3,14)."
+      "Un cylindre a un rayon de 3 cm et une hauteur de 8 cm. Calcule son aire latérale et son volume (π ≈ 3,14).",
+      "Solution : Aire latérale = 2 × 3,14 × 3 × 8 = 150,72 cm² ; V = 3,14 × 9 × 8 = 226,08 cm³."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calcule l’aire d’une sphère de rayon 5 cm (π ≈ 3,14).",
+      "Solution : 4 × 3,14 × 25 = 314 cm²."
+     ],
+     "app": true
     }
    ],
    "applications": [

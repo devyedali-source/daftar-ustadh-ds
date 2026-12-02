@@ -32,6 +32,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre le schéma de l’appareil génital masculin et je demande : « Quel organe produit les cellules reproductrices ? »"
+     ]
+    },
+    {
      "h": "L’appareil génital mâle",
      "lines": [],
      "table": [
@@ -98,11 +104,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite les trois parties du spermatozoïde."
+      "Cite les trois parties du spermatozoïde.",
+      "Solution : La tête, la pièce intermédiaire et le flagelle."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelles sont les gonades masculines ? Que produisent-elles ?",
+      "Solution : Les testicules ; ils produisent les spermatozoïdes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux glandes annexes de l’appareil génital masculin.",
+      "Solution : Les vésicules séminales et la prostate (glandes de Cowper)."
+     ],
+     "app": true
     }
    ]
   },
@@ -134,6 +157,12 @@
     "a": "L’ovule est gros et immobile ; le spermatozoïde est petit et mobile."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre le schéma de l’appareil génital féminin et je demande : « Où sont produites les cellules reproductrices femelles ? »"
+     ]
+    },
     {
      "h": "L’appareil génital femelle",
      "lines": [],
@@ -201,11 +230,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Compare l’ovule et le spermatozoïde (taille, mobilité)."
+      "Compare l’ovule et le spermatozoïde (taille, mobilité).",
+      "Solution : L’ovule est gros et immobile ; le spermatozoïde est petit et mobile."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelles sont les gonades féminines ?",
+      "Solution : Les ovaires."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle de l’utérus ?",
+      "Solution : C’est le lieu des règles et de la grossesse."
+     ],
+     "app": true
     }
    ]
   },
@@ -236,6 +282,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment commence la vie d’un nouvel être humain ? »"
+     ]
+    },
+    {
      "h": "Définition",
      "lines": [
       "Rencontre et fusion d’un gamète mâle et d’un gamète femelle formant un œuf (zygote).",
@@ -261,11 +313,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Où a lieu la fécondation chez la femme ?"
+      "Où a lieu la fécondation chez la femme ?",
+      "Solution : Dans le tiers supérieur de la trompe de Fallope."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne la définition de la fécondation.",
+      "Solution : La rencontre et la fusion d’un gamète mâle et d’un gamète femelle, formant un œuf (zygote)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Combien de spermatozoïdes pénètrent dans l’ovule ?",
+      "Solution : Un seul."
+     ],
+     "app": true
     }
    ]
   },
@@ -296,6 +365,12 @@
     "a": "Par voie sanguine et de la mère à l’enfant ; le dépistage prénuptial et éviter les objets souillés."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi l’hygiène du corps est-elle importante à l’adolescence ? »"
+     ]
+    },
     {
      "h": "L’hygiène",
      "lines": [
@@ -333,11 +408,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux modes de transmission des IST et deux moyens de prévention."
+      "Cite deux modes de transmission des IST et deux moyens de prévention.",
+      "Solution : Par voie sanguine et de la mère à l’enfant ; le dépistage prénuptial et éviter les objets souillés."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que signifie IST ?",
+      "Solution : Infections sexuellement transmissibles."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux agents responsables des IST.",
+      "Solution : Les bactéries et les virus (hépatite B, Sida), aussi les parasites."
+     ],
+     "app": true
     }
    ]
   },
@@ -368,6 +460,12 @@
     "a": "Le nerf sensitif conduit le message vers le centre nerveux ; le nerf moteur le conduit du centre vers les organes."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quand je touche un objet chaud, qui m’avertit ? Par où passe l’information ? »"
+     ]
+    },
     {
      "h": "Le système nerveux central",
      "lines": [],
@@ -423,11 +521,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle est la différence entre un nerf sensitif et un nerf moteur ?"
+      "Quelle est la différence entre un nerf sensitif et un nerf moteur ?",
+      "Solution : Le nerf sensitif conduit le message vers le centre nerveux ; le nerf moteur le conduit du centre vers les organes."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les organes du système nerveux central.",
+      "Solution : L’encéphale (cerveau, cervelet, tronc cérébral) et la moelle épinière."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle du cervelet ?",
+      "Solution : La coordination des mouvements et l’équilibre."
+     ],
+     "app": true
     }
    ]
   },
@@ -457,6 +572,12 @@
     "a": "L’excitabilité et la conductibilité."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quelle cellule transporte les messages nerveux dans notre corps ? »"
+     ]
+    },
     {
      "h": "Le neurone",
      "lines": [
@@ -493,11 +614,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite les deux propriétés du neurone."
+      "Cite les deux propriétés du neurone.",
+      "Solution : L’excitabilité et la conductibilité."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois parties du neurone.",
+      "Solution : Le corps cellulaire, les dendrites et l’axone."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle de l’axone ?",
+      "Solution : Conduire le message nerveux vers une autre cellule."
+     ],
+     "app": true
     }
    ]
   },
@@ -527,6 +665,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je tape doucement sous le genou d’un élève assis et je demande : « Pourquoi la jambe se lève-t-elle toute seule ? »"
+     ]
+    },
+    {
      "h": "Le réflexe inné",
      "lines": [
       "Réponse automatique, rapide et involontaire, présente dès la naissance.",
@@ -551,11 +695,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite dans l’ordre les éléments de l’arc réflexe."
+      "Cite dans l’ordre les éléments de l’arc réflexe.",
+      "Solution : Récepteur, nerf sensitif, centre nerveux, nerf moteur, effecteur."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite trois caractères d’un réflexe inné.",
+      "Solution : Il est automatique, rapide et involontaire (présent dès la naissance)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel centre nerveux élabore la réponse dans le réflexe rotulien ?",
+      "Solution : La moelle épinière."
+     ],
+     "app": true
     }
    ]
   },
@@ -585,6 +746,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi est-il difficile de bien travailler après une nuit sans sommeil ? »"
+     ]
+    },
+    {
      "h": "Bonnes habitudes",
      "lines": [
       "Dormir suffisamment.",
@@ -608,11 +775,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux habitudes qui protègent le système nerveux et deux à éviter."
+      "Cite deux habitudes qui protègent le système nerveux et deux à éviter.",
+      "Solution : Dormir suffisamment et faire du sport ; éviter les drogues et le tabac."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite trois excitants à éviter.",
+      "Solution : Le café, l’alcool et le tabac."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Qu’est-ce que l’hygiène du système nerveux ?",
+      "Solution : L’ensemble des habitudes qui protègent le cerveau et les nerfs."
+     ],
+     "app": true
     }
    ]
   },
@@ -641,6 +825,12 @@
     "a": "Fémur : long ; côte : plat ; vertèbre : irrégulier ; carpe : court."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande aux élèves de toucher leur crâne puis leur bras : « Ces os ont-ils la même forme ? »"
+     ]
+    },
     {
      "h": "Classification des os selon leur forme",
      "lines": [],
@@ -683,11 +873,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe ces os : fémur, côte, vertèbre, os du carpe."
+      "Classe ces os : fémur, côte, vertèbre, os du carpe.",
+      "Solution : Fémur : long ; côte : plat ; vertèbre : irrégulier ; carpe : court."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel est le rôle des os plats ?",
+      "Solution : Protéger les organes vitaux."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Donne deux exemples d’os longs.",
+      "Solution : Le fémur et l’humérus."
+     ],
+     "app": true
     }
    ]
   },
@@ -718,6 +925,12 @@
     "a": "Le cartilage de croissance (de conjugaison) situé dans les épiphyses."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre la coupe d’un os long et je demande : « L’os est-il plein ou creux ? »"
+     ]
+    },
     {
      "h": "Structure",
      "lines": [
@@ -776,11 +989,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle partie assure la croissance de l’os en longueur ?"
+      "Quelle partie assure la croissance de l’os en longueur ?",
+      "Solution : Le cartilage de croissance (de conjugaison) situé dans les épiphyses."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que contiennent les épiphyses ? Et le canal médullaire ?",
+      "Solution : Épiphyses : os spongieux avec moelle rouge ; canal médullaire : moelle jaune."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Donne la composition de l’os.",
+      "Solution : Osséine 30 %, sels minéraux 45 % et eau 25 %."
+     ],
+     "app": true
     }
    ]
   },
@@ -809,6 +1039,12 @@
     "a": "L’excitabilité, la contractilité et l’élasticité."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande aux élèves de plier le bras : « Que sentez-vous sous la peau ? Que fait le muscle ? »"
+     ]
+    },
     {
      "h": "Structure",
      "lines": [
@@ -849,11 +1085,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite les trois propriétés du muscle squelettique."
+      "Cite les trois propriétés du muscle squelettique.",
+      "Solution : L’excitabilité, la contractilité et l’élasticité."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment s’appellent la membrane et le cytoplasme de la fibre musculaire ?",
+      "Solution : Le sarcolemme et le sarcoplasme."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quels éléments permettent la contraction ?",
+      "Solution : Les myofibrilles."
+     ],
+     "app": true
     }
    ]
   },
@@ -884,6 +1137,12 @@
     "a": "Immobile : crâne ; semi-mobile : vertèbres ; mobile : coude."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Peut-on bouger les os du crâne comme on bouge le coude ? Pourquoi ? »"
+     ]
+    },
     {
      "h": "L’articulation mobile",
      "lines": [
@@ -947,11 +1206,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Donne un exemple de chaque type d’articulation."
+      "Donne un exemple de chaque type d’articulation.",
+      "Solution : Immobile : crâne ; semi-mobile : vertèbres ; mobile : coude."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel est le rôle du liquide synovial ?",
+      "Solution : Réduire les frottements dans l’articulation."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel est le rôle des ligaments ?",
+      "Solution : Assurer la stabilité de l’articulation."
+     ],
+     "app": true
     }
    ]
   },
@@ -981,6 +1257,12 @@
     "a": "Dans la luxation, l’os sort de l’articulation ; dans l’entorse, ce sont les ligaments qui sont abîmés."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Pourquoi faut-il s’échauffer avant de jouer au football ? »"
+     ]
+    },
     {
      "h": "Déformations de la colonne",
      "lines": [],
@@ -1064,11 +1346,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Quelle est la différence entre une luxation et une entorse ?"
+      "Quelle est la différence entre une luxation et une entorse ?",
+      "Solution : Dans la luxation, l’os sort de l’articulation ; dans l’entorse, ce sont les ligaments qui sont abîmés."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois déformations de la colonne vertébrale.",
+      "Solution : La scoliose, la cyphose et la lordose."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite trois accidents musculaires.",
+      "Solution : L’élongation, le claquage et la déchirure."
+     ],
+     "app": true
     }
    ]
   },
@@ -1099,6 +1398,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Avez-vous remarqué que les pluies diminuent et que la chaleur augmente ? Pourquoi ? »"
+     ]
+    },
+    {
      "h": "Définition",
      "lines": [
       "Modification durable du climat : hausse des températures, baisse des pluies dans certaines régions, phénomènes plus violents, écosystèmes perturbés.",
@@ -1125,11 +1430,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux solutions pour réduire le réchauffement climatique."
+      "Cite deux solutions pour réduire le réchauffement climatique.",
+      "Solution : Utiliser les énergies renouvelables et planter des arbres."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que le changement climatique ?",
+      "Solution : Une modification durable du climat (hausse des températures, baisse des pluies…)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelles activités humaines l’accentuent ?",
+      "Solution : La combustion du pétrole, du charbon et du gaz, qui augmente les gaz à effet de serre."
+     ],
+     "app": true
     }
    ]
   },
@@ -1160,6 +1482,12 @@
     "a": "L’industrie et l’agriculture ; traiter les eaux usées avant de les rejeter."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Que deviennent les sachets plastiques jetés dans la nature ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1222,11 +1550,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux origines de la pollution de l’eau et une mesure pour la réduire."
+      "Cite deux origines de la pollution de l’eau et une mesure pour la réduire.",
+      "Solution : L’industrie et l’agriculture ; traiter les eaux usées avant de les rejeter."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne la définition de la pollution.",
+      "Solution : La dégradation d’un écosystème par l’introduction, généralement humaine, de substances."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "D’où vient la pollution de l’air ?",
+      "Solution : Des pots d’échappement et des usines."
+     ],
+     "app": true
     }
    ]
   },
@@ -1256,6 +1601,12 @@
     "a": "Les enfouir, les recycler ou les brûler."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Que faisons-nous des déchets de la maison ? Que pourrions-nous faire de mieux ? »"
+     ]
+    },
     {
      "h": "Les déchets",
      "lines": [
@@ -1309,11 +1660,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite trois manières de traiter les déchets."
+      "Cite trois manières de traiter les déchets.",
+      "Solution : Les enfouir, les recycler ou les brûler."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que sont les ordures ménagères ?",
+      "Solution : Les déchets de la vie quotidienne (plastiques, cartons, bouteilles, boîtes de conserve)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quels déchets enfouit-on ? Lesquels recycle-t-on ?",
+      "Solution : On enfouit les biodégradables ; on recycle les plastiques et les papiers."
+     ],
+     "app": true
     }
    ]
   },
@@ -1343,6 +1711,12 @@
     "a": "La sécheresse (sols moins fertiles) et les feux de brousse (destruction des pâturages)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quels dangers naturels menacent nos cultures et nos troupeaux ? »"
+     ]
+    },
     {
      "h": "Catastrophes en Mauritanie",
      "lines": [],
@@ -1406,11 +1780,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite deux catastrophes naturelles qui menacent la Mauritanie et une conséquence de chacune."
+      "Cite deux catastrophes naturelles qui menacent la Mauritanie et une conséquence de chacune.",
+      "Solution : La sécheresse (sols moins fertiles) et les feux de brousse (destruction des pâturages)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "De combien le désert progresse-t-il chaque année en Mauritanie ?",
+      "Solution : D’environ 6 km par an."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment limite-t-on les feux de brousse ?",
+      "Solution : Par la sensibilisation et les pare-feux."
+     ],
+     "app": true
     }
    ]
   },
@@ -1443,6 +1834,12 @@
     "a": "Parce que le magma refroidit lentement en profondeur, ce qui laisse le temps aux cristaux de grandir."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un morceau de granite et je demande : « Que voyez-vous à la loupe ? »"
+     ]
+    },
     {
      "h": "Le granite",
      "lines": [
@@ -1498,11 +1895,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Pourquoi les cristaux du granite sont-ils grands ?"
+      "Pourquoi les cristaux du granite sont-ils grands ?",
+      "Solution : Parce que le magma refroidit lentement en profondeur, ce qui laisse le temps aux cristaux de grandir."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois minéraux du granite et leur couleur.",
+      "Solution : Feldspaths (blancs ou roses), quartz (gris) et micas (noirs)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que donne le granite sous l’action de l’eau ?",
+      "Solution : Des boules puis une arène granitique (sable)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1533,6 +1947,12 @@
     "a": "Granite : refroidissement lent en profondeur ; basalte : refroidissement rapide en surface."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un morceau de basalte et un morceau de granite et je demande : « Quelles différences voyez-vous ? »"
+     ]
+    },
     {
      "h": "Le basalte",
      "lines": [
@@ -1596,11 +2016,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Compare le refroidissement du magma pour le granite et pour le basalte."
+      "Compare le refroidissement du magma pour le granite et pour le basalte.",
+      "Solution : Granite : refroidissement lent en profondeur ; basalte : refroidissement rapide en surface."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle est la structure du basalte ?",
+      "Solution : Microlithique : petits cristaux et pâte non cristallisée."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Le basalte est-il riche ou pauvre en silice ?",
+      "Solution : Pauvre en silice (riche en fer, magnésium et calcium)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1631,6 +2068,12 @@
     "a": "La pression et/ou la température, sans fusion."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un gneiss et je demande : « Que remarquez-vous sur les bandes de cette roche ? »"
+     ]
+    },
     {
      "h": "Les roches métamorphiques",
      "lines": [
@@ -1665,11 +2108,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Qu’est-ce qui transforme une roche en roche métamorphique ?"
+      "Qu’est-ce qui transforme une roche en roche métamorphique ?",
+      "Solution : La pression et/ou la température, sans fusion."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Les roches métamorphiques contiennent-elles des fossiles ?",
+      "Solution : Non."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Décris l’aspect du gneiss.",
+      "Solution : Une roche foliée : alternance de bandes claires et sombres."
+     ],
+     "app": true
     }
    ]
   },
@@ -1699,6 +2159,12 @@
     "a": "Du calcaire."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « De quelle roche le gneiss peut-il provenir ? »"
+     ]
+    },
     {
      "h": "Origine",
      "lines": [
@@ -1766,11 +2232,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "De quelle roche provient le marbre ?"
+      "De quelle roche provient le marbre ?",
+      "Solution : Du calcaire."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Range dans l’ordre la transformation : gneiss, argile, micaschiste, schiste.",
+      "Solution : Argile → schiste → micaschiste → gneiss."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Où trouve-t-on le gneiss en Mauritanie ?",
+      "Solution : Dans les Mauritanides et la Dorsale du Regueïbat."
+     ],
+     "app": true
     }
    ]
   },
@@ -1800,6 +2283,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Une roche peut-elle se transformer en une autre roche ? Comment ? »"
+     ]
+    },
+    {
      "h": "Un cycle continu",
      "lines": [
       "Magmatiques : refroidissement du magma en profondeur (plutoniques) ou en surface (volcaniques).",
@@ -1819,11 +2308,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Comment une roche sédimentaire peut-elle devenir métamorphique ?"
+      "Comment une roche sédimentaire peut-elle devenir métamorphique ?",
+      "Solution : Sous l’effet d’une forte pression et d’une température élevée, sans fusion."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment se forment les roches magmatiques ?",
+      "Solution : Par refroidissement du magma, en profondeur (plutoniques) ou en surface (volcaniques)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quels phénomènes transforment les roches en sédiments ?",
+      "Solution : L’altération, l’érosion et le transport."
+     ],
+     "app": true
     }
    ]
   }

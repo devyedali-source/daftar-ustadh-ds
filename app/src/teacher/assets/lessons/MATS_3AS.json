@@ -32,6 +32,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « On veut partager 84 bonbons et 60 gâteaux en paquets identiques, sans reste. Combien de paquets au maximum ? »"
+     ]
+    },
+    {
      "h": "Division euclidienne",
      "lines": [
       "Diviser a par b (b ≠ 0), c’est trouver q et r tels que a = b × q + r avec 0 ≤ r < b.",
@@ -140,20 +146,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule PGCD(84 ; 60) par l’algorithme d’Euclide."
+      "Calcule PGCD(84 ; 60) par l’algorithme d’Euclide.",
+      "Solution : 84 = 60 × 1 + 24 ; 60 = 24 × 2 + 12 ; 24 = 12 × 2 + 0. PGCD = 12."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Effectue la division euclidienne de 487 par 15.",
-      "2. Calcule PGCD(126 ; 90) par l’algorithme d’Euclide, puis PPCM(126 ; 90).",
-      "3. Écris 45 en base 2."
+      "Effectue la division euclidienne de 487 par 15.",
+      "Solution : 487 = 15 × 32 + 7 (0 ≤ 7 < 15)."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calcule PGCD(126 ; 90) par l’algorithme d’Euclide, puis PPCM(126 ; 90).",
+      "Solution : 126 = 90 × 1 + 36 ; 90 = 36 × 2 + 18 ; 36 = 18 × 2 + 0 : PGCD = 18 ; PPCM = 126 × 90 ÷ 18 = 630."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -198,6 +212,12 @@
     "a": "√50 = √(25 × 2) = 5√2 ; |–3,5| = 3,5."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quel nombre, multiplié par lui-même, donne 2 ? Peut-on l’écrire sous forme de fraction ? »"
+     ]
+    },
     {
      "h": "L’ensemble ℝ",
      "lines": [
@@ -309,20 +329,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Simplifie √50 et calcule |–3,5|."
+      "Simplifie √50 et calcule |–3,5|.",
+      "Solution : √50 = √(25 × 2) = 5√2 ; |–3,5| = 3,5."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Simplifie : √72 ; √12 × √3 ; 2√5 + 3√5.",
-      "2. Écris sous forme d’intervalle : x ≥ −2 ; −1 < x ≤ 4 ; puis résous |x| ≤ 3.",
-      "3. Donne la troncature et l’arrondi à 10⁻² de 3,14159 et de 2,876."
+      "Simplifie : √72 ; √12 × √3 ; 2√5 + 3√5.",
+      "Solution : √72 = 6√2 ; √36 = 6 ; 5√5."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Écris sous forme d’intervalle : x ≥ −2 ; −1 < x ≤ 4 ; puis résous |x| ≤ 3.",
+      "Solution : [−2 ; +∞[ ; ]−1 ; 4] ; x ∈ [−3 ; 3]."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -367,6 +395,12 @@
     "a": "x² – 9 = (x – 3)(x + 3) ; (x + 3)² = x² + 6x + 9."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment calculer 101² de tête ? »"
+     ]
+    },
     {
      "h": "Réduire et ordonner",
      "lines": [
@@ -428,20 +462,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Factorise x² – 9 et développe (x + 3)²."
+      "Factorise x² – 9 et développe (x + 3)².",
+      "Solution : x² – 9 = (x – 3)(x + 3) ; (x + 3)² = x² + 6x + 9."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Réduis et ordonne : A = 4x² − 3x + 5 − x² + 7x − 8.",
-      "2. Développe : (2x − 3)² ; (x + 5)(x − 5) ; (3x + 1)(x − 2).",
-      "3. Factorise : 16x² − 9 ; x² + 10x + 25 ; (x + 1)(2x − 3) + (x + 1)(x + 4)."
+      "Réduis et ordonne : A = 4x² − 3x + 5 − x² + 7x − 8.",
+      "Solution : A = 3x² + 4x − 3."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Développe : (2x − 3)² ; (x + 5)(x − 5) ; (3x + 1)(x − 2).",
+      "Solution : 4x² − 12x + 9 ; x² − 25 ; 3x² − 5x − 2."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -486,6 +528,12 @@
     "a": "En soustrayant : x = 20, puis y = 50. Le stylo coûte 20 MRU et le cahier 50 MRU."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Un stylo et un cahier coûtent 70 MRU ; deux stylos et un cahier coûtent 90 MRU. Quel est le prix de chacun ? »"
+     ]
+    },
     {
      "h": "Équations du premier degré",
      "lines": [
@@ -566,13 +614,28 @@
      "auto": true
     },
     {
-     "h": "Applications",
+     "h": "Application 1",
      "lines": [
-      "1. Résous l’équation : 5x − 7 = 2x + 8.",
-      "2. Résous l’inéquation −3x + 4 > 10 et représente les solutions sur un axe.",
-      "3. Résous le système : x + y = 12 et x − y = 4."
+      "Résous le système : x + y = 70 et 2x + y = 90.",
+      "Solution : En soustrayant : x = 20, puis y = 50. Le stylo coûte 20 MRU et le cahier 50 MRU."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Résous l’équation : 5x − 7 = 2x + 8.",
+      "Solution : 3x = 15, donc x = 5."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Résous l’inéquation −3x + 4 > 10 et représente les solutions sur un axe.",
+      "Solution : −3x > 6, donc x < −2 (on change le sens) : S = ]−∞ ; −2[."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -619,6 +682,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je trace un cercle, un angle au centre et un angle inscrit qui interceptent le même arc et je demande : « Comparez leurs mesures. »"
+     ]
+    },
+    {
      "h": "Angle au centre et arc",
      "lines": [
       "Un angle au centre a pour sommet le centre du cercle ; il intercepte un arc.",
@@ -658,13 +727,28 @@
      "auto": true
     },
     {
-     "h": "Applications",
+     "h": "Application 1",
      "lines": [
-      "1. Un cercle de rayon 6 cm : calcule la longueur de l’arc intercepté par un angle au centre de 120° (π ≈ 3,14).",
-      "2. Un angle au centre mesure 140°. Quelle est la mesure d’un angle inscrit qui intercepte le même arc ?",
-      "3. Convertis 45° en radians, puis 2π/3 rad en degrés."
+      "Un angle au centre mesure 80°. Quelle est la mesure d’un angle inscrit qui intercepte le même arc ?",
+      "Solution : 80° ÷ 2 = 40°."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Un cercle de rayon 6 cm : calcule la longueur de l’arc intercepté par un angle au centre de 120° (π ≈ 3,14).",
+      "Solution : ℓ = 3,14 × 6 × 120 ÷ 180 = 12,56 cm."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un angle au centre mesure 140°. Quelle est la mesure d’un angle inscrit qui intercepte le même arc ?",
+      "Solution : 140° ÷ 2 = 70°."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -709,6 +793,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Une échelle de 5 m est posée contre un mur, son pied est à 3 m du mur. À quelle hauteur touche-t-elle le mur ? »"
+     ]
+    },
+    {
      "h": "Triangle rectangle et cercle",
      "lines": [
       "Si un triangle est rectangle, son hypoténuse est un diamètre de son cercle circonscrit.",
@@ -746,20 +836,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule la hauteur atteinte par l’échelle (hypoténuse 5 m, base 3 m)."
+      "Calcule la hauteur atteinte par l’échelle (hypoténuse 5 m, base 3 m).",
+      "Solution : h² = 5² – 3² = 25 – 9 = 16, donc h = 4 m."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. ABC est rectangle en A, AB = 6 cm et AC = 8 cm. Calcule BC.",
-      "2. ABC est rectangle en B, AC = 13 cm et AB = 5 cm. Calcule BC.",
-      "3. Le triangle de côtés 7 cm, 24 cm et 25 cm est-il rectangle ?"
+      "ABC est rectangle en A, AB = 6 cm et AC = 8 cm. Calcule BC.",
+      "Solution : BC² = 36 + 64 = 100, donc BC = 10 cm."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "ABC est rectangle en B, AC = 13 cm et AB = 5 cm. Calcule BC.",
+      "Solution : BC² = 169 − 25 = 144, donc BC = 12 cm."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -804,6 +902,12 @@
     "a": "I(3 ; 3) ; AB = √(4² + 2²) = √20 = 2√5."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je place deux points A(1 ; 2) et B(5 ; 4) dans un repère et je demande : « Comment calculer les coordonnées du milieu et la longueur AB ? »"
+     ]
+    },
     {
      "h": "Vecteurs",
      "lines": [
@@ -902,20 +1006,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "A(1 ; 2) et B(5 ; 4) : calcule les coordonnées du milieu I et la distance AB."
+      "A(1 ; 2) et B(5 ; 4) : calcule les coordonnées du milieu I et la distance AB.",
+      "Solution : I(3 ; 3) ; AB = √(4² + 2²) = √20 = 2√5."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. A(−1 ; 2) et B(3 ; 5) : calcule les composantes du vecteur AB⃗ et la distance AB.",
-      "2. Calcule les coordonnées du milieu I de [AB] avec A(−1 ; 2) et B(3 ; 6).",
-      "3. Les droites (d) : y = 2x + 1 et (d′) : y = 2x − 3 sont-elles parallèles ? Et (d) et (d″) : y = −½x + 4 ?"
+      "A(−1 ; 2) et B(3 ; 5) : calcule les composantes du vecteur AB⃗ et la distance AB.",
+      "Solution : AB⃗(4 ; 3) ; AB = √(16 + 9) = 5."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calcule les coordonnées du milieu I de [AB] avec A(−1 ; 2) et B(3 ; 6).",
+      "Solution : I(1 ; 4)."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -960,6 +1072,12 @@
     "a": "sin B = AC / BC, donc AC = 10 × sin 30° = 10 × 1/2 = 5 cm."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je dessine un triangle rectangle et je demande : « Connaissant un angle et l’hypoténuse, comment calculer les autres côtés ? »"
+     ]
+    },
     {
      "h": "Dans le triangle rectangle",
      "lines": [
@@ -1048,20 +1166,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Dans ABC rectangle en A, BC = 10 cm et l’angle B mesure 30°. Calcule AC."
+      "Dans ABC rectangle en A, BC = 10 cm et l’angle B mesure 30°. Calcule AC.",
+      "Solution : sin B = AC / BC, donc AC = 10 × sin 30° = 10 × 1/2 = 5 cm."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. ABC est rectangle en A, BC = 10 cm et B̂ = 30°. Calcule AC et AB.",
-      "2. On sait que cos α = 0,8 (α aigu). Calcule sin α et tan α.",
-      "3. Sans calculatrice, donne : sin 60°, cos 45°, tan 45°."
+      "ABC est rectangle en A, BC = 10 cm et B̂ = 30°. Calcule AC et AB.",
+      "Solution : AC = 10 × sin 30° = 5 cm ; AB = 10 × cos 30° = 5√3 ≈ 8,66 cm."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "On sait que cos α = 0,8 (α aigu). Calcule sin α et tan α.",
+      "Solution : sin² α = 1 − 0,64 = 0,36, donc sin α = 0,6 ; tan α = 0,6 ÷ 0,8 = 0,75."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -1106,6 +1232,12 @@
     "a": "6 × 3² = 54 cm²."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une photo et son agrandissement et je demande : « Quelle transformation permet de passer de l’une à l’autre ? »"
+     ]
+    },
     {
      "h": "Symétrie axiale",
      "lines": [
@@ -1177,20 +1309,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Un triangle d’aire 6 cm² subit une homothétie de rapport 3. Quelle est l’aire de son image ?"
+      "Un triangle d’aire 6 cm² subit une homothétie de rapport 3. Quelle est l’aire de son image ?",
+      "Solution : 6 × 3² = 54 cm²."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Construis le symétrique d’un triangle ABC par rapport à une droite (Δ), puis compare les longueurs AB et A′B′.",
-      "2. Construis l’image d’un segment [AB] de 3 cm par la translation de vecteur v⃗. Quelle est la longueur de [A′B′] ?",
-      "3. Une homothétie de centre O et de rapport k = −2 transforme M en M′ avec OM = 3 cm. Calcule OM′ et précise la position de M′."
+      "Construis le symétrique d’un triangle ABC par rapport à une droite (Δ), puis compare les longueurs AB et A′B′.",
+      "Solution : A′B′ = AB : la symétrie axiale conserve les longueurs."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Construis l’image d’un segment [AB] de 3 cm par la translation de vecteur v⃗. Quelle est la longueur de [A′B′] ?",
+      "Solution : A′B′ = 3 cm et (A′B′) // (AB)."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -1235,6 +1375,12 @@
     "a": "a = (140 – 60) / (3 – 1) = 40 ; b = 60 – 40 = 20 ; f(x) = 40x + 20."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Un kilo de riz coûte 40 MRU. Combien coûtent x kilos ? Et si l’on ajoute 20 MRU de transport ? »"
+     ]
+    },
     {
      "h": "Fonction linéaire",
      "lines": [
@@ -1321,20 +1467,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "f est affine avec f(1) = 60 et f(3) = 140. Détermine a et b."
+      "f est affine avec f(1) = 60 et f(3) = 140. Détermine a et b.",
+      "Solution : a = (140 – 60) / (3 – 1) = 40 ; b = 60 – 40 = 20 ; f(x) = 40x + 20."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. f est la fonction linéaire telle que f(4) = 12. Détermine son coefficient et calcule f(−5).",
-      "2. g est affine : g(x) = −2x + 5. Calcule g(0) et g(3). g est-elle croissante ou décroissante ?",
-      "3. h est affine avec h(1) = 4 et h(3) = 10. Détermine h(x)."
+      "f est la fonction linéaire telle que f(4) = 12. Détermine son coefficient et calcule f(−5).",
+      "Solution : a = 12 ÷ 4 = 3 ; f(x) = 3x ; f(−5) = −15."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "g est affine : g(x) = −2x + 5. Calcule g(0) et g(3). g est-elle croissante ou décroissante ?",
+      "Solution : g(0) = 5 ; g(3) = −1 ; décroissante car a = −2 < 0."
+     ],
+     "app": true
     }
    ],
    "applications": [

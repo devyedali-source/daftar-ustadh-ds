@@ -32,6 +32,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "J’écris au tableau : 510 ; 8 ; 1 205. Je demande : « Ces nombres sont-ils des entiers naturels ? Lequel est le plus grand ? Comment le savoir ? »"
+     ]
+    },
+    {
      "h": "Écriture des entiers naturels",
      "lines": [
       "L’ensemble des entiers naturels est noté ℕ : 15 ∈ ℕ ; 6,8 ∉ ℕ.",
@@ -170,20 +176,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule astucieusement : 25 × 7 × 4 et 12 × 99 + 12."
+      "Calcule astucieusement : 25 × 7 × 4 et 12 × 99 + 12.",
+      "Solution : 25 × 4 × 7 = 100 × 7 = 700 ; 12 × 99 + 12 = 12 × (99 + 1) = 1 200."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Écris en chiffres : quatre millions trois cent cinq mille vingt ; puis écris en lettres : 7 040 300.",
-      "2. Calcule en respectant les priorités : A = 18 − 3 × 4 + 2³ ; B = (18 − 3) × (4 + 2).",
-      "3. Parmi 105 ; 234 ; 360 ; 1 001, lesquels sont divisibles par 2 ? par 3 ? par 5 ? Décompose 360 en facteurs premiers."
+      "Écris en chiffres : quatre millions trois cent cinq mille vingt ; puis écris en lettres : 7 040 300.",
+      "Solution : 4 305 020 ; sept millions quarante mille trois cents."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calcule en respectant les priorités : A = 18 − 3 × 4 + 2³ ; B = (18 − 3) × (4 + 2).",
+      "Solution : A = 18 − 12 + 8 = 14 ; B = 15 × 6 = 90."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -229,6 +243,12 @@
     "a": "On place I à 3 cm de A, puis on trace avec l’équerre la droite passant par I et perpendiculaire à (AB)."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je place deux points A et B au tableau et je demande : « Combien de traits droits peut-on tracer passant par A et B ? Où commencent-ils et où finissent-ils ? »"
+     ]
+    },
     {
      "h": "Segment",
      "lines": [
@@ -317,20 +337,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Trace un segment [AB] de 6 cm, place son milieu I et construis sa médiatrice."
+      "Trace un segment [AB] de 6 cm, place son milieu I et construis sa médiatrice.",
+      "Solution : On place I à 3 cm de A, puis on trace avec l’équerre la droite passant par I et perpendiculaire à (AB)."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Place trois points A, B, C non alignés. Trace le segment [AB], la demi-droite [AC) et la droite (BC).",
-      "2. Trace une droite (d) et un point M hors de (d). Construis la droite (d1) passant par M et perpendiculaire à (d), puis la droite (d2) passant par M et parallèle à (d).",
-      "3. Trace un segment [EF] de 8 cm. Place son milieu I et construis sa médiatrice (Δ). Place un point M sur (Δ) : compare ME et MF."
+      "Place trois points A, B, C non alignés. Trace le segment [AB], la demi-droite [AC) et la droite (BC).",
+      "Solution : [AB] est limité par A et B ; [AC) part de A et passe par C sans fin ; (BC) est illimitée des deux côtés."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Trace une droite (d) et un point M hors de (d). Construis la droite (d1) passant par M et perpendiculaire à (d), puis la droite (d2) passant par M et parallèle à (d).",
+      "Solution : (d1) ⊥ (d) avec l’équerre ; (d2) // (d) ; on remarque que (d1) ⊥ (d2)."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -376,6 +404,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Un cahier coûte 12,50 MRU. Que représente le nombre après la virgule ? Qui coûte le plus cher : 12,5 ou 12,45 ? »"
+     ]
+    },
+    {
      "h": "Écriture d’un décimal",
      "lines": [
       "Un décimal positif s’écrit avec une virgule : partie entière à gauche, partie décimale à droite.",
@@ -414,20 +448,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Range dans l’ordre croissant : 3,5 ; 3,05 ; 3,45 ; 3,4."
+      "Range dans l’ordre croissant : 3,5 ; 3,05 ; 3,45 ; 3,4.",
+      "Solution : 3,05 < 3,4 < 3,45 < 3,5."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Donne la partie entière et la partie décimale de 237,58 ; écris-le sous forme de fraction décimale.",
-      "2. Encadre 7,386 à l’unité près, puis au dixième près.",
-      "3. Pose et calcule : 45,7 + 8,96 ; 52,3 − 17,45 ; 3,2 × 1,5."
+      "Donne la partie entière et la partie décimale de 237,58 ; écris-le sous forme de fraction décimale.",
+      "Solution : Partie entière 237 ; partie décimale 0,58 ; 237,58 = 23 758/100."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Encadre 7,386 à l’unité près, puis au dixième près.",
+      "Solution : 7 < 7,386 < 8 ; 7,3 < 7,386 < 7,4."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -472,6 +514,12 @@
     "a": "12/18 = 2/3 ; 2/7 + 3/7 = 5/7 ; 2/3 × 4/5 = 8/15."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je partage un gâteau dessiné au tableau en 4 parts égales et j’en colorie 3. Je demande : « Quelle partie du gâteau est coloriée ? Comment l’écrire ? »"
+     ]
+    },
     {
      "h": "Notion de fraction",
      "lines": [
@@ -537,20 +585,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Simplifie 12/18, puis calcule 2/7 + 3/7 et 2/3 × 4/5."
+      "Simplifie 12/18, puis calcule 2/7 + 3/7 et 2/3 × 4/5.",
+      "Solution : 12/18 = 2/3 ; 2/7 + 3/7 = 5/7 ; 2/3 × 4/5 = 8/15."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Simplifie jusqu’à obtenir une fraction irréductible : 24/36 ; 45/75.",
-      "2. Compare 5/8 et 7/12 (réduis au même dénominateur).",
-      "3. Calcule : 3/4 + 1/6 ; 5/6 − 1/4 ; 4/9 × 3/8."
+      "Simplifie jusqu’à obtenir une fraction irréductible : 24/36 ; 45/75.",
+      "Solution : 24/36 = 2/3 ; 45/75 = 3/5."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Compare 5/8 et 7/12 (réduis au même dénominateur).",
+      "Solution : 5/8 = 15/24 et 7/12 = 14/24, donc 5/8 > 7/12."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -595,6 +651,12 @@
     "a": "180° − (50° + 70°) = 60°."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je dessine un triangle et un parallélogramme au tableau et je demande : « Combien de côtés ? Quelles différences voyez-vous ? »"
+     ]
+    },
     {
      "h": "Triangles",
      "lines": [
@@ -697,20 +759,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Un triangle a deux angles de 50° et 70°. Calcule le troisième angle."
+      "Un triangle a deux angles de 50° et 70°. Calcule le troisième angle.",
+      "Solution : 180° − (50° + 70°) = 60°."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Dans un triangle ABC, Â = 65° et B̂ = 45°. Calcule Ĉ. Quelle est la nature du triangle si, en plus, Ĉ = B̂ ?",
-      "2. Un triangle a une base de 9 cm et une hauteur relative de 6 cm. Calcule son aire.",
-      "3. ABCD est un parallélogramme avec AB = 7 cm, BC = 4 cm et Â = 110°. Donne CD, AD, Ĉ et B̂."
+      "Dans un triangle ABC, Â = 65° et B̂ = 45°. Calcule Ĉ. Quelle est la nature du triangle si, en plus, Ĉ = B̂ ?",
+      "Solution : Ĉ = 180° − 65° − 45° = 70°. Si Ĉ = B̂, le triangle est isocèle en A."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un triangle a une base de 9 cm et une hauteur relative de 6 cm. Calcule son aire.",
+      "Solution : Aire = (9 × 6) / 2 = 27 cm²."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -755,6 +825,12 @@
     "a": "400 × 15 / 100 = 60 MRU."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Un cahier coûte 20 MRU. Combien coûtent 2 cahiers ? 5 cahiers ? Le prix double-t-il quand le nombre double ? »"
+     ]
+    },
     {
      "h": "Tableau de proportionnalité",
      "lines": [
@@ -833,20 +909,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule 15 % de 400 MRU."
+      "Calcule 15 % de 400 MRU.",
+      "Solution : 400 × 15 / 100 = 60 MRU."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Le tableau suivant est-il un tableau de proportionnalité ? 2 → 6 ; 5 → 15 ; 7 → 21. Donne le coefficient.",
-      "2. Calcule la quatrième proportionnelle x : 4 → 10 ; 6 → x.",
-      "3. Calcule 25 % de 640, puis augmente 640 de 25 %."
+      "Le tableau suivant est-il un tableau de proportionnalité ? 2 → 6 ; 5 → 15 ; 7 → 21. Donne le coefficient.",
+      "Solution : Oui : 6/2 = 15/5 = 21/7 = 3 ; le coefficient est 3."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calcule la quatrième proportionnelle x : 4 → 10 ; 6 → x.",
+      "Solution : Produits en croix : 4 × x = 10 × 6, donc x = 60 ÷ 4 = 15."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -891,6 +975,12 @@
     "a": "P = 2 × 3,14 × 10 = 62,8 cm."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre un objet rond (une pièce, un couvercle) et je demande : « Comment tracer exactement ce rond ? Quel instrument utilise-t-on ? »"
+     ]
+    },
     {
      "h": "Cercle",
      "lines": [
@@ -947,20 +1037,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule le périmètre d’un cercle de rayon 10 cm."
+      "Calcule le périmètre d’un cercle de rayon 10 cm.",
+      "Solution : P = 2 × 3,14 × 10 = 62,8 cm."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Un cercle a un diamètre de 14 cm. Donne son rayon et calcule son périmètre (π ≈ 3,14).",
-      "2. Calcule la longueur d’un demi-cercle et d’un quart de cercle de rayon 6 cm (π ≈ 3,14).",
-      "3. Calcule l’aire d’un disque de rayon 5 cm (π ≈ 3,14). Le point M tel que OM = 4 cm appartient-il au disque ?"
+      "Un cercle a un diamètre de 14 cm. Donne son rayon et calcule son périmètre (π ≈ 3,14).",
+      "Solution : r = 7 cm ; P = 3,14 × 14 = 43,96 cm."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Calcule la longueur d’un demi-cercle et d’un quart de cercle de rayon 6 cm (π ≈ 3,14).",
+      "Solution : Demi-cercle : 3,14 × 6 = 18,84 cm ; quart : 18,84 ÷ 2 = 9,42 cm."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -1006,6 +1104,12 @@
     "a": "Moyenne = 60 / 5 = 12 ; mode = 12."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande à chaque élève son âge et j’écris les réponses au tableau. « Combien d’élèves ont 13 ans ? Quel est l’âge le plus fréquent ? »"
+     ]
+    },
     {
      "h": "Vocabulaire",
      "lines": [
@@ -1119,20 +1223,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Notes : 8 ; 12 ; 12 ; 15 ; 13. Calcule la moyenne et donne le mode."
+      "Notes : 8 ; 12 ; 12 ; 15 ; 13. Calcule la moyenne et donne le mode.",
+      "Solution : Moyenne = 60 / 5 = 12 ; mode = 12."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Notes de 10 élèves : 9 ; 12 ; 14 ; 9 ; 11 ; 15 ; 9 ; 12 ; 13 ; 16. Dresse le tableau des effectifs et donne le mode.",
-      "2. Avec la même série, calcule la fréquence de la note 12 et la moyenne.",
-      "3. Dans un diagramme circulaire d’une série d’effectif total 40, quel angle correspond à un effectif de 10 ?"
+      "Notes de 10 élèves : 9 ; 12 ; 14 ; 9 ; 11 ; 15 ; 9 ; 12 ; 13 ; 16. Dresse le tableau des effectifs et donne le mode.",
+      "Solution : 9 (3) ; 11 (1) ; 12 (2) ; 13 (1) ; 14 (1) ; 15 (1) ; 16 (1) ; le mode est 9."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Avec la même série, calcule la fréquence de la note 12 et la moyenne.",
+      "Solution : Fréquence = 2/10 = 0,2 = 20 % ; moyenne = 120 ÷ 10 = 12."
+     ],
+     "app": true
     }
    ],
    "applications": [
@@ -1177,6 +1289,12 @@
     "a": "V = 5 × 3 × 2 = 30 cm³."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une boîte en carton et un dé et je demande : « Combien de faces ? d’arêtes ? de sommets ? Comment les dessiner sur une feuille plate ? »"
+     ]
+    },
     {
      "h": "Perspective cavalière",
      "lines": [
@@ -1264,20 +1382,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Calcule le volume d’un pavé droit de 5 cm × 3 cm × 2 cm."
+      "Calcule le volume d’un pavé droit de 5 cm × 3 cm × 2 cm.",
+      "Solution : V = 5 × 3 × 2 = 30 cm³."
      ],
-     "auto": true
+     "app": true
     },
     {
-     "h": "Applications",
+     "h": "Application 2",
      "lines": [
-      "1. Un cube a 4 cm d’arête. Calcule l’aire d’une face, l’aire totale et le volume.",
-      "2. Un pavé droit mesure L = 6 cm, l = 4 cm, h = 3 cm. Calcule son aire totale et son volume.",
-      "3. Un prisme droit a pour base un triangle d’aire 12 cm² et pour hauteur 10 cm. Calcule son volume."
+      "Un cube a 4 cm d’arête. Calcule l’aire d’une face, l’aire totale et le volume.",
+      "Solution : 16 cm² ; 6 × 16 = 96 cm² ; 4³ = 64 cm³."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Un pavé droit mesure L = 6 cm, l = 4 cm, h = 3 cm. Calcule son aire totale et son volume.",
+      "Solution : Aire = 2 × (24 + 18 + 12) = 108 cm² ; V = 6 × 4 × 3 = 72 cm³."
+     ],
+     "app": true
     }
    ],
    "applications": [

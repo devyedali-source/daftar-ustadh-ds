@@ -32,6 +32,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Avez-vous déjà regardé un exposé projeté sur un écran ? Avec quel logiciel l’a-t-on préparé ? »"
+     ]
+    },
+    {
      "h": "Logiciel de présentation",
      "lines": [
       "Un logiciel de présentation (PowerPoint, Impress, Google Slides) crée des diapositives pour illustrer un exposé."
@@ -87,11 +93,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Crée une diapositive de titre « Mon école » avec ton nom en sous-titre et enregistre-la."
+      "Crée une diapositive de titre « Mon école » avec ton nom en sous-titre et enregistre-la.",
+      "Solution : Nouvelle présentation → taper le titre et le sous-titre → Fichier → Enregistrer sous → « Mon_ecole.pptx »."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qu’une présentation PowerPoint ?",
+      "Solution : Un ensemble de diapositives créé avec un logiciel de PréAO (présentation assistée par ordinateur)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quel chemin suit-on pour insérer une image ?",
+      "Solution : Insertion → Image."
+     ],
+     "app": true
     }
    ]
   },
@@ -121,6 +144,12 @@
     "a": "Fichier → Ouvrir → modifier → Fichier → Enregistrer sous → « Mon_ecole_v2 »."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Vous avez travaillé sur une présentation hier. Comment la retrouver et la modifier aujourd’hui sans perdre l’ancienne version ? »"
+     ]
+    },
     {
      "h": "Ouvrir une présentation",
      "lines": [
@@ -167,11 +196,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Ouvre ta présentation « Mon_ecole », ajoute une diapositive et enregistre une copie « Mon_ecole_v2 »."
+      "Ouvre ta présentation « Mon_ecole », ajoute une diapositive et enregistre une copie « Mon_ecole_v2 ».",
+      "Solution : Fichier → Ouvrir → modifier → Fichier → Enregistrer sous → « Mon_ecole_v2 »."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel raccourci clavier permet d’enregistrer ?",
+      "Solution : Ctrl + S."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle différence entre « Enregistrer » et « Enregistrer sous » ?",
+      "Solution : Enregistrer garde les modifications dans le même fichier ; Enregistrer sous crée une copie sous un nouveau nom."
+     ],
+     "app": true
     }
    ]
   },
@@ -201,6 +247,12 @@
     "a": "Glisser la miniature 4 entre la 1 et la 2 ; clic droit sur la 1 → Dupliquer la diapositive."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre une présentation dont les diapositives sont dans le désordre et je demande : « Comment les remettre dans l’ordre ? »"
+     ]
+    },
     {
      "h": "Gérer les diapositives",
      "lines": [],
@@ -257,11 +309,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Crée une présentation de 4 diapositives, déplace la dernière en 2e position et duplique la première."
+      "Crée une présentation de 4 diapositives, déplace la dernière en 2e position et duplique la première.",
+      "Solution : Glisser la miniature 4 entre la 1 et la 2 ; clic droit sur la 1 → Dupliquer la diapositive."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment supprime-t-on une diapositive ?",
+      "Solution : Clic droit sur sa miniature → Supprimer."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Où trouve-t-on la commande « Nouvelle diapositive » ?",
+      "Solution : Dans l’onglet Accueil."
+     ],
+     "app": true
     }
    ]
   },
@@ -292,6 +361,12 @@
     "a": "Insertion → Zone de texte → taper la liste → Puces → taille 28 → Centrer."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre deux diapositives, l’une mal présentée, l’autre bien mise en forme, et je demande : « Laquelle est plus lisible ? Pourquoi ? »"
+     ]
+    },
     {
      "h": "Zones de texte",
      "lines": [
@@ -349,11 +424,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Crée une diapositive « Nos matières » avec une liste à puces de 5 matières, en taille 28 et centrée."
+      "Crée une diapositive « Nos matières » avec une liste à puces de 5 matières, en taille 28 et centrée.",
+      "Solution : Insertion → Zone de texte → taper la liste → Puces → taille 28 → Centrer."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Dans quel onglet trouve-t-on la police, la taille et la couleur du texte ?",
+      "Solution : L’onglet Accueil."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux qualités d’une bonne diapositive.",
+      "Solution : Peu de texte, lisible et bien organisé."
+     ],
+     "app": true
     }
    ]
   },
@@ -383,6 +475,12 @@
     "a": "Insertion → Image → choisir le logo → redimensionner ; Insertion → Formes → flèche."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Une diapositive sans image est-elle aussi intéressante ? Comment ajouter une photo ? »"
+     ]
+    },
     {
      "h": "Insérer une image",
      "lines": [
@@ -436,11 +534,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Insère le logo de ton école sur la première diapositive et ajoute une flèche qui pointe vers le titre."
+      "Insère le logo de ton école sur la première diapositive et ajoute une flèche qui pointe vers le titre.",
+      "Solution : Insertion → Image → choisir le logo → redimensionner ; Insertion → Formes → flèche."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment redimensionner une image sans la déformer ?",
+      "Solution : En faisant glisser les poignées d’angle."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment ajoute-t-on un rectangle ou une flèche ?",
+      "Solution : Insertion → Formes, puis on dessine la forme."
+     ],
+     "app": true
     }
    ]
   },
@@ -470,6 +585,12 @@
     "a": "Transitions → Fondu → Appliquer partout → F5."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je lance un diaporama et je demande : « Comment passer d’une diapositive à l’autre ? Comment rendre le passage plus agréable ? »"
+     ]
+    },
     {
      "h": "Le diaporama",
      "lines": [],
@@ -521,11 +642,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Applique une transition « Fondu » à toutes les diapositives et lance le diaporama."
+      "Applique une transition « Fondu » à toutes les diapositives et lance le diaporama.",
+      "Solution : Transitions → Fondu → Appliquer partout → F5."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle touche lance le diaporama depuis le début ? Laquelle permet de le quitter ?",
+      "Solution : F5 ; Échap."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Qu’est-ce qu’une transition ?",
+      "Solution : L’effet visuel qui se produit au passage d’une diapositive à la suivante."
+     ],
+     "app": true
     }
    ]
   },
@@ -555,6 +693,12 @@
     "a": "Exposé oral puis Fichier → Exporter → PDF."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Vous allez présenter votre exposé devant la classe. Que faut-il vérifier avant ? »"
+     ]
+    },
     {
      "h": "Vérification finale",
      "lines": [
@@ -606,11 +750,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Présente ta présentation en 3 minutes devant la classe, puis exporte-la en PDF."
+      "Présente ta présentation en 3 minutes devant la classe, puis exporte-la en PDF.",
+      "Solution : Exposé oral puis Fichier → Exporter → PDF."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que vérifie-t-on avant l’exposé ?",
+      "Solution : L’orthographe, l’ordre des diapositives et les transitions."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux bonnes attitudes pendant l’exposé.",
+      "Solution : Regarder le public, parler clairement (ne pas lire tout l’écran)."
+     ],
+     "app": true
     }
    ]
   },
@@ -642,6 +803,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je montre deux sites (un fiable, un douteux) et je demande : « Auquel faites-vous confiance ? Pourquoi ? »"
+     ]
+    },
+    {
      "h": "Choisir un site fiable",
      "lines": [
       "Vérifier l’adresse (https), l’auteur, la date de mise à jour ; comparer avec d’autres sources."
@@ -671,11 +838,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite trois règles pour naviguer sur Internet en toute sécurité."
+      "Cite trois règles pour naviguer sur Internet en toute sécurité.",
+      "Solution : Vérifier que le site est fiable (https), ne pas donner ses informations personnelles, ne pas cliquer sur les liens suspects."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quels signes montrent qu’un site est sécurisé ?",
+      "Solution : L’adresse commence par https et un cadenas apparaît."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux règles d’éthique sur Internet.",
+      "Solution : Respecter les droits d’auteur (citer ses sources) et ne pas diffuser de fausses informations."
+     ],
+     "app": true
     }
    ]
   },
@@ -705,6 +889,12 @@
     "a": "Début – ouvrir le robinet – mouiller les mains – mettre du savon – frotter – rincer – fermer le robinet – sécher – Fin."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment prépare-t-on le thé ? Quelles sont les étapes pour résoudre un exercice de mathématiques ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -747,11 +937,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Écris l’algorithme pour se laver les mains."
+      "Écris l’algorithme pour se laver les mains.",
+      "Solution : Début – ouvrir le robinet – mouiller les mains – mettre du savon – frotter – rincer – fermer le robinet – sécher – Fin."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne la définition d’un algorithme.",
+      "Solution : Une suite finie et ordonnée d’instructions qui permet de résoudre un problème ou de réaliser une tâche."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Remets dans l’ordre : servir, ajouter le thé, faire bouillir l’eau, ajouter le sucre.",
+      "Solution : Faire bouillir l’eau, ajouter le thé, ajouter le sucre, servir."
+     ],
+     "app": true
     }
    ]
   },
@@ -781,6 +988,12 @@
     "a": "Variables : nom : chaîne ; moyenne : réel. nom ← \"Fatimetou\" ; moyenne ← 15,5."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Si je veux mémoriser l’âge d’un élève dans un programme, comment le garder en mémoire ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -837,11 +1050,28 @@
      ]
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Déclare une variable pour le nom d’un élève et une pour sa moyenne, puis affecte-leur des valeurs."
+      "Déclare une variable pour le nom d’un élève et une pour sa moyenne, puis affecte-leur des valeurs.",
+      "Solution : Variables : nom : chaîne ; moyenne : réel. nom ← \"Fatimetou\" ; moyenne ← 15,5."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne le type de chaque valeur : 14 ; 12,5 ; 'A' ; \"Ahmed\".",
+      "Solution : Entier ; réel ; caractère ; chaîne de caractères."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que signifie l’instruction age ← 14 ?",
+      "Solution : C’est une affectation : la variable age reçoit la valeur 14."
+     ],
+     "app": true
     }
    ]
   },
@@ -871,6 +1101,12 @@
     "a": "Lire(n) ; Si n ≥ 0 Alors Écrire(\"positif\") Sinon Écrire(\"négatif\") FinSi."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Que faites-vous s’il pleut ? Que se passe-t-il si vous obtenez une moyenne inférieure à 10 ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -916,11 +1152,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Écris un algorithme qui lit un nombre et affiche « positif » ou « négatif »."
+      "Écris un algorithme qui lit un nombre et affiche « positif » ou « négatif ».",
+      "Solution : Lire(n) ; Si n ≥ 0 Alors Écrire(\"positif\") Sinon Écrire(\"négatif\") FinSi."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Écris la structure d’une condition.",
+      "Solution : Si condition Alors instructions 1 Sinon instructions 2 FinSi."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Qu’affiche « Si moyenne ≥ 10 Alors Écrire(\"Admis\") Sinon Écrire(\"Refusé\") FinSi » pour moyenne = 8 ?",
+      "Solution : Refusé."
+     ],
+     "app": true
     }
    ]
   },
@@ -951,6 +1204,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quand vous préparez du thé, suivez-vous des étapes ? Peut-on le préparer sans ordre précis ? »"
+     ]
+    },
+    {
      "h": "Forme générale",
      "lines": [
       "Algorithme Nom",
@@ -979,11 +1238,28 @@
      }
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Écris un algorithme qui calcule l’aire d’un rectangle."
+      "Écris un algorithme qui calcule l’aire d’un rectangle.",
+      "Solution : Variables L, l, A : réels. Début Lire(L) Lire(l) A ← L × l Écrire(A) Fin."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les trois instructions de base d’un algorithme.",
+      "Solution : Lire, Écrire et l’affectation (←)."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Écris un algorithme qui calcule le double d’un nombre.",
+      "Solution : Lire(x) ; d ← 2 × x ; Écrire(d)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1013,6 +1289,12 @@
     "a": "a = 5, b = 7, s = 12 : l’algorithme affiche 12, le résultat est correct."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment savoir si un programme ou un algorithme fonctionne correctement ? »"
+     ]
+    },
     {
      "h": "Tester un algorithme",
      "lines": [
@@ -1057,11 +1339,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Teste l’algorithme « Lire(a) ; Lire(b) ; s ← a + b ; Écrire(s) » avec a = 5 et b = 7."
+      "Teste l’algorithme « Lire(a) ; Lire(b) ; s ← a + b ; Écrire(s) » avec a = 5 et b = 7.",
+      "Solution : a = 5, b = 7, s = 12 : l’algorithme affiche 12, le résultat est correct."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce que tester un algorithme ?",
+      "Solution : L’exécuter à la main avec des valeurs choisies et vérifier que le résultat est correct."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Teste « Lire(a) ; b ← a × 3 ; Écrire(b) » avec a = 4.",
+      "Solution : a = 4, b = 12 : l’algorithme affiche 12."
+     ],
+     "app": true
     }
    ]
   },
@@ -1091,6 +1390,12 @@
     "a": "Pour i de 1 à 5 Faire Écrire(i) FinPour."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Si je vous demande d’écrire 10 fois “Bonjour”, comment allez-vous faire ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1134,11 +1439,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Écris une boucle qui affiche les nombres de 1 à 5."
+      "Écris une boucle qui affiche les nombres de 1 à 5.",
+      "Solution : Pour i de 1 à 5 Faire Écrire(i) FinPour."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quand utilise-t-on la boucle « Pour » ?",
+      "Solution : Quand on connaît le nombre de répétitions."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Combien de fois « Pour i de 1 à 10 Faire Écrire(\"Bonjour\") FinPour » affiche-t-il Bonjour ?",
+      "Solution : 10 fois."
+     ],
+     "app": true
     }
    ]
   },
@@ -1169,6 +1491,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Si je veux afficher 10 fois le message Bonjour, dois-je écrire 10 instructions ? »"
+     ]
+    },
+    {
      "h": "Syntaxes",
      "lines": [
       "Pour i allant de 1 à 5 Faire … FinPour",
@@ -1198,11 +1526,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Écris un algorithme qui calcule la somme des nombres de 1 à 100."
+      "Écris un algorithme qui calcule la somme des nombres de 1 à 100.",
+      "Solution : s ← 0 ; Pour i de 1 à 100 Faire s ← s + i FinPour ; Écrire(s). (Résultat : 5050)"
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Pourquoi faut-il écrire s ← 0 avant la boucle de la somme ?",
+      "Solution : Pour initialiser la variable avant de lui ajouter les nombres."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Écris une boucle qui calcule la somme des nombres de 1 à 10. Quel est le résultat ?",
+      "Solution : s ← 0 ; Pour i de 1 à 10 Faire s ← s + i FinPour ; Écrire(s). Résultat : 55."
+     ],
+     "app": true
     }
    ]
   },
@@ -1232,6 +1577,12 @@
     "a": "Il indique si un nombre est pair ou impair."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "J’écris au tableau : Début Lire A Lire B S ← A + B Afficher S Fin, et je demande : « Que fait cet algorithme ? »"
+     ]
+    },
     {
      "h": "Méthode",
      "lines": [
@@ -1270,11 +1621,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Que fait l’algorithme : Lire(n) ; Si n mod 2 = 0 Alors Écrire(\"pair\") Sinon Écrire(\"impair\") FinSi ?"
+      "Que fait l’algorithme : Lire(n) ; Si n mod 2 = 0 Alors Écrire(\"pair\") Sinon Écrire(\"impair\") FinSi ?",
+      "Solution : Il indique si un nombre est pair ou impair."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Que fait l’algorithme : Lire A, Lire B, S ← A + B, Afficher S ?",
+      "Solution : Il calcule et affiche la somme de deux nombres."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite les trois parties à repérer pour reconnaître la tâche d’un algorithme.",
+      "Solution : Les entrées (données lues), le traitement (calculs) et les sorties (résultats affichés)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1304,6 +1672,12 @@
     "a": "Lire(n1, n2, n3) ; m ← (n1 + n2 + n3) / 3 ; Si m ≥ 10 Alors Écrire(\"Admis\") Sinon Écrire(\"Refusé\") FinSi."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Avez-vous déjà utilisé un ordinateur pour résoudre un problème étape par étape ? »"
+     ]
+    },
     {
      "h": "Étapes",
      "lines": [
@@ -1345,11 +1719,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Écris et teste un algorithme qui lit trois notes, calcule leur moyenne et affiche « Admis » ou « Refusé »."
+      "Écris et teste un algorithme qui lit trois notes, calcule leur moyenne et affiche « Admis » ou « Refusé ».",
+      "Solution : Lire(n1, n2, n3) ; m ← (n1 + n2 + n3) / 3 ; Si m ≥ 10 Alors Écrire(\"Admis\") Sinon Écrire(\"Refusé\") FinSi."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelles sont les étapes pour créer un algorithme complet ?",
+      "Solution : Analyser le problème, déclarer les variables, écrire les instructions, tester et corriger."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Teste l’algorithme de la moyenne avec 12, 8 et 13.",
+      "Solution : m = (12 + 8 + 13) / 3 = 11 ≥ 10 : il affiche « Admis »."
+     ],
+     "app": true
     }
    ]
   },
@@ -1379,6 +1770,12 @@
     "a": "Partager les fichiers, utiliser une seule imprimante, partager la connexion Internet."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Chez vous, combien d’appareils sont connectés au même WiFi ? Comment communiquent-ils ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1418,11 +1815,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Cite trois avantages d’un réseau dans la salle informatique."
+      "Cite trois avantages d’un réseau dans la salle informatique.",
+      "Solution : Partager les fichiers, utiliser une seule imprimante, partager la connexion Internet."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Donne la définition d’un réseau informatique.",
+      "Solution : Un ensemble d’appareils reliés entre eux pour échanger des informations et partager des ressources."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite trois équipements d’un réseau.",
+      "Solution : Le serveur, le switch (commutateur) et le routeur (câbles, WiFi)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1453,6 +1867,12 @@
     "a": "Switch : relier les ordinateurs ; routeur : accès à Internet ; serveur : partager les ressources."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment les ordinateurs de la salle informatique peuvent-ils partager la même imprimante ? »"
+     ]
+    },
     {
      "h": "Les composantes",
      "lines": [],
@@ -1507,11 +1927,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Associe : switch – routeur – serveur → leur rôle."
+      "Associe : switch – routeur – serveur → leur rôle.",
+      "Solution : Switch : relier les ordinateurs ; routeur : accès à Internet ; serveur : partager les ressources."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quel élément doit avoir chaque appareil pour se connecter au réseau ?",
+      "Solution : Une carte réseau."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux moyens de relier les appareils.",
+      "Solution : Les câbles réseau (RJ45) ou le WiFi."
+     ],
+     "app": true
     }
    ]
   },
@@ -1542,6 +1979,12 @@
     "a": "Salle informatique : LAN ; Internet : WAN ; Bluetooth : PAN."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Quand vous êtes à la maison, comment votre téléphone, votre tablette et votre imprimante communiquent-ils ? »"
+     ]
+    },
     {
      "h": "Types de réseaux",
      "lines": [],
@@ -1597,11 +2040,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Classe : le réseau de ta salle informatique, Internet, la connexion Bluetooth entre ton téléphone et un écouteur."
+      "Classe : le réseau de ta salle informatique, Internet, la connexion Bluetooth entre ton téléphone et un écouteur.",
+      "Solution : Salle informatique : LAN ; Internet : WAN ; Bluetooth : PAN."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment s’appelle l’adresse de chaque appareil dans un réseau ?",
+      "Solution : L’adresse IP."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que signifient LAN et WAN ?",
+      "Solution : LAN : réseau local (maison, école) ; WAN : réseau étendu (Internet)."
+     ],
+     "app": true
     }
    ]
   },
@@ -1633,6 +2093,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Comment les ordinateurs de la salle peuvent-ils imprimer sur la même imprimante ? Comment partager un fichier avec ton voisin ? »"
+     ]
+    },
+    {
      "h": "Utiliser le réseau local",
      "lines": [
       "Se connecter par câble ou Wi-Fi ; vérifier l’icône réseau.",
@@ -1660,11 +2126,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Copie un fichier depuis le dossier partagé de la classe vers ton dossier personnel."
+      "Copie un fichier depuis le dossier partagé de la classe vers ton dossier personnel.",
+      "Solution : Explorateur → Réseau → dossier partagé → clic droit sur le fichier → Copier → coller dans son dossier."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Où voit-on les ordinateurs et dossiers partagés ?",
+      "Solution : Explorateur de fichiers → Réseau."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux règles d’utilisation du réseau local.",
+      "Solution : Ne pas supprimer les fichiers des autres et garder son mot de passe secret."
+     ],
+     "app": true
     }
    ]
   },
@@ -1694,6 +2177,12 @@
     "a": "Nom d’utilisateur : sidi.ahmed ; @ : arobase ; fournisseur : yahoo ; domaine : fr."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Avez-vous déjà envoyé un message par Internet ? Comment s’appelle ce type de message ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1759,11 +2248,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Identifie les parties de l’adresse : sidi.ahmed@yahoo.fr."
+      "Identifie les parties de l’adresse : sidi.ahmed@yahoo.fr.",
+      "Solution : Nom d’utilisateur : sidi.ahmed ; @ : arobase ; fournisseur : yahoo ; domaine : fr."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Cite les parties d’un e-mail.",
+      "Solution : Le destinataire (À), l’objet, le corps du message et éventuellement des pièces jointes."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Comment s’appelle le symbole @ ?",
+      "Solution : L’arobase."
+     ],
+     "app": true
     }
    ]
   },
@@ -1794,6 +2300,12 @@
     "a": "À : adresse du professeur ; Objet : Demande du cours ; « Bonjour Monsieur, … Cordialement, [nom] » ; Envoyer."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Vous voulez écrire à votre professeur pour demander un document. Comment commencer et terminer votre message ? »"
+     ]
+    },
     {
      "h": "Règles de rédaction",
      "lines": [
@@ -1830,11 +2342,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Rédige un e-mail à ton professeur pour lui demander le cours de la semaine dernière."
+      "Rédige un e-mail à ton professeur pour lui demander le cours de la semaine dernière.",
+      "Solution : À : adresse du professeur ; Objet : Demande du cours ; « Bonjour Monsieur, … Cordialement, [nom] » ; Envoyer."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Quelle différence entre Cc et Cci ?",
+      "Solution : Cc : copie visible ; Cci : copie cachée."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Quelle différence entre Répondre et Transférer ?",
+      "Solution : Répondre renvoie un message à l’expéditeur ; Transférer envoie le message reçu à une autre personne."
+     ],
+     "app": true
     }
    ]
   },
@@ -1865,6 +2394,12 @@
     "a": "Nouveau message → trombone → choisir le fichier → vérifier → Envoyer."
    },
    "board": [
+    {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Vous avez appris à envoyer un e-mail. Comment envoyer aussi une photo ou un devoir ? »"
+     ]
+    },
     {
      "h": "Définition",
      "lines": [
@@ -1897,11 +2432,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Envoie ton devoir (fichier Word) en pièce jointe à ton professeur."
+      "Envoie ton devoir (fichier Word) en pièce jointe à ton professeur.",
+      "Solution : Nouveau message → trombone → choisir le fichier → vérifier → Envoyer."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Qu’est-ce qu’une pièce jointe ?",
+      "Solution : Un fichier (image, document, PDF) envoyé avec un e-mail."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Cite deux précautions avec les pièces jointes.",
+      "Solution : Faire attention à la taille des fichiers et ne pas ouvrir les pièces jointes d’inconnus."
+     ],
+     "app": true
     }
    ]
   },
@@ -1933,6 +2485,12 @@
    },
    "board": [
     {
+     "h": "Situation de départ",
+     "lines": [
+      "Je demande : « Avez-vous déjà reçu un e-mail ? Comment faites-vous pour le lire et y répondre ? »"
+     ]
+    },
+    {
      "h": "Lire et répondre",
      "lines": [
       "Se connecter : adresse e-mail + mot de passe.",
@@ -1956,11 +2514,28 @@
      "auto": true
     },
     {
-     "h": "Exercice d’application",
+     "h": "Application 1",
      "lines": [
-      "Crée un dossier « École » dans ta boîte mail et déplace-y un message de ton professeur."
+      "Crée un dossier « École » dans ta boîte mail et déplace-y un message de ton professeur.",
+      "Solution : Nouveau dossier → « École » → sélectionner le message → Déplacer vers « École »."
      ],
-     "auto": true
+     "app": true
+    },
+    {
+     "h": "Application 2",
+     "lines": [
+      "Comment reconnaît-on un message non lu ?",
+      "Solution : Il apparaît en gras."
+     ],
+     "app": true
+    },
+    {
+     "h": "Application 3",
+     "lines": [
+      "Que contient le dossier Spam ? Que faut-il faire ?",
+      "Solution : Le courrier indésirable ; le vérifier sans ouvrir les messages suspects."
+     ],
+     "app": true
     }
    ]
   }
