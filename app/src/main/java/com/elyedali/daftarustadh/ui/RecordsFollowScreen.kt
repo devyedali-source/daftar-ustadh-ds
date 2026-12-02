@@ -61,6 +61,8 @@ fun RecordsFollowScreen(
     grades: List<GradeEntity>,
     onUploadMany: () -> Unit,
     onGenerate: (ClassEntity, Int) -> Unit,
+    /** الغائب بدون تبرير: تحويل نقطته إلى غائب بتبرير (10). */
+    onJustify: (GradeEntity) -> Unit = {},
     onBack: () -> Unit
 ) {
     var term by rememberSaveable { mutableIntStateOf(1) }
@@ -109,6 +111,10 @@ fun RecordsFollowScreen(
                                 color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                     }
+                }
+                // تنبيه: أصفار الغياب بدون تبرير في كل الأقسام، قبل إنتاج الكشوف
+                item {
+                    UnjustifiedZerosCard(term, grades, classes, students, subjectLabel, showClass = true, onJustify = onJustify)
                 }
                 // الأقسام الجاهزة: إنتاج كشوفها
                 if (readyClasses.isNotEmpty()) item {

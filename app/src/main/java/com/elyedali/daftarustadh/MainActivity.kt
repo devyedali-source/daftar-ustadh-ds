@@ -506,6 +506,14 @@ class MainActivity : AppCompatActivity() {
                     } }
                 }
 
+                /** الإدارة: الغائب بدون تبرير يصير غائبًا بتبرير (10)؛ يبقى تصحيحها ولو أعاد الأستاذ إرسال ملفه. */
+                fun justifyAbsence(g: GradeEntity) {
+                    if (!gradesLocked(g.classId)) scope.launch {
+                        gradeDao.save(g.copy(value = com.elyedali.daftarustadh.data.GradeMark.valueOf(com.elyedali.daftarustadh.data.GradeMark.JUSTIFIED),
+                            mark = com.elyedali.daftarustadh.data.GradeMark.JUSTIFIED, updatedAt = System.currentTimeMillis()))
+                    }
+                }
+
                 /** إنتاج كشوف الدرجات لقسم: ملف PDF واحد، كشف في كل صفحة، يُرسل للوراقة. */
                 fun generateKashf(c: ClassEntity, term: Int) {
                     // الفصلان الأول والثاني مجانيان؛ الكشف السنوي (الفصل الأخير) يحتاج تفعيل القسم
@@ -1742,6 +1750,7 @@ class MainActivity : AppCompatActivity() {
                             grades = fGrades,
                             onUploadMany = openBatch,
                             onGenerate = { c, t -> generateKashf(c, t) },
+                            onJustify = { g -> justifyAbsence(g) },
                             onBack = { screen = Screen.HOME }
                         )
                     }
@@ -2128,6 +2137,8 @@ class MainActivity : AppCompatActivity() {
                                     },
                                     onGenerate = { term -> generateKashf(c, term) },
                                     onOpenSettings = { screen = Screen.KASHF_SETTINGS },
+                                    onJustify = { g -> justifyAbsence(g) },
+                                    subjectLabel = { subjectName(it) },
                                     onBack = { screen = hubBack },
                                     showHeader = false,
                                     showGenerate = false
@@ -2349,6 +2360,8 @@ class MainActivity : AppCompatActivity() {
                             },
                             onGenerate = { term -> generateKashf(c, term) },
                             onOpenSettings = { screen = Screen.KASHF_SETTINGS },
+                            onJustify = if (AppRole.isAdmin) ({ g: GradeEntity -> justifyAbsence(g) }) else null,
+                            subjectLabel = { subjectName(it) },
                             onBack = { screen = Screen.STUDENTS }
                         )
                     }

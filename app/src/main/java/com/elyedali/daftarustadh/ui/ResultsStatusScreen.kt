@@ -59,6 +59,9 @@ fun ResultsStatusScreen(
     onOpenSettings: () -> Unit,
     showHeader: Boolean = true,
     showGenerate: Boolean = true,
+    /** الغائب بدون تبرير: تحويل نقطته إلى غائب بتبرير (10). null = لا يظهر التنبيه. */
+    onJustify: ((GradeEntity) -> Unit)? = null,
+    subjectLabel: (String) -> String = { code -> subjects.firstOrNull { it.code == code }?.nameAr ?: code },
     onBack: () -> Unit
 ) {
     val isFr = LocalConfiguration.current.locales[0].language == "fr"
@@ -91,6 +94,9 @@ fun ResultsStatusScreen(
                         progress = { if (subjects.isEmpty()) 0f else completeCount.toFloat() / subjects.size },
                         modifier = Modifier.fillMaxWidth()
                     )
+                    // تنبيه: أصفار الغياب بدون تبرير في هذا القسم لهذا الفصل
+                    if (onJustify != null)
+                        UnjustifiedZerosCard(term, grades, listOf(schoolClass), students, subjectLabel, showClass = false, onJustify = onJustify)
                     if (subjects.isNotEmpty() && completeCount == subjects.size) {
                         Text(stringResource(R.string.all_subjects_complete), color = MaterialTheme.colorScheme.primary)
                         if (showGenerate) Button(onClick = { onGenerate(term) }, shape = androidx.compose.foundation.shape.RoundedCornerShape(12.dp), modifier = Modifier.fillMaxWidth()) {

@@ -2,6 +2,7 @@ package com.elyedali.daftarustadh.ui
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -87,6 +88,8 @@ fun GradesScreen(
     }
     // نفس قاعدة الاكتمال المعتمدة في الكشوف وفي إرسال السجل
     val complete = students.count { s -> GradeMath.isComplete(term, byStudent[s.id].orEmpty()) }
+    /** الطالب الذي فُتحت نافذة غيابه (بالضغط على اسمه). */
+    var absentFor by remember { mutableStateOf<StudentEntity?>(null) }
 
 
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
@@ -125,6 +128,8 @@ fun GradesScreen(
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
+            // الغياب عن اختبار أو امتحان: الضغط على اسم الطالب (بتبرير = 10، بدون تبرير = 0)
+            Text(stringResource(R.string.gm_tip), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
             if (term == 3) {
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(vertical = 4.dp)) {
                     FilterChip(
@@ -169,7 +174,7 @@ fun GradesScreen(
                     val avg = GradeMath.subjectAverage(term, g, testsMode)
                     val remark = RemarkScale.remarkFor(avg, scale)
                     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Column(Modifier.weight(1f)) {
+                        Column(Modifier.weight(1f).clickable { absentFor = s }) {
                             Text("${s.rollNumber}. " + (if (isFr && s.nameFr.isNotBlank()) s.nameFr else s.nameAr.ifBlank { s.nameFr }), maxLines = 2)
                             if (remark != null) {
                                 Text(RemarkScale.textFor(remark, subject.code), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
@@ -187,6 +192,37 @@ fun GradesScreen(
                 }
             }
             }
+            }
+            absentFor?.let { s ->
+                val mk = marksBy[s.id].orEmpty()
+                val slots = (1..testCount).map { n -> GradeSlot.test(term, n) to (stringResource(R.string.test_short) + if (testCount > 1) " $n" else "") } +
+                    (GradeSlot.exam(term) to stringResource(R.string.exam_short))
+                androidx.compose.material3.AlertDialog(
+                    onDismissRequest = { absentFor = null },
+                    title = { Text(stringResource(R.string.gm_dialog_title, "${s.rollNumber}. " + s.nameAr.ifBlank { s.nameFr })) },
+                    text = {
+                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Text(stringResource(R.string.gm_dialog_intro), style = MaterialTheme.typography.bodySmall)
+                            slots.forEach { (slot, label) ->
+                                val cur = mk[slot]
+                                Text(label, fontWeight = FontWeight.Bold)
+                                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                    FilterChip(selected = cur == null, onClick = {
+                                        // الرجوع إلى نقطة عادية: تُمسح علامة الغياب ونقطتها، ويكتب الأستاذ النقطة بنفسه
+                                        if (cur != null) onSetGrade(s.id, slot, null, null)
+                                    }, label = { Text(stringResource(R.string.gm_present)) })
+                                    FilterChip(selected = cur == GradeMark.JUSTIFIED, onClick = {
+                                        onSetGrade(s.id, slot, GradeMark.valueOf(GradeMark.JUSTIFIED), GradeMark.JUSTIFIED)
+                                    }, label = { Text(stringResource(R.string.gm_justified)) })
+                                    FilterChip(selected = cur == GradeMark.UNJUSTIFIED, onClick = {
+                                        onSetGrade(s.id, slot, GradeMark.valueOf(GradeMark.UNJUSTIFIED), GradeMark.UNJUSTIFIED)
+                                    }, label = { Text(stringResource(R.string.gm_unjustified)) })
+                                }
+                            }
+                        }
+                    },
+                    confirmButton = { TextButton(onClick = { absentFor = null }) { Text(stringResource(R.string.ok)) } }
+                )
             }
         }
     }
