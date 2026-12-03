@@ -65,7 +65,8 @@
      "h": "Fonctionnement : intrant → système → extrant",
      "lines": [
       "Intrant : ce qui entre (matière, énergie, information) ; extrant : ce qui sort après traitement.",
-      "Exemple du grille-pain : pain + énergie électrique → éléments chauffants, minuterie → pain grillé."
+      "Exemple du grille-pain : pain + énergie électrique → éléments chauffants, minuterie → pain grillé.",
+      "Exemple : l’ampoule à incandescence : le filament de tungstène (n° 3) émet de la lumière (extrant) lorsqu’il est parcouru par un courant électrique (intrant)."
      ],
      "fig": {
       "page": 13,
@@ -75,7 +76,7 @@
        0.428,
        0.417
       ],
-      "caption": "L’ampoule à incandescence"
+      "caption": "L’ampoule à incandescence : 1 ampoule (enveloppe de verre), 2 gaz inerte, 3 filament de tungstène, 4 et 5 fils conducteurs, 6 support en verre, 7 contact électrique, 8 culot de métal, 9 isolant, 10 plot central"
      }
     },
     {
@@ -269,7 +270,7 @@
        0.853,
        0.609
       ],
-      "caption": "Familles de matériaux"
+      "caption": "Des matériaux : bois, fer, aluminium, or, céramique, argent, alliage"
      }
     },
     {
@@ -284,11 +285,11 @@
        "Composites"
       ],
       [
-       "Masse volumique",
+       "Masse volumique / densité",
        "élevée (cuivre, acier)",
        "moyenne à élevée (verre, béton)",
        "faible (bois, plastique)",
-       "variable"
+       "variable (dépend des composants)"
       ],
       [
        "Résistance mécanique",
@@ -301,27 +302,41 @@
        "Conductivité thermique",
        "très bonne (cuivre, alu)",
        "faible à moyenne (isolants)",
-       "faible",
-       "variable"
+       "faible (bois, plastique)",
+       "variable (souvent isolants)"
       ],
       [
        "Conductivité électrique",
        "très bonne (cuivre, or)",
        "très faible",
        "très faible",
-       "faible"
+       "faible (sauf si matrice conductrice)"
       ],
       [
-       "Transparence",
-       "opaques",
+       "Transparence / opacité",
+       "opaques (sauf métaux fins)",
        "certains transparents (verre)",
        "majoritairement opaques",
        "souvent opaques"
+      ],
+      [
+       "Perméabilité (eau/air)",
+       "imperméables",
+       "imperméables",
+       "perméables (bois, tissu)",
+       "généralement imperméables"
+      ],
+      [
+       "Résistance à la corrosion",
+       "moyenne à faible (oxydation)",
+       "excellente",
+       "moyenne",
+       "bonne à excellente"
       ]
      ]
     },
     {
-     "h": "À retenir",
+     "h": "Remarques",
      "lines": [
       "Métaux : solides et conducteurs, mais à protéger de la corrosion.",
       "Céramiques : dures, résistantes à la chaleur et à la corrosion, mais cassantes et isolantes.",
@@ -399,7 +414,9 @@
      "lines": [
       "Elle préserve les utilisateurs, les équipements et les structures contre les surtensions, les courts-circuits, la chaleur, l’humidité ou les chocs.",
       "Fusible : interrompt le courant en cas de surcharge ; disjoncteur : coupe automatiquement le courant en cas d’anomalie.",
-      "Mise à la masse : dévie le courant vers la terre ; paratonnerre : protège contre la foudre."
+      "Mise à la masse : dévie le courant vers la terre ; paratonnerre : protège contre la foudre.",
+      "Caractéristiques électriques : tension maximale, intensité maximale, temps de réaction.",
+      "Exemples : disjoncteur dans le tableau électrique de la maison ; fusible dans une prise de voiture ; masse dans les appareils électroménagers ; paratonnerre sur le toit des bâtiments."
      ],
      "fig": {
       "page": 29,
@@ -409,7 +426,7 @@
        0.762,
        0.242
       ],
-      "caption": "Symboles du fusible et du disjoncteur"
+      "caption": "Symbole d’un fusible (à gauche) et symbole d’un disjoncteur (à droite)"
      }
     },
     {
@@ -424,9 +441,10 @@
     {
      "h": "Fonction de réception",
      "lines": [
+      "La réception consiste à capter, détecter ou collecter des signaux, des informations ou des formes d’énergie : c’est le processus inverse de l’émission.",
       "Elle permet à un objet de recevoir, transformer ou utiliser une énergie pour produire un effet utile.",
       "Ampoule : électricité → lumière ; fer à repasser : électricité → chaleur ; séchoir : chaleur et mouvement d’air.",
-      "Récepteurs : cellules photovoltaïques, moteurs, résistances, radiateurs."
+      "Types de récepteurs : énergie lumineuse : cellules photovoltaïques ; énergie électrique : moteurs, résistances ; énergie thermique : radiateurs, plaques chauffantes."
      ],
      "fig": {
       "page": 27,
@@ -436,14 +454,14 @@
        0.879,
        0.465
       ],
-      "caption": "Protection et réception"
+      "caption": "Fonction protection et fonction réception"
      }
     },
     {
      "h": "Capteurs et domotique",
      "lines": [
-      "Capteurs de température, de mouvement, de luminosité.",
-      "Capteurs d’ouverture, alarmes, détecteurs de fumée."
+      "Capteur de température : détecte les variations de chaleur ; capteur de mouvement : détecte une présence ; capteur de luminosité : ajuste l’éclairage selon la lumière ambiante.",
+      "Domotique : capteurs d’ouverture (déclenchent une alarme ou un éclairage), alarmes (alertent en cas d’intrusion), détecteurs de fumée (préviennent en cas d’incendie)."
      ]
     },
     {
@@ -508,7 +526,7 @@
      "h": "L’entreprise",
      "lines": [
       "Une organisation qui produit des biens ou des services pour les vendre afin de réaliser un profit.",
-      "Selon la taille : micro-entreprise, PME, grande entreprise. Selon le statut : privée, publique, coopérative.",
+      "Selon la taille : micro-entreprise, petites et moyennes entreprises (PME), grande entreprise. Selon le statut : privée, publique, coopérative.",
       "Rôle : créer des emplois, produire des richesses (PIB), payer des impôts, innover."
      ]
     },
@@ -536,6 +554,12 @@
        "fournit des services",
        "commerce, éducation, santé"
       ]
+     ]
+    },
+    {
+     "h": "Technologies par secteur",
+     "lines": [
+      "Chaque secteur utilise des outils ou des machines adaptés : les technologies font gagner du temps, améliorent la qualité, réduisent les efforts et remplacent parfois l’homme."
      ],
      "fig": {
       "page": 33,
@@ -545,22 +569,81 @@
        0.793,
        0.409
       ],
-      "caption": "La technologie dans l’agriculture"
-     }
-    },
-    {
-     "h": "Technologies par secteur",
-     "lines": [
-      "Primaire : tracteurs, drones agricoles, GPS, sonars, foreuses.",
-      "Secondaire : robots industriels, chaînes automatisées, machines d’emballage, découpe laser.",
-      "Tertiaire : caisse automatique, code-barres, scanner, IRM, tableau interactif."
+      "caption": "Les technologies dans le secteur primaire : tracteur, drone, capteurs"
+     },
+     "table": [
+      [
+       "Secteur",
+       "Domaine",
+       "Technologie utilisée"
+      ],
+      [
+       "Primaire",
+       "Agriculture",
+       "tracteur, drones agricoles, GPS, capteurs de sol"
+      ],
+      [
+       "Primaire",
+       "Pêche",
+       "sonar, chalutiers, filets automatisés"
+      ],
+      [
+       "Primaire",
+       "Forêt / bois",
+       "scies mécaniques, GPS forestier"
+      ],
+      [
+       "Primaire",
+       "Mine",
+       "foreuses, machines d’extraction télécommandées"
+      ],
+      [
+       "Secondaire",
+       "Automobile",
+       "robots industriels, chaînes automatisées"
+      ],
+      [
+       "Secondaire",
+       "Agroalimentaire",
+       "machines d’emballage, pasteurisateurs"
+      ],
+      [
+       "Secondaire",
+       "Bâtiment",
+       "bétonnières automatiques, grues téléguidées"
+      ],
+      [
+       "Secondaire",
+       "Textile",
+       "machines à tisser numériques, découpe laser"
+      ],
+      [
+       "Tertiaire",
+       "Commerce",
+       "caisse automatique, code-barres, gestion de stock informatisée"
+      ],
+      [
+       "Tertiaire",
+       "Santé",
+       "scanner, IRM, robots chirurgicaux"
+      ],
+      [
+       "Tertiaire",
+       "Éducation",
+       "tableau interactif, ordinateur, plateforme d’apprentissage"
+      ],
+      [
+       "Tertiaire",
+       "Transport",
+       "GPS, billetterie numérique, véhicules connectés"
+      ]
      ]
     },
     {
      "h": "Impact des technologies",
      "lines": [
-      "Gain de temps et de productivité ; travail moins pénible.",
-      "Nouveaux métiers ; besoin de se former."
+      "Gain de temps et de productivité ; réduction de la pénibilité du travail.",
+      "Apparition de nouveaux métiers ; nécessité de se former pour s’adapter aux nouvelles compétences."
      ]
     },
     {
@@ -639,11 +722,11 @@
       ],
       [
        "Biodiversité",
-       "préserver toutes les formes de vie"
+       "préserver toutes les formes de vie (plantes, animaux, écosystèmes)"
       ],
       [
        "Économie circulaire",
-       "réduire les déchets, recycler, réutiliser"
+       "réduire les déchets, recycler, réutiliser les matériaux"
       ],
       [
        "Énergie renouvelable",
@@ -651,11 +734,11 @@
       ],
       [
        "Réduction des émissions",
-       "lutter contre le réchauffement climatique"
+       "lutter contre le réchauffement climatique (CO₂, gaz à effet de serre)"
       ],
       [
        "Responsabilité sociale",
-       "droits des travailleurs, éducation, santé"
+       "protéger les droits des travailleurs, favoriser l’éducation et la santé"
       ]
      ],
      "fig": {
@@ -673,7 +756,8 @@
      "h": "Actions durables",
      "lines": [
       "Installer des panneaux solaires ; utiliser le vélo ou les transports en commun.",
-      "Acheter local ; trier ses déchets ; protéger les espèces menacées."
+      "Acheter des produits locaux ou bio ; trier ses déchets, composter.",
+      "Participer à des nettoyages de plages ou de forêts ; protéger les espèces menacées."
      ]
     },
     {
@@ -752,7 +836,7 @@
     {
      "h": "Les gaz à effet de serre",
      "lines": [
-      "Ils piègent la chaleur dans l’atmosphère comme une couverture ; trop de GES provoque un réchauffement."
+      "Ils piègent la chaleur dans l’atmosphère comme une couverture. Un effet de serre naturel est normal, mais trop de GES provoque un réchauffement."
      ],
      "table": [
       [
@@ -765,7 +849,7 @@
       ],
       [
        "Méthane (CH₄)",
-       "élevage, décharges"
+       "agriculture (bétail), décharges"
       ],
       [
        "Protoxyde d’azote (N₂O)",
@@ -773,7 +857,7 @@
       ],
       [
        "Vapeur d’eau",
-       "naturelle"
+       "naturelle, mais influencée par les autres GES"
       ]
      ]
     },
@@ -786,12 +870,12 @@
        "Impact"
       ],
       [
-       "Transports",
+       "Transports (voiture, avion…)",
        "émissions de CO₂"
       ],
       [
        "Industrie",
-       "énergie fossile, rejets de gaz"
+       "consommation d’énergie fossile, rejets de gaz"
       ],
       [
        "Agriculture intensive",
@@ -800,6 +884,10 @@
       [
        "Déforestation",
        "moins d’arbres pour absorber le CO₂"
+      ],
+      [
+       "Chauffage, électricité",
+       "selon la source : le charbon est très polluant"
       ]
      ],
      "fig": {
@@ -810,8 +898,15 @@
        0.9,
        0.692
       ],
-      "caption": "Industrie, transport, déforestation"
+      "caption": "Des causes humaines : industrie, transport, élevage, déforestation"
      }
+    },
+    {
+     "h": "Pourquoi faut-il agir ?",
+     "lines": [
+      "Le climat affecte l’eau, la nourriture, la santé et les habitats.",
+      "Plus on émet de GES, plus la température augmente : changer nos comportements permet de réduire l’effet de serre."
+     ]
     },
     {
      "h": "Application 1",
@@ -875,30 +970,31 @@
     {
      "h": "Conséquences principales",
      "lines": [
-      "Hausse des températures : vagues de chaleur, sécheresses.",
-      "Fonte des glaciers et des calottes polaires ; élévation du niveau de la mer : inondation des côtes.",
-      "Événements extrêmes : ouragans, inondations, incendies.",
-      "Perturbation des écosystèmes : migrations d’animaux, disparition d’espèces.",
-      "Conséquences humaines : moins d’eau et de nourriture, risques pour la santé, migrations climatiques."
+      "Hausse des températures : plus de 1 °C depuis l’ère industrielle ; vagues de chaleur, sécheresses.",
+      "Fonte des glaciers et des calottes polaires ; élévation du niveau de la mer (environ 3 mm par an) : inondation des côtes, submersion de certaines îles.",
+      "Événements extrêmes plus fréquents et plus puissants : ouragans, inondations, incendies de forêt.",
+      "Déforestation aggravée : incendies naturels et coupe des forêts pour le bois et l’agriculture.",
+      "Perturbation des écosystèmes : migrations d’animaux, disparition d’espèces (coraux, ours polaires), déséquilibre des chaînes alimentaires.",
+      "Conséquences humaines : moins d’eau et de nourriture, risques pour la santé (maladies respiratoires, coups de chaleur), migrations climatiques."
      ],
      "fig": {
       "page": 47,
       "rect": [
-       0.186,
-       0.392,
-       0.497,
-       0.608
+       0.18,
+       0.15,
+       0.82,
+       0.605
       ],
-      "caption": "Fonte des glaces"
+      "caption": "Forêt et forêt coupée (déforestation) ; montée des eaux et fonte des glaces"
      }
     },
     {
      "h": "Limiter le changement climatique",
      "lines": [
-      "Transition énergétique : passer des énergies polluantes aux énergies renouvelables.",
-      "Réduire les GES : transports en commun, vélo, isolation des bâtiments, agriculture durable.",
-      "Protéger les écosystèmes : lutter contre la déforestation, replanter des arbres.",
-      "Consommer moins : réparer, recycler, acheter local, éviter le plastique."
+      "Transition énergétique : passer des énergies polluantes (charbon, pétrole, gaz) aux énergies renouvelables (solaire, éolienne, hydraulique, biomasse) pour réduire le CO₂ et moins gaspiller.",
+      "Réduire les GES : transports en commun, vélo, marche, isolation des bâtiments, moins de viande (élevage = méthane), agriculture durable.",
+      "Protéger les écosystèmes (forêts, zones humides, océans absorbent le CO₂) : lutter contre la déforestation, replanter des arbres, créer des réserves naturelles.",
+      "Consommer moins (moins consommer = moins produire = moins polluer) : réparer, recycler, acheter local et de saison, réduire le gaspillage, éviter le plastique."
      ]
     },
     {
@@ -981,22 +1077,26 @@
       [
        "Énergie",
        "Source",
-       "Fonctionnement"
+       "Fonctionnement",
+       "Avantages"
       ],
       [
        "Éolienne",
        "le vent",
-       "le vent fait tourner les pales qui entraînent un générateur"
+       "le vent fait tourner les pales qui entraînent un générateur",
+       "ne pollue pas ; ressource gratuite et disponible"
       ],
       [
        "Hydraulique",
-       "l’eau",
-       "l’eau en mouvement fait tourner des turbines (barrage)"
+       "l’eau (rivières, barrages, chutes)",
+       "l’eau en mouvement fait tourner des turbines (barrage)",
+       "énergie continue et stable"
       ],
       [
        "Solaire",
        "le soleil",
-       "photovoltaïque : lumière → électricité ; thermique : chauffe l’eau"
+       "photovoltaïque : la lumière est transformée en électricité par des panneaux ; thermique : le soleil chauffe l’eau à l’aide de capteurs",
+       "aucune pollution ; accessible partout où le soleil brille"
       ]
      ],
      "fig": {
@@ -1007,15 +1107,16 @@
        0.88,
        0.779
       ],
-      "caption": "Énergies renouvelables"
+      "caption": "Énergies renouvelables et non renouvelables : sources, technologies et applications"
      }
     },
     {
      "h": "Caractéristiques",
      "lines": [
-      "Durabilité : elles ne s’épuisent pas.",
-      "Presque pas de gaz à effet de serre.",
-      "Diversité des ressources ; technologies en progrès."
+      "Durabilité : elles ne s’épuisent pas et peuvent être utilisées pendant des siècles.",
+      "Réduction de l’empreinte carbone : presque pas de gaz à effet de serre (contrairement au charbon).",
+      "Diversité des ressources : soleil, eau, vent.",
+      "Technologies innovantes : panneaux plus efficaces, éoliennes offshore, batteries solaires."
      ]
     },
     {

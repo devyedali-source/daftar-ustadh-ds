@@ -749,19 +749,22 @@
       "Un dipôle est un élément électrique qui possède deux bornes."
      ],
      "fig": {
-      "page": 20,
+      "page": 19,
       "rect": [
-       0.133,
-       0.138,
-       0.591,
-       0.32
+       0.415,
+       0.725,
+       0.925,
+       0.838
       ],
-      "caption": "Circuit : piles, interrupteur, lampe"
+      "caption": "Circuit fermé : montage et schéma normalisé"
      }
     },
     {
      "h": "Symboles normalisés",
-     "lines": [],
+     "lines": [
+      "Pour schématiser un montage, chaque dipôle est représenté par son symbole normalisé.",
+      "Le schéma est tracé à la règle : sa forme générale est un rectangle ; les symboles sont placés de préférence au milieu des côtés, dans l’ordre de branchement des dipôles."
+     ],
      "table": [
       [
        "Dipôle",
@@ -783,24 +786,51 @@
        "Générateur, pile",
        "Créer le courant"
       ]
-     ]
+     ],
+     "fig": {
+      "page": 18,
+      "rect": [
+       0.12,
+       0.383,
+       0.877,
+       0.71
+      ],
+      "caption": "Symboles normalisés des dipôles"
+     }
     },
     {
      "h": "Conducteurs et isolants",
      "lines": [
       "Conducteur : laisse passer le courant (métaux : fer, aluminium, cuivre).",
-      "Isolant : ne laisse pas passer le courant (plastique, bois, verre).",
-      "Circuit fermé : boucle complète, le courant circule ; circuit ouvert : le passage est interrompu."
+      "Isolant : ne laisse pas passer le courant (plastique, bois, verre)."
      ],
      "fig": {
       "page": 19,
       "rect": [
        0.609,
-       0.108,
+       0.113,
        0.92,
        0.264
       ],
       "caption": "Test de conducteurs et d’isolants"
+     }
+    },
+    {
+     "h": "Circuit fermé et circuit ouvert",
+     "lines": [
+      "Circuit fermé : boucle complète, le courant circule.",
+      "Circuit ouvert : le passage du courant est interrompu (interrupteur ouvert, fil coupé ou composant défectueux).",
+      "Un isolant placé dans la boucle a le même effet qu’un interrupteur ouvert."
+     ],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.133,
+       0.138,
+       0.87,
+       0.318
+      ],
+      "caption": "Circuit ouvert : montage et schéma normalisé"
      }
     },
     {
@@ -894,9 +924,8 @@
      "h": "Circuit en dérivation",
      "lines": [
       "Les dipôles sont placés dans des branches indépendantes reliées au générateur.",
-      "Branche principale (avec le générateur) et branches dérivées ; un nœud relie plusieurs branches.",
-      "Chaque lampe brille comme si elle était seule ; si une branche est ouverte, les autres fonctionnent.",
-      "C’est le montage des installations domestiques."
+      "Branche principale : celle qui contient le générateur ; les autres sont les branches dérivées.",
+      "Nœud : point de jonction commun à plusieurs branches."
      ],
      "fig": {
       "page": 21,
@@ -907,6 +936,24 @@
        0.851
       ],
       "caption": "Nœuds et branches d’un circuit en dérivation"
+     }
+    },
+    {
+     "h": "Expérience : lampes en dérivation",
+     "lines": [
+      "Chaque lampe brille comme si elle était seule dans le circuit, même si l’on ajoute une troisième branche.",
+      "Si l’on enlève une lampe d’une branche, les lampes des autres branches continuent de fonctionner.",
+      "C’est le montage des installations domestiques."
+     ],
+     "fig": {
+      "page": 22,
+      "rect": [
+       0.14,
+       0.228,
+       0.855,
+       0.45
+      ],
+      "caption": "Lampes en dérivation (fig 1, 2 et 3)"
      }
     },
     {
@@ -978,8 +1025,7 @@
      "h": "Mesure",
      "lines": [
       "L’intensité se mesure avec un ampèremètre (ou un multimètre, bornes COM et A ou mA) branché en série.",
-      "Unité : l’ampère (A) ; 1 A = 1000 mA.",
-      "Sens conventionnel : de la borne + vers la borne − à l’extérieur du générateur."
+      "Unité : l’ampère (A) ; 1 A = 1000 mA."
      ],
      "fig": {
       "page": 23,
@@ -990,6 +1036,23 @@
        0.919
       ],
       "caption": "Ampèremètre branché en série"
+     }
+    },
+    {
+     "h": "Sens conventionnel du courant",
+     "lines": [
+      "Par convention, le courant circule de la borne + vers la borne − à l’extérieur du générateur.",
+      "On l’indique sur le schéma par une flèche."
+     ],
+     "fig": {
+      "page": 23,
+      "rect": [
+       0.73,
+       0.355,
+       0.925,
+       0.462
+      ],
+      "caption": "Sens conventionnel du courant"
      }
     },
     {
@@ -1088,10 +1151,26 @@
      ]
     },
     {
-     "h": "Court-circuit et effet thermique",
+     "h": "Court-circuit",
      "lines": [
-      "Un dipôle est court-circuité si ses deux bornes sont reliées par un bon conducteur : il ne fonctionne plus et les autres lampes risquent de griller.",
-      "Effet thermique : un courant élevé échauffe les conducteurs (la laine de fer brûle).",
+      "Un dipôle est court-circuité si ses deux bornes sont reliées par un bon conducteur.",
+      "Dans un circuit en série, la lampe court-circuitée s’éteint (le courant passe par le fil) et les autres brillent plus fort : elles risquent de griller."
+     ],
+     "fig": {
+      "page": 25,
+      "rect": [
+       0.673,
+       0.053,
+       0.925,
+       0.28
+      ],
+      "caption": "Court-circuit de la lampe L2 (fig a et b)"
+     }
+    },
+    {
+     "h": "Effet thermique",
+     "lines": [
+      "Effet thermique : un courant assez élevé échauffe les conducteurs (la laine de fer brûle).",
       "Applications : fer à repasser, grille-pain, chauffe-eau, radiateurs, sèche-cheveux."
      ],
      "fig": {
@@ -1166,24 +1245,27 @@
     {
      "h": "Définition et mesure",
      "lines": [
-      "La tension électrique mesure ce qui pousse les électrons à se déplacer dans un circuit.",
-      "Elle se mesure avec un voltmètre (bornes COM et V) branché en dérivation aux bornes du dipôle.",
+      "La tension électrique est une grandeur qui mesure la force qui pousse les électrons à se déplacer dans un circuit ; on la note U.",
+      "Elle se mesure avec un voltmètre (bornes COM et V) branché en dérivation aux bornes du dipôle ; la borne V (+) est reliée à la borne du dipôle où arrive le courant.",
       "Unité : le volt (V) ; 1 mV = 0,001 V ; 1 kV = 1000 V."
      ],
      "fig": {
       "page": 26,
       "rect": [
-       0.376,
-       0.88,
-       0.531,
-       0.948
+       0.41,
+       0.375,
+       0.935,
+       0.605
       ],
-      "caption": "Voltmètre aux bornes d’un dipôle"
+      "caption": "Mesure de la tension aux bornes de dipôles isolés (fig 1)"
      }
     },
     {
      "h": "Dipôles isolés",
-     "lines": [],
+     "lines": [
+      "Un dipôle isolé n’est pas branché dans un circuit.",
+      "Il existe une tension aux bornes d’un générateur (pile) isolé ; il n’y a pas de tension aux bornes d’un récepteur isolé (lampe, moteur, fil)."
+     ],
      "table": [
       [
        "Dipôle isolé",
@@ -1205,7 +1287,17 @@
        "Fil de connexion",
        "0 V"
       ]
-     ]
+     ],
+     "fig": {
+      "page": 26,
+      "rect": [
+       0.12,
+       0.655,
+       0.88,
+       0.948
+      ],
+      "caption": "Schémas de mesure et tensions mesurées"
+     }
     },
     {
      "h": "Application 1",
@@ -1563,12 +1655,12 @@
      "fig": {
       "page": 38,
       "rect": [
-       0.605,
+       0.6,
        0.11,
-       0.917,
-       0.241
+       0.93,
+       0.52
       ],
-      "caption": "Le pied exerce une force sur le ballon"
+      "caption": "Mettre en mouvement, modifier le mouvement, déformer"
      }
     },
     {
@@ -1856,7 +1948,7 @@
       "page": 46,
       "rect": [
        0.115,
-       0.641,
+       0.646,
        0.885,
        0.776
       ],
@@ -2116,7 +2208,7 @@
       "page": 54,
       "rect": [
        0.15,
-       0.046,
+       0.056,
        0.851,
        0.284
       ],

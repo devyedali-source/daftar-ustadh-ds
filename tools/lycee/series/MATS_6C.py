@@ -191,7 +191,7 @@ SERIES["Chapitre 10 : Raisonnement par récurrence et limites de suites"] = [
 ]
 
 SERIES["Chapitre 11 : Rotations, homothéties et applications"] = [
- {"k": "book", "src": "p. 170, ex. 4", "q": "ABC est un triangle ; (d₁) et (d₂) sont les médiatrices de [BC] et [AC], S₁ et S₂ les symétries orthogonales d’axes (d₁) et (d₂).\n1) Quelle est la nature de S₂∘S₁ ?\n2) A′B′C′ est l’image de ABC par S₂∘S₁. Démontrer que A, A′, B, B′, C, C′ sont sur un même cercle.\n3) Quelle est la nature du triangle ABC pour que S₂∘S₁ soit une symétrie centrale ?",
+ {"k": "book", "fig": {"page": 170, "rect": [0.091, 0.42, 0.445, 0.61], "caption": "Triangle ABC et médiatrices (d₁), (d₂)"}, "src": "p. 170, ex. 4", "q": "ABC est un triangle ; (d₁) et (d₂) sont les médiatrices de [BC] et [AC], S₁ et S₂ les symétries orthogonales d’axes (d₁) et (d₂).\n1) Quelle est la nature de S₂∘S₁ ?\n2) A′B′C′ est l’image de ABC par S₂∘S₁. Démontrer que A, A′, B, B′, C, C′ sont sur un même cercle.\n3) Quelle est la nature du triangle ABC pour que S₂∘S₁ soit une symétrie centrale ?",
   "a": "1) Les axes se coupent au centre O du cercle circonscrit : S₂∘S₁ est la rotation de centre O et d’angle 2(d₁ ; d₂).\n2) Une rotation de centre O conserve la distance à O ; comme OA = OB = OC = R, les six points sont sur le cercle de centre O et de rayon R.\n3) Il faut (d₁) ⊥ (d₂), c’est-à-dire (BC) ⊥ (AC) : ABC rectangle en C."},
  {"k": "book", "src": "p. 170, ex. 5", "q": "ABCD est un quadrilatère ; S_A, S_B, S_C sont les symétries centrales de centres A, B, C. Déterminer l’image de D par S_A∘S_B∘S_C.",
   "a": "S_A∘S_B est la translation de vecteur 2BA⃗ ; t∘S_C est la symétrie centrale de centre E tel que CE⃗ = BA⃗ (E est le quatrième sommet du parallélogramme ABCE). L’image de D est D′ = S_E(D), le symétrique de D par rapport à E."},
@@ -259,7 +259,7 @@ SERIES["Chapitre 14 : Échantillonnage et intervalle de fluctuation"] = [
 ]
 
 SERIES["Chapitre 15 : Probabilités"] = [
- {"k": "book", "src": "p. 211, ex. 12", "q": "On jette trois fois une pièce. 1) Nombre de tirages possibles ? 2) Probabilité que le deuxième jet donne « Face » ? 3) On associe 20 points à « Pile » et 10 à « Face » ; X est la somme des points. Loi de X et espérance.",
+ {"k": "book", "fig": {"page": 211, "rect": [0.262, 0.205, 0.495, 0.353], "caption": "Arbre des trois lancers à compléter"}, "src": "p. 211, ex. 12", "q": "On jette trois fois une pièce. 1) Nombre de tirages possibles ? 2) Probabilité que le deuxième jet donne « Face » ? 3) On associe 20 points à « Pile » et 10 à « Face » ; X est la somme des points. Loi de X et espérance.",
   "a": "1) 2³ = 8. 2) 4/8 = 1/2.\n3) X = 30 (FFF) : 1/8 ; X = 40 (deux F) : 3/8 ; X = 50 (un F) : 3/8 ; X = 60 (PPP) : 1/8. E(X) = (30 + 120 + 150 + 60)/8 = 45."},
  {"k": "book", "src": "p. 211, ex. 13", "q": "On jette trois fois une pièce. Avec trois « Pile » ou trois « Face » on gagne 100 UM, sinon on perd 10 UM.\n1) Espérance, variance et écart type du gain.\n2) Même question si l’on ajoute 5 UM aux gains. 3) Si l’on multiplie les gains par 2.",
   "a": "1) P(gain 100) = 2/8 = 1/4, P(−10) = 3/4. E = 25 − 7,5 = 17,5 UM. E(X²) = 2500 + 75 = 2575 ; V = 2575 − 306,25 = 2268,75 ; σ ≈ 47,63.\n2) E(X + 5) = 22,5 ; variance et écart type inchangés.\n3) E(2X) = 35 ; V(2X) = 4V = 9075 ; σ ≈ 95,26."},

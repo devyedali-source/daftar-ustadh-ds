@@ -82,14 +82,14 @@ BOARDS["Chimie – Chapitre II : De l’atome à l’élément chimique"] = [
   "Noyau : nucléons = protons (charge e = 1,6·10⁻¹⁹ C ; m_p = 1,67·10⁻²⁷ kg) et neutrons (charge nulle ; m_n ≈ m_p).",
   "Électrons : charge −e ; m_e = 9,1·10⁻³¹ kg (environ 1 835 fois plus légers qu’un proton).",
   "Nombre de protons = nombre d’électrons (atome neutre)."],
-  "fig": {"page": 32, "rect": [0.12, 0.13, 0.88, 0.36], "caption": "Noyau et nuage électronique de l’atome d’hydrogène"}},
+  "fig": {"page": 32, "rect": [0.13, 0.15, 0.75, 0.305], "caption": "Noyau et nuage électronique de l’atome d’hydrogène"}},
  {"h": "II. Représentation symbolique d’un noyau", "lines": [
   "ᴬ_Z X : Z numéro atomique (nombre de protons) ; A nombre de masse (nombre de nucléons) ; N = A − Z neutrons.",
   "Exemple : ¹⁹₉F : 9 protons, 10 neutrons, 9 électrons."]},
  {"h": "III. Masse et dimensions de l’atome", "lines": [
   "m_atome ≈ A·m_nucléon (la masse des électrons est négligeable) ; ²³₁₁Na : m ≈ 23 × 1,67·10⁻²⁷ ≈ 3,84·10⁻²⁶ kg.",
   "Rayon du noyau ≈ 10⁻¹⁵ m ; rayon de l’atome ≈ 10⁻¹⁰ m : l’atome est 100 000 fois plus grand que son noyau : structure lacunaire."],
-  "fig": {"page": 33, "rect": [0.08, 0.66, 0.88, 0.88], "caption": "Dimensions comparées du noyau et de l’atome"}},
+  "fig": {"page": 33, "rect": [0.12, 0.60, 0.88, 0.80], "caption": "Dimensions comparées du noyau et de l’atome"}},
  {"h": "IV. Élément chimique et isotopes", "lines": [
   "Élément chimique : ensemble des entités ayant le même nombre Z de protons (C, O, S, Fe, Cu, Cl, F…).",
   "Isotopes : atomes de même Z mais de nombres de masse A différents (⁶³Cu et ⁶⁵Cu ; ¹²C, ¹⁴C).",
@@ -194,7 +194,7 @@ BOARDS["Chimie – Chapitre IV : Les ions en solution"] = [
   "Expérience : avec de l’eau distillée, la lampe ne s’allume pas ; après ajout de chlorure de sodium, elle brille : la solution contient des ions.",
   "Solution ionique : contient des cations et des anions dispersés dans l’eau ; elle est électriquement neutre.",
   "Dissolution : NaCl(s) → Na⁺(aq) + Cl⁻(aq) ; CuSO₄(s) → Cu²⁺(aq) + SO₄²⁻(aq)."],
-  "fig": {"page": 64, "rect": [0.05, 0.45, 0.60, 0.66], "caption": "Test de conduction d’une solution"}},
+  "fig": {"page": 64, "rect": [0.10, 0.48, 0.64, 0.62], "caption": "Test de conduction d’une solution"}},
  {"h": "II. Concentrations", "lines": [
   "Concentration massique : C_m = m/V (g·L⁻¹).",
   "Concentration molaire : C = n/V (mol·L⁻¹) ; [X] : concentration effective d’un ion.",
@@ -216,7 +216,7 @@ BOARDS["Chimie – Chapitre IV : Les ions en solution"] = [
   "Cathode (−) : dégagement de H₂, la phénolphtaléine rosit : 2H₂O + 2e⁻ → H₂ + 2OH⁻ (réduction).",
   "Bilan : 2Cl⁻ + 2H₂O → Cl₂ + H₂ + 2OH⁻.",
   "Les anions vont vers l’anode, les cations vers la cathode."],
-  "fig": {"page": 70, "rect": [0.59, 0.54, 0.81, 0.87], "caption": "Électrolyse d’une solution de chlorure de sodium"}},
+  "fig": {"page": 70, "rect": [0.61, 0.53, 0.86, 0.86], "caption": "Électrolyse d’une solution de chlorure de sodium"}},
  {"h": "À retenir", "lines": [
   "C = n/V ; C_m = m/V = C·M.",
   "Tests : soude (Cu²⁺ bleu, Fe²⁺ vert, Fe³⁺ rouille), AgNO₃ (Cl⁻), BaCl₂ (SO₄²⁻).",
@@ -238,12 +238,12 @@ BOARDS["Chimie – Chapitre V : L’eau, le pH et les solutions acides"] = [
   "L’eau pure conduit très faiblement le courant : elle contient quelques ions.",
   "Autoprotolyse : 2H₂O ⇄ H₃O⁺ + OH⁻ (équilibre).",
   "Produit ionique : Ke = [H₃O⁺]·[OH⁻] = 10⁻¹⁴ à 25 °C ; dans l’eau pure [H₃O⁺] = [OH⁻] = 10⁻⁷ mol·L⁻¹."],
-  "fig": {"page": 81, "rect": [0.53, 0.50, 0.85, 0.70], "caption": "L’eau distillée conduit très faiblement le courant"}},
+  "fig": {"page": 81, "rect": [0.54, 0.50, 0.92, 0.70], "caption": "L’eau distillée conduit très faiblement le courant"}},
  {"h": "II. Le pH", "lines": [
   "pH = −log[H₃O⁺] ⇔ [H₃O⁺] = 10⁻ᵖᴴ (pour pH < 7 en solution acide).",
   "Mesure : papier indicateur de pH ou pH-mètre (plus précis).",
   "À 25 °C : acide pH < 7 ; neutre pH = 7 ; basique pH > 7."],
-  "fig": {"page": 83, "rect": [0.03, 0.02, 0.50, 0.29], "caption": "Mesure du pH avec un pH-mètre"}},
+  "fig": {"page": 83, "rect": [0.06, 0.10, 0.75, 0.28], "caption": "Mesure du pH avec un pH-mètre"}},
  {"h": "III. L’acide chlorhydrique", "lines": [
   "Dissolution du chlorure d’hydrogène : HCl + H₂O → H₃O⁺ + Cl⁻ (réaction totale).",
   "Préparation à partir d’un volume de gaz : n = V/V_m ⇒ C = n/V_solution.",
@@ -274,7 +274,8 @@ BOARDS["Chimie – Chapitre V : Solutions basiques, indicateurs et neutralisatio
   "Solide blanc très soluble : NaOH(s) → Na⁺(aq) + OH⁻(aq).",
   "[OH⁻] = [Na⁺] = C ; [H₃O⁺] = Ke/C ⇒ pH = 14 + log C (pH > 7).",
   "Base : espèce capable de capter un ou plusieurs protons H⁺.",
-  "Préparation : peser m = C·V·M de NaOH, dissoudre dans une fiole jaugée et compléter."]},
+  "Préparation : peser m = C·V·M de NaOH, dissoudre dans une fiole jaugée et compléter."],
+  "fig": {"page": 87, "rect": [0.37, 0.32, 0.98, 0.585], "caption": "Préparation d’une solution d’hydroxyde de sodium par dissolution (étapes 1 à 5)"}},
  {"h": "II. Domaines de pH", "lines": [
   "Le pH varie usuellement de 0 à 14 ; à 25 °C : pH < 7 acide ; pH = 7 neutre ; pH > 7 basique."],
   "fig": {"page": 88, "rect": [0.25, 0.53, 0.77, 0.69], "caption": "Échelle de pH : domaines acide et basique"}},

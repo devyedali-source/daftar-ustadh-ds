@@ -62,7 +62,31 @@
       "Pour A et B (B ≠ 0), il existe un unique couple (Q ; R) tel que A = B × Q + R avec deg R < deg B (ou R = 0).",
       "On pose la division comme pour les nombres (division suivant les puissances décroissantes).",
       "Schéma de Horner pour diviser par (x − a)."
-     ]
+     ],
+     "fig": {
+      "page": 9,
+      "rect": [
+       0.573,
+       0.772,
+       0.866,
+       0.895
+      ],
+      "caption": "Division euclidienne de x³ − 4x² + x + 6 par x − 2"
+     }
+    },
+    {
+     "h": "Tableau de Hörner (division par x − 1)",
+     "lines": [],
+     "fig": {
+      "page": 10,
+      "rect": [
+       0.059,
+       0.43,
+       0.503,
+       0.533
+      ],
+      "caption": "Tableau de Hörner (division par x − 1)"
+     }
     },
     {
      "h": "III. Racines et factorisation",
@@ -390,7 +414,17 @@
       "ax + b = 0 (a ≠ 0) : x = −b/a.",
       "ax + b a le signe de a à droite de −b/a et le signe contraire à gauche.",
       "Équations-produits : AB = 0 ⇔ A = 0 ou B = 0 ; inéquations : tableau de signes."
-     ]
+     ],
+     "fig": {
+      "page": 17,
+      "rect": [
+       0.488,
+       0.25,
+       0.89,
+       0.321
+      ],
+      "caption": "Signe de ax + b"
+     }
     },
     {
      "h": "Tableau des cas",
@@ -516,7 +550,17 @@
       "Méthodes : substitution, combinaison (addition), déterminant.",
       "Déterminant D = ab’ − a’b : si D ≠ 0, solution unique x = (cb’ − c’b)/D ; y = (ac’ − a’c)/D.",
       "Si D = 0 : aucune solution ou une infinité (droites parallèles ou confondues)."
-     ]
+     ],
+     "fig": {
+      "page": 18,
+      "rect": [
+       0.075,
+       0.265,
+       0.336,
+       0.357
+      ],
+      "caption": "Interprétation graphique : deux droites sécantes en A"
+     }
     },
     {
      "h": "Interprétation graphique",
@@ -869,7 +913,17 @@
       "Axe x = a : pour tout x tel que 2a − x ∈ D_f, f(2a − x) = f(x).",
       "Centre Ω(a ; b) : pour tout x tel que 2a − x ∈ D_f, f(2a − x) + f(x) = 2b.",
       "Autre méthode : changement de repère X = x − a, Y = y − b ; la nouvelle fonction est paire (axe) ou impaire (centre)."
-     ]
+     ],
+     "fig": {
+      "page": 32,
+      "rect": [
+       0.061,
+       0.135,
+       0.402,
+       0.368
+      ],
+      "caption": "Centre de symétrie A(α ; β) d’une courbe"
+     }
     },
     {
      "h": "À retenir",
@@ -952,7 +1006,17 @@
       "En 0⁺ : 1/x → +∞ ; en 0⁻ : 1/x → −∞.",
       "Polynôme en ±∞ : limite de son monôme de plus haut degré.",
       "Fraction rationnelle en ±∞ : limite du quotient des monômes de plus haut degré."
-     ]
+     ],
+     "fig": {
+      "page": 34,
+      "rect": [
+       0.503,
+       0.243,
+       0.943,
+       0.401
+      ],
+      "caption": "Courbes de x ↦ 1/x et x ↦ 1/x²"
+     }
     },
     {
      "h": "II. Opérations et formes indéterminées",
@@ -977,7 +1041,31 @@
       "lim (x→a) f = ±∞ : asymptote verticale x = a.",
       "lim (x→±∞) f = b : asymptote horizontale y = b.",
       "lim (x→±∞) [f(x) − (ax + b)] = 0 : asymptote oblique y = ax + b."
-     ]
+     ],
+     "fig": {
+      "page": 38,
+      "rect": [
+       0.047,
+       0.048,
+       0.493,
+       0.297
+      ],
+      "caption": "Asymptotes verticales et horizontales"
+     }
+    },
+    {
+     "h": "Branches infinies : démarche",
+     "lines": [],
+     "fig": {
+      "page": 39,
+      "rect": [
+       0.525,
+       0.075,
+       0.938,
+       0.336
+      ],
+      "caption": "Branches infinies : démarche"
+     }
     },
     {
      "h": "À retenir",
@@ -1069,14 +1157,48 @@
       "Si f est continue sur [a ; b], tout réel k compris entre f(a) et f(b) a au moins un antécédent c ∈ [a ; b].",
       "Corollaire : f continue et strictement monotone sur [a ; b] avec f(a) × f(b) < 0 ⇒ l’équation f(x) = 0 a une unique solution dans ]a ; b[.",
       "Dichotomie : on coupe l’intervalle en deux pour encadrer la solution."
-     ]
+     ],
+     "fig": {
+      "page": 45,
+      "rect": [
+       0.082,
+       0.617,
+       0.459,
+       0.803
+      ],
+      "caption": "Théorème des valeurs intermédiaires : f([a ; b])"
+     }
     },
     {
      "h": "III. Bijection",
      "lines": [
       "Si f est continue et strictement monotone sur I, f réalise une bijection de I sur J = f(I).",
       "Sa réciproque f⁻¹ : J → I est continue, de même sens de variation ; les courbes de f et f⁻¹ sont symétriques par rapport à y = x."
-     ]
+     ],
+     "fig": {
+      "page": 45,
+      "rect": [
+       0.503,
+       0.514,
+       0.937,
+       0.711
+      ],
+      "caption": "Fonction injective, surjective, bijective"
+     }
+    },
+    {
+     "h": "Courbes de f et f⁻¹ symétriques par rapport à y = x",
+     "lines": [],
+     "fig": {
+      "page": 46,
+      "rect": [
+       0.055,
+       0.038,
+       0.453,
+       0.229
+      ],
+      "caption": "Courbes de f et f⁻¹ symétriques par rapport à y = x"
+     }
     },
     {
      "h": "À retenir",
@@ -1209,7 +1331,17 @@
       "AG→ = β/(α + β) AB→ ; G est sur la droite (AB).",
       "Si α = β : G est le milieu de [AB] (isobarycentre).",
       "Coordonnées : x_G = (αx_A + βx_B)/(α + β) ; y_G = (αy_A + βy_B)/(α + β)."
-     ]
+     ],
+     "fig": {
+      "page": 51,
+      "rect": [
+       0.067,
+       0.585,
+       0.439,
+       0.634
+      ],
+      "caption": "Barycentre G de deux points A et B"
+     }
     },
     {
      "h": "II. Barycentre de n points",
@@ -1219,7 +1351,17 @@
       "Homogénéité : on peut multiplier tous les coefficients par un même réel non nul.",
       "Associativité : on peut remplacer des points par leur barycentre partiel affecté de la somme de leurs coefficients.",
       "Isobarycentre de ABC : centre de gravité du triangle."
-     ]
+     ],
+     "fig": {
+      "page": 52,
+      "rect": [
+       0.128,
+       0.066,
+       0.413,
+       0.188
+      ],
+      "caption": "Centre de gravité G du triangle ABC"
+     }
     },
     {
      "h": "III. Fonction de Leibniz et lignes de niveau",
@@ -1355,7 +1497,17 @@
       "Si f est dérivable en a, la courbe admet en A(a ; f(a)) une tangente de coefficient directeur f′(a) :",
       "y = f′(a)(x − a) + f(a).",
       "Approximation affine : f(a + h) ≈ f(a) + h f′(a) pour h petit."
-     ]
+     ],
+     "fig": {
+      "page": 59,
+      "rect": [
+       0.733,
+       0.27,
+       0.943,
+       0.447
+      ],
+      "caption": "Tangente (T) à la courbe au point d’abscisse x₀"
+     }
     },
     {
      "h": "III. Dérivabilité à gauche, à droite",
@@ -1365,7 +1517,17 @@
       "Si f′g(a) ≠ f′d(a) : point anguleux, deux demi-tangentes.",
       "Si le taux tend vers ±∞ : demi-tangente verticale.",
       "Dérivable en a ⇒ continue en a (la réciproque est fausse : |x| en 0)."
-     ]
+     ],
+     "fig": {
+      "page": 62,
+      "rect": [
+       0.059,
+       0.046,
+       0.502,
+       0.327
+      ],
+      "caption": "Demi-tangentes de 𝒞g aux points d’abscisses 1 et 5"
+     }
     },
     {
      "h": "À retenir",
@@ -1464,7 +1626,31 @@
       "f′ > 0 sur I (sauf en des points isolés) ⇒ f strictement croissante ; f′ < 0 ⇒ décroissante ; f′ = 0 ⇒ constante.",
       "Si f′ s’annule en a en changeant de signe, f(a) est un extremum local.",
       "Inégalité des accroissements finis : si m ≤ f′ ≤ M sur [a ; b], alors m(b − a) ≤ f(b) − f(a) ≤ M(b − a)."
-     ]
+     ],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.498,
+       0.516,
+       0.887,
+       0.674
+      ],
+      "caption": "Tableau de variation : maximum local 1 et minimum local −3"
+     }
+    },
+    {
+     "h": "Extremums locaux et tangentes horizontales",
+     "lines": [],
+     "fig": {
+      "page": 67,
+      "rect": [
+       0.168,
+       0.289,
+       0.386,
+       0.47
+      ],
+      "caption": "Extremums locaux et tangentes horizontales"
+     }
     },
     {
      "h": "À retenir",
@@ -1731,7 +1917,17 @@
       "Mesure principale : celle qui appartient à ]−π ; π].",
       "Relation de Chasles : (u→ ; v→) + (v→ ; w→) = (u→ ; w→) [2π].",
       "(v→ ; u→) = −(u→ ; v→) ; (−u→ ; v→) = (u→ ; v→) + π ; (ku→ ; k’v→) = (u→ ; v→) si kk’ > 0, + π si kk’ < 0."
-     ]
+     ],
+     "fig": {
+      "page": 79,
+      "rect": [
+       0.334,
+       0.592,
+       0.478,
+       0.676
+      ],
+      "caption": "Angle orienté (u⃗ ; v⃗)"
+     }
     },
     {
      "h": "II. Applications",
@@ -1747,7 +1943,31 @@
       "Angle inscrit : si A, B, M sont sur un cercle de centre O : (OA→ ; OB→) = 2(MA→ ; MB→) [2π].",
       "Angle de la tangente : si (T) est tangente en A : (AT→ ; AB→) = (MA→ ; MB→) [π].",
       "A, B, C, D distincts (non alignés trois à trois) sont cocycliques ⇔ (CA→ ; CB→) = (DA→ ; DB→) [π]."
-     ]
+     ],
+     "fig": {
+      "page": 82,
+      "rect": [
+       0.778,
+       0.339,
+       0.945,
+       0.48
+      ],
+      "caption": "Angle inscrit et angle au centre"
+     }
+    },
+    {
+     "h": "Points cocycliques",
+     "lines": [],
+     "fig": {
+      "page": 81,
+      "rect": [
+       0.343,
+       0.673,
+       0.501,
+       0.781
+      ],
+      "caption": "Points cocycliques"
+     }
     },
     {
      "h": "À retenir",
@@ -1880,7 +2100,17 @@
       "À tout réel x correspond un point M du cercle ; x et x + 2kπ ont le même point image.",
       "cos x = abscisse de M ; sin x = ordonnée de M ; tan x = sin x / cos x (cos x ≠ 0).",
       "cos²x + sin²x = 1 ; −1 ≤ cos x ≤ 1 ; −1 ≤ sin x ≤ 1 ; 1 + tan²x = 1/cos²x."
-     ]
+     ],
+     "fig": {
+      "page": 89,
+      "rect": [
+       0.223,
+       0.126,
+       0.509,
+       0.302
+      ],
+      "caption": "Cercle trigonométrique orienté"
+     }
     },
     {
      "h": "II. Valeurs remarquables",
@@ -1889,7 +2119,17 @@
       "cos : 1 ; √3/2 ; √2/2 ; 1/2 ; 0.",
       "sin : 0 ; 1/2 ; √2/2 ; √3/2 ; 1.",
       "tan : 0 ; √3/3 ; 1 ; √3 ; non défini."
-     ]
+     ],
+     "fig": {
+      "page": 90,
+      "rect": [
+       0.146,
+       0.237,
+       0.392,
+       0.426
+      ],
+      "caption": "Valeurs remarquables de cos et sin"
+     }
     },
     {
      "h": "Valeurs remarquables",
@@ -1936,7 +2176,17 @@
       "cos(π − x) = −cos x ; sin(π − x) = sin x.",
       "cos(π + x) = −cos x ; sin(π + x) = −sin x.",
       "cos(π/2 − x) = sin x ; sin(π/2 − x) = cos x ; cos(π/2 + x) = −sin x ; sin(π/2 + x) = cos x."
-     ]
+     ],
+     "fig": {
+      "page": 90,
+      "rect": [
+       0.09,
+       0.48,
+       0.448,
+       0.84
+      ],
+      "caption": "Angles associés : π − α, π + α, −α, π/2 − α"
+     }
     },
     {
      "h": "Angles associés",
@@ -2054,7 +2304,17 @@
       "cos(a + b) = cos a cos b − sin a sin b ; cos(a − b) = cos a cos b + sin a sin b.",
       "sin(a + b) = sin a cos b + cos a sin b ; sin(a − b) = sin a cos b − cos a sin b.",
       "tan(a + b) = (tan a + tan b)/(1 − tan a tan b)."
-     ]
+     ],
+     "fig": {
+      "page": 90,
+      "rect": [
+       0.536,
+       0.536,
+       0.926,
+       0.799
+      ],
+      "caption": "Points M(a) et N(b) du cercle trigonométrique"
+     }
     },
     {
      "h": "Formules",
@@ -2101,7 +2361,17 @@
       "sin x = sin a ⇔ x = a + 2kπ ou x = π − a + 2kπ.",
       "tan x = tan a ⇔ x = a + kπ.",
       "Inéquations : on lit les solutions sur le cercle trigonométrique."
-     ]
+     ],
+     "fig": {
+      "page": 97,
+      "rect": [
+       0.739,
+       0.765,
+       0.951,
+       0.925
+      ],
+      "caption": "Solutions d’une équation trigonométrique sur le cercle"
+     }
     },
     {
      "h": "À retenir",
@@ -2235,7 +2505,17 @@
       "Projection : AB→ · AC→ = AB→ · AH→ où H est le projeté orthogonal de C sur (AB).",
       "Repère orthonormé : u→(x ; y) · v→(x’ ; y’) = xx’ + yy’ ; ‖u→‖² = x² + y².",
       "u→ ⊥ v→ ⇔ u→ · v→ = 0."
-     ]
+     ],
+     "fig": {
+      "page": 102,
+      "rect": [
+       0.296,
+       0.116,
+       0.502,
+       0.245
+      ],
+      "caption": "Projection orthogonale et produit scalaire"
+     }
     },
     {
      "h": "II. Propriétés",
@@ -2250,7 +2530,17 @@
       "Al-Kashi : a² = b² + c² − 2bc cos Â.",
       "Médiane : AB² + AC² = 2AI² + BC²/2 (I milieu de [BC]).",
       "Aire : S = (1/2) bc sin Â ; loi des sinus : a/sin Â = b/sin B̂ = c/sin Ĉ = 2R."
-     ]
+     ],
+     "fig": {
+      "page": 103,
+      "rect": [
+       0.552,
+       0.748,
+       0.909,
+       0.886
+      ],
+      "caption": "Triangle rectangle et hauteur"
+     }
     },
     {
      "h": "IV. Droites et cercles",
@@ -2395,7 +2685,31 @@
       "4) Points particuliers : intersections avec les axes, tangentes remarquables, centre ou axe de symétrie.",
       "5) Position de la courbe par rapport aux asymptotes : signe de f(x) − (ax + b).",
       "6) Tracé : asymptotes, tangentes, points, puis la courbe."
-     ]
+     ],
+     "fig": {
+      "page": 114,
+      "rect": [
+       0.057,
+       0.764,
+       0.484,
+       0.867
+      ],
+      "caption": "Tableau de variation d’une fonction polynôme"
+     }
+    },
+    {
+     "h": "Courbe correspondante",
+     "lines": [],
+     "fig": {
+      "page": 114,
+      "rect": [
+       0.518,
+       0.042,
+       0.892,
+       0.306
+      ],
+      "caption": "Courbe correspondante"
+     }
     },
     {
      "h": "II. Courbes déduites",
@@ -2403,14 +2717,76 @@
       "y = f(x) + b : translation de vecteur b j→ ; y = f(x − a) : translation de vecteur a i→.",
       "y = −f(x) : symétrie par rapport à (Ox) ; y = f(−x) : symétrie par rapport à (Oy).",
       "y = |f(x)| : on garde la partie au-dessus de (Ox) et on symétrise la partie au-dessous."
-     ]
+     ],
+     "fig": {
+      "page": 115,
+      "rect": [
+       0.639,
+       0.431,
+       0.834,
+       0.624
+      ],
+      "caption": "Courbe de |f| déduite de celle de f"
+     }
+    },
+    {
+     "h": "Courbe de x ↦ f(x + a) + b : translation",
+     "lines": [],
+     "fig": {
+      "page": 116,
+      "rect": [
+       0.058,
+       0.288,
+       0.344,
+       0.483
+      ],
+      "caption": "Courbe de x ↦ f(x + a) + b : translation"
+     }
     },
     {
      "h": "III. Fonctions trigonométriques",
      "lines": [
       "Si f est périodique de période T, on l’étudie sur un intervalle de longueur T puis on translate.",
       "Ex : f(x) = sin 2x : période π ; impaire ⇒ étude sur [0 ; π/2]."
-     ]
+     ],
+     "fig": {
+      "page": 123,
+      "rect": [
+       0.064,
+       0.538,
+       0.494,
+       0.624
+      ],
+      "caption": "Tableau de variation de sin sur [0 ; π]"
+     }
+    },
+    {
+     "h": "Courbe de la fonction sinus",
+     "lines": [],
+     "fig": {
+      "page": 123,
+      "rect": [
+       0.064,
+       0.643,
+       0.503,
+       0.87
+      ],
+      "caption": "Courbe de la fonction sinus"
+     }
+    },
+    {
+     "h": "Courbe de la fonction tangente",
+     "lines": [],
+     "fig": {
+      "page": 124,
+      "rect": [
+       0.056,
+       0.057,
+       0.475,
+       0.275
+      ],
+      "caption": "Courbe de la fonction tangente"
+     }
     },
     {
      "h": "À retenir",
@@ -2543,7 +2919,31 @@
       "Définition explicite : uₙ = f(n) ; par récurrence : u₀ donné et uₙ₊₁ = f(uₙ).",
       "Croissante : uₙ₊₁ − uₙ ≥ 0 ; décroissante : uₙ₊₁ − uₙ ≤ 0 (ou comparer uₙ₊₁/uₙ à 1 si uₙ > 0).",
       "Majorée, minorée, bornée comme pour les fonctions."
-     ]
+     ],
+     "fig": {
+      "page": 131,
+      "rect": [
+       0.514,
+       0.231,
+       0.733,
+       0.432
+      ],
+      "caption": "Représentation d’une suite uₙ = f(n)"
+     }
+    },
+    {
+     "h": "Représentation d’une suite récurrente uₙ₊₁ = f(uₙ)",
+     "lines": [],
+     "fig": {
+      "page": 132,
+      "rect": [
+       0.058,
+       0.052,
+       0.363,
+       0.248
+      ],
+      "caption": "Représentation d’une suite récurrente uₙ₊₁ = f(uₙ)"
+     }
     },
     {
      "h": "II. Suite arithmétique",
@@ -2679,7 +3079,17 @@
       "Si uₙ = f(n) et lim (x→+∞) f = L, alors lim uₙ = L.",
       "qⁿ : → 0 si −1 < q < 1 ; → +∞ si q > 1 ; = 1 si q = 1 ; pas de limite si q ≤ −1.",
       "Théorèmes de comparaison et des gendarmes comme pour les fonctions."
-     ]
+     ],
+     "fig": {
+      "page": 149,
+      "rect": [
+       0.655,
+       0.492,
+       0.977,
+       0.685
+      ],
+      "caption": "Suite récurrente convergente vers le point fixe"
+     }
     },
     {
      "h": "III. Suites monotones et adjacentes",
@@ -2841,7 +3251,17 @@
       "t_u→ : MM’→ = u→.",
       "f est une translation ⇔ pour tous M, N : M’N’→ = MN→.",
       "t_u→ ∘ t_v→ = t_(u→ + v→) (commutative) ; réciproque de t_u→ : t_−u→."
-     ]
+     ],
+     "fig": {
+      "page": 160,
+      "rect": [
+       0.546,
+       0.486,
+       0.92,
+       0.687
+      ],
+      "caption": "Translation de vecteur u⃗ + v⃗"
+     }
     },
     {
      "h": "III. Symétries",
@@ -2850,7 +3270,17 @@
       "Réflexion s_Δ : Δ est la médiatrice de [MM’] (M ∉ Δ) ; s_Δ ∘ s_Δ = Id.",
       "s_Δ’ ∘ s_Δ : si Δ // Δ’, translation de vecteur 2u→ (u→ : vecteur de Δ vers Δ’, orthogonal) ; si Δ et Δ’ se coupent en O, rotation de centre O et d’angle 2(Δ ; Δ’).",
       "s_B ∘ s_A = translation de vecteur 2AB→."
-     ]
+     ],
+     "fig": {
+      "page": 161,
+      "rect": [
+       0.167,
+       0.51,
+       0.373,
+       0.651
+      ],
+      "caption": "Symétrie orthogonale d’axe Δ"
+     }
     },
     {
      "h": "À retenir",
@@ -2933,7 +3363,17 @@
       "C’est une isométrie ; elle conserve les angles orientés.",
       "Pour M, N d’images M’, N’ : M’N’ = MN et (MN→ ; M’N’→) = θ.",
       "Composée de deux rotations de même centre : rotation d’angle θ + θ’ ; réciproque : angle −θ."
-     ]
+     ],
+     "fig": {
+      "page": 163,
+      "rect": [
+       0.127,
+       0.662,
+       0.411,
+       0.857
+      ],
+      "caption": "Rotation : composée de deux symétries d’axes sécants"
+     }
     },
     {
      "h": "Comparaison",
@@ -3101,7 +3541,17 @@
       "u→ et v→ colinéaires ⇔ v→ = ku→.",
       "Trois vecteurs sont coplanaires si l’un s’écrit comme combinaison des deux autres : w→ = au→ + bv→.",
       "Plan défini par un point A et deux vecteurs non colinéaires u→, v→ : M ∈ P ⇔ AM→ = au→ + bv→."
-     ]
+     ],
+     "fig": {
+      "page": 172,
+      "rect": [
+       0.533,
+       0.121,
+       0.861,
+       0.314
+      ],
+      "caption": "Vecteurs de l’espace"
+     }
     },
     {
      "h": "II. Repère et coordonnées",
@@ -3110,7 +3560,17 @@
       "AB→(x_B − x_A ; y_B − y_A ; z_B − z_A) ; milieu : moyenne des coordonnées.",
       "En repère orthonormé : AB = √((x_B − x_A)² + (y_B − y_A)² + (z_B − z_A)²).",
       "u→ · v→ = xx’ + yy’ + zz’ ; u→ ⊥ v→ ⇔ u→ · v→ = 0."
-     ]
+     ],
+     "fig": {
+      "page": 174,
+      "rect": [
+       0.567,
+       0.518,
+       0.841,
+       0.723
+      ],
+      "caption": "Coordonnées d’un point dans un repère de l’espace"
+     }
     },
     {
      "h": "III. Droites et plans",
@@ -3118,7 +3578,17 @@
       "Droite passant par A(x₀ ; y₀ ; z₀) de vecteur u→(a ; b ; c) : x = x₀ + at ; y = y₀ + bt ; z = z₀ + ct (t ∈ ℝ).",
       "Plan de vecteur normal n→(a ; b ; c) : ax + by + cz + d = 0.",
       "Positions relatives : droites parallèles, sécantes ou non coplanaires ; droite et plan parallèles ou sécants."
-     ]
+     ],
+     "fig": {
+      "page": 181,
+      "rect": [
+       0.452,
+       0.545,
+       0.867,
+       0.658
+      ],
+      "caption": "Positions relatives de deux droites de l’espace"
+     }
     },
     {
      "h": "À retenir",
@@ -3245,7 +3715,17 @@
       "card(A ∪ B) = card A + card B − card(A ∩ B).",
       "card(Ā) = card E − card A.",
       "Produit cartésien : card(A × B) = card A × card B (principe multiplicatif)."
-     ]
+     ],
+     "fig": {
+      "page": 192,
+      "rect": [
+       0.577,
+       0.264,
+       0.873,
+       0.402
+      ],
+      "caption": "Diagramme de Venn"
+     }
     },
     {
      "h": "II. Listes et arrangements",
@@ -3262,7 +3742,17 @@
       "Cₙᵖ = Cₙⁿ⁻ᵖ ; Cₙᵖ + Cₙᵖ⁺¹ = Cₙ₊₁ᵖ⁺¹ (triangle de Pascal).",
       "Nombre de parties d’un ensemble à n éléments : 2ⁿ.",
       "Binôme de Newton : (a + b)ⁿ = Σ Cₙᵏ aⁿ⁻ᵏ bᵏ."
-     ]
+     ],
+     "fig": {
+      "page": 198,
+      "rect": [
+       0.066,
+       0.055,
+       0.465,
+       0.426
+      ],
+      "caption": "Triangle de Pascal"
+     }
     },
     {
      "h": "Modèle des tirages",
@@ -3414,14 +3904,34 @@
       "Un échantillon de taille n est formé des résultats de n répétitions indépendantes d’une même expérience.",
       "p : proportion théorique du caractère dans la population ; f : fréquence observée dans l’échantillon.",
       "La fréquence f varie d’un échantillon à l’autre : c’est la fluctuation d’échantillonnage."
-     ]
+     ],
+     "fig": {
+      "page": 203,
+      "rect": [
+       0.521,
+       0.305,
+       0.942,
+       0.542
+      ],
+      "caption": "Fréquences observées sur des échantillons"
+     }
     },
     {
      "h": "II. Intervalle de fluctuation",
      "lines": [
       "Si n ≥ 25 et 0,2 ≤ p ≤ 0,8 : I = [p − 1/√n ; p + 1/√n] contient f avec une probabilité d’au moins 0,95.",
       "Prise de décision : si f ∈ I, on accepte l’hypothèse p (au seuil de 95 %) ; sinon on la rejette (risque d’erreur 5 %)."
-     ]
+     ],
+     "fig": {
+      "page": 202,
+      "rect": [
+       0.515,
+       0.667,
+       0.942,
+       0.771
+      ],
+      "caption": "Intervalle de fluctuation au seuil de 95 %"
+     }
     },
     {
      "h": "III. Intervalle de confiance",
@@ -3578,7 +4088,17 @@
       "P_B(A) = P(A ∩ B)/P(B) (P(B) ≠ 0) ; P(A ∩ B) = P(B) × P_B(A).",
       "Arbre pondéré : on multiplie le long d’un chemin, on additionne les chemins.",
       "A et B indépendants ⇔ P(A ∩ B) = P(A) × P(B)."
-     ]
+     ],
+     "fig": {
+      "page": 208,
+      "rect": [
+       0.152,
+       0.408,
+       0.399,
+       0.581
+      ],
+      "caption": "Arbre pondéré"
+     }
     },
     {
      "h": "À retenir",

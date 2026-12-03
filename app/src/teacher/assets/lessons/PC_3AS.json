@@ -187,17 +187,7 @@
        "Fer",
        "Fe"
       ]
-     ],
-     "fig": {
-      "page": 9,
-      "rect": [
-       0.03,
-       0.285,
-       0.65,
-       0.48
-      ],
-      "caption": "Symboles de quelques éléments chimiques"
-     }
+     ]
     },
     {
      "h": "La molécule",
@@ -243,21 +233,16 @@
        "complexe"
       ],
       [
+       "Oxyde de fer",
+       "Fe₂O₃",
+       "complexe"
+      ],
+      [
        "Glucose",
        "C₆H₁₂O₆",
        "complexe"
       ]
-     ],
-     "fig": {
-      "page": 9,
-      "rect": [
-       0.03,
-       0.69,
-       0.7,
-       0.96
-      ],
-      "caption": "Formules de quelques molécules"
-     }
+     ]
     },
     {
      "h": "Masse molaire et quantité de matière",
@@ -364,7 +349,7 @@
      "fig": {
       "page": 12,
       "rect": [
-       0.648,
+       0.662,
        0.573,
        0.985,
        0.923
@@ -381,12 +366,12 @@
      "fig": {
       "page": 13,
       "rect": [
-       0.752,
+       0.56,
        0.476,
-       0.947,
-       0.668
+       0.945,
+       0.665
       ],
-      "caption": "Dépôt de carbone : combustion incomplète"
+      "caption": "Flamme jaune et dépôt noir de carbone : combustion incomplète"
      }
     },
     {
@@ -400,10 +385,10 @@
       "rect": [
        0.573,
        0.37,
-       0.74,
+       0.925,
        0.573
       ],
-      "caption": "Combustion de la laine de fer dans le dioxygène"
+      "caption": "Combustion de la laine de fer dans le dioxygène et boules d’oxyde de fer"
      }
     },
     {
@@ -483,17 +468,7 @@
       "Solution aqueuse : solution dont le solvant est l’eau.",
       "Soluté + solvant → solution ;  soluté + eau → solution aqueuse.",
       "Exemples : z’rig sucré, jus de bissap."
-     ],
-     "fig": {
-      "page": 21,
-      "rect": [
-       0.25,
-       0.385,
-       0.75,
-       0.45
-      ],
-      "caption": "Soluté + solvant → solution"
-     }
+     ]
     },
     {
      "h": "Ce que l’on peut dissoudre",
@@ -508,17 +483,7 @@
      "lines": [
       "Elle représente la masse de soluté dissous par litre de solution :  Cm = m / V",
       "m : masse de soluté (g) ; V : volume de la solution (L) ; Cm en g.L⁻¹."
-     ],
-     "fig": {
-      "page": 23,
-      "rect": [
-       0.03,
-       0.025,
-       0.97,
-       0.67
-      ],
-      "caption": "Préparation d’une solution par dissolution"
-     }
+     ]
     },
     {
      "h": "À retenir",
@@ -609,12 +574,12 @@
      "fig": {
       "page": 23,
       "rect": [
-       0.598,
-       0.477,
-       0.893,
-       0.646
+       0.513,
+       0.045,
+       0.985,
+       0.655
       ],
-      "caption": "Compléter jusqu’au trait de jauge puis agiter"
+      "caption": "Préparation d’une solution par dissolution (étapes 1, 2 et 3)"
      }
     },
     {
@@ -634,6 +599,23 @@
        0.923
       ],
       "caption": "Solution mère et solution diluée"
+     }
+    },
+    {
+     "h": "Protocole de dilution",
+     "lines": [
+      "Étape 1 : verser la solution mère dans un bécher, prélever le volume V₀ avec une pipette jaugée munie d’une propipette et l’introduire dans une fiole jaugée de volume Vf.",
+      "Étape 2 : compléter à l’eau distillée jusqu’au trait de jauge, boucher et agiter pour homogénéiser."
+     ],
+     "fig": {
+      "page": 24,
+      "rect": [
+       0.6,
+       0.475,
+       0.915,
+       0.83
+      ],
+      "caption": "Protocole de dilution (étapes 1 et 2)"
      }
     },
     {
@@ -704,10 +686,9 @@
      ]
     },
     {
-     "h": "Mesure du pH",
+     "h": "Mesure du pH au papier pH",
      "lines": [
-      "Papier pH : papier imbibé d’indicateurs colorés ; on compare sa couleur au nuancier de la boîte.",
-      "pH-mètre : électrode reliée à un boîtier qui affiche la valeur exacte du pH."
+      "Papier pH : papier imbibé d’indicateurs colorés ; on dépose une goutte de solution et on compare sa couleur au nuancier de la boîte."
      ],
      "fig": {
       "page": 31,
@@ -718,6 +699,22 @@
        0.673
       ],
       "caption": "Mesure du pH au papier pH"
+     }
+    },
+    {
+     "h": "Mesure du pH au pH-mètre",
+     "lines": [
+      "pH-mètre : électrode (sonde) reliée à un boîtier électronique qui affiche la valeur exacte du pH."
+     ],
+     "fig": {
+      "page": 31,
+      "rect": [
+       0.43,
+       0.79,
+       0.915,
+       0.935
+      ],
+      "caption": "Le pH-mètre"
      }
     },
     {
@@ -825,7 +822,7 @@
     {
      "h": "Dilution d’une solution acide",
      "lines": [
-      "S₁ : pH = 2 ; 10 mL de S₁ + 90 mL d’eau donnent S₂ : pH = 3.",
+      "S₁ : pH = 2 ; 10 mL de S₁ + 90 mL d’eau donnent S₂ : pH = 3 ; 10 mL de S₂ + 990 mL d’eau donnent S₃ : pH = 5.",
       "Quand on dilue une solution acide, son pH augmente et se rapproche de 7 : elle devient moins acide."
      ],
      "fig": {
@@ -956,7 +953,17 @@
      "h": "Trois états physiques",
      "lines": [
       "Solide : glace, bois, sable. Liquide : eau, huile, lait. Gazeux : air, vapeur d’eau, butane."
-     ]
+     ],
+     "fig": {
+      "page": 43,
+      "rect": [
+       0.05,
+       0.225,
+       0.84,
+       0.765
+      ],
+      "caption": "Exemples de solides, de liquides et de gaz"
+     }
     },
     {
      "h": "La surface libre",
@@ -1111,9 +1118,9 @@
        0.053,
        0.112,
        0.892,
-       0.291
+       0.59
       ],
-      "caption": "Seringue d’air bouchée"
+      "caption": "Seringue d’air bouchée : on pousse (compression), puis on tire (détente)"
      }
     },
     {
@@ -1247,19 +1254,35 @@
      "lines": [
       "Solidification : passage de l’état liquide à l’état solide ; l’eau devient glace à 0 °C et la température reste à 0 °C pendant la solidification.",
       "Fusion : passage de l’état solide à l’état liquide en chauffant ; la glace fond à 0 °C."
-     ]
+     ],
+     "fig": {
+      "page": 53,
+      "rect": [
+       0.655,
+       0.19,
+       0.9,
+       0.338
+      ],
+      "caption": "Fusion de la glace chauffée dans un bécher"
+     }
     },
     {
      "h": "Sublimation et condensation",
      "lines": [
       "Sublimation : passage direct de l’état solide à l’état gazeux (la neige disparaît au soleil sans fondre).",
       "Condensation : passage de l’état gazeux à l’état solide (givre dans le réfrigérateur)."
+     ]
+    },
+    {
+     "h": "Schéma des changements d’état",
+     "lines": [
+      "Fusion / solidification ; vaporisation / liquéfaction ; sublimation / condensation."
      ],
      "fig": {
       "page": 54,
       "rect": [
        0.053,
-       0.095,
+       0.105,
        0.778,
        0.304
       ],
@@ -1591,7 +1614,7 @@
      "h": "Définition",
      "lines": [
       "La densité d’un corps est le rapport de sa masse volumique à celle d’un corps de référence.",
-      "Référence : l’eau pure pour les solides et les liquides ; l’air (même température et même pression) pour les gaz.",
+      "Référence : l’eau pure à 4 °C pour les solides et les liquides ; l’air (même température et même pression) pour les gaz.",
       "La densité est sans unité."
      ]
     },
@@ -1608,17 +1631,7 @@
      "lines": [
       "Une espèce qui coule dans l’eau a une densité plus grande que 1.",
       "Une espèce qui flotte a une densité plus petite que 1."
-     ],
-     "fig": {
-      "page": 68,
-      "rect": [
-       0.485,
-       0.271,
-       0.944,
-       0.349
-      ],
-      "caption": "Masses volumiques de quelques substances"
-     }
+     ]
     },
     {
      "h": "Exemple",
@@ -1635,7 +1648,29 @@
        0.27
       ],
       "caption": "Mesures sur la pièce métallique"
-     }
+     },
+     "table": [
+      [
+       "Substance",
+       "Masse volumique (g/cm³)"
+      ],
+      [
+       "Aluminium",
+       "2,7"
+      ],
+      [
+       "Cuivre",
+       "8,9"
+      ],
+      [
+       "Or",
+       "19,3"
+      ],
+      [
+       "Argent",
+       "10,5"
+      ]
+     ]
     },
     {
      "h": "Application 1",
@@ -1734,8 +1769,7 @@
      "h": "Point d’application",
      "lines": [
       "Le point d’application est le centre de gravité G.",
-      "Solide homogène de forme régulière : G est au centre géométrique (centre de symétrie).",
-      "Forme quelconque : on suspend le carton en A, B puis C ; les droites tracées se coupent en G."
+      "Solide homogène de forme régulière : G est au centre géométrique (centre de symétrie)."
      ],
      "fig": {
       "page": 74,
@@ -1749,11 +1783,38 @@
      }
     },
     {
+     "h": "Centre de gravité d’un solide de forme quelconque",
+     "lines": [
+      "On suspend le carton en A, puis en B, puis en C, et on trace chaque fois une droite dans le prolongement du fil.",
+      "Les droites tracées se coupent en un point G : le centre de gravité du carton."
+     ],
+     "fig": {
+      "page": 74,
+      "rect": [
+       0.8,
+       0.735,
+       0.955,
+       0.925
+      ],
+      "caption": "Recherche du centre de gravité d’un carton"
+     }
+    },
+    {
      "h": "Intensité",
      "lines": [
-      "Elle se mesure avec un dynamomètre.",
+      "On suspend le corps à l’extrémité du fil d’un dynamomètre, qui affiche l’intensité du poids.",
       "Son unité est le newton (N)."
-     ]
+     ],
+     "fig": {
+      "page": 75,
+      "rect": [
+       0.575,
+       0.135,
+       0.945,
+       0.315
+      ],
+      "caption": "Mesure du poids avec un dynamomètre"
+     }
     },
     {
      "h": "Application 1",
@@ -1856,7 +1917,7 @@
        0.054,
        0.543,
        0.798,
-       0.822
+       0.805
       ],
       "caption": "Mesures au dynamomètre"
      }
@@ -1890,7 +1951,17 @@
      "h": "Représentation du poids",
      "lines": [
       "Le poids est représenté par un vecteur (segment fléché) de même direction, sens et point d’application que P⃗, et de longueur proportionnelle à sa valeur."
-     ]
+     ],
+     "fig": {
+      "page": 76,
+      "rect": [
+       0.82,
+       0.595,
+       0.945,
+       0.72
+      ],
+      "caption": "Représentation du poids d’une pomme"
+     }
     },
     {
      "h": "À retenir",

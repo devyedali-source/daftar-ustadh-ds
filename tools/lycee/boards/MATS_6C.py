@@ -781,3 +781,71 @@ BOARDS["Chapitre 15 : Probabilités"] = [
   "60 % des élèves sont des filles ; 30 % des filles et 20 % des garçons portent des lunettes. Probabilité qu’un élève choisi au hasard porte des lunettes ?",
   "Solution : P(L) = 0,6 × 0,3 + 0,4 × 0,2 = 0,18 + 0,08 = 0,26."]},
 ]
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre 1 : Polynômes — degré, égalité, division, racines', 'II. Division', 9, [0.573, 0.772, 0.866, 0.895], 'Division euclidienne de x³ − 4x² + x + 6 par x − 2')
+_fig('Chapitre 1 : Polynômes — degré, égalité, division, racines', 'II. Division', 10, [0.059, 0.43, 0.503, 0.533], 'Tableau de Hörner (division par x − 1)')
+_fig('Chapitre 2 : Équations et inéquations du premier et du second degré', 'I. Premier degré', 17, [0.488, 0.25, 0.89, 0.321], 'Signe de ax + b')
+_fig('Chapitre 2 : Systèmes linéaires (2 et 3 inconnues) et inéquations', 'I. Systèmes de deux', 18, [0.075, 0.265, 0.336, 0.357], 'Interprétation graphique : deux droites sécantes en A')
+_fig('Chapitre 3 : Généralités sur les fonctions et symétries', 'III. Éléments de symétrie', 32, [0.061, 0.135, 0.402, 0.368], 'Centre de symétrie A(α ; β) d’une courbe')
+_fig('Chapitre 3 : Limites', 'I. Limites de référence', 34, [0.503, 0.243, 0.943, 0.401], 'Courbes de x ↦ 1/x et x ↦ 1/x²')
+_fig('Chapitre 3 : Limites', 'IV. Comparaison', 38, [0.047, 0.048, 0.493, 0.297], 'Asymptotes verticales et horizontales')
+_fig('Chapitre 3 : Limites', 'IV. Comparaison', 39, [0.525, 0.075, 0.938, 0.336], 'Branches infinies : démarche')
+_fig('Chapitre 3 : Continuité et théorème des valeurs intermédiaires', 'II. Théorème', 45, [0.082, 0.617, 0.459, 0.803], 'Théorème des valeurs intermédiaires : f([a ; b])')
+_fig('Chapitre 3 : Continuité et théorème des valeurs intermédiaires', 'III. Bijection', 45, [0.503, 0.514, 0.937, 0.711], 'Fonction injective, surjective, bijective')
+_fig('Chapitre 3 : Continuité et théorème des valeurs intermédiaires', 'III. Bijection', 46, [0.055, 0.038, 0.453, 0.229], 'Courbes de f et f⁻¹ symétriques par rapport à y = x')
+_fig('Chapitre 4 : Barycentre d’un système de points pondérés', 'I. Barycentre de deux', 51, [0.067, 0.585, 0.439, 0.634], 'Barycentre G de deux points A et B')
+_fig('Chapitre 4 : Barycentre d’un système de points pondérés', 'II. Barycentre de n', 52, [0.128, 0.066, 0.413, 0.188], 'Centre de gravité G du triangle ABC')
+_fig('Chapitre 5 : Dérivabilité en un point, tangente et demi-tangentes', 'II. Tangente', 59, [0.733, 0.27, 0.943, 0.447], 'Tangente (T) à la courbe au point d’abscisse x₀')
+_fig('Chapitre 5 : Dérivabilité en un point, tangente et demi-tangentes', 'III. Dérivabilité', 62, [0.059, 0.046, 0.502, 0.327], 'Demi-tangentes de 𝒞g aux points d’abscisses 1 et 5')
+_fig('Chapitre 5 : Dérivées, variations et applications', 'III. Sens de variation', 66, [0.498, 0.516, 0.887, 0.674], 'Tableau de variation : maximum local 1 et minimum local −3')
+_fig('Chapitre 5 : Dérivées, variations et applications', 'III. Sens de variation', 67, [0.168, 0.289, 0.386, 0.47], 'Extremums locaux et tangentes horizontales')
+_fig('Chapitre 6 : Angles orientés de vecteurs', 'I. Angle orienté', 79, [0.334, 0.592, 0.478, 0.676], 'Angle orienté (u⃗ ; v⃗)')
+_fig('Chapitre 6 : Angles orientés de vecteurs', 'III. Angle inscrit', 82, [0.778, 0.339, 0.945, 0.48], 'Angle inscrit et angle au centre')
+_fig('Chapitre 6 : Angles orientés de vecteurs', 'III. Angle inscrit', 81, [0.343, 0.673, 0.501, 0.781], 'Points cocycliques')
+_fig('Chapitre 7 : Cercle trigonométrique et angles associés', 'I. Cercle', 89, [0.223, 0.126, 0.509, 0.302], 'Cercle trigonométrique orienté')
+_fig('Chapitre 7 : Cercle trigonométrique et angles associés', 'II. Valeurs', 90, [0.146, 0.237, 0.392, 0.426], 'Valeurs remarquables de cos et sin')
+_fig('Chapitre 7 : Cercle trigonométrique et angles associés', 'III. Angles associés', 90, [0.09, 0.48, 0.448, 0.84], 'Angles associés : π − α, π + α, −α, π/2 − α')
+_fig('Chapitre 7 : Formules trigonométriques et équations', 'I. Formules', 90, [0.536, 0.536, 0.926, 0.799], 'Points M(a) et N(b) du cercle trigonométrique')
+_fig('Chapitre 7 : Formules trigonométriques et équations', 'III. Équations', 97, [0.739, 0.765, 0.951, 0.925], 'Solutions d’une équation trigonométrique sur le cercle')
+_fig('Chapitre 8 : Produit scalaire et applications', 'I. Définitions', 102, [0.296, 0.116, 0.502, 0.245], 'Projection orthogonale et produit scalaire')
+_fig('Chapitre 8 : Produit scalaire et applications', 'III. Relations', 103, [0.552, 0.748, 0.909, 0.886], 'Triangle rectangle et hauteur')
+_fig('Chapitre 9 : Étude et représentation de fonctions', 'I. Plan', 114, [0.057, 0.764, 0.484, 0.867], 'Tableau de variation d’une fonction polynôme')
+_fig('Chapitre 9 : Étude et représentation de fonctions', 'I. Plan', 114, [0.518, 0.042, 0.892, 0.306], 'Courbe correspondante')
+_fig('Chapitre 9 : Étude et représentation de fonctions', 'II. Courbes déduites', 115, [0.639, 0.431, 0.834, 0.624], 'Courbe de |f| déduite de celle de f')
+_fig('Chapitre 9 : Étude et représentation de fonctions', 'II. Courbes déduites', 116, [0.058, 0.288, 0.344, 0.483], 'Courbe de x ↦ f(x + a) + b : translation')
+_fig('Chapitre 9 : Étude et représentation de fonctions', 'III. Fonctions trigonométriques', 123, [0.064, 0.538, 0.494, 0.624], 'Tableau de variation de sin sur [0 ; π]')
+_fig('Chapitre 9 : Étude et représentation de fonctions', 'III. Fonctions trigonométriques', 123, [0.064, 0.643, 0.503, 0.87], 'Courbe de la fonction sinus')
+_fig('Chapitre 9 : Étude et représentation de fonctions', 'III. Fonctions trigonométriques', 124, [0.056, 0.057, 0.475, 0.275], 'Courbe de la fonction tangente')
+_fig('Chapitre 10 : Suites — généralités, arithmétiques et géométriques', 'I. Généralités', 131, [0.514, 0.231, 0.733, 0.432], 'Représentation d’une suite uₙ = f(n)')
+_fig('Chapitre 10 : Suites — généralités, arithmétiques et géométriques', 'I. Généralités', 132, [0.058, 0.052, 0.363, 0.248], 'Représentation d’une suite récurrente uₙ₊₁ = f(uₙ)')
+_fig('Chapitre 10 : Raisonnement par récurrence et limites de suites', 'II. Limites', 149, [0.655, 0.492, 0.977, 0.685], 'Suite récurrente convergente vers le point fixe')
+_fig('Chapitre 11 : Isométries du plan', 'II. Translations', 160, [0.546, 0.486, 0.92, 0.687], 'Translation de vecteur u⃗ + v⃗')
+_fig('Chapitre 11 : Isométries du plan', 'III. Symétries', 161, [0.167, 0.51, 0.373, 0.651], 'Symétrie orthogonale d’axe Δ')
+_fig('Chapitre 11 : Rotations, homothéties et applications', 'I. Rotation', 163, [0.127, 0.662, 0.411, 0.857], 'Rotation : composée de deux symétries d’axes sécants')
+_fig('Chapitre 12 : Vecteurs et géométrie dans l’espace', 'I. Vecteurs', 172, [0.533, 0.121, 0.861, 0.314], 'Vecteurs de l’espace')
+_fig('Chapitre 12 : Vecteurs et géométrie dans l’espace', 'II. Repère', 174, [0.567, 0.518, 0.841, 0.723], 'Coordonnées d’un point dans un repère de l’espace')
+_fig('Chapitre 12 : Vecteurs et géométrie dans l’espace', 'III. Droites et plans', 181, [0.452, 0.545, 0.867, 0.658], 'Positions relatives de deux droites de l’espace')
+_fig('Chapitre 13 : Dénombrement', 'I. Ensembles', 192, [0.577, 0.264, 0.873, 0.402], 'Diagramme de Venn')
+_fig('Chapitre 13 : Dénombrement', 'III. Combinaisons', 198, [0.066, 0.055, 0.465, 0.426], 'Triangle de Pascal')
+_fig('Chapitre 14 : Échantillonnage et intervalle de fluctuation', 'I. Échantillon', 203, [0.521, 0.305, 0.942, 0.542], 'Fréquences observées sur des échantillons')
+_fig('Chapitre 14 : Échantillonnage et intervalle de fluctuation', 'II. Intervalle de fluctuation', 202, [0.515, 0.667, 0.942, 0.771], 'Intervalle de fluctuation au seuil de 95 %')
+_fig('Chapitre 15 : Probabilités', 'IV. Probabilité conditionnelle', 208, [0.152, 0.408, 0.399, 0.581], 'Arbre pondéré')

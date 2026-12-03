@@ -40,12 +40,24 @@
     {
      "h": "Dialogue: at the restaurant",
      "lines": [
+      "It’s Sunday. Houda and her brother, Yahya, are eating out.",
       "Waiter: Hello. Can I help you? — Houda: Yes, please. I’d like some lunch.",
       "Waiter: Would you like a starter? — Houda: I’d like a little salad.",
-      "Waiter: What would you like for the main course? — Houda: I’d like a plate of rice and fish.",
-      "Waiter: Would you like anything to drink? — Houda: A bowl of milk for me.",
-      "Houda: No, just the bill."
-     ]
+      "Waiter: And for you, sir? — Yahya: I’d like a few apple slices and a little soup.",
+      "Waiter: What would you like for the main course? — Houda: I’d like a plate of rice and fish. — Yahya: I’ll have a vegetarian sandwich.",
+      "Waiter: Would you like anything to drink? — Houda: A bowl of milk for me, and a glass of milk for Yahya.",
+      "Manager: How was your meal? — Houda: It was incredible! — Manager: Would you like anything else? — Houda: No, just the bill."
+     ],
+     "fig": {
+      "page": 16,
+      "rect": [
+       0.3,
+       0.278,
+       0.7,
+       0.465
+      ],
+      "caption": "Eating outdoors"
+     }
     },
     {
      "h": "I can remember",
@@ -159,8 +171,19 @@
      "lines": [
       "Aly: Hi, Sidi. Can I borrow your book? — Sidi: I am using my book. You can ask the teacher.",
       "Aly: Could you, please, lend me your book for a while? — Teacher: Sure, but where is your book?",
-      "Aly: I forgot it at home."
-     ]
+      "Aly: I forgot it at home.",
+      "Teacher: Next time do not forget your book at home. — Aly: Ok, sir, I won’t."
+     ],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.318,
+       0.278,
+       0.682,
+       0.457
+      ],
+      "caption": "Can I borrow your textbook?"
+     }
     },
     {
      "h": "Making requests",
@@ -204,6 +227,12 @@
        "Would you mind opening the window?",
        "No, not at all.",
        "Sorry, I can’t."
+      ],
+      [
+       "Do you mind if I + verb?",
+       "Do you mind if I sit here?",
+       "No, not at all.",
+       "Sorry, you can’t. It’s reserved."
       ],
       [
        "I wonder if you could…",
@@ -287,7 +316,17 @@
       "Salesperson: How much of each? — Grandmother: A 25 kg bag of rice, 5 kilos of sugar, and a 5-liter bottle of cooking oil.",
       "Salesperson: How many kilos of each would you like? — Grandmother: Five kilos of onions and three kilos of potatoes.",
       "Grandmother: How much is all that? — Salesperson: That’s 2110 MRU."
-     ]
+     ],
+     "fig": {
+      "page": 34,
+      "rect": [
+       0.25,
+       0.29,
+       0.746,
+       0.512
+      ],
+      "caption": "At the food market"
+     }
     },
     {
      "h": "Asking about prices",
@@ -395,12 +434,26 @@
     {
      "h": "Text",
      "lines": [
+      "Fruits and vegetables are agricultural products and both are good for health.",
       "Fruits are usually tastier than vegetables.",
       "Dates are more delicious than carrots.",
+      "Vegetables are usually cheaper than fruits because they are often more available.",
       "Eggplant and lettuce are less tasty than green beans and carrots.",
       "Sweet potatoes are as sweet as beetroots.",
-      "Strawberries smell better than grapes."
-     ]
+      "Strawberries smell better than grapes.",
+      "Chili peppers are more bitter than green onions, and green grapes are more sour than strawberries.",
+      "Some fruits like watermelons are bigger than most vegetables."
+     ],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.212,
+       0.255,
+       0.783,
+       0.502
+      ],
+      "caption": "Fruits and vegetables"
+     }
     },
     {
      "h": "I can remember",

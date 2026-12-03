@@ -153,13 +153,16 @@
     {
      "h": "Ouvrir une présentation",
      "lines": [
-      "Fichier → Ouvrir → Parcourir ; ou double-clic sur le fichier .pptx ; ou Ctrl + O."
+      "Fichier → Ouvrir → Parcourir ; ou double-clic sur le fichier .pptx ; ou Ctrl + O.",
+      "Attention : si le fichier est en lecture seule ou ouvert par quelqu’un d’autre, on ne peut pas le modifier."
      ]
     },
     {
      "h": "Enregistrer ou Enregistrer sous",
      "lines": [
-      "Enregistrer souvent ; ne pas éteindre sans enregistrer."
+      "Premier enregistrement : Enregistrer sous → nom + dossier (F12). Fichier déjà enregistré : Enregistrer (Ctrl + S) écrase l’ancienne version.",
+      "Enregistrer sous sert aussi à garder l’original, renommer le fichier ou exporter dans un autre format (.pdf, .odp, .jpg).",
+      "Enregistrer souvent (toutes les 5 minutes) ; ne pas éteindre l’ordinateur sans enregistrer."
      ],
      "table": [
       [
@@ -255,27 +258,29 @@
     },
     {
      "h": "Gérer les diapositives",
-     "lines": [],
+     "lines": [
+      "Le volet de gauche affiche toutes les diapositives en miniatures : on clique sur une miniature pour la sélectionner."
+     ],
      "table": [
       [
        "Opération",
-       "Méthode rapide"
+       "Méthodes"
       ],
       [
        "Ajouter une diapositive",
-       "Ctrl + M ou Accueil → Nouvelle diapositive"
+       "Accueil → Nouvelle diapositive ; clic droit dans le volet → Nouvelle diapositive ; Ctrl + M"
       ],
       [
        "Supprimer",
-       "sélectionner → touche Suppr (Ctrl + Z pour annuler)"
+       "clic droit → Supprimer la diapositive ; ou sélectionner → touche Suppr (Ctrl + Z pour annuler)"
       ],
       [
        "Dupliquer",
-       "clic droit → Dupliquer la diapositive"
+       "clic droit → Dupliquer la diapositive ; ou Ctrl + C puis Ctrl + V"
       ],
       [
        "Déplacer",
-       "glisser-déposer dans le volet de gauche"
+       "glisser-déposer la miniature ; ou Ctrl + X → cliquer à l’endroit voulu → Ctrl + V"
       ]
      ],
      "fig": {
@@ -286,7 +291,7 @@
        0.859,
        0.824
       ],
-      "caption": "Onglet Accueil → Nouvelle diapositive"
+      "caption": "Onglet Accueil → Nouvelle diapositive : choix de la disposition (Diapositive de titre, Titre et contenu…)"
      }
     },
     {
@@ -298,7 +303,7 @@
     {
      "h": "Ordre logique d’un exposé",
      "lines": [
-      "Titre → Plan → Développement 1 → Développement 2 → Conclusion."
+      "1. Titre de l’exposé → 2. Plan / Sommaire → 3. Développement partie 1 → 4. Développement partie 2 → 5. Conclusion."
      ]
     },
     {
@@ -377,7 +382,9 @@
     },
     {
      "h": "Mise en forme",
-     "lines": [],
+     "lines": [
+      "On peut combiner plusieurs effets : gras + italique par exemple."
+     ],
      "table": [
       [
        "Action",
@@ -396,23 +403,31 @@
        "Ctrl + U"
       ],
       [
+       "Aligner à gauche",
+       "Ctrl + Maj + G"
+      ],
+      [
        "Centrer",
        "Ctrl + E"
       ],
       [
-       "Police, taille, couleur",
+       "Police, taille, couleur, surlignage",
        "Accueil → groupe Police"
       ],
       [
-       "Liste à puces",
-       "Accueil → Puces"
+       "Liste à puces / numérotation",
+       "Accueil → groupe Paragraphe → Puces"
+      ],
+      [
+       "Zone de texte libre",
+       "Insertion → Zone de texte"
       ]
      ]
     },
     {
      "h": "Lisibilité",
      "lines": [
-      "Taille suffisante et couleurs contrastées."
+      "Taille suffisante et couleurs contrastées ; les puces organisent les informations et rendent le contenu plus lisible."
      ]
     },
     {
@@ -494,13 +509,15 @@
      "lines": [
       "Redimensionner par les coins (ou Maj + coin) pour garder les proportions.",
       "Déplacer : cliquer-glisser ; pivoter : flèche circulaire ; supprimer : Suppr.",
-      "Format de l’image : corrections, couleur, effets artistiques, supprimer l’arrière-plan, cadre."
+      "Onglet Format de l’image : corrections (luminosité, contraste), couleur, effets artistiques, supprimer l’arrière-plan, styles d’image (cadre).",
+      "Superposer : clic droit → Mettre au premier plan / Envoyer à l’arrière-plan ; aligner deux formes : Format → Aligner."
      ]
     },
     {
      "h": "Formes",
      "lines": [
-      "Mise en forme : remplissage, contour, effets (ombre, reflet)."
+      "Insertion → Formes, puis dessiner ; clic droit → Modifier le texte pour écrire dans la forme.",
+      "Mise en forme : remplissage (couleur unie, dégradé, texture), contour (épaisseur, couleur, pointillés), effets (ombre, réflexion, lueur, biseau)."
      ],
      "table": [
       [
@@ -628,10 +645,11 @@
     {
      "h": "Les transitions",
      "lines": [
-      "Une transition est un effet visuel au passage d’une diapositive à une autre.",
-      "Onglet Transitions : galerie d’effets, options d’effet, durée, son, « Appliquer à tout ».",
-      "Supprimer : choisir « Aucune ».",
-      "La transition concerne le passage entre diapositives ; l’animation concerne les objets d’une diapositive."
+      "Une transition est un effet visuel qui se produit lorsqu’on passe d’une diapositive à une autre.",
+      "Onglet Transitions : galerie d’effets (fondu, poussée, volet…), options d’effet, durée (en secondes), son, « Appliquer à tout ».",
+      "Conseils : ne pas trop charger en effets ; durée idéale entre 0,5 et 2 secondes ; une transition discrète (fondu) est souvent la meilleure.",
+      "Supprimer : sélectionner la diapositive (ou toutes avec Ctrl + A) → choisir « Aucune ».",
+      "La transition concerne le passage entre diapositives ; l’animation concerne les objets à l’intérieur d’une diapositive."
      ]
     },
     {
@@ -702,7 +720,7 @@
     {
      "h": "Vérification finale",
      "lines": [
-      "Orthographe (F7), ordre des diapositives, lisibilité, images non déformées, transitions cohérentes."
+      "Orthographe (F7) ; ordre des diapositives (mode Trieuse) ; lisibilité (taille, couleurs contrastées) ; images visibles et non déformées ; transitions cohérentes."
      ]
     },
     {
@@ -710,34 +728,39 @@
      "lines": [
       "Avant : connaître son sujet, répéter, préparer l’introduction et la conclusion.",
       "Pendant : parler fort, regarder le public, ne pas lire ses diapositives.",
-      "Mode présentateur : Alt + F5."
+      "Mode présentateur (Alt + F5) : voir ses notes, la diapositive suivante et le temps écoulé. La diapositive est un support, pas un script."
      ]
     },
     {
      "h": "Exporter et imprimer",
      "lines": [
-      "Imprimer : diapositives pleine page, pages de commentaires, documents (plusieurs diapositives par page), plan."
+      "Imprimer (Fichier → Imprimer) : diapositives pleine page, pages de commentaires (diapositive + notes), documents (2, 3, 4, 6 ou 9 diapositives par page), plan (titres seulement)."
      ],
      "table": [
       [
        "Format",
-       "Utilisation"
+       "Utilisation",
+       "Procédure"
       ],
       [
        ".pptx",
-       "modification ultérieure"
+       "modification ultérieure",
+       "Fichier → Enregistrer sous"
       ],
       [
        ".pdf",
-       "diffusion sans modification"
+       "diffusion, impression sans modification",
+       "Fichier → Exporter → Créer PDF"
       ],
       [
        ".jpg / .png",
-       "publication des diapositives"
+       "publier des diapositives",
+       "Fichier → Exporter → Changer le type de fichier"
       ],
       [
-       ".mp4",
-       "partager en vidéo"
+       "Vidéo (.mp4)",
+       "partager sans PowerPoint",
+       "Fichier → Exporter → Créer une vidéo"
       ]
      ]
     },
@@ -809,6 +832,23 @@
      ]
     },
     {
+     "h": "Internet, une grande ville",
+     "lines": [
+      "Naviguer sur Internet, c’est comme se promener dans une grande ville : il y a des endroits utiles (bibliothèques, musées) mais aussi des quartiers moins sûrs.",
+      "La cybersécurité, c’est apprendre à se protéger dans cette ville ; l’éthique, c’est respecter les autres et les règles."
+     ],
+     "fig": {
+      "page": 50,
+      "rect": [
+       0.668,
+       0.648,
+       0.93,
+       0.833
+      ],
+      "caption": "Internet comme une ville : quartiers sûrs et zones à risque"
+     }
+    },
+    {
      "h": "Choisir un site fiable",
      "lines": [
       "Vérifier l’adresse (https), l’auteur, la date de mise à jour ; comparer avec d’autres sources."
@@ -817,14 +857,14 @@
     {
      "h": "Se protéger",
      "lines": [
-      "Ne pas cliquer sur des liens inconnus ; informer un adulte en cas de contenu choquant.",
+      "Éviter les sites inappropriés : ne pas cliquer sur des liens inconnus, utiliser les filtres de sécurité, informer un adulte en cas de contenu choquant.",
       "Ne pas partager son mot de passe ni ses informations personnelles ; utiliser un mot de passe fort ; se déconnecter."
      ]
     },
     {
      "h": "Respecter les autres",
      "lines": [
-      "Citer la source ; mentionner l’auteur d’un texte ou d’une image.",
+      "Ne pas copier-coller sans citer la source ; mentionner l’auteur d’un texte ou d’une image ; respecter le travail des autres.",
       "Ne pas insulter : c’est interdit et contraire à la netiquette.",
       "Droit à l’image : ne pas publier la photo d’une personne sans son accord."
      ]
@@ -899,13 +939,13 @@
      "h": "Définition",
      "lines": [
       "Un algorithme est une suite finie et ordonnée d’instructions permettant d’obtenir un résultat à partir de données.",
-      "Caractéristiques : précis, ordonné, fini, efficace."
+      "Caractéristiques : précis (instructions claires), ordonné (étapes dans un ordre logique), fini (il se termine), efficace (il donne un résultat)."
      ]
     },
     {
      "h": "Exemple : préparer un thé",
      "lines": [
-      "1. Faire chauffer l’eau ; 2. mettre le thé dans la tasse ; 3. verser l’eau chaude ; 4. attendre ; 5. ajouter du sucre."
+      "1. Faire chauffer l’eau ; 2. mettre le sachet de thé dans la tasse ; 3. verser l’eau chaude ; 4. attendre 3 minutes ; 5. ajouter du sucre."
      ],
      "draw": {
       "src": "draw/TI_3AS_algo_the.png",
@@ -927,6 +967,17 @@
       "src": "draw/TI_3AS_algo_structure.png",
       "caption": "Organigramme : somme de deux nombres"
      }
+    },
+    {
+     "h": "Exemple : l’aire d’un rectangle",
+     "lines": [
+      "Début",
+      "   Lire longueur",
+      "   Lire largeur",
+      "   Aire ← longueur × largeur",
+      "   Afficher Aire",
+      "Fin"
+     ]
     },
     {
      "h": "À retenir",
@@ -1017,7 +1068,7 @@
       [
        "Entier",
        "nombre sans virgule",
-       "25"
+       "25 ; 10"
       ],
       [
        "Réel",
@@ -1046,7 +1097,7 @@
       "Afficher « Bonjour », nom",
       "Afficher « Tu as », age, « ans »",
       "Fin",
-      "La flèche ← signifie affectation."
+      "La flèche ← signifie affectation. La variable peut changer de valeur : age ← 20."
      ]
     },
     {
@@ -1120,7 +1171,8 @@
       "   instruction",
       "Sinon",
       "   autre instruction",
-      "FinSi"
+      "FinSi",
+      "Si → teste une condition ; Alors → action si la condition est vraie ; Sinon → action si elle est fausse."
      ],
      "draw": {
       "src": "draw/TI_3AS_condition.png",
@@ -1128,7 +1180,18 @@
      }
     },
     {
-     "h": "Exemple",
+     "h": "Exemple : admis ou ajourné",
+     "lines": [
+      "Si note >= 10 Alors",
+      "   Afficher « Admis »",
+      "Sinon",
+      "   Afficher « Ajourné »",
+      "FinSi",
+      "Si la note est supérieure ou égale à 10, l’élève est admis ; sinon il est ajourné."
+     ]
+    },
+    {
+     "h": "Exemple : majeur ou mineur",
      "lines": [
       "Lire age",
       "Si age >= 18 Alors",
@@ -1154,8 +1217,8 @@
     {
      "h": "Application 1",
      "lines": [
-      "Écris un algorithme qui lit un nombre et affiche « positif » ou « négatif ».",
-      "Solution : Lire(n) ; Si n ≥ 0 Alors Écrire(\"positif\") Sinon Écrire(\"négatif\") FinSi."
+      "Écris un algorithme qui lit un nombre et affiche « Positif » si le nombre est > 0, « Négatif ou nul » sinon.",
+      "Solution : Lire(n) ; Si n > 0 Alors Afficher(« Positif ») Sinon Afficher(« Négatif ou nul ») FinSi."
      ],
      "app": true
     },
@@ -1170,8 +1233,8 @@
     {
      "h": "Application 3",
      "lines": [
-      "Qu’affiche « Si moyenne ≥ 10 Alors Écrire(\"Admis\") Sinon Écrire(\"Refusé\") FinSi » pour moyenne = 8 ?",
-      "Solution : Refusé."
+      "Qu’affiche « Si moyenne ≥ 10 Alors Écrire(\"Admis\") Sinon Écrire(\"Ajourné\") FinSi » pour moyenne = 8 ?",
+      "Solution : Ajourné (car 8 < 10)."
      ],
      "app": true
     }
@@ -1236,6 +1299,20 @@
       "src": "draw/TI_3AS_algo_double.png",
       "caption": "Organigramme : le double d’un nombre"
      }
+    },
+    {
+     "h": "Exemple : l’âge dans 5 ans",
+     "lines": [
+      "Algorithme Age_Futur",
+      "Variables Age, Futur : entier",
+      "Début",
+      "   Écrire(« Donner votre âge »)",
+      "   Lire(Age)",
+      "   Futur ← Age + 5",
+      "   Écrire(« Dans 5 ans vous aurez : », Futur)",
+      "Fin",
+      "Test : Age = 13 → Futur = 18."
+     ]
     },
     {
      "h": "Application 1",
@@ -1303,7 +1380,9 @@
     },
     {
      "h": "Exemple : somme de deux nombres",
-     "lines": [],
+     "lines": [
+      "Début ; Lire A ; Lire B ; S ← A + B ; Afficher S ; Fin."
+     ],
      "table": [
       [
        "Test",
@@ -1325,6 +1404,36 @@
        "7",
        "17",
        "17"
+      ]
+     ],
+     "draw": {
+      "src": "draw/TI_3AS_algo_structure.png",
+      "caption": "Organigramme : somme de deux nombres"
+     }
+    },
+    {
+     "h": "Exemple : doubler un nombre",
+     "lines": [
+      "Début ; Lire N ; N ← N × 2 ; Afficher N ; Fin."
+     ],
+     "table": [
+      [
+       "Test",
+       "N lu",
+       "N ← N × 2",
+       "Affiché"
+      ],
+      [
+       "1",
+       "4",
+       "8",
+       "8"
+      ],
+      [
+       "2",
+       "7",
+       "14",
+       "14"
       ]
      ]
     },
@@ -1408,7 +1517,8 @@
       "Quand on connaît le nombre de répétitions.",
       "Pour i allant de 1 à 5",
       "   Afficher « Bonjour »",
-      "FinPour"
+      "FinPour",
+      "Le « Bonjour » s’affiche 5 fois ; i est un compteur."
      ],
      "draw": {
       "src": "draw/TI_3AS_boucle_pour.png",
@@ -1418,12 +1528,13 @@
     {
      "h": "Boucle Tant que",
      "lines": [
-      "Quand on répète selon une condition.",
+      "Quand on ne connaît pas exactement le nombre de répétitions : on répète tant qu’une condition est vraie.",
       "i ← 1",
       "Tant que i ≤ 3",
       "   Afficher i",
       "   i ← i + 1",
-      "FinTantQue"
+      "FinTantQue",
+      "Résultat : 1, 2, 3."
      ],
      "draw": {
       "src": "draw/TI_3AS_boucle_tantque.png",
@@ -1499,8 +1610,17 @@
     {
      "h": "Syntaxes",
      "lines": [
-      "Pour i allant de 1 à 5 Faire … FinPour",
-      "TantQue condition Faire … FinTantQue"
+      "Boucle Pour (nombre de répétitions connu) :",
+      "Pour i allant de 1 à 5 Faire",
+      "   Écrire « Bonjour »",
+      "FinPour",
+      "Boucle TantQue (répétition selon une condition) :",
+      "i ← 1",
+      "TantQue i ≤ 5 Faire",
+      "   Écrire « Bonjour »",
+      "   i ← i + 1",
+      "FinTantQue",
+      "Les deux algorithmes affichent « Bonjour » 5 fois."
      ]
     },
     {
@@ -1595,7 +1715,7 @@
       "Lire N",
       "Si N mod 2 = 0 Alors Afficher « Nombre pair »",
       "Sinon Afficher « Nombre impair »",
-      "Rôle : dire si un nombre est pair ou impair."
+      "Rôle : dire si un nombre est pair ou impair (test : reste de la division par 2)."
      ],
      "draw": {
       "src": "draw/TI_3AS_pair_impair.png",
@@ -1609,6 +1729,24 @@
       "Surface ← 3.14 × R × R",
       "Afficher Surface",
       "Rôle : calculer une valeur approchée de la surface d’un cercle."
+     ]
+    },
+    {
+     "h": "Exemple 3 : le maximum",
+     "lines": [
+      "Lire A ; Lire B",
+      "Si A > B Alors Max ← A Sinon Max ← B FinSi",
+      "Afficher Max",
+      "Rôle : déterminer le maximum de deux nombres (ex. : A = 7, B = 12 → 12)."
+     ]
+    },
+    {
+     "h": "Exemple 4 : le produit des entiers",
+     "lines": [
+      "Lire N ; F ← 1",
+      "Pour i de 1 à N Faire F ← F × i FinPour",
+      "Afficher F",
+      "Rôle : calculer le produit des entiers de 1 à N (ex. : N = 4 → 1 × 2 × 3 × 4 = 24)."
      ]
     },
     {
@@ -1682,7 +1820,8 @@
      "h": "Étapes",
      "lines": [
       "1. Définir le problème ; 2. écrire les instructions dans l’ordre ; 3. ajouter les variables ; 4. tester avec plusieurs exemples.",
-      "Corriger les erreurs (bogues) ; nommer clairement (calcul_moyenne)."
+      "Corriger les erreurs (bogues) ; nommer clairement (calcul_moyenne).",
+      "Exemple : moyenne de 3 notes : m ← (n1 + n2 + n3) / 3 ; test avec 12, 14 et 16 → m = 14."
      ]
     },
     {
@@ -1789,13 +1928,13 @@
        0.933,
        0.749
       ],
-      "caption": "Un réseau informatique"
+      "caption": "Un réseau informatique : tablette, téléphone, ordinateur portable, routeur Wi-Fi"
      }
     },
     {
      "h": "Avantages",
      "lines": [
-      "Partager des fichiers, une connexion Internet, des périphériques (imprimante) ; communiquer."
+      "Partager des fichiers sans clé USB ; partager une connexion Internet (une seule box) ; partager des périphériques (une seule imprimante pour toute la classe) ; communiquer."
      ]
     },
     {
@@ -1803,6 +1942,7 @@
      "lines": [
       "Ordinateurs et périphériques (hôtes) ; commutateur (switch) : relie les appareils du réseau.",
       "Routeur / box : relie le réseau local à Internet ; câbles Ethernet (RJ45) ou Wi-Fi.",
+      "Le switch connecte les appareils entre eux dans la maison ou l’école ; le routeur connecte le réseau local à Internet.",
       "Internet est le « réseau des réseaux »."
      ]
     },
@@ -1875,7 +2015,9 @@
     },
     {
      "h": "Les composantes",
-     "lines": [],
+     "lines": [
+      "Tout le matériel est relié au switch, comme les rayons d’une roue de vélo."
+     ],
      "table": [
       [
        "Élément",
@@ -1909,12 +2051,12 @@
      "fig": {
       "page": 100,
       "rect": [
-       0.6,
-       0.1,
-       0.94,
-       0.42
+       0.618,
+       0.122,
+       0.93,
+       0.408
       ],
-      "caption": "Schéma d’un réseau simple"
+      "caption": "Schéma d’un réseau simple : clients, switch, routeur/modem, imprimante réseau, Internet"
      }
     },
     {
@@ -2001,17 +2143,7 @@
        "WAN (réseau étendu)",
        "une ville, un pays, le monde"
       ]
-     ],
-     "fig": {
-      "page": 101,
-      "rect": [
-       0.03,
-       0.865,
-       0.97,
-       0.955
-      ],
-      "caption": "Réseau local (LAN) et réseau étendu (WAN)"
-     }
+     ]
     },
     {
      "h": "Le chemin de l’information",
@@ -2023,12 +2155,12 @@
      "fig": {
       "page": 102,
       "rect": [
-       0.66,
-       0.65,
-       0.94,
-       0.8
+       0.69,
+       0.665,
+       0.93,
+       0.81
       ],
-      "caption": "Le switch relie les appareils du réseau local"
+      "caption": "Le switch au centre relie les ordinateurs et l’imprimante du réseau local"
      }
     },
     {
@@ -2113,8 +2245,14 @@
        0.933,
        0.789
       ],
-      "caption": "Schéma d’un réseau local"
+      "caption": "Schéma simplifié d’un réseau local : Internet, routeur, switch, ordinateurs, imprimante, Wi-Fi"
      }
+    },
+    {
+     "h": "Règles de sécurité",
+     "lines": [
+      "Ne pas débrancher les câbles ; respecter les droits d’accès ; utiliser un mot de passe sécurisé ; ne pas supprimer les fichiers des autres."
+     ]
     },
     {
      "h": "À retenir",
@@ -2186,7 +2324,7 @@
     {
      "h": "Définition",
      "lines": [
-      "Un e-mail (courrier électronique) est un message envoyé et reçu via Internet : communication rapide, envoi de documents."
+      "Un e-mail (courrier électronique) est un message envoyé et reçu via Internet : communication rapide, envoi de documents, communication scolaire et professionnelle."
      ]
     },
     {
@@ -2221,6 +2359,13 @@
        "Pièce jointe",
        "fichier attaché"
       ]
+     ]
+    },
+    {
+     "h": "Envoyer un e-mail",
+     "lines": [
+      "1. Se connecter à sa boîte e-mail (adresse e-mail + mot de passe) ; 2. cliquer sur « Nouveau message » ; 3. saisir l’adresse du destinataire ; 4. écrire l’objet ; 5. rédiger le message ; 6. cliquer sur « Envoyer ».",
+      "Exemple : À : eleve@ecole.com ; Objet : Devoir informatique ; « Bonjour Monsieur, voici mon devoir en pièce jointe. Cordialement, Nom Prénom »."
      ],
      "fig": {
       "page": 113,
@@ -2230,7 +2375,7 @@
        0.911,
        0.223
       ],
-      "caption": "Une boîte de messagerie"
+      "caption": "Une boîte de messagerie : bouton « Nouveau message » et boîte de réception"
      }
     },
     {
@@ -2309,7 +2454,8 @@
     {
      "h": "Règles de rédaction",
      "lines": [
-      "Objet clair ; commencer par « Bonjour » et finir par « Cordialement » ; message structuré ; relire ; signer (prénom, nom, classe)."
+      "Objet clair ; commencer par « Bonjour » et finir par « Cordialement » ; message structuré ; relire avant d’envoyer ; signer (prénom, nom, classe).",
+      "Champs : À (destinataire principal) ; Cc (copie carbone : tous voient les destinataires) ; Cci (copie cachée : les autres ne le voient pas)."
      ]
     },
     {
@@ -2325,7 +2471,7 @@
      }
     },
     {
-     "h": "À retenir",
+     "h": "Résumé",
      "lines": [
       "Un e-mail a un destinataire, un objet et un corps.",
       "Cc pour informer d’autres personnes ; Cci pour les cacher."
@@ -2407,6 +2553,22 @@
      ]
     },
     {
+     "h": "L’icône de la pièce jointe",
+     "lines": [
+      "Dans une nouvelle fenêtre de message, l’icône pour joindre un fichier ressemble souvent à un trombone 📎 ; parfois c’est l’icône + ou « Joindre un fichier »."
+     ],
+     "fig": {
+      "page": 120,
+      "rect": [
+       0.74,
+       0.045,
+       0.932,
+       0.248
+      ],
+      "caption": "Fenêtre de message : le trombone (joindre un fichier) à côté du bouton Envoyer"
+     }
+    },
+    {
      "h": "Étapes",
      "lines": [
       "1. Nouveau message ; 2. destinataire et objet ; 3. cliquer sur le trombone (Joindre un fichier) ; 4. choisir le fichier → Ouvrir ; 5. vérifier que son nom apparaît ; 6. Envoyer."
@@ -2419,7 +2581,7 @@
     {
      "h": "Précautions",
      "lines": [
-      "Les fichiers trop lourds ne passent pas toujours.",
+      "Les fichiers trop lourds (vidéos, nombreuses photos) ne passent pas toujours : il faut parfois les compresser.",
       "Ne pas ouvrir les pièces jointes des inconnus.",
       "Vérifier le destinataire et le bon fichier avant d’envoyer."
      ]
@@ -2493,15 +2655,25 @@
     {
      "h": "Lire et répondre",
      "lines": [
-      "Se connecter : adresse e-mail + mot de passe.",
-      "Boîte de réception : les messages non lus sont en gras ; on voit l’expéditeur, l’objet, la date, les pièces jointes.",
-      "Répondre : Répondre → écrire → Envoyer."
-     ]
+      "Se connecter : aller sur le site de messagerie (ex. : www.gmail.com) → adresse e-mail + mot de passe → Connexion.",
+      "Boîte de réception : les messages non lus sont en gras ; on clique sur un message pour l’ouvrir et voir l’expéditeur, l’objet, la date, le contenu et les pièces jointes.",
+      "Répondre : en bas du message ouvert, cliquer sur Répondre → rédiger → Envoyer."
+     ],
+     "fig": {
+      "page": 122,
+      "rect": [
+       0.31,
+       0.374,
+       0.69,
+       0.522
+      ],
+      "caption": "Une messagerie : liste des messages, fenêtre de réponse et boutons"
+     }
     },
     {
      "h": "Organiser",
      "lines": [
-      "Créer des dossiers (École, Travail) ; déplacer les messages ; supprimer les messages inutiles.",
+      "Créer des dossiers (« École », « Travail ») ; déplacer les messages vers un dossier ; supprimer les messages inutiles (corbeille).",
       "Ranger aide à retrouver un message et garde la boîte propre."
      ]
     },

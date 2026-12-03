@@ -92,11 +92,11 @@
       "page": 16,
       "rect": [
        0.07,
-       0.095,
+       0.103,
        0.935,
-       0.245
+       0.258
       ],
-      "caption": "Programmes de calcul : distributivité"
+      "caption": "Programmes de calcul : 5 × (43 − 32) = (5 × 43) − (5 × 32)"
      }
     },
     {
@@ -122,7 +122,7 @@
       "0 est multiple de tout entier ; tout entier est multiple de 1 et de lui-même.",
       "b divise a (b ≠ 0) si a est multiple de b : 12 = 3 × 4, donc 3 divise 12.",
       "PPCM(x ; y) : plus petit multiple commun non nul. Exemple : PPCM(3 ; 5) = 15.",
-      "PGCD(a ; b) : plus grand diviseur commun. Exemple : PGCD(36 ; 54) = 9."
+      "PGCD(a ; b) : plus grand diviseur commun. Exemple : PGCD(36 ; 54) = 18."
      ]
     },
     {
@@ -530,12 +530,12 @@
      "fig": {
       "page": 51,
       "rect": [
-       0.07,
-       0.09,
-       0.935,
-       0.205
+       0.55,
+       0.093,
+       0.87,
+       0.195
       ],
-      "caption": "Partie hachurée d’une figure"
+      "caption": "Partie hachurée : figure 1 → 3/4 ; figure 2 → 4/8"
      }
     },
     {
@@ -559,12 +559,12 @@
      "fig": {
       "page": 51,
       "rect": [
-       0.07,
-       0.385,
-       0.935,
-       0.455
+       0.52,
+       0.336,
+       0.92,
+       0.37
       ],
-      "caption": "Fractions sur une demi-droite graduée"
+      "caption": "Demi-droite graduée : l’unité partagée en 5 parts égales (1/5)"
      }
     },
     {
@@ -668,12 +668,12 @@
      "fig": {
       "page": 63,
       "rect": [
-       0.778,
-       0.359,
+       0.67,
+       0.33,
        0.915,
-       0.447
+       0.525
       ],
-      "caption": "Un triangle"
+      "caption": "Triangles isocèle, équilatéral et rectangle"
      }
     },
     {
@@ -718,9 +718,9 @@
      "fig": {
       "page": 71,
       "rect": [
-       0.69,
-       0.828,
-       0.896,
+       0.68,
+       0.823,
+       0.9,
        0.9
       ],
       "caption": "Un parallélogramme"
@@ -863,11 +863,11 @@
       "page": 87,
       "rect": [
        0.15,
-       0.08,
-       0.8,
-       0.235
+       0.085,
+       0.65,
+       0.228
       ],
-      "caption": "Représentation graphique d’une situation de proportionnalité"
+      "caption": "Prix du gasoil selon la quantité : points alignés avec l’origine"
      }
     },
     {
@@ -879,12 +879,12 @@
      "fig": {
       "page": 88,
       "rect": [
-       0.07,
-       0.355,
-       0.935,
-       0.495
+       0.1,
+       0.531,
+       0.84,
+       0.585
       ],
-      "caption": "Propriétés de linéarité"
+      "caption": "Linéarité : à a + b correspond P₁ + P₂"
      }
     },
     {
@@ -997,7 +997,7 @@
        0.884,
        0.539
       ],
-      "caption": "Cercle, corde et diamètre"
+      "caption": "Cordes et diamètre : le diamètre [AB] est plus long que les cordes [AC] et [MN]"
      }
     },
     {
@@ -1012,10 +1012,10 @@
       "rect": [
        0.46,
        0.727,
-       0.698,
+       0.885,
        0.835
       ],
-      "caption": "Demi-cercle"
+      "caption": "Demi-cercle et quart de cercle"
      }
     },
     {
@@ -1159,12 +1159,12 @@
      "fig": {
       "page": 123,
       "rect": [
-       0.07,
-       0.61,
-       0.5,
-       0.765
+       0.15,
+       0.605,
+       0.73,
+       0.745
       ],
-      "caption": "Diagramme en bâtons"
+      "caption": "Diagramme en bâtons des notes"
      }
     },
     {
@@ -1174,11 +1174,11 @@
       "page": 124,
       "rect": [
        0.55,
-       0.745,
+       0.765,
        0.9,
-       0.925
+       0.92
       ],
-      "caption": "Diagramme circulaire"
+      "caption": "Diagramme circulaire : sports pratiqués"
      }
     },
     {
@@ -1187,12 +1187,12 @@
      "fig": {
       "page": 122,
       "rect": [
-       0.05,
-       0.57,
-       0.5,
-       0.835
+       0.1,
+       0.585,
+       0.56,
+       0.83
       ],
-      "caption": "Histogramme"
+      "caption": "Histogramme des loisirs"
      }
     },
     {
@@ -1201,7 +1201,8 @@
       "Moyenne arithmétique = somme des valeurs / nombre de valeurs.",
       "Moyenne pondérée = somme des (effectif × valeur) / effectif total ; seulement pour un caractère quantitatif.",
       "La médiane partage les valeurs ordonnées en deux groupes de même effectif.",
-      "13 notes : la 7ᵉ est la médiane ; 14 notes : moyenne de la 7ᵉ et de la 8ᵉ."
+      "13 notes : la 7ᵉ est la médiane ; 14 notes : moyenne de la 7ᵉ et de la 8ᵉ.",
+      "Exemple (âges des 25 adhérents d’un club, tableau ci-dessous) : moyenne = (12 × 2 + 13 × 6 + 14 × 9 + 15 × 5 + 16 × 3) / 25 = 351 / 25 = 14,04 ans ; médiane = 14 (la 13ᵉ valeur)."
      ],
      "table": [
       [

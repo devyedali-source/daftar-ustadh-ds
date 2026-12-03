@@ -42,9 +42,19 @@
      "lines": [
       "The teacher: Look at the picture, who is the boy in it? — Student: Harouna.",
       "The teacher: What is he wearing? — Student: He is wearing a green T-shirt.",
-      "The teacher: How does he usually behave? — He is always polite and he is very smart.",
-      "The teacher: What does he look like? — He is handsome, with black curly hair and brown skin."
-     ]
+      "The teacher: How does he usually behave? — Student: He is always polite and speaks confidently in the class, and he is very smart.",
+      "The teacher: What does he look like? — Student: He is handsome, with black and curly hair and brown skin."
+     ],
+     "fig": {
+      "page": 9,
+      "rect": [
+       0.33,
+       0.277,
+       0.672,
+       0.546
+      ],
+      "caption": "Harouna"
+     }
     },
     {
      "h": "I can remember",
@@ -75,8 +85,30 @@
       [
        "with + part of body",
        "My neighbor is the man with the big nose."
+      ],
+      [
+       "light / fair / dark skin",
+       "She has light skin."
       ]
      ]
+    },
+    {
+     "h": "The student of the year",
+     "lines": [
+      "Our school is organizing its closing ceremony and choosing the student of the year.",
+      "Emcee: Our hero has been a hardworking, cooperative and very polite person. He is sociable, humble and reliable. It’s Mohamed! We are so proud of him!",
+      "How do you describe him? — He is very humble and hard-working. — What is he like? — He is easy-going."
+     ],
+     "fig": {
+      "page": 13,
+      "rect": [
+       0.145,
+       0.283,
+       0.855,
+       0.657
+      ],
+      "caption": "The closing ceremony"
+     }
     },
     {
      "h": "Character",
@@ -149,9 +181,21 @@
      "h": "Text",
      "lines": [
       "In the past, scientists worked with very simple tools and recorded their results in paper notebooks.",
-      "They shared their ideas through handwritten letters.",
+      "In 1609, when Galileo was observing the stars through his first telescope, researchers measured everything by hand.",
+      "A single scientist spent years working alone on one project.",
+      "In 1928, while Alexander Fleming was searching for a way to fight bacteria, scientists still shared their ideas through handwritten letters.",
       "Today, scientists use advanced machines and communicate instantly through the internet."
-     ]
+     ],
+     "fig": {
+      "page": 33,
+      "rect": [
+       0.212,
+       0.279,
+       0.793,
+       0.493
+      ],
+      "caption": "The evolution of science"
+     }
     },
     {
      "h": "The simple past",
@@ -282,9 +326,20 @@
      "h": "Dialogue",
      "lines": [
       "Student: While I was working on my homework, my little brother was watching TV.",
+      "Student: While I was trying to concentrate, he suddenly started laughing loudly.",
       "Student: When my father came home, my brother was still watching TV.",
       "Student: While everyone else was relaxing, I was still working."
-     ]
+     ],
+     "fig": {
+      "page": 36,
+      "rect": [
+       0.148,
+       0.263,
+       0.852,
+       0.542
+      ],
+      "caption": "A busy afternoon"
+     }
     },
     {
      "h": "I can remember",
@@ -386,7 +441,17 @@
       "Mariem: The government will build new roads to connect cities and villages.",
       "Mariem: The ports of Nouakchott and Nouadhibou will be expanded in the future.",
       "Ahmed: I shall talk about these projects in class the day after tomorrow."
-     ]
+     ],
+     "fig": {
+      "page": 39,
+      "rect": [
+       0.236,
+       0.269,
+       0.759,
+       0.46
+      ],
+      "caption": "Railroad projects"
+     }
     },
     {
      "h": "The simple future",
@@ -485,7 +550,17 @@
       "Father: If you pass, I’ll take you on a nice trip.",
       "Father: If you work hard, you will make it.",
       "Father: If you succeed, I’ll keep my promise."
-     ]
+     ],
+     "fig": {
+      "page": 25,
+      "rect": [
+       0.302,
+       0.277,
+       0.698,
+       0.521
+      ],
+      "caption": "My dad’s promise"
+     }
     },
     {
      "h": "I can remember",
@@ -586,9 +661,20 @@
      "h": "Text",
      "lines": [
       "Ahmed is smart, but Mariem is even more intelligent than him.",
+      "The classroom near the playground is hot in summer, while the library is cold. Fatima is good at English, whereas her brother is bad at math.",
       "Our school is big, but the village school is much smaller.",
       "Ahmed is slow in the race, but Hamoud is faster."
-     ]
+     ],
+     "fig": {
+      "page": 29,
+      "rect": [
+       0.31,
+       0.26,
+       0.693,
+       0.449
+      ],
+      "caption": "School life"
+     }
     },
     {
      "h": "Comparatives",

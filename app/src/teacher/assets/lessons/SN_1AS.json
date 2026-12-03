@@ -47,10 +47,10 @@
      "fig": {
       "page": 9,
       "rect": [
-       0.228,
-       0.309,
-       0.753,
-       0.562
+       0.215,
+       0.305,
+       0.76,
+       0.565
       ],
       "caption": "Arbre des domaines et objets d’étude des SVT"
      }
@@ -143,7 +143,17 @@
      "h": "Situation de départ",
      "lines": [
       "Je montre une roche et une plante en pot, puis je demande : « Lequel est vivant ? Comment le savez-vous ? »"
-     ]
+     ],
+     "fig": {
+      "page": 11,
+      "rect": [
+       0.09,
+       0.53,
+       0.9,
+       0.875
+      ],
+      "caption": "Activité : êtres vivants et objets non vivants"
+     }
     },
     {
      "h": "Critères du vivant",
@@ -152,17 +162,53 @@
       "Est vivant tout ce qui construit sa propre matière vivante et qui est capable de consommer, de respirer et de se reproduire.",
       "Si aucun de ces critères n’est présent, c’est du non-vivant : une roche, une cuillère…",
       "Les êtres vivants sont très divers, mais tous sont composés d’au moins une cellule."
+     ]
+    },
+    {
+     "h": "Critères de distinction",
+     "lines": [
+      "Les étapes communes à tous les êtres vivants : la naissance, la croissance, la reproduction et la mort.",
+      "(1) L’eau, la lave… font partie du monde minéral et sont capables de bouger.",
+      "(2) La levure de boulanger est un être vivant qui ne respire pas.",
+      "La reproduction reste le meilleur critère de distinction du vivant et du non-vivant."
      ],
-     "fig": {
-      "page": 16,
-      "rect": [
-       0.153,
-       0.473,
-       0.852,
-       0.815
+     "table": [
+      [
+       "Critère",
+       "Animaux",
+       "Plantes",
+       "Non-vivant (monde minéral)",
+       "Conclusion"
       ],
-      "caption": "Tableau : naît, se nourrit, grandit, meurt — vivant ou non vivant ?"
-     }
+      [
+       "Mouvement",
+       "Oui",
+       "Non",
+       "Oui ou non (1)",
+       "Critère non valable"
+      ],
+      [
+       "Alimentation",
+       "Oui",
+       "Oui",
+       "Non",
+       "Pas facile à observer"
+      ],
+      [
+       "Respiration",
+       "La plupart (2)",
+       "La plupart",
+       "Non",
+       "Il y a des exceptions"
+      ],
+      [
+       "Reproduction",
+       "Oui",
+       "Oui",
+       "Non",
+       "Bon critère"
+      ]
+     ]
     },
     {
      "h": "Application 1",
@@ -237,23 +283,29 @@
        "Organes des sens",
        "Yeux, narines, oreilles…",
        "Absents"
+      ],
+      [
+       "Structure externe",
+       "Peau, poils, plumes…",
+       "Tige, feuilles, fleurs, fruits"
       ]
      ]
     },
     {
      "h": "À retenir",
      "lines": [
-      "Les animaux et les végétaux sont des êtres vivants."
+      "Les animaux et les végétaux sont des êtres vivants.",
+      "Les animaux se déplacent activement et possèdent des organes de sens ; les végétaux sont généralement fixés au sol et ne possèdent pas ces organes."
      ],
      "fig": {
-      "page": 20,
+      "page": 13,
       "rect": [
-       0.317,
-       0.557,
-       0.681,
-       0.749
+       0.12,
+       0.195,
+       0.88,
+       0.345
       ],
-      "caption": "Tableau à compléter : règne animal / règne végétal"
+      "caption": "Pigeon, arbre (acacia), chien, arbuste (calotropis)"
      }
     },
     {
@@ -315,12 +367,29 @@
      ]
     },
     {
+     "h": "Le microscope",
+     "lines": [
+      "Les cellules sont invisibles à l’œil nu : on les observe grâce au microscope optique, qui permet de les agrandir."
+     ],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.101,
+       0.061,
+       0.392,
+       0.266
+      ],
+      "caption": "Le microscope optique"
+     }
+    },
+    {
      "h": "La cellule",
      "lines": [
       "La cellule est l’élément constitutif de base de tous les êtres vivants.",
       "Elle est formée d’une membrane plasmique (cytoplasmique), d’un noyau entouré d’un cytoplasme.",
       "Souvent microscopique, elle existe chez le végétal comme chez l’animal.",
-      "Isolée : êtres unicellulaires ; associée à d’autres cellules : êtres pluricellulaires."
+      "Isolée : êtres unicellulaires ; associée à d’autres cellules : êtres pluricellulaires.",
+      "La cellule végétale possède une paroi que la cellule animale n’a pas."
      ],
      "fig": {
       "page": 14,
@@ -338,22 +407,11 @@
      "lines": [
       "On recherche les caractères communs pour créer des groupes emboîtés les uns dans les autres.",
       "Ordre des groupes : Règne → Embranchement → Classe → Ordre → Famille → Genre → Espèce (RECOFGE).",
-      "Une espèce peut être identifiée par une clé de détermination."
+      "Une espèce peut être identifiée par une clé de détermination.",
+      "Critères chez les végétaux : une ou plusieurs cellules ; présence ou non de chlorophylle, de fleurs (et graines), de vraies feuilles, tiges et racines.",
+      "Critères chez les animaux : une ou plusieurs cellules ; squelette interne (colonne vertébrale), externe (coquille, test) ou absent ; nombre de pattes ; poils, plumes, mamelles…",
+      "Exemple : le chat appartient au groupe des animaux, au sous-groupe des vertébrés et des mammifères."
      ]
-    },
-    {
-     "h": "Le microscope",
-     "lines": [],
-     "fig": {
-      "page": 14,
-      "rect": [
-       0.101,
-       0.061,
-       0.392,
-       0.266
-      ],
-      "caption": "Le microscope optique"
-     }
     },
     {
      "h": "À retenir",
@@ -449,6 +507,24 @@
      }
     },
     {
+     "h": "Utilisation du support",
+     "lines": [
+      "Au cours de la marche, toute la plante du pied prend appui sur le sol à chaque pas.",
+      "Lors de la course, l’impulsion est donnée par la pointe du pied.",
+      "Pour le saut sans élan, les membres repliés en Z se détendent et projettent le corps en hauteur."
+     ],
+     "fig": {
+      "page": 25,
+      "rect": [
+       0.105,
+       0.553,
+       0.89,
+       0.672
+      ],
+      "caption": "Utilisation du support : marche, course et saut"
+     }
+    },
+    {
      "h": "Les types de marche",
      "lines": [],
      "table": [
@@ -500,6 +576,23 @@
        0.632
       ],
       "caption": "Patte postérieure et locomotion du lièvre"
+     }
+    },
+    {
+     "h": "La course",
+     "lines": [
+      "L’adaptation à la course est liée à : la réduction du nombre de doigts porteurs (un seul doigt chez le cheval), l’allongement des membres, le relèvement du pied et un corps souple et musclé.",
+      "Le cheval pratique deux types de course : le trot (marche très rapide) et le galop (plus rapide)."
+     ],
+     "fig": {
+      "page": 26,
+      "rect": [
+       0.15,
+       0.668,
+       0.85,
+       0.922
+      ],
+      "caption": "Membre postérieur et galop du cheval"
      }
     },
     {
@@ -563,7 +656,8 @@
      "h": "Chez les vertébrés",
      "lines": [
       "Les animaux qui rampent n’ont généralement pas de pattes (ou des pattes très courtes).",
-      "Le serpent avance horizontalement par ondulations et rétractions alternatives du corps."
+      "Le serpent avance horizontalement par ondulations et rétractions alternatives du corps.",
+      "Caractères favorables : corps très allongé, grande souplesse de la colonne vertébrale, écailles ou griffes pour s’accrocher aux aspérités du sol."
      ],
      "fig": {
       "page": 34,
@@ -571,9 +665,9 @@
        0.195,
        0.648,
        0.804,
-       0.745
+       0.862
       ],
-      "caption": "Reptation du serpent"
+      "caption": "Reptation du serpent et du lézard"
      }
     },
     {
@@ -585,12 +679,12 @@
      "fig": {
       "page": 35,
       "rect": [
-       0.192,
+       0.19,
        0.615,
-       0.795,
-       0.743
+       0.81,
+       0.878
       ],
-      "caption": "Déplacement du lombric"
+      "caption": "Déplacement du lombric et de l’escargot"
      }
     },
     {
@@ -880,6 +974,37 @@
        "Eau et ions"
       ]
      ]
+    },
+    {
+     "h": "Les types de sols",
+     "table": [
+      [
+       "Type",
+       "Composition",
+       "Propriétés"
+      ],
+      [
+       "Sol sableux",
+       "Surtout du sable",
+       "Très poreux, ne retient pas l’eau, sec ; sensible à l’érosion par le vent"
+      ],
+      [
+       "Sol limoneux",
+       "Surtout du limon",
+       "Porosité moyenne ; très sensible à l’érosion par l’eau"
+      ],
+      [
+       "Sol argileux",
+       "Surtout de l’argile",
+       "Lourd et compact, retient bien l’eau et les éléments nutritifs"
+      ],
+      [
+       "Sol humifère",
+       "Surtout de la matière organique",
+       "Retient beaucoup d’eau sans coller ; retient bien les engrais"
+      ]
+     ],
+     "lines": []
     },
     {
      "h": "Application 1",
@@ -1189,11 +1314,28 @@
       "page": 46,
       "rect": [
        0.228,
-       0,
-       0.771,
-       0.223
+       0.0,
+       0.775,
+       0.225
       ],
-      "caption": "Expérience : rôle de la lumière"
+      "caption": "Expérience 1 : rôle de la lumière"
+     }
+    },
+    {
+     "h": "Expérience : rôle de la chlorophylle",
+     "lines": [
+      "Une feuille de pélargonium panaché exposée à la lumière est décolorée dans l’alcool bouillant puis plongée dans l’eau iodée.",
+      "Seules les parties vertes (contenant de la chlorophylle) se colorent en bleu foncé : elles ont fabriqué de l’amidon."
+     ],
+     "fig": {
+      "page": 46,
+      "rect": [
+       0.13,
+       0.612,
+       0.873,
+       0.915
+      ],
+      "caption": "Expérience 3 : rôle de la chlorophylle (test à l’eau iodée)"
      }
     },
     {
@@ -1291,7 +1433,9 @@
     },
     {
      "h": "Observation",
-     "lines": [],
+     "lines": [
+      "Dans la tige, le phloème (en position externe) et le xylème (en position interne) ont une organisation coaxiale."
+     ],
      "fig": {
       "page": 48,
       "rect": [
@@ -1365,17 +1509,79 @@
      "h": "Une nutrition hétérotrophe",
      "lines": [
       "Les champignons ne produisent pas leur matière organique : ils l’absorbent dans leur milieu après une digestion externe grâce à des enzymes."
-     ],
-     "fig": {
-      "page": 51,
-      "rect": [
-       0.03,
-       0.025,
-       0.97,
-       0.33
+     ]
+    },
+    {
+     "h": "Expériences sur la moisissure du pain",
+     "table": [
+      [
+       "Exp.",
+       "Milieu de culture",
+       "Lumière",
+       "Température",
+       "Résultat"
       ],
-      "caption": "Expériences sur le développement de la moisissure"
-     }
+      [
+       "1",
+       "Pain humide",
+       "+",
+       "20 °C",
+       "Développement important"
+      ],
+      [
+       "2",
+       "Pain humide",
+       "−",
+       "20 °C",
+       "Développement important"
+      ],
+      [
+       "3",
+       "Pain sec",
+       "+",
+       "20 °C",
+       "Pas de développement"
+      ],
+      [
+       "4",
+       "Pain humide",
+       "+",
+       "0 °C",
+       "Pas de développement"
+      ],
+      [
+       "5",
+       "Pain humide",
+       "+",
+       "70 °C",
+       "Mort de la moisissure"
+      ],
+      [
+       "6",
+       "Eau + gélose",
+       "+",
+       "20 °C",
+       "Aucun développement"
+      ],
+      [
+       "7",
+       "Eau + gélose + sels minéraux",
+       "+",
+       "20 °C",
+       "Faible développement"
+      ],
+      [
+       "8",
+       "Eau + gélose + sels minéraux + molécules organiques (sucre)",
+       "+",
+       "20 °C",
+       "Développement important"
+      ]
+     ],
+     "lines": [
+      "L’expérience 1 est l’expérience témoin ; dans les autres, un seul facteur est modifié.",
+      "Les expériences 6, 7 et 8 montrent que la moisissure a besoin de matière organique : elle est hétérotrophe."
+     ]
     },
     {
      "h": "Les types de nutrition",
@@ -1493,6 +1699,23 @@
      }
     },
     {
+     "h": "L’alimentation de la mouche",
+     "lines": [
+      "Régurgitation salivaire : sur un aliment solide, la mouche régurgite de la salive qui le transforme en liquide.",
+      "Aspiration : elle aspire ensuite l’aliment liquide avec sa trompe (proboscis)."
+     ],
+     "fig": {
+      "page": 57,
+      "rect": [
+       0.17,
+       0.694,
+       0.83,
+       0.9
+      ],
+      "caption": "Tube digestif de la mouche domestique"
+     }
+    },
+    {
      "h": "Le tube digestif du lombric",
      "lines": [],
      "table": [
@@ -1530,12 +1753,12 @@
       ]
      ],
      "fig": {
-      "page": 57,
+      "page": 58,
       "rect": [
-       0.172,
-       0.694,
-       0.828,
-       0.9
+       0.6,
+       0.77,
+       0.905,
+       0.915
       ],
       "caption": "Tube digestif du lombric"
      }
@@ -1544,7 +1767,17 @@
      "h": "Comportement du lombric",
      "lines": [
       "Ingestion continue et non sélective de sol et de matière organique, liée à son activité de creusement ; il contribue à la santé du sol."
-     ]
+     ],
+     "fig": {
+      "page": 60,
+      "rect": [
+       0.605,
+       0.2,
+       0.9,
+       0.313
+      ],
+      "caption": "Le lombric dans le sol"
+     }
     },
     {
      "h": "À retenir",
@@ -1616,8 +1849,7 @@
      "h": "La vache (ruminant)",
      "lines": [
       "Incisives seulement à la mâchoire inférieure, bourrelet corné en haut ; molaires à croissance continue ; canines absentes : denture incomplète avec une barre.",
-      "Estomac à quatre compartiments : panse, bonnet, feuillet, caillette (la plus proche de l’estomac humain).",
-      "Elle broute puis rumine ; la digestion lente se poursuit dans un intestin très long."
+      "Estomac à quatre compartiments : panse, bonnet, feuillet, caillette (la plus proche de l’estomac humain)."
      ],
      "fig": {
       "page": 62,
@@ -1628,6 +1860,23 @@
        0.571
       ],
       "caption": "Appareil digestif de la vache"
+     }
+    },
+    {
+     "h": "La rumination",
+     "lines": [
+      "Elle broute puis rumine ; la digestion lente se poursuit dans un intestin très long.",
+      "L’herbe avalée s’accumule dans la panse où des micro-organismes commencent sa digestion ; elle remonte ensuite en boulettes dans la bouche pour être longuement mastiquée, puis passe dans le bonnet, le feuillet et la caillette."
+     ],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.3,
+       0.48,
+       0.69,
+       0.765
+      ],
+      "caption": "Trajet des aliments dans le tube digestif de la vache"
      }
     },
     {
@@ -1946,7 +2195,12 @@
     },
     {
      "h": "Les étapes de la digestion",
-     "lines": [],
+     "lines": [
+      "Étape buccale : mastication (action mécanique) et salive (action chimique sur l’amidon) ; formation du bol alimentaire puis déglutition.",
+      "Étape gastrique : brassage par l’estomac et action du suc gastrique ; formation du chyme.",
+      "Étape intestinale : les sucs pancréatique et intestinal et la bile achèvent la digestion.",
+      "Les glucides donnent du glucose, les protides des acides aminés, les lipides des acides gras et du glycérol."
+     ],
      "fig": {
       "page": 74,
       "rect": [
@@ -2340,6 +2594,39 @@
      }
     },
     {
+     "h": "Air inspiré et air expiré",
+     "table": [
+      [
+       "Gaz",
+       "Air inspiré (%)",
+       "Air expiré (%)"
+      ],
+      [
+       "Diazote",
+       "79",
+       "79"
+      ],
+      [
+       "Dioxygène",
+       "21",
+       "16"
+      ],
+      [
+       "Dioxyde de carbone",
+       "0,03",
+       "4,5"
+      ],
+      [
+       "Vapeur d’eau",
+       "Variable",
+       "Très abondante"
+      ]
+     ],
+     "lines": [
+      "Les échanges sont facilités par une importante irrigation sanguine, la finesse de la paroi des alvéoles et une grande surface d’échange (200 m²)."
+     ]
+    },
+    {
      "h": "Application 1",
      "lines": [
       "Quel gaz le sang reçoit-il dans les alvéoles ? Lequel rejette-t-il ?",
@@ -2507,7 +2794,17 @@
      "h": "Mouvements respiratoires",
      "lines": [
       "Quand la bouche s’ouvre, les opercules s’abaissent ; quand elle se ferme, les opercules se soulèvent."
-     ]
+     ],
+     "fig": {
+      "page": 100,
+      "rect": [
+       0.56,
+       0.215,
+       0.905,
+       0.372
+      ],
+      "caption": "Circulation de l’eau dans les branchies"
+     }
     },
     {
      "h": "Échanges gazeux",
@@ -2600,12 +2897,12 @@
      "fig": {
       "page": 102,
       "rect": [
-       0.114,
-       0.779,
-       0.488,
-       0.889
+       0.11,
+       0.778,
+       0.885,
+       0.89
       ],
-      "caption": "Stigmates et trachées du criquet"
+      "caption": "Trachées et stigmates du criquet"
      }
     },
     {
@@ -2617,12 +2914,12 @@
      "fig": {
       "page": 104,
       "rect": [
-       0.465,
+       0.1,
        0.283,
        0.9,
        0.491
       ],
-      "caption": "Échanges gazeux respiratoires du criquet"
+      "caption": "Mouvements respiratoires et échanges gazeux du criquet"
      }
     },
     {
@@ -2803,17 +3100,19 @@
     {
      "h": "Organes non chlorophylliens et champignons",
      "lines": [
+      "Les graines en germination troublent l’eau de chaux et consomment du dioxygène : les organes non chlorophylliens respirent (pas besoin d’obscurité).",
+      "Les champignons absorbent aussi du dioxygène et rejettent du dioxyde de carbone.",
       "Tout organisme vivant, chlorophyllien ou non, réalise des échanges gazeux respiratoires avec son milieu."
      ],
      "fig": {
       "page": 120,
       "rect": [
-       0.141,
+       0.135,
        0.126,
-       0.865,
+       0.87,
        0.344
       ],
-      "caption": "Respiration des fruits : dégagement de CO₂"
+      "caption": "Méthode de l’atmosphère renouvelée (respiration de fruits)"
      }
     },
     {
@@ -2896,6 +3195,24 @@
       ]
      ],
      "fig": {
+      "page": 122,
+      "rect": [
+       0.18,
+       0.228,
+       0.82,
+       0.39
+      ],
+      "caption": "Structure du stomate"
+     }
+    },
+    {
+     "h": "Fonctionnement",
+     "lines": [
+      "Les cellules de garde gonflent : l’ostiole s’ouvre ; elles diminuent de volume : il se ferme.",
+      "Les stomates régulent respiration, photosynthèse et transpiration.",
+      "Chez les plantes aquatiques, les échanges se font entre les gaz dissous dans l’eau et les parties immergées."
+     ],
+     "fig": {
       "page": 123,
       "rect": [
        0.167,
@@ -2905,14 +3222,6 @@
       ],
       "caption": "Stomate ouvert et stomate fermé"
      }
-    },
-    {
-     "h": "Fonctionnement",
-     "lines": [
-      "Les cellules de garde gonflent : l’ostiole s’ouvre ; elles diminuent de volume : il se ferme.",
-      "Les stomates régulent respiration, photosynthèse et transpiration.",
-      "Chez les plantes aquatiques, les échanges se font entre les gaz dissous dans l’eau et les parties immergées."
-     ]
     },
     {
      "h": "À retenir",

@@ -18,13 +18,13 @@ BOARDS["Physique – Chapitre I : Notion de force et étalonnage d’un ressort"
   "Résultante de deux forces concourantes : R⃗ = F⃗₁ + F⃗₂ (règle du parallélogramme) ; R = √(F₁² + F₂² + 2F₁F₂ cos α).",
   "Même sens (α = 0) : R = F₁ + F₂ ; sens opposés (α = π) : R = |F₁ − F₂| ; perpendiculaires : R = √(F₁² + F₂²).",
   "Deux forces parallèles de même sens : R = F₁ + F₂, appliquée en C entre A et B tel que F₁·AC = F₂·CB."],
-  "fig": {"page": 13, "rect": [0.55, 0.11, 0.97, 0.39], "caption": "Résultante de deux forces : cas particuliers"}},
+  "fig": {"page": 13, "rect": [0.55, 0.11, 0.89, 0.41], "caption": "Résultante de deux forces : cas particuliers"}},
  {"h": "IV. Étalonnage d’un ressort : loi de Hooke", "lines": [
   "On accroche des masses connues au ressort et on mesure l’allongement Δl = l − l₀.",
   "La courbe T = f(Δl) est une droite passant par l’origine : T = k·Δl (loi de Hooke).",
   "k : constante de raideur, en N·m⁻¹ ; k = ΔT/Δl (coefficient directeur de la droite).",
   "Dynamomètre : ressort étalonné muni d’un crochet et d’une graduation ; on vérifie le zéro et on lit la valeur face à l’index."],
-  "fig": {"page": 15, "rect": [0.53, 0.12, 0.94, 0.38], "caption": "Courbe T = f(Δl) : une droite passant par l’origine"}},
+  "fig": {"page": 15, "rect": [0.63, 0.14, 0.94, 0.38], "caption": "Courbe T = f(Δl) : une droite passant par l’origine"}},
  {"h": "À retenir", "lines": [
   "Force : point d’application, direction, sens, intensité (N).",
   "Fx = F cos α ; Fy = F sin α ; R = √(F₁² + F₂² + 2F₁F₂ cos α).",
@@ -89,7 +89,7 @@ BOARDS["Physique – Chapitre III : Équilibre d’un solide soumis à deux ou t
   "Expérience avec trois dynamomètres : les droites d’action des trois forces sont concourantes et coplanaires.",
   "Condition d’équilibre : F⃗₁ + F⃗₂ + F⃗₃ = 0⃗ ; la résultante de deux forces est opposée à la troisième.",
   "Les vecteurs mis bout à bout forment un triangle fermé : le polygone (dynamique) des forces."],
-  "fig": {"page": 39, "rect": [0.75, 0.04, 0.99, 0.37], "caption": "Trois forces concourantes et polygone des forces"}},
+  "fig": {"page": 39, "rect": [0.63, 0.06, 0.90, 0.40], "caption": "Trois forces concourantes et polygone des forces"}},
  {"h": "III. Méthode de résolution", "lines": [
   "1) Définir le système. 2) Faire l’inventaire des forces. 3) Faire un schéma à l’échelle. 4) Écrire ΣF⃗ = 0⃗.",
   "Méthode géométrique : construire le polygone des forces et mesurer.",
@@ -129,7 +129,7 @@ BOARDS["Physique – Chapitre III : Moment d’une force et solide mobile autour
   "Un solide mobile autour d’un axe fixe est en équilibre si la somme algébrique des moments des forces extérieures est nulle : Σ M_Δ(F⃗) = 0.",
   "Conditions d’équilibre : ΣF⃗ = 0⃗ et Σ M_Δ = 0.",
   "Couple de forces : deux forces parallèles, de sens opposés, de même intensité, non alignées : moment M = F·d (d distance entre les droites)."],
-  "fig": {"page": 45, "rect": [0.62, 0.17, 0.97, 0.43], "caption": "Solide mobile autour d’un axe soumis à plusieurs forces"}},
+  "fig": {"page": 45, "rect": [0.52, 0.20, 0.84, 0.42], "caption": "Solide mobile autour d’un axe soumis à plusieurs forces"}},
  {"h": "IV. Machines simples", "lines": [
   "Poulie fixe : F = P (elle change seulement la direction de la force).",
   "Treuil (manivelle de longueur L, cylindre de rayon r) : F·L = P·r ⇒ F = P·r/L < P.",
@@ -156,7 +156,7 @@ BOARDS["Physique – Chapitre IV : Lentilles minces — caractéristiques et ima
   "Lentille : milieu transparent limité par deux dioptres sphériques (ou un sphérique et un plan) ; mince si son épaisseur est petite devant son diamètre.",
   "Lentilles convergentes (centre plus épais que les bords) : biconvexe, plan-convexe, ménisque convergent.",
   "Lentilles divergentes (bords plus épais que le centre) : biconcave, plan-concave, ménisque divergent."],
-  "fig": {"page": 64, "rect": [0.08, 0.43, 0.94, 0.75], "caption": "Lentilles convergentes et divergentes et leurs symboles"}},
+  "fig": {"page": 64, "rect": [0.08, 0.43, 0.94, 0.77], "caption": "Lentilles convergentes et divergentes et leurs symboles"}},
  {"h": "II. Propriétés", "lines": [
   "Centre optique O : un rayon passant par O n’est pas dévié.",
   "Axe optique principal : perpendiculaire à la lentille en O, orienté dans le sens de la lumière.",
@@ -176,7 +176,7 @@ BOARDS["Physique – Chapitre IV : Lentilles minces — caractéristiques et ima
   "OA = f : image à l’infini.",
   "OA < f : image virtuelle, droite, plus grande (loupe).",
   "Une lentille divergente donne d’un objet réel une image virtuelle, droite et plus petite."],
-  "fig": {"page": 70, "rect": [0.42, 0.20, 0.99, 0.73], "caption": "Image d’un objet selon sa position devant une lentille convergente"}},
+  "fig": {"page": 70, "rect": [0.36, 0.19, 0.91, 0.86], "caption": "Image d’un objet selon sa position devant une lentille convergente"}},
  {"h": "À retenir", "lines": [
   "Convergente : f’ > 0 ; divergente : f’ < 0 ; C = 1/f’ (δ).",
   "Rayons particuliers : par O, parallèle à l’axe, par F.",
@@ -284,11 +284,11 @@ BOARDS["Physique – Chapitre VI : Intensité et tension électriques"] = [
   "U_AB = V_A − V_B (volt, V) : grandeur algébrique ; U_BA = −U_AB.",
   "Mesure : voltmètre branché en dérivation.",
   "Convention récepteur : flèches de U et I de sens opposés ; convention générateur : même sens."],
-  "fig": {"page": 116, "rect": [0.70, 0.35, 0.99, 0.57], "caption": "Conventions récepteur et générateur"}},
+  "fig": {"page": 116, "rect": [0.60, 0.445, 0.88, 0.60], "caption": "Conventions récepteur et générateur"}},
  {"h": "V. Lois des tensions", "lines": [
   "En série : additivité : U = U₁ + U₂ + … (loi des mailles : la somme algébrique des tensions le long d’une maille est nulle).",
   "En dérivation : unicité : les dipôles en parallèle ont la même tension : U₁ = U₂ = U."],
-  "fig": {"page": 118, "rect": [0.74, 0.07, 0.95, 0.30], "caption": "Mesure des tensions dans un circuit en dérivation"}},
+  "fig": {"page": 118, "rect": [0.53, 0.10, 0.77, 0.35], "caption": "Mesure des tensions dans un circuit en dérivation"}},
  {"h": "À retenir", "lines": [
   "I = Q/Δt ; Q = n e.",
   "Série : I identique, U = U₁ + U₂ ; dérivation : U identique, I = I₁ + I₂.",
@@ -311,7 +311,7 @@ BOARDS["Physique – Chapitre VII : Dipôles passifs"] = [
   "Dipôle passif : il ne produit pas de courant ; en circuit ouvert (I = 0), sa tension est nulle (lampe, diode, conducteur ohmique). Le générateur est un dipôle actif.",
   "Caractéristique d’un dipôle : courbe I = f(U) ou U = f(I).",
   "Valeurs nominales : limites de tension, d’intensité ou de puissance à ne pas dépasser."],
-  "fig": {"page": 126, "rect": [0.62, 0.05, 0.98, 0.22], "caption": "Circuit avec plusieurs dipôles"}},
+  "fig": {"page": 126, "rect": [0.58, 0.09, 0.88, 0.21], "caption": "Circuit avec plusieurs dipôles"}},
  {"h": "II. Caractéristiques de quelques dipôles", "lines": [
   "Lampe : courbe passant par l’origine, non linéaire, symétrique.",
   "Diode Zener : bloquante (interrupteur ouvert) pour U_Z < U < U_s ; conduit en sens direct si U > U_s et en sens inverse si U < U_Z ; caractéristique non linéaire, non symétrique.",
@@ -362,7 +362,7 @@ BOARDS["Physique – Chapitre VIII : Dipôles actifs — générateurs"] = [
   "Méthode graphique : intersection des deux caractéristiques.",
   "Méthode par le calcul : avec un conducteur ohmique : E − r I = R I ⇒ I = E/(R + r) (loi de Pouillet).",
   "Avec un récepteur actif : I = (E − E’)/(r + r’)."],
-  "fig": {"page": 149, "rect": [0.05, 0.36, 0.60, 0.62], "caption": "Générateur relié à un dipôle D : point de fonctionnement"}},
+  "fig": {"page": 149, "rect": [0.12, 0.435, 0.45, 0.57], "caption": "Générateur relié à un dipôle D : point de fonctionnement"}},
  {"h": "À retenir", "lines": [
   "Générateur : U = E − r I ; I_cc = E/r.",
   "Récepteur actif : U = E’ + r’ I.",

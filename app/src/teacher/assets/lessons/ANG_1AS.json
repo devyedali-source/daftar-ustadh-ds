@@ -43,7 +43,8 @@
       "Students: Hello. Are you a teacher?",
       "Mohamed: Yes, I am. My name is Mohamed. What is your name?",
       "Aly: My name is Aly.",
-      "Aly: Oh, the bell is ringing. I’m going home, goodbye! — Demba: Bye-bye!"
+      "Mohamed: And you, what’s your name, please? — Demba: My name is Demba.",
+      "Two hours later… Aly: Oh, the bell is ringing. I’m going home, goodbye! — Demba: Bye-bye!"
      ],
      "fig": {
       "page": 9,
@@ -154,8 +155,10 @@
      "lines": [
       "Saleh: Hi, good morning. Are you a new student? What is your name?",
       "Zeineb: Yes, I’m a new student coming from Zouerate. My name is Zeineb.",
-      "John: Good afternoon. My name is John. — Moussa: My name is Moussa. It’s a pleasure to meet you.",
-      "Abdalla: Nice to meet you, Diagana. — Diagana: Where are you from? — Abdalla: I’m from Turkey!"
+      "John: Good afternoon. My name is John. What is your name? — Moussa: My name is Moussa. It’s a pleasure to meet you.",
+      "John: It’s a pleasure to meet you, too. I am American. And you? — Moussa: I’m Mauritanian!",
+      "Diagana: Hello, good evening. I am Diagana. What is your name? — Abdalla: Nice to meet you, Diagana. My name is Abdalla.",
+      "Diagana: Where are you from? — Abdalla: I’m from Turkey!"
      ],
      "fig": {
       "page": 11,
@@ -440,7 +443,17 @@
       "Nice to meet you, Ahmed. — Nice to meet you, too.",
       "Glad to meet you. — Glad to meet you, too.",
       "Good night! See you tomorrow!"
-     ]
+     ],
+     "fig": {
+      "page": 16,
+      "rect": [
+       0.198,
+       0.21,
+       0.808,
+       0.48
+      ],
+      "caption": "Glad to meet you"
+     }
     },
     {
      "h": "Introducing others",
@@ -470,7 +483,17 @@
        "They do not listen",
        "Do they listen?"
       ]
-     ]
+     ],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.185,
+       0.207,
+       0.815,
+       0.457
+      ],
+      "caption": "I’d like to introduce…"
+     }
     },
     {
      "h": "Practice 1",
@@ -832,7 +855,15 @@
       ],
       [
        "11:00",
-       "It is eleven o’clock a.m."
+       "It is eleven o’clock a.m. (in the morning)."
+      ],
+      [
+       "04:00",
+       "It is four o’clock a.m. (in the morning)."
+      ],
+      [
+       "22:00",
+       "It is ten o’clock p.m. (at night)."
       ],
       [
        "06:20",
@@ -967,7 +998,17 @@
        "Saturday",
        "Sunday"
       ]
-     ]
+     ],
+     "fig": {
+      "page": 54,
+      "rect": [
+       0.304,
+       0.21,
+       0.695,
+       0.396
+      ],
+      "caption": "A calendar: March 2025"
+     }
     },
     {
      "h": "Vocabulary",
@@ -1069,14 +1110,14 @@
       ]
      ],
      "fig": {
-      "page": 54,
+      "page": 56,
       "rect": [
-       0.304,
-       0.21,
-       0.695,
-       0.396
+       0.254,
+       0.197,
+       0.741,
+       0.404
       ],
-      "caption": "A calendar"
+      "caption": "Calendar 2025"
      }
     },
     {
@@ -1195,6 +1236,25 @@
      ]
     },
     {
+     "h": "A WhatsApp message",
+     "lines": [
+      "Dear Aly, my name is Omar. I’m from Selibaby. I’m fifteen years old. I live in the city center. I go to high school.",
+      "This man is my father, Sow; he is a policeman. This woman is my mother, Aichata; she is a teacher.",
+      "These boys are my brothers, Amadou and Demba. Amadou’s favourite subject is Math but Demba likes football.",
+      "The small girl next to them is my sister, Fatou. She is an elementary school student."
+     ],
+     "fig": {
+      "page": 46,
+      "rect": [
+       0.2,
+       0.218,
+       0.8,
+       0.42
+      ],
+      "caption": "A WhatsApp message"
+     }
+    },
+    {
      "h": "I can remember",
      "lines": [
       "Personal pronouns: he, she ; possessive adjectives: his, her.",
@@ -1223,7 +1283,17 @@
      "lines": [
       "Mauritania → Mauritanian ; Mali → Malian ; Tunisia → Tunisian ; Canada → Canadian.",
       "England → English ; France → French ; the United States → American."
-     ]
+     ],
+     "fig": {
+      "page": 44,
+      "rect": [
+       0.155,
+       0.078,
+       0.845,
+       0.34
+      ],
+      "caption": "A world map"
+     }
     },
     {
      "h": "Practice 1",
@@ -1467,10 +1537,12 @@
      ]
     },
     {
-     "h": "Possessive adjectives",
+     "h": "I look and read",
      "lines": [
-      "Her schoolbag is heavy. His shoes are dirty. Our classroom is large.",
-      "My shirt is new. Your ruler is triangular. Their class is noisy."
+      "What is the color of the father’s book? — It is white.",
+      "What is the color of the brother’s book? — It is blue.",
+      "What does the tree look like? — It has green leaves. — What size is the tree? — It is about two meters long.",
+      "How much does a student chair weigh? — It is not heavy."
      ],
      "fig": {
       "page": 35,
@@ -1482,6 +1554,13 @@
       ],
       "caption": "Describe the things in this picture"
      }
+    },
+    {
+     "h": "Possessive adjectives",
+     "lines": [
+      "Her schoolbag is heavy. His shoes are dirty. Our classroom is large.",
+      "My shirt is new. Your ruler is triangular. Their class is noisy."
+     ]
     },
     {
      "h": "I can remember",
@@ -1560,17 +1639,18 @@
      "h": "I look and read",
      "lines": [
       "Ahmed is wearing a red shirt. Ahmed is twelve years old.",
-      "My sister Khady is ten years old. She has black hair. She is a short girl."
+      "Sidi is wearing black pants. Sidi has a green shirt.",
+      "My sister Khady is ten years old. She has black hair. She is a short girl. Khady wears black shoes."
      ],
      "fig": {
       "page": 37,
       "rect": [
-       0.461,
-       0.221,
-       0.611,
+       0.46,
+       0.22,
+       0.885,
        0.428
       ],
-      "caption": "What does he look like?"
+      "caption": "Ahmed, Sidi and Khady"
      }
     },
     {
@@ -1665,18 +1745,19 @@
     {
      "h": "Ability and inability",
      "lines": [
-      "Aminetou can listen to music. Fatma can read.",
-      "Ali can’t see. Ousmane can’t speak. Khadi can’t play football."
+      "Ability: Aminetou can listen to music. Sidi can drink tea with you. Fatma can read.",
+      "Inability: Ali can’t see. Ousmane can’t speak. Khadi can’t play football.",
+      "Can she see? — No, she can’t. She is blind. — Can he hear and speak? — No, he cannot. He is deaf and dumb."
      ],
      "fig": {
       "page": 48,
       "rect": [
-       0.12,
+       0.115,
        0.218,
-       0.36,
-       0.481
+       0.88,
+       0.48
       ],
-      "caption": "He can walk"
+      "caption": "Ability and inability"
      }
     },
     {
@@ -1755,6 +1836,7 @@
      "lines": [
       "I wake up at six o’clock in the morning ; I do my ablutions and pray.",
       "I eat my breakfast and brush my teeth, then I go to school and stay there until two o’clock.",
+      "Then, I go back home, have a bath, eat my lunch, pray adhuhr and take a short nap. At five o’clock, I pray al Asr and play football with my friends.",
       "In the evening, I study my lessons, eat dinner with my family and watch television. Then I go to bed."
      ],
      "fig": {
@@ -1869,19 +1951,19 @@
     {
      "h": "What are they doing?",
      "lines": [
-      "He is watching television. She is cooking. We are studying English.",
+      "He is watching television. She is cooking. He is working. He is driving a car. We are studying English.",
       "What are you doing? — I am making some tea.",
       "What are the children doing? — They are playing."
      ],
      "fig": {
       "page": 61,
       "rect": [
-       0.502,
-       0.218,
-       0.834,
-       0.456
+       0.165,
+       0.215,
+       0.835,
+       0.613
       ],
-      "caption": "She is cooking"
+      "caption": "What are they doing?"
      }
     },
     {
@@ -1954,7 +2036,8 @@
      "lines": [
       "Sidi: Hey, Ousmane. Do you play football?",
       "Ousmane: Yes, I do. I love playing football in the afternoon. What about you?",
-      "Sidi: I like football but my favorite sport is boxing."
+      "Sidi: I like football but my favorite sport is boxing.",
+      "Ousmane: Who is your favorite boxer? — Sidi: It’s Mike Tyson."
      ],
      "fig": {
       "page": 64,
