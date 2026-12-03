@@ -2168,13 +2168,14 @@
      "lines": [
       "Le dipôle ohmique est un petit cylindre à deux bornes portant des anneaux de couleurs.",
       "Il est caractérisé par sa résistance R, en ohm (Ω) : 1 kΩ = 1000 Ω ; 1 MΩ = 1 000 000 Ω.",
-      "La résistance caractérise la façon dont un dipôle résiste au passage du courant."
+      "La résistance caractérise la façon dont un dipôle résiste au passage du courant.",
+      "Symbole normalisé : un rectangle (noté R) entre deux fils."
      ],
      "fig": {
       "page": 89,
       "rect": [
        0.619,
-       0.47,
+       0.478,
        0.925,
        0.555
       ],
@@ -2213,7 +2214,17 @@
        "55,2 mA",
        "très faible"
       ]
-     ]
+     ],
+     "fig": {
+      "page": 90,
+      "rect": [
+       0.053,
+       0.135,
+       0.925,
+       0.388
+      ],
+      "caption": "Montages des figures 1, 2 et 3 : lampe seule, avec R₁ = 10 Ω, avec R₂ = 68 Ω"
+     }
     },
     {
      "h": "Caractéristique et loi d’Ohm",
@@ -2264,7 +2275,7 @@
       "page": 92,
       "rect": [
        0.651,
-       0.122,
+       0.13,
        0.924,
        0.327
       ],
@@ -2275,6 +2286,7 @@
      "h": "Code des couleurs",
      "lines": [
       "1ᵉʳ anneau : 1ᵉʳ chiffre ; 2ᵉ anneau : 2ᵉ chiffre ; 3ᵉ anneau : nombre de zéros ; 4ᵉ anneau : précision.",
+      "4ᵉ anneau (précision) : or 5 % ; argent 10 % ; aucune couleur 20 %.",
       "Exemple : rouge (2), bleu (6), marron (1 zéro) → 260 Ω ; anneau or : 5 %, soit ± 13 Ω.",
       "La valeur réelle est comprise entre 247 Ω et 273 Ω."
      ],
@@ -2303,7 +2315,17 @@
        "8",
        "9"
       ]
-     ]
+     ],
+     "fig": {
+      "page": 93,
+      "rect": [
+       0.053,
+       0.53,
+       0.95,
+       0.7
+      ],
+      "caption": "Code des couleurs des anneaux d’une résistance"
+     }
     },
     {
      "h": "Application 1",

@@ -105,7 +105,8 @@
      "h": "Calcul du PGCD",
      "lines": [
       "Soustractions successives : PGCD(a ; b) = PGCD(b ; a − b) ; le PGCD est la dernière différence non nulle.",
-      "Divisions successives (Euclide) : PGCD(a ; b) = PGCD(b ; r) ; le PGCD est le dernier reste non nul."
+      "Divisions successives (Euclide) : PGCD(a ; b) = PGCD(b ; r) ; le PGCD est le dernier reste non nul.",
+      "Exemple : PGCD(9165 ; 2745) = 15 (dernier reste non nul)."
      ],
      "table": [
       [
@@ -116,20 +117,30 @@
       [
        "9165",
        "2745",
-       "330"
+       "930"
       ],
       [
        "2745",
-       "330",
-       "105"
+       "930",
+       "885"
       ],
       [
-       "330",
-       "105",
+       "930",
+       "885",
+       "45"
+      ],
+      [
+       "885",
+       "45",
+       "30"
+      ],
+      [
+       "45",
+       "30",
        "15"
       ],
       [
-       "105",
+       "30",
        "15",
        "0"
       ]
@@ -242,12 +253,12 @@
      "fig": {
       "page": 36,
       "rect": [
-       0.07,
-       0.395,
-       0.935,
-       0.535
+       0.1,
+       0.413,
+       0.88,
+       0.51
       ],
-      "caption": "Distributivité : aires de deux rectangles"
+      "caption": "Distributivité par les aires : k(a + b) = ka + kb et k(a − b) = ka − kb"
      }
     },
     {
@@ -291,9 +302,9 @@
       "page": 53,
       "rect": [
        0.07,
-       0.505,
+       0.52,
        0.935,
-       0.815
+       0.808
       ],
       "caption": "Intervalles et leur représentation sur un axe"
      }
@@ -556,12 +567,12 @@
      "fig": {
       "page": 85,
       "rect": [
-       0.07,
-       0.07,
-       0.935,
-       0.215
+       0.5,
+       0.605,
+       0.88,
+       0.665
       ],
-      "caption": "Représentation graphique des solutions d’une inéquation"
+      "caption": "2x − 11 ≤ 7 − x ⟺ x ≤ 6 : solutions ]−∞ ; 6] sur un axe"
      }
     },
     {
@@ -597,12 +608,12 @@
      "fig": {
       "page": 97,
       "rect": [
-       0.07,
-       0.235,
-       0.935,
-       0.475
+       0.6,
+       0.243,
+       0.91,
+       0.465
       ],
-      "caption": "Résolution graphique : demi-plan solution"
+      "caption": "Droite D : 2x − y − 1 = 0 ; le demi-plan hachuré vérifie y < 2x − 1"
      }
     },
     {
@@ -709,14 +720,14 @@
       "Deux angles inscrits de même mesure interceptent des arcs de même longueur, et réciproquement."
      ],
      "fig": {
-      "page": 110,
+      "page": 111,
       "rect": [
-       0.335,
-       0.559,
-       0.494,
-       0.693
+       0.74,
+       0.083,
+       0.9,
+       0.207
       ],
-      "caption": "Angle inscrit BAC"
+      "caption": "Angle inscrit BAC qui intercepte l’arc BC"
      }
     },
     {
@@ -819,12 +830,12 @@
      "fig": {
       "page": 121,
       "rect": [
-       0.593,
-       0.691,
-       0.89,
-       0.804
+       0.58,
+       0.09,
+       0.91,
+       0.31
       ],
-      "caption": "Triangle rectangle"
+      "caption": "Carrés construits sur les côtés : 𝒜₃ = 𝒜₁ + 𝒜₂ (BC² = AB² + AC²)"
      }
     },
     {

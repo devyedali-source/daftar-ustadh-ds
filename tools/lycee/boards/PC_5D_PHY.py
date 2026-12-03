@@ -111,7 +111,7 @@ BOARDS = {'Physique – Chapitre I : Notion de force et étalonnage d’un resso
                                                                                               'Les vecteurs mis bout à bout forment un triangle fermé : le polygone (dynamique) '
                                                                                               'des forces.'],
                                                                                     'fig': {'page': 43,
-                                                                                            'rect': [0.60, 0.04, 0.94, 0.57],
+                                                                                            'rect': [0.64, 0.04, 0.94, 0.57],
                                                                                             'caption': 'Trois forces concourantes et polygone des forces'}},
                                                                                    {'h': 'III. Méthode de résolution',
                                                                                     'lines': ['1) Définir le système. 2) Faire l’inventaire des forces. 3) Faire un schéma à '
