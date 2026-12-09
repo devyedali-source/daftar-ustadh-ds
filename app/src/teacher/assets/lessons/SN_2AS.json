@@ -2448,13 +2448,17 @@
     },
     {
      "h": "Le Diawling",
-     "lines": [],
+     "lines": [
+      "Créé en 1991 dans le bas delta du fleuve Sénégal (16 000 hectares), pour faire face aux dégradations causées par les barrages (Diama, Manantali) et les sécheresses des années 1970-80.",
+      "Objectifs : restaurer l’écosystème, soutenir des activités économiques durables (pêche, élevage) et préserver la biodiversité.",
+      "Site Ramsar (1994) ; fait partie depuis 2005 de la Réserve de Biosphère Transfrontière avec des parcs du Sénégal."
+     ],
      "fig": {
       "page": 114,
       "rect": [
-       0.43,
-       0.181,
-       0.884,
+       0.09,
+       0.18,
+       0.885,
        0.302
       ],
       "caption": "Le parc national du Diawling"
@@ -2541,26 +2545,20 @@
      "fig": {
       "page": 115,
       "rect": [
-       0.091,
-       0.539,
-       0.373,
+       0.09,
+       0.537,
+       0.905,
        0.7
       ],
-      "caption": "Le lac d’Aleg"
+      "caption": "Le lac d’Aleg et carte de la région (Brakna)"
      }
     },
     {
      "h": "À retenir",
      "lines": [
+      "Les lacs d’Aleg et de Mâl se remplissent pendant la saison des pluies.",
       "Ces lacs saisonniers maintiennent la biodiversité locale et les moyens de subsistance ; ils sont sensibles au climat et à la pression humaine."
      ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Remplis pendant la saison des pluies."
-     ],
-     "auto": true
     },
     {
      "h": "Application 1",
@@ -2881,17 +2879,7 @@
        "Biologique",
        "Lignite, houille"
       ]
-     ],
-     "fig": {
-      "page": 132,
-      "rect": [
-       0.12,
-       0.17,
-       0.9,
-       0.535
-      ],
-      "caption": "Histoire d’une roche sédimentaire"
-     }
+     ]
     },
     {
      "h": "À retenir",
@@ -3159,12 +3147,12 @@
      "fig": {
       "page": 138,
       "rect": [
-       0.497,
-       0.734,
-       0.904,
-       0.92
+       0.243,
+       0.482,
+       0.757,
+       0.652
       ],
-      "caption": "L’argile et l’eau"
+      "caption": "Argile sèche fendillée"
      }
     },
     {
@@ -3177,12 +3165,12 @@
      "fig": {
       "page": 138,
       "rect": [
-       0.243,
-       0.482,
-       0.757,
-       0.652
+       0.497,
+       0.734,
+       0.904,
+       0.92
       ],
-      "caption": "Argile sèche fendillée"
+      "caption": "Argile dans l’eau : les fines particules se déposent lentement"
      }
     },
     {
@@ -3278,12 +3266,12 @@
      "fig": {
       "page": 145,
       "rect": [
-       0.155,
-       0.542,
-       0.477,
-       0.745
+       0.21,
+       0.365,
+       0.93,
+       0.925
       ],
-      "caption": "Calcaire coquillier"
+      "caption": "Variétés de calcaires : craie, oolithique, coquillier, compact, travertin, tuf"
      }
     },
     {
@@ -3413,12 +3401,12 @@
      "fig": {
       "page": 150,
       "rect": [
-       0.641,
-       0.302,
-       0.903,
-       0.431
+       0.09,
+       0.305,
+       0.955,
+       0.432
       ],
-      "caption": "Exploitation du sel"
+      "caption": "Salines de N’Terert et sebkha d’Idjil : exploitation du sel"
      }
     },
     {
@@ -3527,6 +3515,32 @@
       "Carburants (essence, gazole, fuel), bitume, goudron, lubrifiants, plastiques, textiles, cosmétiques, médicaments.",
       "Autres roches carbonées : houille, lignite, tourbe."
      ]
+    },
+    {
+     "h": "Autres roches carbonées",
+     "table": [
+      [
+       "Roche",
+       "Caractères",
+       "Teneur en carbone"
+      ],
+      [
+       "Tourbe",
+       "Spongieuse, friable, brunâtre ; débris végétaux visibles",
+       "50 à 60 %"
+      ],
+      [
+       "Lignite",
+       "« Charbon brun », tendre, brun à noir",
+       "60 à 75 %"
+      ],
+      [
+       "Houille",
+       "Noire, dure, compacte, souvent stratifiée",
+       "75 à 90 %"
+      ]
+     ],
+     "lines": []
     },
     {
      "h": "À retenir",

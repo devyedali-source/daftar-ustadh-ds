@@ -46,7 +46,7 @@ BOARDS["Physique – Chapitre II : La poussée d’Archimède"] = [
   "Un pot rempli de sable, accroché à un dynamomètre, pèse P = 3 N dans l’air.",
   "Immergé dans l’eau, le dynamomètre indique Pₐ = 1,3 N : c’est le poids apparent.",
   "L’eau exerce sur le corps une force verticale dirigée vers le haut : la poussée d’Archimède Pₐ = P − Pₐ(apparent) = 1,7 N."],
-  "fig": {"page": 23, "rect": [0.69, 0.10, 0.97, 0.33], "caption": "Poids réel et poids apparent mesurés au dynamomètre"}},
+  "fig": {"page": 23, "rect": [0.62, 0.11, 0.92, 0.30], "caption": "Poids réel et poids apparent mesurés au dynamomètre"}},
  {"h": "II. Facteurs qui influencent la poussée", "lines": [
   "La profondeur et la quantité de liquide n’ont pas d’influence.",
   "Le poids du corps n’a pas d’influence (corps de même volume : même poussée).",
