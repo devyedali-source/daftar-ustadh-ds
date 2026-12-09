@@ -527,3 +527,29 @@ BOARDS["Chapitre 15 : Statistiques"] = [
   "Déterminer la médiane et le mode de cette série.",
   "Solution : effectifs cumulés 3, 8, 16, 20 : 10ᵉ et 11ᵉ valeurs = 12 ⇒ médiane 12 ; mode 12."]},
 ]
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre 3 : Calcul vectoriel', 'II. Colinéarité', 28, [0.555, 0.375, 0.9, 0.493], 'Configuration de Thalès')
+_fig('Chapitre 6 : Barycentre', 'I. Barycentre de deux', 58, [0.675, 0.465, 0.87, 0.632], 'Construction du barycentre : méthode du parallélogramme')
+_fig('Chapitre 7 : Angles orientés — Trigonométrie', 'III. Cosinus', 73, [0.668, 0.055, 0.885, 0.207], 'cos x et sin x sur le cercle trigonométrique')
+_fig('Chapitre 7 : Angles orientés — Trigonométrie', 'III. Cosinus', 73, [0.645, 0.33, 0.885, 0.535], 'Angles associés')
+_fig('Chapitre 14 : Dénombrement', 'I. Cardinal', 155, [0.646, 0.773, 0.905, 0.898], 'Diagramme de Venn')
+_fig('Chapitre 14 : Dénombrement', 'III. Combinaisons', 162, [0.08, 0.075, 0.7, 0.155], 'Type de tirage et nombre de tirages')

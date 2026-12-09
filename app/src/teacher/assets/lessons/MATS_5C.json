@@ -696,7 +696,17 @@
       "A, B, C alignés ⇔ AB→ et AC→ colinéaires.",
       "(AB) // (CD) ⇔ AB→ et CD→ colinéaires.",
       "I milieu de [AB] ⇔ IA→ + IB→ = 0→ ⇔ MA→ + MB→ = 2MI→ pour tout M."
-     ]
+     ],
+     "fig": {
+      "page": 28,
+      "rect": [
+       0.555,
+       0.375,
+       0.9,
+       0.493
+      ],
+      "caption": "Configuration de Thalès"
+     }
     },
     {
      "h": "Milieu et centre de gravité",
@@ -724,23 +734,6 @@
       "u→(x ; y) et v→(x’ ; y’) colinéaires ⇔ det(u→ ; v→) = xy’ − x’y = 0.",
       "Base : deux vecteurs non colinéaires ; tout vecteur s’écrit w→ = au→ + bv→."
      ]
-    },
-    {
-     "h": "Thalès vectoriel",
-     "lines": [
-      "Deux droites (AA′) et (BB′) sont sécantes en O, avec OA′→ = x OA→ et OB′→ = y OB→.",
-      "(AB) // (A′B′) ⇔ x = y ; dans ce cas A′B′→ = x AB→."
-     ],
-     "fig": {
-      "page": 28,
-      "rect": [
-       0.555,
-       0.375,
-       0.9,
-       0.493
-      ],
-      "caption": "Configuration de Thalès"
-     }
     },
     {
      "h": "À retenir",
@@ -1427,7 +1420,17 @@
       "AG→ = β/(α + β) AB→.",
       "Si α = β : G milieu de [AB].",
       "Coordonnées : x_G = (αx_A + βx_B)/(α + β) ; y_G = (αy_A + βy_B)/(α + β)."
-     ]
+     ],
+     "fig": {
+      "page": 58,
+      "rect": [
+       0.675,
+       0.465,
+       0.87,
+       0.632
+      ],
+      "caption": "Construction du barycentre : méthode du parallélogramme"
+     }
     },
     {
      "h": "II. Barycentre de trois points",
@@ -1462,24 +1465,6 @@
      "lines": [
       "‖αMA→ + βMB→‖ = k ⇔ |α + β| MG = k : cercle de centre G (ou point, ou vide)."
      ]
-    },
-    {
-     "h": "Construction",
-     "lines": [
-      "Par l’abscisse : on place G sur (AB) tel que AG→ = β/(α + β) AB→.",
-      "Méthode du parallélogramme : P ∉ (AB), PP₁→ = αPA→ et PP₂→ = βPB→ ; si PP₁SP₂ est un parallélogramme, PS→ = (α + β)PG→ et G = (AB) ∩ (PS).",
-      "Si α > β > 0, G est plus proche de A que de B."
-     ],
-     "fig": {
-      "page": 58,
-      "rect": [
-       0.675,
-       0.465,
-       0.87,
-       0.632
-      ],
-      "caption": "Méthode du parallélogramme"
-     }
     },
     {
      "h": "À retenir",
@@ -1633,25 +1618,6 @@
      }
     },
     {
-     "h": "II. Cosinus et sinus d’un réel",
-     "lines": [
-      "Si M est le point de (Γ) tel que (OA→ ; OM→) = x : cos x est l’abscisse de M et sin x son ordonnée.",
-      "−1 ≤ cos x ≤ 1 ; −1 ≤ sin x ≤ 1 ; cos²x + sin²x = 1.",
-      "cos x = cos y et sin x = sin y ⇔ x = y + 2kπ.",
-      "tan x = sin x / cos x (cos x ≠ 0) ; cotan x = cos x / sin x (sin x ≠ 0)."
-     ],
-     "fig": {
-      "page": 73,
-      "rect": [
-       0.668,
-       0.055,
-       0.885,
-       0.207
-      ],
-      "caption": "cos x et sin x sur le cercle trigonométrique"
-     }
-    },
-    {
      "h": "II. Angles orientés",
      "lines": [
       "(u→ ; v→) : mesures θ + 2kπ ; mesure principale dans ]−π ; π].",
@@ -1665,25 +1631,16 @@
       "cos²x + sin²x = 1.",
       "Valeurs : cos π/6 = √3/2, sin π/6 = 1/2 ; cos π/4 = sin π/4 = √2/2 ; cos π/3 = 1/2, sin π/3 = √3/2.",
       "Angles associés : cos(−x) = cos x ; sin(−x) = −sin x ; cos(π − x) = −cos x ; sin(π − x) = sin x ; cos(π + x) = −cos x ; sin(π + x) = −sin x ; cos(π/2 − x) = sin x."
-     ]
-    },
-    {
-     "h": "Angles associés",
-     "lines": [
-      "cos(−x) = cos x ; sin(−x) = −sin x.",
-      "cos(π − x) = −cos x ; sin(π − x) = sin x.",
-      "cos(π + x) = −cos x ; sin(π + x) = −sin x.",
-      "cos(π/2 − x) = sin x ; sin(π/2 − x) = cos x ; cos(π/2 + x) = −sin x ; sin(π/2 + x) = cos x."
      ],
      "fig": {
       "page": 73,
       "rect": [
-       0.645,
-       0.33,
+       0.668,
+       0.055,
        0.885,
-       0.535
+       0.207
       ],
-      "caption": "Angles associés"
+      "caption": "cos x et sin x sur le cercle trigonométrique"
      }
     },
     {
@@ -1702,6 +1659,20 @@
        0.268
       ],
       "caption": "Tableau des valeurs remarquables"
+     }
+    },
+    {
+     "h": "Angles associés",
+     "lines": [],
+     "fig": {
+      "page": 73,
+      "rect": [
+       0.645,
+       0.33,
+       0.885,
+       0.535
+      ],
+      "caption": "Angles associés"
      }
     },
     {
@@ -3242,25 +3213,16 @@
       "card(A ∪ B) = card A + card B − card(A ∩ B).",
       "Si un choix se fait en étapes de n₁, n₂, … possibilités : nombre total n₁ × n₂ × …",
       "Arbre de choix et tableau à double entrée."
-     ]
-    },
-    {
-     "h": "IV. Combinaisons",
-     "lines": [
-      "Une combinaison de p éléments parmi n est une partie de E à p éléments (l’ordre ne compte pas) : Cₙᵖ = n!/(p!(n − p)!) = Aₙᵖ/p!.",
-      "Exemple : C₄³ = 4 ; C₂₉³ = 3 654.",
-      "Cₙ⁰ = Cₙⁿ = 1 ; Cₙ¹ = n ; Cₙᵖ = Cₙⁿ⁻ᵖ ; Cₙᵖ + Cₙᵖ⁺¹ = Cₙ₊₁ᵖ⁺¹.",
-      "Un ensemble à n éléments possède 2ⁿ parties."
      ],
      "fig": {
-      "page": 162,
+      "page": 155,
       "rect": [
-       0.08,
-       0.075,
-       0.7,
-       0.155
+       0.646,
+       0.773,
+       0.905,
+       0.898
       ],
-      "caption": "Type de tirage et nombre de tirages"
+      "caption": "Diagramme de Venn"
      }
     },
     {
@@ -3276,25 +3238,16 @@
      "lines": [
       "Combinaisons (sans ordre, sans répétition) : Cₙᵖ = n!/(p!(n − p)!).",
       "Cₙ⁰ = Cₙⁿ = 1 ; Cₙᵖ = Cₙⁿ⁻ᵖ ; triangle de Pascal : Cₙᵖ + Cₙᵖ⁺¹ = Cₙ₊₁ᵖ⁺¹."
-     ]
-    },
-    {
-     "h": "I. Langage des ensembles",
-     "lines": [
-      "Le cardinal d’un ensemble fini E, noté card(E), est le nombre de ses éléments ; card(∅) = 0.",
-      "A ⊂ Ω : Ā (complémentaire de A dans Ω) ; card(Ā) = card(Ω) − card(A).",
-      "card(A ∪ B) = card(A) + card(B) − card(A ∩ B) ; si A ∩ B = ∅ : card(A ∪ B) = card(A) + card(B).",
-      "Produit cartésien : A × B = {(a ; b) / a ∈ A et b ∈ B} ; card(A × B) = card(A) × card(B)."
      ],
      "fig": {
-      "page": 155,
+      "page": 162,
       "rect": [
-       0.646,
-       0.773,
-       0.905,
-       0.898
+       0.08,
+       0.075,
+       0.7,
+       0.155
       ],
-      "caption": "Diagramme de Venn"
+      "caption": "Type de tirage et nombre de tirages"
      }
     },
     {
