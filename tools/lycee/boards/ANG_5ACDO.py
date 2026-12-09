@@ -722,7 +722,7 @@ BOARDS = {'Unit 1 – Lesson 1: A fire at Mariem’s building': [{'h': 'Warm-up'
                                              ['To breathe', 'to take air into the lungs and let it out'],
                                              ['Fumes', 'smoke, gases'],
                                              ['To threaten', 'to endanger'],
-                                             ['Exhausts', 'waste gases from engines (the book’s “extremely tired” is the adjective “exhausted”)']]},
+                                             ['Exhausts', 'waste gases from engines (cars, planes)']]},
                                   {'h': 'Comprehension',
                                    'lines': [],
                                    'table': [['Question', 'Answer'],
@@ -777,7 +777,7 @@ BOARDS = {'Unit 1 – Lesson 1: A fire at Mariem’s building': [{'h': 'Warm-up'
                                               {'h': 'Comprehension',
                                                'lines': [],
                                                'table': [['Question', 'Answer'],
-                                                         ['After university graduation?', 'No, after they graduated from high school.'],
+                                                         ['Are Cherif and Kader having this conversation after graduating from university?', 'No, after they graduated from high school.'],
                                                          ['Where will Cherif study?', 'At the faculty of law and economics.'],
                                                          ['What does Kader plan to study?', 'International relations.'],
                                                          ['Will Kader go to the University of Nouakchott?', 'No, he wants to study abroad if he gets the scholarship.'],
@@ -801,8 +801,16 @@ BOARDS = {'Unit 1 – Lesson 1: A fire at Mariem’s building': [{'h': 'Warm-up'
                                                          'Writing: Write a short paragraph: what and where you would study if you got the baccalaureate.']},
                                               {'h': 'Key points',
                                                'lines': ['Unreal conditional: If + simple past, would/could + verb.', 'If I were you, I would…', 'Real future plans: I will enrol…']},
-                                              {'h': 'Practice 1', 'lines': ['After university graduation?', 'Answer: No, after they graduated from high school.']},
+                                              {'h': 'Practice 1', 'lines': ['Are Cherif and Kader having this conversation after graduating from university?', 'Answer: No, after they graduated from high school.']},
                                               {'h': 'Practice 2', 'lines': ['What will Cherif study? Why?', 'Answer: Law and economics, to become a lawyer.']},
                                               {'h': 'Practice 3',
                                                'lines': ['Complete: “If the government gave him the scholarship, he …”',
                                                          'Answer: would enrol in a famous university to study international relations.']}]}
+
+
+# Captions for the book figures (dialogue / text pages) that had none
+for _t, _secs in BOARDS.items():
+    for _s in _secs:
+        _f = _s.get("fig")
+        if _f and not _f.get("caption"):
+            _f["caption"] = _t.split(": ", 1)[-1] + " (p. " + str(_f["page"]) + ")"

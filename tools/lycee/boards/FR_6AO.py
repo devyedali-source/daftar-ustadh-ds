@@ -150,7 +150,7 @@ BOARDS = {'Thème 1 – Texte 1 : L’esprit critique, essai de définition': [{
                                                          'Le seul remède est l’esprit philosophique, qui adoucit les mœurs ; les lois sont impuissantes, car les fanatiques se croient au-dessus '
                                                          'd’elles.',
                                                          'Ils puisent leur fureur dans la religion même qui les condamne.']},
-                                              {'h': 'Le texte', 'lines': [], 'fig': {'page': 13, 'rect': [0.06, 0.07, 0.94, 0.68], 'caption': ''}},
+                                              {'h': 'Le texte', 'lines': [], 'fig': {'page': 13, 'rect': [0.06, 0.07, 0.94, 0.67], 'caption': ''}},
                                               {'h': 'Compréhension',
                                                'lines': [],
                                                'table': [['Question', 'Réponse'],
@@ -191,7 +191,7 @@ BOARDS = {'Thème 1 – Texte 1 : L’esprit critique, essai de définition': [{
                                                                       'télévision et observent les groupements militaires.',
                                                                       'L’OMS pense qu’ils pourraient servir l’épidémiologie : détecter les régions où une maladie peut se développer (air, eau, sol, '
                                                                       'végétation), prévoir les épidémies et planifier les vaccins.']},
-                                                           {'h': 'Le texte', 'lines': [], 'fig': {'page': 16, 'rect': [0.06, 0.05, 0.94, 0.6], 'caption': ''}},
+                                                           {'h': 'Le texte', 'lines': [], 'fig': {'page': 16, 'rect': [0.06, 0.05, 0.94, 0.592], 'caption': ''}},
                                                            {'h': 'Compréhension',
                                                             'lines': [],
                                                             'table': [['Question', 'Réponse'],
@@ -239,8 +239,7 @@ BOARDS = {'Thème 1 – Texte 1 : L’esprit critique, essai de définition': [{
                                                                                         'Là où la science moderne s’est élaborée, les gens adoptent facilement les idées neuves, car ils s’y sont '
                                                                                         'adaptés progressivement ; ailleurs, ces idées se heurtent aux fondements religieux et philosophiques de la '
                                                                                         'culture.']},
-                                                                             {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 18, 'rect': [0.06, 0.05, 0.94, 0.935], 'caption': ''}},
-                                                                             {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 19, 'rect': [0.06, 0.07, 0.94, 0.377], 'caption': ''}},
+                                                                             {'h': 'Le texte', 'lines': [], 'fig': {'page': 18, 'rect': [0.06, 0.05, 0.94, 0.56], 'caption': ''}},
                                                                              {'h': 'Compréhension',
                                                                               'lines': [],
                                                                               'table': [['Question', 'Réponse'],

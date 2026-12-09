@@ -2720,17 +2720,7 @@
       "Le courant échauffe les conducteurs : c’est l’effet Joule.",
       "Les gros fils s’échauffent moins que les fils fins.",
       "Les appareils de forte puissance (plaques de cuisson, lave-linge) doivent être alimentés par de gros fils."
-     ],
-     "fig": {
-      "page": 104,
-      "rect": [
-       0.165,
-       0.299,
-       0.835,
-       0.637
-      ],
-      "caption": "Installation électrique et coupe-circuit"
-     }
+     ]
     },
     {
      "h": "Protection",
@@ -2747,6 +2737,23 @@
        0.28
       ],
       "caption": "Fusible et disjoncteur"
+     }
+    },
+    {
+     "h": "Exemple : coupe-circuit de 16 A",
+     "lines": [
+      "Lave-linge (2500 W), sèche-linge (2600 W) et radiateur (1500 W) sont branchés en dérivation sur la ligne phase–neutre.",
+      "Si l’intensité du courant qui traverse l’ensemble des appareils dépasse 16 A, le coupe-circuit ouvre le circuit."
+     ],
+     "fig": {
+      "page": 104,
+      "rect": [
+       0.165,
+       0.299,
+       0.835,
+       0.637
+      ],
+      "caption": "Installation électrique et coupe-circuit"
      }
     },
     {
@@ -2838,12 +2845,12 @@
      "fig": {
       "page": 111,
       "rect": [
-       0.502,
+       0.053,
        0.595,
        0.897,
        0.847
       ],
-      "caption": "Réflexion spéculaire"
+      "caption": "Réflexion spéculaire : photo et schéma"
      }
     },
     {
@@ -2886,7 +2893,23 @@
      "lines": [
       "Deux bougies de part et d’autre d’une vitre : la bougie éteinte semble allumée ; elles sont symétriques par rapport à la vitre.",
       "Un miroir plan donne d’un objet réel une image virtuelle, symétrique de l’objet par rapport au miroir.",
-      "L’image n’est pas superposable à l’objet : l’image de la main droite est une main gauche.",
+      "L’image n’est pas superposable à l’objet : l’image de la main droite est une main gauche."
+     ],
+     "fig": {
+      "page": 114,
+      "rect": [
+       0.06,
+       0.105,
+       0.93,
+       0.33
+      ],
+      "caption": "Expérience des deux bougies : l’image est symétrique de l’objet"
+     }
+    },
+    {
+     "h": "Construction de l’image",
+     "lines": [
+      "Le point objet réel est le point de rencontre des rayons incidents.",
       "Le point image est à l’intersection des prolongements des rayons réfléchis."
      ],
      "fig": {
@@ -3020,9 +3043,24 @@
      ]
     },
     {
-     "h": "Angle limite et réflexion totale",
+     "h": "Angle limite de réfraction",
      "lines": [
-      "Vers un milieu plus réfringent (n₁ < n₂) : le rayon se rapproche de la normale ; angle limite de réfraction : sin(i₂max) = n₁ / n₂.",
+      "Vers un milieu plus réfringent (n₁ < n₂) : le rayon se rapproche de la normale ; angle limite de réfraction : sin(i₂max) = n₁ / n₂."
+     ],
+     "fig": {
+      "page": 117,
+      "rect": [
+       0.053,
+       0.09,
+       0.933,
+       0.345
+      ],
+      "caption": "Réfraction air → plexiglas au disque gradué"
+     }
+    },
+    {
+     "h": "Réflexion totale",
+     "lines": [
       "Vers un milieu moins réfringent (n₁ > n₂) : le rayon s’écarte de la normale ; angle limite d’incidence : sin(i₁lim) = n₂ / n₁.",
       "Au-delà de i₁lim, il n’y a plus de rayon réfracté : c’est la réflexion totale.",
       "Exemple eau/air (n = 1,33) : sin(i) = 1 / 1,33, angle limite ≈ 48,75°."
@@ -3035,7 +3073,7 @@
        0.933,
        0.804
       ],
-      "caption": "Réfraction air–plexiglas au disque gradué"
+      "caption": "Réfraction plexiglas → air au disque gradué"
      }
     },
     {

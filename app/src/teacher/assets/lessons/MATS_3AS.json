@@ -932,10 +932,10 @@
       "rect": [
        0.07,
        0.355,
-       0.935,
-       0.55
+       0.92,
+       0.562
       ],
-      "caption": "Vecteurs égaux et vecteurs opposés"
+      "caption": "Vecteurs égaux (AB⃗ = CD⃗) et vecteurs opposés"
      }
     },
     {
@@ -951,12 +951,12 @@
      "fig": {
       "page": 133,
       "rect": [
-       0.07,
-       0.615,
-       0.935,
-       0.87
+       0.67,
+       0.625,
+       0.925,
+       0.82
       ],
-      "caption": "Somme de deux vecteurs : relation de Chasles"
+      "caption": "Somme u⃗ + v⃗ : relation de Chasles AB⃗ + BC⃗ = AC⃗"
      }
     },
     {
@@ -971,12 +971,12 @@
      "fig": {
       "page": 138,
       "rect": [
-       0.07,
-       0.55,
-       0.935,
+       0.6,
+       0.555,
+       0.9,
        0.715
       ],
-      "caption": "Composantes d’un vecteur dans un repère"
+      "caption": "Composantes de vecteurs : AB⃗(3 ; 2), CD⃗(−1 ; 5), EF⃗(3 ; 2)"
      }
     },
     {
@@ -990,20 +990,18 @@
      "fig": {
       "page": 147,
       "rect": [
-       0.07,
-       0.08,
-       0.935,
-       0.255
+       0.55,
+       0.105,
+       0.925,
+       0.27
       ],
-      "caption": "Droite (d) et vecteur directeur"
+      "caption": "Droite (d) passant par A(4 ; 1), de vecteur directeur u⃗(3 ; 1) : x − 3y − 1 = 0"
      }
     },
     {
-     "h": "Positions de deux droites",
+     "h": "Équations de droites : tableau récapitulatif",
      "lines": [
-      "ax + by + c = 0 et a′x + b′y + c′ = 0 sont parallèles ⟺ ab′ − a′b = 0.",
-      "Elles sont perpendiculaires (repère orthonormé) ⟺ aa′ + bb′ = 0.",
-      "y = mx + p et y = m′x + p′ : parallèles ⟺ m = m′ ; perpendiculaires ⟺ m × m′ = −1."
+      "Équation cartésienne ax + by + c = 0 et équation réduite selon les cas (droite parallèle à un axe, passant ou non par O)."
      ],
      "fig": {
       "page": 152,
@@ -1015,6 +1013,14 @@
       ],
       "caption": "Équations de droites : tableau récapitulatif"
      }
+    },
+    {
+     "h": "Positions de deux droites",
+     "lines": [
+      "ax + by + c = 0 et a′x + b′y + c′ = 0 sont parallèles ⟺ ab′ − a′b = 0.",
+      "Elles sont perpendiculaires (repère orthonormé) ⟺ aa′ + bb′ = 0.",
+      "y = mx + p et y = m′x + p′ : parallèles ⟺ m = m′ ; perpendiculaires ⟺ m × m′ = −1."
+     ]
     },
     {
      "h": "Application 1",
@@ -1288,7 +1294,7 @@
        0.676,
        0.686
       ],
-      "caption": "Translation d’un cercle"
+      "caption": "Translation de vecteur IA⃗ : le cercle (C) a pour image le cercle (C′)"
      }
     },
     {
@@ -1308,7 +1314,7 @@
        0.884,
        0.839
       ],
-      "caption": "Agrandissement par homothétie"
+      "caption": "Agrandissement : A′B′C′ est l’image de ABC par l’homothétie de centre O et de rapport 2"
      }
     },
     {
@@ -1428,7 +1434,7 @@
        0.852,
        0.891
       ],
-      "caption": "Représentation graphique d’une fonction affine"
+      "caption": "Représentation graphique de la fonction affine f(x) = −2x + 3"
      }
     },
     {

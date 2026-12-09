@@ -424,3 +424,43 @@ BOARDS = {'Chapitre 1 : Nombres complexes — forme algébrique, module, argumen
                                                              'lines': ['Sur 400 personnes interrogées, 220 préfèrent un produit. Donner un intervalle de confiance à 95 % de la '
                                                                        'proportion p.',
                                                                        'Solution : f = 0,55 ; 1/√400 = 0,05 ⇒ p ∈ [0,50 ; 0,60].']}]}
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre 1 : Nombres complexes — forme algébrique, module, argument, équations', 'II. Représentation', 9, [0.67, 0.639, 0.898, 0.791], 'Point M d’affixe z = x + iy et vecteur OM⃗')
+_fig('Chapitre 1 : Nombres complexes — forme algébrique, module, argument, équations', 'IV. Module', 12, [0.673, 0.51, 0.916, 0.657], 'Module |z| et argument θ : x = |z|cos θ, y = |z|sin θ')
+_fig('Chapitre 1 : Nombres complexes — forme exponentielle et géométrie', 'II. Interprétation', 18, [0.482, 0.451, 0.793, 0.639], 'Exemple 13 : ensemble des points M tels que Z soit réel')
+_fig('Chapitre 2 : Limites, continuité et dérivation', 'IV. Dérivation', 27, [0.744, 0.273, 0.938, 0.422], 'Courbes de f et f⁻¹ symétriques par rapport à y = x')
+_fig('Chapitre 2 : Limites, continuité et dérivation', 'IV. Dérivation', 29, [0.662, 0.7, 0.933, 0.887], 'Courbe avec points anguleux (demi-tangentes)')
+_fig('Chapitre 3 : Étude des fonctions', 'I. Généralités', 36, [0.133, 0.522, 0.47, 0.651], 'Fonction paire : courbe symétrique par rapport à (Oy)')
+_fig('Chapitre 3 : Étude des fonctions', 'I. Généralités', 36, [0.529, 0.518, 0.856, 0.664], 'Fonction impaire : courbe symétrique par rapport à O')
+_fig('Chapitre 3 : Étude des fonctions', 'II. Plan', 38, [0.578, 0.593, 0.842, 0.762], 'Asymptote oblique y = ax + b')
+_fig('Chapitre 3 : Étude des fonctions', 'III. Fonction réciproque', 39, [0.701, 0.548, 0.941, 0.713], 'Courbe de la réciproque f⁻¹')
+_fig('Chapitre 3 : Étude des fonctions', 'IV. Exemple', 40, [0.196, 0.312, 0.854, 0.705], 'Représentation graphique de f(x) = (x² + 1)/(x − 1)')
+_fig('Chapitre 4 : Fonctions logarithme népérien et exponentielle', 'I. Logarithme', 48, [0.315, 0.543, 0.705, 0.747], 'Courbe de la fonction ln')
+_fig('Chapitre 4 : Fonctions logarithme népérien et exponentielle', 'II. Exponentielle', 50, [0.399, 0.631, 0.718, 0.798], 'Courbes de exp et ln symétriques par rapport à y = x')
+_fig('Chapitre 5 : Suites numériques — généralités, suites arithmétiques et géométriques', 'I. Généralités', 60, [0.523, 0.355, 0.933, 0.646], 'Représentation d’une suite récurrente wₙ₊₁ = f(wₙ)')
+_fig('Chapitre 5 : Suites numériques — limites, convergence, suites adjacentes', 'III. Théorèmes', 67, [0.642, 0.305, 0.925, 0.487], 'Suite récurrente convergente vers le point fixe')
+_fig('Chapitre 6 : Primitives et intégrale', 'III. Intégrale', 81, [0.653, 0.048, 0.913, 0.187], 'Intégrale et aire sous la courbe')
+_fig('Chapitre 6 : Primitives et intégrale', 'IV. Propriétés', 82, [0.624, 0.239, 0.892, 0.374], 'Intégrale d’une fonction paire sur [−a ; a]')
+_fig('Chapitre 6 : Primitives et intégrale', 'IV. Propriétés', 82, [0.631, 0.379, 0.899, 0.514], 'Intégrale d’une fonction impaire sur [−a ; a]')
+_fig('Chapitre 6 : Techniques d’intégration et calcul d’aires', 'III. Calcul', 83, [0.647, 0.774, 0.869, 0.93], 'Aire entre deux courbes')
+_fig('Chapitre 7 : Équations différentielles', 'III. Équation y’’', 93, [0.514, 0.68, 0.9, 0.837], 'Oscillateur ressort–solide : x’’ + ω²x = 0')
+_fig('Chapitre 8 : Dénombrement, probabilités et loi binomiale', 'IV. Variable', 102, [0.593, 0.582, 0.791, 0.755], 'Variable aléatoire X : nombre de « Pile » en trois lancers')

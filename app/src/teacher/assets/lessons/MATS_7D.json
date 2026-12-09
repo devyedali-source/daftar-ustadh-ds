@@ -61,7 +61,17 @@
      "lines": [
       "Dans un repère orthonormé (O ; u⃗, v⃗), z = a + ib est l’affixe du point M(a ; b) et du vecteur OM⃗.",
       "Affixe de AB⃗ : z_B − z_A ; milieu de [AB] : (z_A + z_B)/2."
-     ]
+     ],
+     "fig": {
+      "page": 9,
+      "rect": [
+       0.67,
+       0.639,
+       0.898,
+       0.791
+      ],
+      "caption": "Point M d’affixe z = x + iy et vecteur OM⃗"
+     }
     },
     {
      "h": "III. Conjugué",
@@ -81,7 +91,17 @@
       "Argument (z ≠ 0) : θ = (u⃗, OM⃗) [2π] avec cos θ = a/|z| et sin θ = b/|z|.",
       "arg(zz’) = arg z + arg z’ ; arg(z/z’) = arg z − arg z’ ; arg(zⁿ) = n arg z [2π].",
       "Forme trigonométrique : z = r(cos θ + i sin θ), r = |z|."
-     ]
+     ],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.673,
+       0.51,
+       0.916,
+       0.657
+      ],
+      "caption": "Module |z| et argument θ : x = |z|cos θ, y = |z|sin θ"
+     }
     },
     {
      "h": "Propriétés du module et de l’argument",
@@ -212,7 +232,17 @@
       "Pour A, B, C distincts : |(z_C − z_A)/(z_B − z_A)| = AC/AB et arg((z_C − z_A)/(z_B − z_A)) = (AB⃗, AC⃗) [2π].",
       "A, B, C alignés ⇔ (z_C − z_A)/(z_B − z_A) réel ; (AB) ⊥ (AC) ⇔ ce quotient est imaginaire pur.",
       "|z − z_A| = R : cercle de centre A de rayon R ; |z − z_A| = |z − z_B| : médiatrice de [AB]."
-     ]
+     ],
+     "fig": {
+      "page": 18,
+      "rect": [
+       0.482,
+       0.451,
+       0.793,
+       0.639
+      ],
+      "caption": "Exemple 13 : ensemble des points M tels que Z soit réel"
+     }
     },
     {
      "h": "Configurations",
@@ -404,7 +434,17 @@
       "Dérivées usuelles : (xⁿ)’ = nxⁿ⁻¹ ; (√x)’ = 1/(2√x) ; (1/x)’ = −1/x² ; (sin x)’ = cos x ; (cos x)’ = −sin x.",
       "(uv)’ = u’v + uv’ ; (u/v)’ = (u’v − uv’)/v² ; (uⁿ)’ = nu’uⁿ⁻¹ ; (v∘u)’ = u’·v’∘u.",
       "f’ > 0 sur I ⇒ f strictement croissante ; f’ < 0 ⇒ strictement décroissante ; f’ s’annule en changeant de signe ⇒ extremum local."
-     ]
+     ],
+     "fig": {
+      "page": 27,
+      "rect": [
+       0.744,
+       0.273,
+       0.938,
+       0.422
+      ],
+      "caption": "Courbes de f et f⁻¹ symétriques par rapport à y = x"
+     }
     },
     {
      "h": "Dérivées successives",
@@ -427,6 +467,20 @@
        "cos(x + nπ/2)"
       ]
      ]
+    },
+    {
+     "h": "Courbe avec points anguleux (demi-tangentes)",
+     "lines": [],
+     "fig": {
+      "page": 29,
+      "rect": [
+       0.662,
+       0.7,
+       0.933,
+       0.887
+      ],
+      "caption": "Courbe avec points anguleux (demi-tangentes)"
+     }
     },
     {
      "h": "À retenir",
@@ -552,7 +606,31 @@
      "lines": [
       "Domaine de définition ; parité (f(−x) = ±f(x)) ; périodicité.",
       "Axe de symétrie x = a : f(2a − x) = f(x) ; centre de symétrie Ω(a ; b) : f(2a − x) + f(x) = 2b."
-     ]
+     ],
+     "fig": {
+      "page": 36,
+      "rect": [
+       0.133,
+       0.522,
+       0.47,
+       0.651
+      ],
+      "caption": "Fonction paire : courbe symétrique par rapport à (Oy)"
+     }
+    },
+    {
+     "h": "Fonction impaire : courbe symétrique par rapport à O",
+     "lines": [],
+     "fig": {
+      "page": 36,
+      "rect": [
+       0.529,
+       0.518,
+       0.856,
+       0.664
+      ],
+      "caption": "Fonction impaire : courbe symétrique par rapport à O"
+     }
     },
     {
      "h": "II. Plan d’étude d’une fonction",
@@ -563,7 +641,17 @@
       "4) Points particuliers : intersections avec les axes, tangentes remarquables, points d’inflexion (f’’ change de signe).",
       "5) Position de la courbe par rapport à l’asymptote : signe de f(x) − (ax + b).",
       "6) Tracé de la courbe."
-     ]
+     ],
+     "fig": {
+      "page": 38,
+      "rect": [
+       0.578,
+       0.593,
+       0.842,
+       0.762
+      ],
+      "caption": "Asymptote oblique y = ax + b"
+     }
     },
     {
      "h": "Exemples d’asymptotes",
@@ -597,7 +685,17 @@
       "Si f est continue et strictement monotone sur I, elle est une bijection de I sur f(I).",
       "f⁻¹ a le même sens de variation que f ; sa courbe est symétrique de celle de f par rapport à la droite y = x.",
       "(f⁻¹)’(y₀) = 1/f’(x₀) si y₀ = f(x₀) et f’(x₀) ≠ 0."
-     ]
+     ],
+     "fig": {
+      "page": 39,
+      "rect": [
+       0.701,
+       0.548,
+       0.941,
+       0.713
+      ],
+      "caption": "Courbe de la réciproque f⁻¹"
+     }
     },
     {
      "h": "IV. Exemple : f(x) = (x² + 1)/(x − 1)",
@@ -606,7 +704,17 @@
       "Asymptotes : x = 1 (verticale) et y = x + 1 (oblique) ; f(x) − (x + 1) = 2/(x − 1) : courbe au-dessus pour x > 1, au-dessous pour x < 1.",
       "f’(x) = (x² − 2x − 1)/(x − 1)² ; f’ s’annule en 1 ± √2 : maximum en 1 − √2, minimum en 1 + √2.",
       "Centre de symétrie : Ω(1 ; 2), intersection des asymptotes."
-     ]
+     ],
+     "fig": {
+      "page": 40,
+      "rect": [
+       0.196,
+       0.312,
+       0.854,
+       0.705
+      ],
+      "caption": "Représentation graphique de f(x) = (x² + 1)/(x − 1)"
+     }
     },
     {
      "h": "À retenir",
@@ -729,7 +837,17 @@
       "Le nombre e vérifie ln e = 1 (e ≈ 2,718).",
       "Limites : lim_{x→0⁺} ln x = −∞ ; lim_{x→+∞} ln x = +∞ ; lim ln x / x = 0 (x→+∞) ; lim x ln x = 0 (x→0⁺) ; lim_{x→0} ln(1 + x)/x = 1.",
       "(ln u)’ = u’/u (u > 0) ; une primitive de u’/u est ln|u|."
-     ]
+     ],
+     "fig": {
+      "page": 48,
+      "rect": [
+       0.315,
+       0.543,
+       0.705,
+       0.747
+      ],
+      "caption": "Courbe de la fonction ln"
+     }
     },
     {
      "h": "II. Exponentielle",
@@ -739,7 +857,17 @@
       "(eˣ)’ = eˣ ; (eᵘ)’ = u’eᵘ ; exp est strictement croissante.",
       "Limites : lim_{x→−∞} eˣ = 0 ; lim_{x→+∞} eˣ = +∞ ; lim eˣ/x = +∞ ; lim x eˣ = 0 (x→−∞) ; lim_{x→0} (eˣ − 1)/x = 1.",
       "Les courbes de ln et exp sont symétriques par rapport à la droite y = x."
-     ]
+     ],
+     "fig": {
+      "page": 50,
+      "rect": [
+       0.399,
+       0.631,
+       0.718,
+       0.798
+      ],
+      "caption": "Courbes de exp et ln symétriques par rapport à y = x"
+     }
     },
     {
      "h": "III. Puissances et croissances comparées",
@@ -894,7 +1022,17 @@
       "Une suite (uₙ) est définie de façon explicite uₙ = f(n) ou par récurrence uₙ₊₁ = f(uₙ) avec u₀ donné.",
       "Croissante : uₙ₊₁ ≥ uₙ ; décroissante : uₙ₊₁ ≤ uₙ (étude du signe de uₙ₊₁ − uₙ, ou de uₙ₊₁/uₙ si uₙ > 0).",
       "Majorée : uₙ ≤ M ; minorée : uₙ ≥ m ; bornée : les deux."
-     ]
+     ],
+     "fig": {
+      "page": 60,
+      "rect": [
+       0.523,
+       0.355,
+       0.933,
+       0.646
+      ],
+      "caption": "Représentation d’une suite récurrente wₙ₊₁ = f(wₙ)"
+     }
     },
     {
      "h": "II. Raisonnement par récurrence",
@@ -1041,7 +1179,17 @@
       "Comparaison : uₙ ≥ vₙ et vₙ → +∞ ⇒ uₙ → +∞.",
       "Convergence monotone : toute suite croissante et majorée converge ; toute suite décroissante et minorée converge.",
       "Si uₙ₊₁ = f(uₙ), uₙ → l et f continue en l, alors l = f(l)."
-     ]
+     ],
+     "fig": {
+      "page": 67,
+      "rect": [
+       0.642,
+       0.305,
+       0.925,
+       0.487
+      ],
+      "caption": "Suite récurrente convergente vers le point fixe"
+     }
     },
     {
      "h": "IV. Suites adjacentes",
@@ -1219,7 +1367,17 @@
       "Si F est une primitive de f continue sur [a ; b] : ∫ₐᵇ f(x) dx = F(b) − F(a) = [F(x)]ₐᵇ.",
       "Pour f ≥ 0 : ∫ₐᵇ f(x) dx est l’aire (en unités d’aire) du domaine entre la courbe, l’axe des abscisses et les droites x = a, x = b.",
       "x ↦ ∫ₐˣ f(t) dt est la primitive de f qui s’annule en a."
-     ]
+     ],
+     "fig": {
+      "page": 81,
+      "rect": [
+       0.653,
+       0.048,
+       0.913,
+       0.187
+      ],
+      "caption": "Intégrale et aire sous la courbe"
+     }
     },
     {
      "h": "IV. Propriétés",
@@ -1229,7 +1387,31 @@
       "Positivité : f ≥ 0 sur [a ; b] (a ≤ b) ⇒ ∫ₐᵇ f ≥ 0 ; f ≤ g ⇒ ∫f ≤ ∫g ; |∫f| ≤ ∫|f|.",
       "Inégalité de la moyenne : m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a) ; valeur moyenne μ = (1/(b − a)) ∫ₐᵇ f.",
       "f paire : ∫₋ₐᵃ f = 2∫₀ᵃ f ; f impaire : ∫₋ₐᵃ f = 0 ; f de période T : ∫ₐ^(a+T) f = ∫₀ᵀ f."
-     ]
+     ],
+     "fig": {
+      "page": 82,
+      "rect": [
+       0.624,
+       0.239,
+       0.892,
+       0.374
+      ],
+      "caption": "Intégrale d’une fonction paire sur [−a ; a]"
+     }
+    },
+    {
+     "h": "Intégrale d’une fonction impaire sur [−a ; a]",
+     "lines": [],
+     "fig": {
+      "page": 82,
+      "rect": [
+       0.631,
+       0.379,
+       0.899,
+       0.514
+      ],
+      "caption": "Intégrale d’une fonction impaire sur [−a ; a]"
+     }
     },
     {
      "h": "À retenir",
@@ -1323,7 +1505,17 @@
       "Aire entre la courbe de f, l’axe (Ox) et x = a, x = b : A = ∫ₐᵇ |f(x)| dx.",
       "Aire entre deux courbes (f ≥ g sur [a ; b]) : A = ∫ₐᵇ (f(x) − g(x)) dx.",
       "Unité d’aire : u.a = ‖i⃗‖ × ‖j⃗‖ (en cm²)."
-     ]
+     ],
+     "fig": {
+      "page": 83,
+      "rect": [
+       0.647,
+       0.774,
+       0.869,
+       0.93
+      ],
+      "caption": "Aire entre deux courbes"
+     }
     },
     {
      "h": "À retenir",
@@ -1485,7 +1677,17 @@
      "lines": [
       "Solutions : y(x) = A cos ωx + B sin ωx (= R cos(ωx + φ)).",
       "Les conditions initiales y(0) et y’(0) déterminent A et B (oscillations harmoniques)."
-     ]
+     ],
+     "fig": {
+      "page": 93,
+      "rect": [
+       0.514,
+       0.68,
+       0.9,
+       0.837
+      ],
+      "caption": "Oscillateur ressort–solide : x’’ + ω²x = 0"
+     }
     },
     {
      "h": "IV. Équation ay’’ + by’ + cy = 0",
@@ -1643,7 +1845,17 @@
       "Épreuve de Bernoulli : succès (probabilité p) ou échec.",
       "n épreuves identiques et indépendantes : X = nombre de succès suit B(n ; p) : P(X = k) = Cₙᵏ pᵏ (1 − p)ⁿ⁻ᵏ.",
       "E(X) = np ; V(X) = np(1 − p)."
-     ]
+     ],
+     "fig": {
+      "page": 102,
+      "rect": [
+       0.593,
+       0.582,
+       0.791,
+       0.755
+      ],
+      "caption": "Variable aléatoire X : nombre de « Pile » en trois lancers"
+     }
     },
     {
      "h": "Exemple : trois pièces, X = nombre de « pile »",

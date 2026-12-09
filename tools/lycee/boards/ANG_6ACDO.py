@@ -1119,3 +1119,11 @@ BOARDS = {'Unit 1 – Lesson 1: The homework': [{'h': 'Warm-up', 'lines': ['When
                                                 {'h': 'Practice 1', 'lines': ['1. What’s the dialogue about?', 'Answer: Fatou’s birthday and the present her classmates give her.']},
                                                 {'h': 'Practice 2', 'lines': ['When is Fatou’s birthday?', 'Answer: On January the tenth (a Monday).']},
                                                 {'h': 'Practice 3', 'lines': ['What present do they finally give her?', 'Answer: Flowers.']}]}
+
+
+# Captions for the book figures (dialogue / text pages) that had none
+for _t, _secs in BOARDS.items():
+    for _s in _secs:
+        _f = _s.get("fig")
+        if _f and not _f.get("caption"):
+            _f["caption"] = _t.split(": ", 1)[-1] + " (p. " + str(_f["page"]) + ")"

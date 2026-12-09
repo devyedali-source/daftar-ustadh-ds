@@ -66,7 +66,7 @@ R("Fanatisme", "Thème 1 – Texte 4 : Fanatisme (Voltaire)", [13, 14], [F(13, 0
 
 # ───── Thème 2 : Recherches et applications scientifiques ─────
 R("Les satellites", "Thème 2 – Texte 1 : Les satellites, porteurs de santé", [16, 17], [F(16, 0.05, 0.60)]),
-R("(Heisenberg)", "Thème 2 – Texte 2 : Les applications de la science moderne (Heisenberg)", [18, 19], [F(18, 0.05, 0.935), F(19, 0.07, 0.377)],
+R("(Heisenberg)", "Thème 2 – Texte 2 : Les applications de la science moderne (Heisenberg)", [18, 19], [F(18, 0.05, 0.56)],
   extra=[S("Remarque", ["(Correction : le prénom de Heisenberg est Werner, et non « Warner » comme l’écrit le manuel.)"])]),
 T("Thème 2 – Texte 3 : Des scientifiques sans cœur ? (F. Jacob)", [20, 21], [F(20, 0.05, 0.735, cap="François JACOB, Le jeu des possibles")],
   ["Dégager la thèse d’un texte argumentatif.", "Identifier l’antiphrase (ironie).", "Discuter le lien entre science, passions et fanatisme."],

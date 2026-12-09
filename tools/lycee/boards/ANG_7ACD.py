@@ -664,7 +664,7 @@ BOARDS = {'Unit 1 – Lesson 1: Digital Revolution': [{'h': 'Warm-up', 'lines': 
                                            {'h': 'Practice 2', 'lines': ['Give two uses of smartphones.', 'Answer: Checking emails and setting reminders (and controlling home appliances).']},
                                            {'h': 'Practice 3', 'lines': ['What problems can gadgets cause?', 'Answer: They become slow or break, waste time and can show harmful sites.']}],
  'Unit 8 – Lesson 2: The job interview': [{'h': 'Warm-up', 'lines': ['What do you need to prepare for a job interview?']},
-                                          {'h': 'Dialogue (1/2)', 'lines': [], 'fig': {'page': 41, 'rect': [0.06, 0.16, 0.94, 0.925], 'caption': ''}},
+                                          {'h': 'Dialogue (1/2)', 'lines': [], 'fig': {'page': 41, 'rect': [0.06, 0.16, 0.94, 0.936], 'caption': ''}},
                                           {'h': 'Dialogue (2/2)', 'lines': [], 'fig': {'page': 42, 'rect': [0.06, 0.06, 0.94, 0.18], 'caption': ''}},
                                           {'h': 'Vocabulary',
                                            'lines': [],
@@ -773,3 +773,11 @@ BOARDS = {'Unit 1 – Lesson 1: Digital Revolution': [{'h': 'Warm-up', 'lines': 
                                                 {'h': 'Practice 2', 'lines': ['What did her father think?', 'Answer: He hesitated: it might not be as easy as she thinks.']},
                                                 {'h': 'Practice 3',
                                                  'lines': ['What doubts did Amina have alone in the terminal?', 'Answer: What if she doesn’t fit in or struggles with the language.']}]}
+
+
+# Captions for the book figures (dialogue / text pages) that had none
+for _t, _secs in BOARDS.items():
+    for _s in _secs:
+        _f = _s.get("fig")
+        if _f and not _f.get("caption"):
+            _f["caption"] = _t.split(": ", 1)[-1] + " (p. " + str(_f["page"]) + ")"

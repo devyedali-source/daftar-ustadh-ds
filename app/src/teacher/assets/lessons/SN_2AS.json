@@ -358,7 +358,7 @@
     {
      "h": "Formation de l’œuf et développement",
      "lines": [
-      "L’ovule fécondé (le jaune) descend dans l’oviducte et s’entoure du blanc, de membranes et d’une coquille calcaire.",
+      "L’ovule fécondé (le jaune) descend dans l’oviducte et s’entoure du blanc, de deux membranes et d’une coquille calcaire.",
       "Incubation (couvaison) : 21 jours ; l’embryon se nourrit des réserves de l’œuf.",
       "À l’éclosion, le poussin casse la coquille avec le diamant du bec."
      ],
@@ -371,6 +371,39 @@
        0.922
       ],
       "caption": "Trajet de l’ovule et formation de l’œuf"
+     }
+    },
+    {
+     "h": "Structure de l’œuf",
+     "lines": [
+      "L’œuf pondu comprend : la coquille calcaire, les membranes, la chambre à air, le blanc (albumine), les tortillons (chalazes), le jaune et le germe (embryon)."
+     ],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.535,
+       0.165,
+       0.925,
+       0.44
+      ],
+      "caption": "Coupe d’un œuf"
+     }
+    },
+    {
+     "h": "Développement de l’embryon",
+     "lines": [
+      "Pendant la couvaison, des vaisseaux sanguins se forment autour de l’embryon et absorbent les réserves du jaune et du blanc.",
+      "L’embryon grossit progressivement ; le 21ᵉ jour, le poussin brise la coquille avec la petite pointe portée sur le bec (diamant)."
+     ],
+     "fig": {
+      "page": 19,
+      "rect": [
+       0.09,
+       0.06,
+       0.955,
+       0.765
+      ],
+      "caption": "Étapes du développement de l’embryon de poussin"
      }
     },
     {
@@ -615,8 +648,28 @@
      }
     },
     {
-     "h": "Exemples",
-     "lines": [],
+     "h": "Le bouturage",
+     "lines": [
+      "On prélève un fragment (tige, feuille ou racine) d’une plante mère et on le plante dans un milieu favorable ; il forme des racines et donne une plante identique."
+     ],
+     "fig": {
+      "page": 38,
+      "rect": [
+       0.17,
+       0.71,
+       0.85,
+       0.885
+      ],
+      "caption": "Bouturage du figuier de Barbarie"
+     }
+    },
+    {
+     "h": "Le greffage",
+     "lines": [
+      "Porte-greffe : la plante qui fournit les racines.",
+      "Greffon : la partie (bourgeon ou rameau) de la plante à multiplier, insérée sur le porte-greffe.",
+      "Étapes : sélection du greffon, préparation du porte-greffe, réalisation de la greffe, ligature et protection."
+     ],
      "fig": {
       "page": 40,
       "rect": [
@@ -626,6 +679,22 @@
        0.488
       ],
       "caption": "Étapes du greffage chez le pommier"
+     }
+    },
+    {
+     "h": "Le bourgeonnement",
+     "lines": [
+      "Un bourgeon (les « yeux » du tubercule de pomme de terre) se développe et donne une nouvelle plante génétiquement identique à la plante mère."
+     ],
+     "fig": {
+      "page": 42,
+      "rect": [
+       0.2,
+       0.205,
+       0.8,
+       0.42
+      ],
+      "caption": "Bourgeonnement chez la pomme de terre"
      }
     },
     {
@@ -1073,14 +1142,14 @@
       ]
      ],
      "fig": {
-      "page": 58,
+      "page": 57,
       "rect": [
-       0.234,
-       0.44,
-       0.628,
-       0.726
+       0.574,
+       0.357,
+       0.904,
+       0.503
       ],
-      "caption": "Sang centrifugé et éléments figurés"
+      "caption": "Globules rouges, globules blancs, plaquettes et plasma dans un vaisseau"
      }
     },
     {
@@ -1090,14 +1159,14 @@
       "Sans anticoagulant, le sang coagule : caillot (cellules + fibrine) et sérum (plasma sans fibrinogène)."
      ],
      "fig": {
-      "page": 57,
+      "page": 58,
       "rect": [
-       0.574,
-       0.357,
-       0.904,
-       0.503
+       0.234,
+       0.44,
+       0.628,
+       0.726
       ],
-      "caption": "Composition d’un vaisseau sanguin"
+      "caption": "Sang centrifugé et éléments figurés"
      }
     },
     {
@@ -1329,7 +1398,16 @@
        "Relais entre artères et veines",
        "—"
       ]
+     ]
+    },
+    {
+     "h": "Grande et petite circulation",
+     "lines": [
+      "Grande circulation (circulation générale) : ventricule gauche → aorte → capillaires des organes → veines caves → oreillette droite.",
+      "Petite circulation (circulation pulmonaire) : ventricule droit → artère pulmonaire → capillaires des poumons → veines pulmonaires → oreillette gauche.",
+      "Le sang circule dans un circuit fermé."
      ],
+     "auto": true,
      "fig": {
       "page": 73,
       "rect": [
@@ -1340,13 +1418,6 @@
       ],
       "caption": "Grande et petite circulation"
      }
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Grande circulation et petite circulation."
-     ],
-     "auto": true
     },
     {
      "h": "Application 1",
@@ -1453,7 +1524,17 @@
       "Tension artérielle : systolique 12 cm Hg, diastolique 8 cm Hg.",
       "Pouls : battement ressenti sur une artère superficielle.",
       "L’activité du cœur s’enregistre avec un électrocardiographe."
-     ]
+     ],
+     "fig": {
+      "page": 74,
+      "rect": [
+       0.095,
+       0.308,
+       0.897,
+       0.777
+      ],
+      "caption": "Mesure de la tension artérielle (tensiomètre)"
+     }
     },
     {
      "h": "Application 1",
@@ -1516,18 +1597,44 @@
     {
      "h": "Facteurs défavorables",
      "lines": [
-      "Tabagisme, sédentarité, alimentation trop riche en graisses et en sel, excès de sucre, stress permanent."
+      "Le risque relatif est de 1 chez les non-fumeurs, 1,5 chez les fumeurs occasionnels, 2,5 chez les fumeurs réguliers et 4 chez les gros fumeurs."
      ],
      "fig": {
-      "page": 74,
+      "page": 75,
       "rect": [
-       0.091,
-       0.308,
-       0.897,
-       0.777
+       0.19,
+       0.595,
+       0.81,
+       0.84
       ],
-      "caption": "Mesure de la tension artérielle"
-     }
+      "caption": "Tabagisme et risque relatif de maladies cardiovasculaires"
+     },
+     "table": [
+      [
+       "Facteur",
+       "Effet néfaste"
+      ],
+      [
+       "Tabagisme",
+       "Endommage les vaisseaux, augmente la tension artérielle et les risques d’infarctus"
+      ],
+      [
+       "Sédentarité",
+       "Affaiblit le cœur, favorise le surpoids et l’hypertension"
+      ],
+      [
+       "Alimentation trop riche en graisses et en sel",
+       "Augmente le cholestérol, provoque l’hypertension et l’athérosclérose"
+      ],
+      [
+       "Consommation excessive de sucre",
+       "Favorise l’obésité et le diabète"
+      ],
+      [
+       "Stress permanent",
+       "Augmente la pression artérielle et épuise le cœur"
+      ]
+     ]
     },
     {
      "h": "Règles d’hygiène",
@@ -1605,9 +1712,10 @@
     {
      "h": "Constituants normaux",
      "lines": [
-      "Eau et sels minéraux.",
+      "Eau (environ 95 %) et sels minéraux (sodium, potassium, chlorures, sulfates, phosphates…).",
       "Constituants organiques : urée (30 g), acide urique (1 g) ; l’urée provient de la « combustion » des protéines.",
-      "Traces : hormones, vitamines, médicaments…"
+      "Traces : hormones, vitamines, médicaments…",
+      "L’urée se met en évidence en chauffant l’urine avec de la potasse : il se dégage de l’ammoniac qui bleuit le papier de tournesol."
      ],
      "fig": {
       "page": 88,
@@ -1621,8 +1729,27 @@
      }
     },
     {
+     "h": "Mise en évidence des sels minéraux",
+     "lines": [
+      "Nitrate d’argent : précipité blanc de chlorure d’argent (chlorures).",
+      "Chlorure de baryum : précipité blanc de sulfate de baryum (sulfates)."
+     ],
+     "fig": {
+      "page": 88,
+      "rect": [
+       0.6,
+       0.065,
+       0.975,
+       0.3
+      ],
+      "caption": "Mise en évidence des sels minéraux dans l’urine"
+     }
+    },
+    {
      "h": "Constituants anormaux",
-     "lines": [],
+     "lines": [
+      "Glucose : on chauffe l’urine avec la liqueur de Fehling ; un précipité rouge révèle du glucose."
+     ],
      "table": [
       [
        "Constituant",
@@ -1650,6 +1777,22 @@
        0.66
       ],
       "caption": "Recherche du glucose dans l’urine"
+     }
+    },
+    {
+     "h": "Recherche de l’albumine",
+     "lines": [
+      "On chauffe l’urine ; si elle se trouble, on ajoute quelques gouttes d’acide acétique : si le trouble persiste, il y a de l’albumine."
+     ],
+     "fig": {
+      "page": 90,
+      "rect": [
+       0.43,
+       0.06,
+       0.955,
+       0.32
+      ],
+      "caption": "Recherche de l’albumine dans l’urine"
      }
     },
     {
@@ -1917,6 +2060,50 @@
      }
     },
     {
+     "h": "Comparaison plasma / urine",
+     "table": [
+      [
+       "Constituant",
+       "Plasma sanguin",
+       "Urine primitive",
+       "Urine définitive"
+      ],
+      [
+       "Eau",
+       "Environ 90 %",
+       "Environ 95 %",
+       "Environ 95 %"
+      ],
+      [
+       "Glucose",
+       "Présent (≈ 1 g/L)",
+       "Présent",
+       "Absent"
+      ],
+      [
+       "Protéines",
+       "Présentes",
+       "Absentes",
+       "Absentes"
+      ],
+      [
+       "Urée",
+       "Présente",
+       "Présente",
+       "Présente (concentrée)"
+      ],
+      [
+       "Sels minéraux",
+       "Présents",
+       "Présents",
+       "Présents (quantité régulée)"
+      ]
+     ],
+     "lines": [
+      "Filtration (glomérule), réabsorption (tubule) puis sécrétion (tubule) forment l’urine définitive."
+     ]
+    },
+    {
      "h": "Les rôles du rein",
      "lines": [
       "Organe épurateur : élimine les produits nuisibles.",
@@ -2004,6 +2191,36 @@
       "Maintenir une bonne hygiène intime.",
       "Limiter la fatigue excessive."
      ]
+    },
+    {
+     "h": "Comportements et effets sur les reins",
+     "table": [
+      [
+       "Comportement",
+       "Effet"
+      ],
+      [
+       "Boire trop peu d’eau",
+       "Urine concentrée : calculs rénaux, infections"
+      ],
+      [
+       "Beaucoup de sel",
+       "Surcharge rénale, hypertension"
+      ],
+      [
+       "Se retenir d’uriner",
+       "Prolifération de bactéries : cystite, infection rénale"
+      ],
+      [
+       "Automédication",
+       "Toxicité pour les néphrons"
+      ],
+      [
+       "Boire 1,5 à 2 L d’eau par jour",
+       "Dilution de l’urine, élimination des déchets"
+      ]
+     ],
+     "lines": []
     },
     {
      "h": "À retenir",

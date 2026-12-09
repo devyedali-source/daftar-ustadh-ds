@@ -178,3 +178,37 @@ B("Chapitre 6 : Probabilités",
  [("Résoudre la situation de départ.", "C₄² / C₃₂² = 6/496 = 3/248."),
   ("Probabilité d’obtenir au moins un as.", "1 − C₂₈²/C₃₂² = 1 − 378/496 = 118/496 = 59/248."),
   ("Une urne : 4 rouges, 6 noires ; on tire 1 boule. p(rouge) ?", "4/10 = 0,4.")])
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre 1 : Inéquations du second degré — signe du trinôme', 'I. Signe', 12, [0.093, 0.252, 0.89, 0.467], 'Signe de ax² + bx + c suivant le signe de Δ')
+_fig('Chapitre 2 : Généralités sur les fonctions — domaine, parité, symétries', 'III. Éléments', 24, [0.527, 0.784, 0.88, 0.914], 'Ω(a ; b) centre de symétrie de 𝒞f')
+_fig('Chapitre 2 : Généralités sur les fonctions — domaine, parité, symétries', 'III. Éléments', 25, [0.634, 0.062, 0.799, 0.233], 'Droite x = a axe de symétrie de 𝒞f')
+_fig('Chapitre 2 : Limites, asymptotes et dérivées', 'II. Asymptotes', 33, [0.292, 0.347, 0.902, 0.596], 'Asymptotes verticale et horizontale')
+_fig('Chapitre 2 : Limites, asymptotes et dérivées', 'II. Asymptotes', 27, [0.563, 0.614, 0.878, 0.846], 'Asymptote oblique')
+_fig('Chapitre 2 : Limites, asymptotes et dérivées', 'III. Dérivées', 31, [0.102, 0.062, 0.838, 0.243], 'Maximum relatif : f’ s’annule en changeant de signe (+ puis −)')
+_fig('Chapitre 2 : Limites, asymptotes et dérivées', 'III. Dérivées', 31, [0.528, 0.324, 0.839, 0.47], 'Minimum relatif : tangente horizontale')
+_fig('Chapitre 3 : Fonction logarithme népérien', 'III. Limites', 46, [0.122, 0.707, 0.798, 0.906], 'Tableau de variation et courbe de ln')
+_fig('Chapitre 4 : Fonction exponentielle', 'III. Étude', 56, [0.102, 0.224, 0.541, 0.366], 'Tableau de variation de exp')
+_fig('Chapitre 4 : Fonction exponentielle', 'III. Étude', 56, [0.544, 0.24, 0.905, 0.411], 'Courbe de la fonction exponentielle')
+_fig('Chapitre 6 : Dénombrement', 'I. Principe', 82, [0.586, 0.527, 0.932, 0.709], 'Diagramme de Venn')
+_fig('Chapitre 6 : Dénombrement', 'II. Listes', 83, [0.093, 0.373, 0.754, 0.588], 'Arbre des permutations de A, B, C')
+_fig('Chapitre 6 : Probabilités', 'II. Calcul', 89, [0.1, 0.065, 0.431, 0.227], 'Arbre pondéré : tirage d’une boule (V, R, J)')
+_fig('Chapitre 6 : Probabilités', 'II. Calcul', 89, [0.099, 0.515, 0.471, 0.693], 'Arbre des issues : trois lancers d’une pièce')
