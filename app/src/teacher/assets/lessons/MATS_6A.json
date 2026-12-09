@@ -310,22 +310,16 @@
       "Combinaison : rendre les coefficients d’une inconnue opposés puis additionner.",
       "Cramer : Δ = ab’ − a’b ; x = Δx/Δ ; y = Δy/Δ (Δ ≠ 0).",
       "Graphique : intersection de deux droites."
-     ]
-    },
-    {
-     "h": "Résolution graphique",
-     "lines": [
-      "{4x − y = 2 ; 2x − y = −2} ⇔ {y = 4x − 2 ; y = 2x + 2} : les droites se coupent en M(2 ; 6). S = {(2 ; 6)}."
      ],
      "fig": {
       "page": 20,
       "rect": [
-       0.66,
-       0.06,
-       0.94,
-       0.44
+       0.655,
+       0.095,
+       0.903,
+       0.432
       ],
-      "caption": "Les droites D1 et D2"
+      "caption": "Résolution graphique : les droites D1 et D2 se coupent en M(2 ; 6)"
      }
     },
     {
@@ -333,24 +327,16 @@
      "lines": [
       "Chaque inéquation ax + by + c ≥ 0 définit un demi-plan (tester un point, souvent O).",
       "La région solution est l’intersection des demi-plans."
-     ]
-    },
-    {
-     "h": "Système d’inéquations",
-     "lines": [
-      "{2x + y > 5 ; x − 3y > 6} ⇔ {y > −2x + 5 ; y < x/3 − 2}.",
-      "d₁ : y = −2x + 5 passe par A(0 ; 5) et B(4 ; −3) ; d₂ : y = x/3 − 2 passe par C(0 ; −2) et D(6 ; 0).",
-      "On hachure ce qui ne convient pas : la région non hachurée est la solution."
      ],
      "fig": {
       "page": 20,
       "rect": [
-       0.28,
-       0.65,
-       0.88,
-       0.93
+       0.341,
+       0.652,
+       0.837,
+       0.908
       ],
-      "caption": "Région solution"
+      "caption": "Région solution d’un système d’inéquations"
      }
     },
     {
@@ -710,22 +696,16 @@
       "Si lim f(x)/x = a ≠ 0 et lim (f(x) − ax) = b (finis) : la droite y = ax + b est asymptote oblique.",
       "Équivalent : lim [f(x) − (ax + b)] = 0.",
       "Position : signe de f(x) − (ax + b)."
-     ]
-    },
-    {
-     "h": "Exemple : f(x) = x + 1/x",
-     "lines": [
-      "lim f(x)/x = lim (x² + 1)/x² = 1 ; lim [f(x) − x] = lim 1/x = 0 ⇒ y = x est asymptote oblique."
      ],
      "fig": {
       "page": 32,
       "rect": [
-       0.1,
-       0.53,
-       0.76,
-       0.93
+       0.127,
+       0.534,
+       0.867,
+       0.934
       ],
-      "caption": "f(x) = x + 1/x et son asymptote y = x"
+      "caption": "f(x) = x + 1/x et son asymptote oblique y = x"
      }
     },
     {
@@ -734,7 +714,17 @@
       "lim f(x)/x = 0 : branche parabolique de direction (Ox) (ex. √x).",
       "lim f(x)/x = ±∞ : branche parabolique de direction (Oy) (ex. x²).",
       "lim f(x)/x = a et lim (f(x) − ax) = ±∞ : branche parabolique de direction y = ax."
-     ]
+     ],
+     "fig": {
+      "page": 33,
+      "rect": [
+       0.11,
+       0.421,
+       0.888,
+       0.814
+      ],
+      "caption": "Branche parabolique de direction (Ox) : f(x) = √x"
+     }
     },
     {
      "h": "Les quatre possibilités",
@@ -771,6 +761,20 @@
        "x + √x (y = x)"
       ]
      ]
+    },
+    {
+     "h": "Branche parabolique de direction (Oy) : f(x) = x²",
+     "lines": [],
+     "fig": {
+      "page": 34,
+      "rect": [
+       0.141,
+       0.43,
+       0.881,
+       0.822
+      ],
+      "caption": "Branche parabolique de direction (Oy) : f(x) = x²"
+     }
     },
     {
      "h": "À retenir",
@@ -1023,39 +1027,6 @@
      "lines": [
       "On écrit f(x) = A + B/(x − α) (division ou identification), α = −d/c, A = a/c.",
       "Asymptotes : x = α (verticale) et y = A (horizontale) ; centre de symétrie Ω(α ; A)."
-     ]
-    },
-    {
-     "h": "Exemple : f(x) = (2x − 3)/(x + 1)",
-     "lines": [
-      "Df = ℝ \\ {−1} (Correction : le manuel écrit ℝ \\ {1}).",
-      "Forme réduite : A = 2, B = −5 < 0, α = −1 ⇒ f est croissante sur ]−∞ ; −1[ et sur ]−1 ; +∞[.",
-      "Axe des ordonnées : f(0) = −3 ⇒ A(0 ; −3). Axe des abscisses : 2x − 3 = 0 ⇒ B(1,5 ; 0).",
-      "Asymptotes : x = −1 et y = 2 ; centre de symétrie G(−1 ; 2)."
-     ],
-     "fig": {
-      "page": 41,
-      "rect": [
-       0.12,
-       0.24,
-       0.86,
-       0.64
-      ],
-      "caption": "Courbe de f et ses asymptotes"
-     }
-    },
-    {
-     "h": "III. Variations",
-     "lines": [
-      "f’(x) = (ad − bc)/(cx + d)².",
-      "ad − bc > 0 (B < 0) : croissante sur chaque intervalle ; ad − bc < 0 (B > 0) : décroissante.",
-      "Courbe : hyperbole."
-     ]
-    },
-    {
-     "h": "Représentations",
-     "lines": [
-      "Hyperboles selon le signe de B."
      ],
      "fig": {
       "page": 38,
@@ -1065,7 +1036,39 @@
        0.88,
        0.43
       ],
-      "caption": "B < 0 et B > 0"
+      "caption": "Courbes de la fonction homographique : B < 0 et B > 0"
+     }
+    },
+    {
+     "h": "III. Variations",
+     "lines": [
+      "f’(x) = (ad − bc)/(cx + d)².",
+      "ad − bc > 0 (B < 0) : croissante sur chaque intervalle ; ad − bc < 0 (B > 0) : décroissante.",
+      "Courbe : hyperbole."
+     ],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.123,
+       0.786,
+       0.894,
+       0.892
+      ],
+      "caption": "Tableaux de variation suivant le signe de B"
+     }
+    },
+    {
+     "h": "Exemple : courbe de f(x) = (2x − 3)/(x + 1) et ses asymptotes",
+     "lines": [],
+     "fig": {
+      "page": 41,
+      "rect": [
+       0.134,
+       0.243,
+       0.883,
+       0.653
+      ],
+      "caption": "Exemple : courbe de f(x) = (2x − 3)/(x + 1) et ses asymptotes"
      }
     },
     {

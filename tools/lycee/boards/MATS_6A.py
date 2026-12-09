@@ -270,3 +270,31 @@ B("Chapitre 4 : Exercices (dénombrement et probabilités)",
  [("On lance deux pièces. Probabilité d’obtenir au moins une face ?", "Ω = {PP, PF, FP, FF} ; P = 3/4."),
   ("Un code de 3 chiffres (0 à 9). Combien de codes ? Probabilité de trouver le bon au hasard ?", "10³ = 1 000 ; P = 1/1 000."),
   ("Tableau : 20 garçons (12 externes), 15 filles (9 externes). Probabilité qu’un élève choisi soit une fille externe ?", "9/35.")])
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre 1 : Systèmes d’équations et d’inéquations', 'I. Systèmes de deux', 20, [0.655, 0.095, 0.903, 0.432], 'Résolution graphique : les droites D1 et D2 se coupent en M(2 ; 6)')
+_fig('Chapitre 1 : Systèmes d’équations et d’inéquations', 'II. Systèmes d’inéquations', 20, [0.341, 0.652, 0.837, 0.908], 'Région solution d’un système d’inéquations')
+_fig('Chapitre 2 : Branches infinies', 'I. Asymptote oblique', 32, [0.127, 0.534, 0.867, 0.934], 'f(x) = x + 1/x et son asymptote oblique y = x')
+_fig('Chapitre 2 : Branches infinies', 'II. Branches', 33, [0.11, 0.421, 0.888, 0.814], 'Branche parabolique de direction (Ox) : f(x) = √x')
+_fig('Chapitre 2 : Branches infinies', 'II. Branches', 34, [0.141, 0.43, 0.881, 0.822], 'Branche parabolique de direction (Oy) : f(x) = x²')
+_fig('Chapitre 2 : Fonction homographique', 'II. Forme réduite', 38, [0.05, 0.14, 0.88, 0.43], 'Courbes de la fonction homographique : B < 0 et B > 0')
+_fig('Chapitre 2 : Fonction homographique', 'III. Variations', 37, [0.123, 0.786, 0.894, 0.892], 'Tableaux de variation suivant le signe de B')
+_fig('Chapitre 2 : Fonction homographique', 'III. Variations', 41, [0.134, 0.243, 0.883, 0.653], 'Exemple : courbe de f(x) = (2x − 3)/(x + 1) et ses asymptotes')
