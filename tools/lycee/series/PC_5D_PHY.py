@@ -77,7 +77,7 @@ SERIES["Physique – Chapitre IV : Conjugaison, grandissement et instruments d�
 ]
 
 SERIES["Physique – Chapitre V : Force et champ électrostatique"] = [
- {"k": "book", "src": "p. 115, exercice résolu", "q": "Quatre charges identiques −q sont fixées aux sommets d’un carré de côté a ; une charge q₀ > 0 est au centre O. Déterminer q₀ pour que la force totale sur chacune des cinq charges soit nulle.",
+ {"fig": {"page": 115, "rect": [0.06, 0.32, 0.43, 0.59], "caption": "Quatre charges −q aux sommets du carré et q₀ au centre O"}, "k": "book", "src": "p. 115, exercice résolu", "q": "Quatre charges identiques −q sont fixées aux sommets d’un carré de côté a ; une charge q₀ > 0 est au centre O. Déterminer q₀ pour que la force totale sur chacune des cinq charges soit nulle.",
   "a": "Par symétrie, la force sur q₀ est nulle. Sur la charge en A : B et D (distance a) la repoussent avec une résultante √2 kq²/a² dirigée selon OA vers l’extérieur ; C (distance a√2) la repousse avec kq²/(2a²) ; q₀ (distance a/√2) l’attire avec 2kqq₀/a². Équilibre : 2q₀ = q(√2 + 1/2) ⇒ q₀ = q(2√2 + 1)/4 ≈ 0,96 q."},
  {"k": "book", "src": "p. 118", "q": "Deux petites sphères identiques de masse 50 mg, suspendues au même point par des fils de 50 cm, portent des charges égales et s’écartent de 5 cm. Calculer la charge de chacune (g = 9,8 N/kg ; k = 9 × 10⁹ SI).",
   "a": "Chaque fil fait un angle θ avec sin θ = 2,5/50 = 0,05 (tan θ ≈ 0,050). Équilibre : F = mg tan θ = 50 × 10⁻⁶ × 9,8 × 0,050 ≈ 2,45 × 10⁻⁵ N. F = kq²/r² ⇒ q = r√(F/k) = 0,05 × √(2,45 × 10⁻⁵/9 × 10⁹) ≈ 2,6 × 10⁻⁹ C."},
@@ -100,7 +100,7 @@ SERIES["Physique – Chapitre VI : Intensité et tension électriques"] = [
   "a": "Q = It = 1 × 10⁻³ × 60 = 0,06 C ; N = Q/e = 0,06/1,6 × 10⁻¹⁹ = 3,75 × 10¹⁷ électrons."},
  {"k": "book", "src": "p. 130", "q": "Un circuit série est parcouru par un courant de 0,8 A. 1) On branche en série deux ampèremètres identiques : indications ? 2) On les branche en parallèle : indications ?",
   "a": "1) Dans un circuit série l’intensité est la même partout : 0,8 A chacun.\n2) Loi des nœuds avec deux branches identiques : 0,4 A chacun."},
- {"k": "book", "src": "p. 131", "q": "Un montage comprend plusieurs dipôles ; l’intensité dans la pile est I = 500 mA et deux dipôles en dérivation sont traversés par 300 mA et 100 mA. Quelle est l’intensité dans la troisième branche en dérivation avec eux ?",
+ {"fig": {"page": 131, "rect": [0.71, 0.06, 0.95, 0.22], "caption": "Montage de sept dipôles récepteurs"}, "k": "book", "src": "p. 131", "q": "Un montage comprend plusieurs dipôles ; l’intensité dans la pile est I = 500 mA et deux dipôles en dérivation sont traversés par 300 mA et 100 mA. Quelle est l’intensité dans la troisième branche en dérivation avec eux ?",
   "a": "Loi des nœuds : I₃ = 500 − 300 − 100 = 100 mA."},
  {"k": "extra", "src": "", "q": "Dans un circuit série alimenté sous 12 V, la tension aux bornes d’une lampe vaut 4,5 V et celle aux bornes d’un moteur 6 V. Quelle est la tension aux bornes du conducteur ohmique également branché en série ?",
   "a": "Loi d’additivité des tensions : U_R = 12 − 4,5 − 6 = 1,5 V."},
@@ -113,11 +113,11 @@ SERIES["Physique – Chapitre VI : Intensité et tension électriques"] = [
 SERIES["Physique – Chapitre VII : Dipôles passifs"] = [
  {"k": "book", "src": "p. 147", "q": "Caractéristique d’un conducteur ohmique : I (mA) = 0 ; 15 ; 30 ; 45 ; 60 ; 75 ; 90 ; 105 ; 120 et U (V) = 0 ; 0,5 ; 1 ; 1,5 ; 2 ; 2,5 ; 3 ; 3,5 ; 4. Déterminer sa résistance.",
   "a": "La caractéristique est une droite passant par l’origine : R = U/I = 4/0,120 ≈ 33,3 Ω."},
- {"k": "book", "src": "p. 149", "q": "Un ampèremètre indique 7,13 mA et un voltmètre 3,29 V aux bornes d’un conducteur ohmique X.\n1) Résistance X. 2) Intensité quand le voltmètre indique 2,03 V. 3) Tension quand l’ampèremètre indique 5,12 mA.",
+ {"fig": {"page": 149, "rect": [0.07, 0.68, 0.50, 0.85], "caption": "Montage : générateur, milliampèremètre, conducteur X, voltmètre et rhéostat"}, "k": "book", "src": "p. 149", "q": "Un ampèremètre indique 7,13 mA et un voltmètre 3,29 V aux bornes d’un conducteur ohmique X.\n1) Résistance X. 2) Intensité quand le voltmètre indique 2,03 V. 3) Tension quand l’ampèremètre indique 5,12 mA.",
   "a": "1) X = 3,29/7,13 × 10⁻³ ≈ 461 Ω.\n2) I = 2,03/461 ≈ 4,40 mA.\n3) U = 461 × 5,12 × 10⁻³ ≈ 2,36 V."},
  {"k": "book", "src": "p. 150", "q": "Une pile (U = 12 V) alimente un résistor R = 100 Ω qui supporte au plus 100 mA.\n1) Risque-t-on d’endommager R ? 2) Résistance minimale R′ à placer en série. 3) On branche R et R″ en parallèle, le tout en série avec R′ : valeur de R″ pour que I = 0,12 A ; intensité dans R.",
   "a": "1) I = 12/100 = 0,12 A > 0,1 A : oui.\n2) R + R′ ≥ 12/0,1 = 120 Ω ⇒ R′ = 20 Ω.\n3) R_total = 12/0,12 = 100 Ω ⇒ R_parallèle = 80 Ω ⇒ 1/R″ = 1/80 − 1/100 ⇒ R″ = 400 Ω. U_parallèle = 0,12 × 80 = 9,6 V ⇒ I_R = 0,096 A (et 0,024 A dans R″)."},
- {"k": "book", "src": "p. 150", "q": "R₁ = 10 Ω et R₂ = 20 Ω. 1) En série, I = 0,2 A : U₁, U₂, tension du générateur, résistance équivalente. 2) Même générateur, résistors en dérivation : Req, intensités I₁, I₂, I′. 3) Comparer I et I′.",
+ {"fig": {"page": 151, "rect": [0.06, 0.04, 0.92, 0.54], "caption": "Circuit série puis circuit dérivation avec R₁ et R₂"}, "k": "book", "src": "p. 150", "q": "R₁ = 10 Ω et R₂ = 20 Ω. 1) En série, I = 0,2 A : U₁, U₂, tension du générateur, résistance équivalente. 2) Même générateur, résistors en dérivation : Req, intensités I₁, I₂, I′. 3) Comparer I et I′.",
   "a": "1) U₁ = 2 V, U₂ = 4 V, U = 6 V, Req = 30 Ω.\n2) Req = 10 × 20/30 ≈ 6,67 Ω ; U₁′ = U₂′ = 6 V ; I₁ = 0,6 A ; I₂ = 0,3 A ; I′ = 0,9 A (loi des nœuds) ; 6/0,9 ≈ 6,67 Ω = Req.\n3) I′ > I : le générateur débite plus de courant dans le montage en dérivation."},
  {"k": "extra", "src": "", "q": "Une diode a une tension seuil de 0,6 V. Elle est branchée en sens direct, en série avec un résistor de 220 Ω, sur un générateur de 5 V. Calculer l’intensité. Que se passe-t-il si on inverse la diode ?",
   "a": "I = (5 − 0,6)/220 = 0,020 A = 20 mA. En sens inverse la diode est bloquée : I = 0."},
@@ -128,7 +128,7 @@ SERIES["Physique – Chapitre VII : Dipôles passifs"] = [
 ]
 
 SERIES["Physique – Chapitre VIII : Dipôles actifs — générateurs"] = [
- {"k": "book", "src": "p. 167", "q": "Une pile de f.é.m. 12 V et de résistance interne négligeable alimente deux branches en dérivation : R₁ = 2,5 Ω et R₂ = 12,5 Ω en série ; R₃ = 20 Ω et R₄ = 5 Ω en série. Calculer I, I₁, I₂ et U₁, U₂, U₃, U₄.",
+ {"fig": {"page": 167, "rect": [0.66, 0.73, 0.94, 0.89], "caption": "Circuit avec les résistors R₁, R₂, R₃ et R₄"}, "k": "book", "src": "p. 167", "q": "Une pile de f.é.m. 12 V et de résistance interne négligeable alimente deux branches en dérivation : R₁ = 2,5 Ω et R₂ = 12,5 Ω en série ; R₃ = 20 Ω et R₄ = 5 Ω en série. Calculer I, I₁, I₂ et U₁, U₂, U₃, U₄.",
   "a": "Chaque branche est sous 12 V. I₁ = 12/15 = 0,8 A ; I₂ = 12/25 = 0,48 A ; I = 1,28 A. U₁ = 2 V ; U₂ = 10 V ; U₃ = 9,6 V ; U₄ = 2,4 V."},
  {"k": "book", "src": "p. 167", "q": "Un générateur (E = 12 V ; r = 2 Ω) alimente un résistor R = 22 Ω. Loi des mailles, intensité et tension U_AB.",
   "a": "E = rI + RI ⇒ I = E/(R + r) = 12/24 = 0,5 A ; U_AB = RI = 11 V (= E − rI)."},

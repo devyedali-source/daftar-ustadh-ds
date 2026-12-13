@@ -87,12 +87,12 @@
      "fig": {
       "page": 11,
       "rect": [
-       0.101,
+       0.1,
        0.063,
        0.9,
        0.359
       ],
-      "caption": "Structure du spermatozoïde"
+      "caption": "Structure du spermatozoïde et coupe du testicule"
      }
     },
     {
@@ -100,7 +100,35 @@
      "lines": [
       "Passage de l’enfance à l’adolescence marqué par des modifications de l’organisme.",
       "Garçon : développement des organes génitaux ; caractères secondaires : pilosité, musculature, voix plus grave, épaules plus larges.",
-      "Fille : développement des organes génitaux ; caractères secondaires : seins, pilosité, bassin."
+      "Fille : développement des organes génitaux ; caractères secondaires : seins, pilosité, bassin.",
+      "Caractères sexuels primaires : organes reproducteurs présents dès la naissance ; caractères sexuels secondaires : apparaissent à la puberté."
+     ],
+     "table": [
+      [
+       "",
+       "Chez les filles",
+       "Chez les garçons"
+      ],
+      [
+       "Silhouette",
+       "Accroissement de la taille, développement des seins, arrondissement des hanches, élargissement du bassin",
+       "Accélération de la croissance, élargissement des épaules et de la cage thoracique, développement des muscles"
+      ],
+      [
+       "Pilosité",
+       "Poils sur le pubis puis aux aisselles",
+       "Poils sur le pubis, aux aisselles et au visage"
+      ],
+      [
+       "Organes génitaux",
+       "Premières règles ; production des cellules reproductrices",
+       "Augmentation de la taille des testicules et du pénis ; premières éjaculations"
+      ],
+      [
+       "Autres",
+       "Peau plus grasse ; acné",
+       "Acné ; voix plus grave"
+      ]
      ]
     },
     {
@@ -468,7 +496,9 @@
     },
     {
      "h": "Le système nerveux central",
-     "lines": [],
+     "lines": [
+      "Protections : le crâne et la colonne vertébrale ; les méninges (dure-mère, arachnoïde, pie-mère) ; le liquide céphalo-rachidien (LCR)."
+     ],
      "table": [
       [
        "Organe",
@@ -500,6 +530,23 @@
        0.667
       ],
       "caption": "Vue externe de l’encéphale"
+     }
+    },
+    {
+     "h": "Organisation du système nerveux",
+     "lines": [
+      "SNC : l’encéphale (cerveau, cervelet, bulbe rachidien) et la moelle épinière.",
+      "SNP : partie somatique (12 paires de nerfs crâniens, 31 paires de nerfs rachidiens) et partie autonome (sympathique et parasympathique)."
+     ],
+     "fig": {
+      "page": 30,
+      "rect": [
+       0.09,
+       0.065,
+       0.91,
+       0.31
+      ],
+      "caption": "Organisation du système nerveux (SNC et SNP)"
      }
     },
     {

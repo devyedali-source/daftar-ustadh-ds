@@ -57,7 +57,17 @@
      "lines": [
       "ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.",
       "ℚ : nombres de la forme a/b (a ∈ ℤ, b ∈ ℕ*) ; √2, π sont irrationnels."
-     ]
+     ],
+     "fig": {
+      "page": 10,
+      "rect": [
+       0.576,
+       0.343,
+       0.894,
+       0.489
+      ],
+      "caption": "ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ"
+     }
     },
     {
      "h": "II. Puissances et racines carrées",
@@ -73,7 +83,17 @@
       "[a ; b] : a ≤ x ≤ b ; ]a ; b[ : a < x < b ; [a ; +∞[ : x ≥ a.",
       "a ≤ b ⇒ a + c ≤ b + c ; si c > 0 : ac ≤ bc ; si c < 0 : ac ≥ bc.",
       "0 < a ≤ b ⇒ 1/a ≥ 1/b et a² ≤ b² et √a ≤ √b."
-     ]
+     ],
+     "fig": {
+      "page": 11,
+      "rect": [
+       0.086,
+       0.601,
+       0.73,
+       0.897
+      ],
+      "caption": "Inégalités, représentations et intervalles"
+     }
     },
     {
      "h": "IV. Valeur absolue",
@@ -227,7 +247,17 @@
       "a est racine de P si P(a) = 0.",
       "P(a) = 0 ⇔ P(x) = (x − a)Q(x) ; on trouve Q par identification ou par division.",
       "Identités : a² − b² = (a − b)(a + b) ; a³ − b³ = (a − b)(a² + ab + b²) ; a³ + b³ = (a + b)(a² − ab + b²)."
-     ]
+     ],
+     "fig": {
+      "page": 19,
+      "rect": [
+       0.076,
+       0.572,
+       0.352,
+       0.693
+      ],
+      "caption": "Division euclidienne de x³ − 3x − 18 par x − 3"
+     }
     },
     {
      "h": "III. Trinôme du second degré",
@@ -383,7 +413,31 @@
       "Relation de Chasles : AB→ + BC→ = AC→.",
       "Règle du parallélogramme : ABDC parallélogramme ⇔ AB→ + AC→ = AD→.",
       "Produit par un réel k : même direction, sens selon le signe de k, longueur |k| × AB."
-     ]
+     ],
+     "fig": {
+      "page": 21,
+      "rect": [
+       0.609,
+       0.555,
+       0.918,
+       0.689
+      ],
+      "caption": "Relation de Chasles : AC⃗ = AB⃗ + BC⃗"
+     }
+    },
+    {
+     "h": "Parallélogramme ABCD de centre O",
+     "lines": [],
+     "fig": {
+      "page": 22,
+      "rect": [
+       0.515,
+       0.578,
+       0.911,
+       0.701
+      ],
+      "caption": "Parallélogramme ABCD de centre O"
+     }
     },
     {
      "h": "II. Colinéarité",
@@ -392,7 +446,17 @@
       "A, B, C alignés ⇔ AB→ et AC→ colinéaires.",
       "(AB) // (CD) ⇔ AB→ et CD→ colinéaires.",
       "I milieu de [AB] ⇔ IA→ + IB→ = 0→ ⇔ MA→ + MB→ = 2MI→ pour tout M."
-     ]
+     ],
+     "fig": {
+      "page": 23,
+      "rect": [
+       0.573,
+       0.285,
+       0.935,
+       0.512
+      ],
+      "caption": "Centre de gravité G du triangle ABC"
+     }
     },
     {
      "h": "III. Coordonnées",
@@ -545,7 +609,17 @@
       "Équation réduite : y = mx + p (m : coefficient directeur) ou x = k (droite verticale).",
       "m = (y_B − y_A)/(x_B − x_A).",
       "Représentation paramétrique : x = x_A + αt ; y = y_A + βt (t ∈ ℝ)."
-     ]
+     ],
+     "fig": {
+      "page": 31,
+      "rect": [
+       0.392,
+       0.39,
+       0.901,
+       0.733
+      ],
+      "caption": "Droites et vecteurs directeurs dans un repère"
+     }
     },
     {
      "h": "III. Positions relatives",
@@ -553,7 +627,31 @@
       "D // D’ ⇔ même coefficient directeur (m = m’) ou ab’ − a’b = 0.",
       "D ⊥ D’ (repère orthonormé) ⇔ mm’ = −1 ou aa’ + bb’ = 0.",
       "Intersection : résoudre le système des deux équations."
-     ]
+     ],
+     "fig": {
+      "page": 32,
+      "rect": [
+       0.377,
+       0.213,
+       0.633,
+       0.382
+      ],
+      "caption": "Vecteurs normaux de deux droites parallèles"
+     }
+    },
+    {
+     "h": "Vecteurs normaux de deux droites perpendiculaires",
+     "lines": [],
+     "fig": {
+      "page": 32,
+      "rect": [
+       0.651,
+       0.22,
+       0.944,
+       0.378
+      ],
+      "caption": "Vecteurs normaux de deux droites perpendiculaires"
+     }
     },
     {
      "h": "À retenir",
@@ -706,7 +804,31 @@
      "lines": [
       "Méthodes : substitution, combinaison linéaire, déterminant.",
       "D = ab’ − a’b ≠ 0 : solution unique x = (cb’ − c’b)/D ; y = (ac’ − a’c)/D."
-     ]
+     ],
+     "fig": {
+      "page": 40,
+      "rect": [
+       0.177,
+       0.496,
+       0.828,
+       0.863
+      ],
+      "caption": "Solutions d’un système et position des deux droites"
+     }
+    },
+    {
+     "h": "Résolution graphique : D et D′ se coupent en A(2 ; 1)",
+     "lines": [],
+     "fig": {
+      "page": 40,
+      "rect": [
+       0.457,
+       0.121,
+       0.916,
+       0.422
+      ],
+      "caption": "Résolution graphique : D et D′ se coupent en A(2 ; 1)"
+     }
     },
     {
      "h": "À retenir",
@@ -851,7 +973,17 @@
      "lines": [
       "On étudie le signe de ax² + bx + c :",
       "Δ < 0 : signe de a partout ; Δ = 0 : signe de a, nul en −b/2a ; Δ > 0 : signe de a à l’extérieur des racines, signe contraire entre."
-     ]
+     ],
+     "fig": {
+      "page": 42,
+      "rect": [
+       0.145,
+       0.728,
+       0.879,
+       0.897
+      ],
+      "caption": "Signe de ax² + bx + c suivant Δ"
+     }
     },
     {
      "h": "III. Inéquations à deux inconnues",
@@ -859,7 +991,17 @@
       "ax + by + c > 0 : demi-plan limité par la droite ax + by + c = 0.",
       "On teste un point (souvent O) pour choisir le demi-plan.",
       "Système : intersection des demi-plans."
-     ]
+     ],
+     "fig": {
+      "page": 45,
+      "rect": [
+       0.186,
+       0.049,
+       0.79,
+       0.437
+      ],
+      "caption": "Demi-plan solution de 5x − 3y + 15 ≤ 0"
+     }
     },
     {
      "h": "À retenir",
@@ -985,7 +1127,17 @@
       "AG→ = β/(α + β) AB→.",
       "Si α = β : G milieu de [AB].",
       "Coordonnées : x_G = (αx_A + βx_B)/(α + β) ; y_G = (αy_A + βy_B)/(α + β)."
-     ]
+     ],
+     "fig": {
+      "page": 48,
+      "rect": [
+       0.507,
+       0.623,
+       0.938,
+       0.732
+      ],
+      "caption": "Construction de G : méthode du parallélogramme"
+     }
     },
     {
      "h": "II. Barycentre de trois points",
@@ -994,7 +1146,17 @@
       "Pour tout M : αMA→ + βMB→ + γMC→ = (α + β + γ)MG→.",
       "Associativité : remplacer deux points par leur barycentre partiel affecté de la somme des coefficients.",
       "Isobarycentre de ABC : centre de gravité (intersection des médianes)."
-     ]
+     ],
+     "fig": {
+      "page": 50,
+      "rect": [
+       0.602,
+       0.82,
+       0.886,
+       0.954
+      ],
+      "caption": "Centre de gravité G du triangle ABC"
+     }
     },
     {
      "h": "III. Lignes de niveau",
@@ -1131,14 +1293,48 @@
       "π rad = 180° ; α (rad) = α (degrés) × π/180.",
       "Cercle trigonométrique : centre O, rayon 1, sens direct.",
       "Un réel x et x + 2kπ ont le même point image M."
-     ]
+     ],
+     "fig": {
+      "page": 53,
+      "rect": [
+       0.068,
+       0.303,
+       0.702,
+       0.428
+      ],
+      "caption": "Degré, radian et grade"
+     }
+    },
+    {
+     "h": "Arc intercepté par un angle au centre α",
+     "lines": [],
+     "fig": {
+      "page": 53,
+      "rect": [
+       0.391,
+       0.592,
+       0.94,
+       0.958
+      ],
+      "caption": "Arc intercepté par un angle au centre α"
+     }
     },
     {
      "h": "II. Angles orientés",
      "lines": [
       "(u→ ; v→) : mesures θ + 2kπ ; mesure principale dans ]−π ; π].",
       "Chasles : (u→ ; v→) + (v→ ; w→) = (u→ ; w→) [2π] ; (v→ ; u→) = −(u→ ; v→)."
-     ]
+     ],
+     "fig": {
+      "page": 59,
+      "rect": [
+       0.066,
+       0.467,
+       0.459,
+       0.616
+      ],
+      "caption": "Angle orienté (u⃗ ; v⃗) suivant le signe de α et β"
+     }
     },
     {
      "h": "III. Cosinus et sinus",
@@ -1147,7 +1343,45 @@
       "cos²x + sin²x = 1.",
       "Valeurs : cos π/6 = √3/2, sin π/6 = 1/2 ; cos π/4 = sin π/4 = √2/2 ; cos π/3 = 1/2, sin π/3 = √3/2.",
       "Angles associés : cos(−x) = cos x ; sin(−x) = −sin x ; cos(π − x) = −cos x ; sin(π − x) = sin x ; cos(π + x) = −cos x ; sin(π + x) = −sin x ; cos(π/2 − x) = sin x."
-     ]
+     ],
+     "fig": {
+      "page": 54,
+      "rect": [
+       0.602,
+       0.638,
+       0.909,
+       0.842
+      ],
+      "caption": "cos x et sin x sur le cercle trigonométrique"
+     }
+    },
+    {
+     "h": "Angles associés",
+     "lines": [],
+     "fig": {
+      "page": 55,
+      "rect": [
+       0.497,
+       0.113,
+       0.926,
+       0.455
+      ],
+      "caption": "Angles associés"
+     }
+    },
+    {
+     "h": "Valeurs remarquables",
+     "lines": [],
+     "fig": {
+      "page": 55,
+      "rect": [
+       0.069,
+       0.658,
+       0.879,
+       0.951
+      ],
+      "caption": "Valeurs remarquables"
+     }
     },
     {
      "h": "À retenir",
@@ -1285,7 +1519,17 @@
       "Une fonction f associe à chaque x de D_f un unique réel f(x) (image) ; x est un antécédent de f(x).",
       "Domaine : dénominateur non nul, expression sous la racine positive ou nulle.",
       "Courbe représentative : ensemble des points M(x ; f(x))."
-     ]
+     ],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.477,
+       0.659,
+       0.922,
+       0.911
+      ],
+      "caption": "Courbe représentative : point M(x ; f(x))"
+     }
     },
     {
      "h": "II. Variations et extremums",
@@ -1294,7 +1538,17 @@
       "Taux de variation : (f(b) − f(a))/(b − a) ; signe positif ⇒ croissante.",
       "Maximum M atteint en a : f(x) ≤ f(a) = M pour tout x de I ; minimum de même.",
       "Tableau de variations."
-     ]
+     ],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.115,
+       0.442,
+       0.893,
+       0.657
+      ],
+      "caption": "Fonction croissante (Fig. 1) et décroissante (Fig. 2)"
+     }
     },
     {
      "h": "III. Parité et symétries",
@@ -1302,7 +1556,17 @@
       "f paire : f(−x) = f(x) : courbe symétrique par rapport à (Oy).",
       "f impaire : f(−x) = −f(x) : symétrique par rapport à O.",
       "Comparaison de fonctions : f ≤ g sur I ⇔ C_f au-dessous de C_g."
-     ]
+     ],
+     "fig": {
+      "page": 65,
+      "rect": [
+       0.156,
+       0.145,
+       0.847,
+       0.32
+      ],
+      "caption": "Fonction paire et fonction impaire"
+     }
     },
     {
      "h": "À retenir",
@@ -1436,7 +1700,17 @@
      "h": "I. Fonctions affines",
      "lines": [
       "f(x) = ax + b : droite ; croissante si a > 0, décroissante si a < 0."
-     ]
+     ],
+     "fig": {
+      "page": 62,
+      "rect": [
+       0.679,
+       0.299,
+       0.934,
+       0.479
+      ],
+      "caption": "Fonction affine croissante"
+     }
     },
     {
      "h": "II. Fonctions de référence",
@@ -1446,7 +1720,73 @@
       "x ↦ √x : définie et croissante sur [0 ; +∞[.",
       "x ↦ |x| : paire ; courbe en V.",
       "x ↦ x³ : impaire, croissante sur ℝ."
-     ]
+     ],
+     "fig": {
+      "page": 70,
+      "rect": [
+       0.066,
+       0.675,
+       0.932,
+       0.948
+      ],
+      "caption": "Fonction carré : parabole"
+     }
+    },
+    {
+     "h": "Courbe de x ↦ x³",
+     "lines": [],
+     "fig": {
+      "page": 71,
+      "rect": [
+       0.647,
+       0.381,
+       0.926,
+       0.63
+      ],
+      "caption": "Courbe de x ↦ x³"
+     }
+    },
+    {
+     "h": "Courbe de x ↦ √x",
+     "lines": [],
+     "fig": {
+      "page": 72,
+      "rect": [
+       0.562,
+       0.158,
+       0.938,
+       0.372
+      ],
+      "caption": "Courbe de x ↦ √x"
+     }
+    },
+    {
+     "h": "Hyperbole y = 1/x",
+     "lines": [],
+     "fig": {
+      "page": 73,
+      "rect": [
+       0.626,
+       0.057,
+       0.936,
+       0.279
+      ],
+      "caption": "Hyperbole y = 1/x"
+     }
+    },
+    {
+     "h": "Courbe de la fonction sinus",
+     "lines": [],
+     "fig": {
+      "page": 74,
+      "rect": [
+       0.083,
+       0.201,
+       0.744,
+       0.328
+      ],
+      "caption": "Courbe de la fonction sinus"
+     }
     },
     {
      "h": "III. Fonctions associées",
@@ -1592,7 +1932,31 @@
       "Projection : AB→ · AC→ = AB × AH (même sens) ou −AB × AH (sens contraire), H projeté de C sur (AB).",
       "En repère orthonormé : u→ · v→ = xx’ + yy’ ; ‖u→‖ = √(x² + y²).",
       "u→ ⊥ v→ ⇔ u→ · v→ = 0."
-     ]
+     ],
+     "fig": {
+      "page": 80,
+      "rect": [
+       0.112,
+       0.249,
+       0.916,
+       0.401
+      ],
+      "caption": "Projeté orthogonal C′ de C sur (AB)"
+     }
+    },
+    {
+     "h": "u⃗ · v⃗ = C′D′⃗ · v⃗ (projection)",
+     "lines": [],
+     "fig": {
+      "page": 80,
+      "rect": [
+       0.567,
+       0.694,
+       0.937,
+       0.87
+      ],
+      "caption": "u⃗ · v⃗ = C′D′⃗ · v⃗ (projection)"
+     }
     },
     {
      "h": "II. Propriétés",
@@ -1745,7 +2109,17 @@
       "Une application f de E dans F associe à chaque élément x de E un unique élément f(x) de F.",
       "f(x) : image de x ; x : antécédent de f(x).",
       "Image directe f(A) ; image réciproque f⁻¹(B)."
-     ]
+     ],
+     "fig": {
+      "page": 85,
+      "rect": [
+       0.543,
+       0.23,
+       0.758,
+       0.364
+      ],
+      "caption": "Diagramme sagittal d’une application"
+     }
     },
     {
      "h": "II. Injection, surjection, bijection",
@@ -1754,7 +2128,17 @@
       "Surjective : tout élément de F a au moins un antécédent.",
       "Bijective : injective et surjective ; tout y de F a exactement un antécédent.",
       "Une bijection f admet une réciproque f⁻¹ : F → E, elle aussi bijective."
-     ]
+     ],
+     "fig": {
+      "page": 87,
+      "rect": [
+       0.064,
+       0.321,
+       0.597,
+       0.461
+      ],
+      "caption": "Surjection, injection, bijection"
+     }
     },
     {
      "h": "III. Composition",
@@ -1762,7 +2146,31 @@
       "g ∘ f : x ↦ g(f(x)).",
       "En général g ∘ f ≠ f ∘ g.",
       "f ∘ f⁻¹ = Id_F ; f⁻¹ ∘ f = Id_E."
-     ]
+     ],
+     "fig": {
+      "page": 88,
+      "rect": [
+       0.513,
+       0.244,
+       0.904,
+       0.464
+      ],
+      "caption": "Application f de E dans F"
+     }
+    },
+    {
+     "h": "Application g de F dans G",
+     "lines": [],
+     "fig": {
+      "page": 88,
+      "rect": [
+       0.513,
+       0.458,
+       0.933,
+       0.679
+      ],
+      "caption": "Application g de F dans G"
+     }
     },
     {
      "h": "À retenir",
@@ -1900,7 +2308,17 @@
       "card(A ∪ B) = card A + card B − card(A ∩ B).",
       "Si un choix se fait en étapes de n₁, n₂, … possibilités : nombre total n₁ × n₂ × …",
       "Arbre de choix et tableau à double entrée."
-     ]
+     ],
+     "fig": {
+      "page": 89,
+      "rect": [
+       0.542,
+       0.583,
+       0.882,
+       0.743
+      ],
+      "caption": "Diagramme de Venn"
+     }
     },
     {
      "h": "II. Listes et arrangements",
@@ -2053,7 +2471,17 @@
       "Population, individu, caractère (qualitatif ou quantitatif discret / continu).",
       "Effectif nᵢ, effectif total N, fréquence fᵢ = nᵢ/N, effectifs cumulés.",
       "Représentations : diagramme en bâtons, histogramme (classes), diagramme circulaire, polygone des effectifs cumulés."
-     ]
+     ],
+     "fig": {
+      "page": 98,
+      "rect": [
+       0.65,
+       0.751,
+       0.94,
+       0.948
+      ],
+      "caption": "Histogramme et polygone des effectifs"
+     }
     },
     {
      "h": "II. Paramètres de position",
@@ -2062,7 +2490,17 @@
       "Médiane : partage la série ordonnée en deux parties de même effectif.",
       "Mode : valeur (ou classe) de plus grand effectif.",
       "Quartiles Q₁, Q₃ : 25 % et 75 % des effectifs cumulés."
-     ]
+     ],
+     "fig": {
+      "page": 96,
+      "rect": [
+       0.065,
+       0.649,
+       0.624,
+       0.819
+      ],
+      "caption": "Médiane : effectif total impair ou pair"
+     }
     },
     {
      "h": "III. Paramètres de dispersion",

@@ -35,7 +35,7 @@ BOARDS = {'Physique – Chapitre I : Notion de force et étalonnage d’un resso
                                                                                    'Dynamomètre : ressort étalonné muni d’un crochet et d’une graduation ; on vérifie le zéro et '
                                                                                    'on lit la valeur face à l’index.'],
                                                                          'fig': {'page': 18,
-                                                                                 'rect': [0.66, 0.6, 0.97, 0.93],
+                                                                                 'rect': [0.64, 0.6, 0.97, 0.93],
                                                                                  'caption': 'Courbe T = f(Δl) : une droite passant par l’origine'}},
                                                                         {'h': 'À retenir',
                                                                          'lines': ['Force : point d’application, direction, sens, intensité (N).',

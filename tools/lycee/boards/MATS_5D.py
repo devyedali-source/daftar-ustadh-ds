@@ -270,3 +270,62 @@ BOARDS = {'Chapitre 1 : Calcul dans ℝ': [{'h': 'Situation de départ',
                                  'lines': ['Pour la même série, calculer la variance et l’écart-type.', 'Solution : Σ nᵢxᵢ² = 192 + 500 + 1152 + 784 = 2628 ; V = 131,4 − 127,69 = 3,71 ; σ ≈ 1,93.']},
                                 {'h': 'Application 3',
                                  'lines': ['Déterminer la médiane et le mode de cette série.', 'Solution : effectifs cumulés 3, 8, 16, 20 : 10ᵉ et 11ᵉ valeurs = 12 ⇒ médiane 12 ; mode 12.']}]}
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre 1 : Calcul dans ℝ', 'I. Ensembles', 10, [0.576, 0.343, 0.894, 0.489], 'ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ')
+_fig('Chapitre 1 : Calcul dans ℝ', 'III. Intervalles', 11, [0.086, 0.601, 0.73, 0.897], 'Inégalités, représentations et intervalles')
+_fig('Chapitre 2 : Polynômes', 'II. Racines', 19, [0.076, 0.572, 0.352, 0.693], 'Division euclidienne de x³ − 3x − 18 par x − 3')
+_fig('Chapitre 3 : Calcul vectoriel', 'I. Vecteurs', 21, [0.609, 0.555, 0.918, 0.689], 'Relation de Chasles : AC⃗ = AB⃗ + BC⃗')
+_fig('Chapitre 3 : Calcul vectoriel', 'I. Vecteurs', 22, [0.515, 0.578, 0.911, 0.701], 'Parallélogramme ABCD de centre O')
+_fig('Chapitre 3 : Calcul vectoriel', 'II. Colinéarité', 23, [0.573, 0.285, 0.935, 0.512], 'Centre de gravité G du triangle ABC')
+_fig('Chapitre 4 : Géométrie analytique', 'II. Équations de droites', 31, [0.392, 0.39, 0.901, 0.733], 'Droites et vecteurs directeurs dans un repère')
+_fig('Chapitre 4 : Géométrie analytique', 'III. Positions', 32, [0.377, 0.213, 0.633, 0.382], 'Vecteurs normaux de deux droites parallèles')
+_fig('Chapitre 4 : Géométrie analytique', 'III. Positions', 32, [0.651, 0.22, 0.944, 0.378], 'Vecteurs normaux de deux droites perpendiculaires')
+_fig('Chapitre 5 : Équations et systèmes', 'III. Systèmes', 40, [0.177, 0.496, 0.828, 0.863], 'Solutions d’un système et position des deux droites')
+_fig('Chapitre 5 : Équations et systèmes', 'III. Systèmes', 40, [0.457, 0.121, 0.916, 0.422], 'Résolution graphique : D et D′ se coupent en A(2 ; 1)')
+_fig('Chapitre 5 (suite) : Inéquations', 'II. Inéquations du second', 42, [0.145, 0.728, 0.879, 0.897], 'Signe de ax² + bx + c suivant Δ')
+_fig('Chapitre 5 (suite) : Inéquations', 'III. Inéquations à deux', 45, [0.186, 0.049, 0.79, 0.437], 'Demi-plan solution de 5x − 3y + 15 ≤ 0')
+_fig('Chapitre 6 : Barycentre', 'I. Barycentre de deux', 48, [0.507, 0.623, 0.938, 0.732], 'Construction de G : méthode du parallélogramme')
+_fig('Chapitre 6 : Barycentre', 'II. Barycentre de trois', 50, [0.602, 0.82, 0.886, 0.954], 'Centre de gravité G du triangle ABC')
+_fig('Chapitre 7 : Angles orientés — Trigonométrie', 'I. Radian', 53, [0.068, 0.303, 0.702, 0.428], 'Degré, radian et grade')
+_fig('Chapitre 7 : Angles orientés — Trigonométrie', 'I. Radian', 53, [0.391, 0.592, 0.94, 0.958], 'Arc intercepté par un angle au centre α')
+_fig('Chapitre 7 : Angles orientés — Trigonométrie', 'II. Angles orientés', 59, [0.066, 0.467, 0.459, 0.616], 'Angle orienté (u⃗ ; v⃗) suivant le signe de α et β')
+_fig('Chapitre 7 : Angles orientés — Trigonométrie', 'III. Cosinus', 54, [0.602, 0.638, 0.909, 0.842], 'cos x et sin x sur le cercle trigonométrique')
+_fig('Chapitre 7 : Angles orientés — Trigonométrie', 'III. Cosinus', 55, [0.497, 0.113, 0.926, 0.455], 'Angles associés')
+_fig('Chapitre 7 : Angles orientés — Trigonométrie', 'III. Cosinus', 55, [0.069, 0.658, 0.879, 0.951], 'Valeurs remarquables')
+_fig('Chapitre 8 : Généralités sur les fonctions', 'I. Définitions', 63, [0.477, 0.659, 0.922, 0.911], 'Courbe représentative : point M(x ; f(x))')
+_fig('Chapitre 8 : Généralités sur les fonctions', 'II. Variations', 66, [0.115, 0.442, 0.893, 0.657], 'Fonction croissante (Fig. 1) et décroissante (Fig. 2)')
+_fig('Chapitre 8 : Généralités sur les fonctions', 'III. Parité', 65, [0.156, 0.145, 0.847, 0.32], 'Fonction paire et fonction impaire')
+_fig('Chapitre 8 (suite) : Fonctions de référence', 'I. Fonctions affines', 62, [0.679, 0.299, 0.934, 0.479], 'Fonction affine croissante')
+_fig('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', 70, [0.066, 0.675, 0.932, 0.948], 'Fonction carré : parabole')
+_fig('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', 71, [0.647, 0.381, 0.926, 0.63], 'Courbe de x ↦ x³')
+_fig('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', 72, [0.562, 0.158, 0.938, 0.372], 'Courbe de x ↦ √x')
+_fig('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', 73, [0.626, 0.057, 0.936, 0.279], 'Hyperbole y = 1/x')
+_fig('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', 74, [0.083, 0.201, 0.744, 0.328], 'Courbe de la fonction sinus')
+_fig('Chapitre 9 : Produit scalaire', 'I. Définitions', 80, [0.112, 0.249, 0.916, 0.401], 'Projeté orthogonal C′ de C sur (AB)')
+_fig('Chapitre 9 : Produit scalaire', 'I. Définitions', 80, [0.567, 0.694, 0.937, 0.87], 'u⃗ · v⃗ = C′D′⃗ · v⃗ (projection)')
+_fig('Chapitre 10 : Applications', 'I. Définition', 85, [0.543, 0.23, 0.758, 0.364], 'Diagramme sagittal d’une application')
+_fig('Chapitre 10 : Applications', 'II. Injection', 87, [0.064, 0.321, 0.597, 0.461], 'Surjection, injection, bijection')
+_fig('Chapitre 10 : Applications', 'III. Composition', 88, [0.513, 0.244, 0.904, 0.464], 'Application f de E dans F')
+_fig('Chapitre 10 : Applications', 'III. Composition', 88, [0.513, 0.458, 0.933, 0.679], 'Application g de F dans G')
+_fig('Chapitre 11 : Dénombrement', 'I. Cardinal', 89, [0.542, 0.583, 0.882, 0.743], 'Diagramme de Venn')
+_fig('Chapitre 12 : Statistiques', 'I. Vocabulaire', 98, [0.65, 0.751, 0.94, 0.948], 'Histogramme et polygone des effectifs')
+_fig('Chapitre 12 : Statistiques', 'II. Paramètres de position', 96, [0.065, 0.649, 0.624, 0.819], 'Médiane : effectif total impair ou pair')

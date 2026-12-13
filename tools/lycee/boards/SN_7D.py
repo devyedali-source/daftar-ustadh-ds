@@ -682,3 +682,115 @@ B("Chapitre VI : Aides au système immunitaire",
  [("Un blessé non vacciné risque le tétanos. Que lui injecter ? Pourquoi ?", "sérum (protection immédiate) + vaccin (protection durable) : sérovaccination."),
   ("Pourquoi faut-il des rappels de vaccin ?", "pour entretenir et renforcer la mémoire immunitaire (réponse secondaire)."),
   ("Pourquoi la protection par un sérum est-elle de courte durée ?", "les anticorps injectés sont dégradés et l’organisme n’a pas fabriqué de cellules mémoires.")])
+
+
+# ---------------------------------------------------------------- رسوم الكتاب في أقسامها
+def _F(t, h, page, rect, caption):
+    """يضع رسم الكتاب في القسم الذي يشرحه (القسم الذي يبدأ عنوانه بـ h)؛ رسم ثانٍ للقسم نفسه يوضع في قسم «Document» بعده."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    secs = BOARDS[ks[0]]
+    i = [j for j, s in enumerate(secs) if s["h"].startswith(h)][0]
+    f = {"page": page, "rect": list(rect), "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and secs[j]["h"].startswith(("Document", "وثيقة")):
+        j += 1
+    ar = any("؀" <= c <= "ۿ" for c in ks[0])
+    secs.insert(j, {"h": ("وثيقة : " if ar else "Document : ") + caption, "lines": [], "fig": f})
+
+
+_T = "Appareil génital mâle"
+_F(_T, "I.", 11, (0.16, 0.21, 0.42, 0.41), "Appareil génital de l’homme (coupe sagittale)")
+_F(_T, "II.", 12, (0.20, 0.24, 0.44, 0.47), "Coupe longitudinale du testicule")
+_F(_T, "II.", 12, (0.54, 0.24, 0.84, 0.47), "Coupe transversale de tubes séminifères")
+_F(_T, "III.", 13, (0.12, 0.09, 0.66, 0.42), "Paroi d’un tube séminifère : de la spermatogonie au spermatozoïde")
+_F(_T, "III.", 14, (0.17, 0.47, 0.84, 0.70), "Étapes et durée de la spermatogenèse (74 jours)")
+_F(_T, "III.", 16, (0.46, 0.09, 0.89, 0.42), "Ultrastructure d’un spermatozoïde")
+_F("Fonction endocrine du testicule", "III.", 18, (0.33, 0.63, 0.69, 0.95), "Schéma fonctionnel de la régulation du testicule")
+_T = "Appareil génital femelle"
+_F(_T, "I.", 19, (0.16, 0.21, 0.61, 0.43), "Appareil génital de la femme (vue de face)")
+_F(_T, "II.", 20, (0.22, 0.22, 0.76, 0.45), "Coupe d’ovaire : follicules et corps jaunes")
+_F(_T, "II.", 21, (0.51, 0.22, 0.87, 0.83), "La folliculogenèse chez la femme")
+_F(_T, "II.", 23, (0.48, 0.06, 0.89, 0.43), "Diamètres de l’ovocyte et du follicule, nombre de cellules folliculaires")
+_F(_T, "III.", 21, (0.10, 0.24, 0.51, 0.69), "Variation du nombre d’ovogonies et d’ovocytes dans les deux ovaires")
+_F(_T, "III.", 22, (0.14, 0.06, 0.79, 0.45), "Les étapes de l’ovogenèse")
+_F(_T, "III.", 24, (0.13, 0.49, 0.86, 0.65), "Ovocyte II émis à l’ovulation")
+_T = "Les cycles sexuels"
+_F(_T, "I.", 27, (0.16, 0.15, 0.83, 0.33), "Évolution des follicules au cours du cycle ovarien")
+_F(_T, "I.", 28, (0.12, 0.58, 0.88, 0.90), "Follicule mûr, ovulation et jeune corps jaune")
+_F(_T, "II.", 29, (0.23, 0.15, 0.77, 0.28), "Variation des taux d’œstrogènes et de progestérone au cours du cycle")
+_F(_T, "III.", 29, (0.14, 0.70, 0.88, 0.92), "Évolution de la muqueuse utérine au cours du cycle")
+_F(_T, "III.", 31, (0.27, 0.10, 0.74, 0.41), "Variations de la glaire cervicale")
+_F(_T, "III.", 33, (0.09, 0.41, 0.90, 0.54), "Courbe de température au cours du cycle")
+_T = "Régulation hormonale du cycle"
+_F(_T, "I.", 34, (0.18, 0.32, 0.82, 0.65), "Relations hypothalamus–hypophyse (système porte)")
+_F(_T, "I.", 37, (0.24, 0.14, 0.77, 0.38), "Neurones à GnRH et cellules gonadotropes de l’antéhypophyse")
+_F(_T, "II.", 36, (0.34, 0.53, 0.90, 0.73), "Variation des taux de FSH et de LH au cours du cycle")
+_F(_T, "III.", 39, (0.07, 0.04, 0.94, 0.91), "Schéma bilan de la régulation du cycle sexuel")
+_T = "Chapitre I : La fécondation"
+_F(_T, "II.", 40, (0.09, 0.38, 0.90, 0.82), "Les étapes de la fécondation")
+_F(_T, "II.", 42, (0.09, 0.04, 0.91, 0.40), "Réaction acrosomique et réaction corticale")
+_T = "Gestation, parturition"
+_F(_T, "I.", 45, (0.48, 0.28, 0.90, 0.51), "Du lieu de la fécondation à la nidation")
+_F(_T, "I.", 46, (0.59, 0.10, 0.87, 0.24), "Le blastocyste")
+_F(_T, "II.", 45, (0.36, 0.56, 0.96, 0.93), "Le placenta : échanges entre la mère et le fœtus")
+_F(_T, "II.", 47, (0.52, 0.23, 0.91, 0.50), "Hormones du corps jaune et du placenta pendant la grossesse")
+_F(_T, "II.", 50, (0.60, 0.17, 0.90, 0.44), "Rôle de l’HCG et de la progestérone dans le maintien de la grossesse")
+_F(_T, "III.", 50, (0.11, 0.52, 0.89, 0.78), "Déclenchement de la parturition")
+_F(_T, "III.", 52, (0.15, 0.69, 0.86, 0.94), "Anatomie du sein")
+_F(_T, "III.", 54, (0.46, 0.47, 0.91, 0.82), "Contrôle neuro-hormonal de la lactation")
+_T = "Maîtrise de la procréation"
+_F(_T, "I.", 55, (0.52, 0.17, 0.92, 0.71), "Mode d’action des pilules contraceptives")
+_F(_T, "III.", 58, (0.13, 0.37, 0.87, 0.77), "Causes de la stérilité masculine et féminine")
+_F(_T, "III.", 57, (0.15, 0.50, 0.85, 0.79), "Fécondation in vitro et transfert d’embryons (FIVETE)")
+_F(_T, "III.", 58, (0.20, 0.04, 0.81, 0.35), "Insémination artificielle")
+_T = "La fleur et la formation"
+_F(_T, "I.", 89, (0.25, 0.62, 0.88, 0.87), "Coupe schématique d’une fleur")
+_F(_T, "I.", 90, (0.41, 0.45, 0.92, 0.67), "Diagramme floral")
+_F(_T, "II.", 91, (0.16, 0.09, 0.84, 0.47), "Coupes transversales d’une anthère jeune et d’une anthère mûre")
+_F(_T, "II.", 93, (0.44, 0.59, 0.91, 0.82), "Formation des grains de pollen : méiose puis mitose")
+_F(_T, "II.", 93, (0.16, 0.04, 0.85, 0.28), "Structure d’un grain de pollen bicellulaire")
+_F(_T, "III.", 95, (0.23, 0.23, 0.77, 0.80), "Coupe longitudinale d’ovaire et types d’ovules")
+_F(_T, "III.", 96, (0.21, 0.56, 0.80, 0.83), "Formation du sac embryonnaire")
+_F(_T, "III.", 97, (0.27, 0.18, 0.67, 0.42), "Schéma du sac embryonnaire")
+_T = "Pollinisation, double fécondation"
+_F(_T, "I.", 98, (0.09, 0.18, 0.92, 0.37), "Autopollinisation et pollinisation croisée")
+_F(_T, "II.", 99, (0.31, 0.28, 0.70, 0.47), "Germination du grain de pollen")
+_F(_T, "II.", 100, (0.20, 0.24, 0.80, 0.60), "Croissance du tube pollinique et double fécondation")
+_F(_T, "III.", 101, (0.16, 0.56, 0.85, 0.79), "Formation de la graine")
+_T = "Germination de la graine"
+_F(_T, "I.", 103, (0.20, 0.51, 0.82, 0.78), "Conditions de germination des graines")
+_F(_T, "II.", 105, (0.21, 0.04, 0.80, 0.50), "Étapes de la germination d’une graine de haricot")
+_F(_T, "II.", 106, (0.21, 0.23, 0.81, 0.42), "Germination épigée et germination hypogée")
+_F(_T, "III.", 106, (0.22, 0.54, 0.79, 0.86), "Cycle de développement d’une angiosperme")
+_F(_T, "III.", 107, (0.48, 0.07, 0.89, 0.39), "Cycle chromosomique d’une plante à fleurs")
+_T = "Notions de base et monohybridisme"
+_F(_T, "II.", 125, (0.10, 0.10, 0.36, 0.57), "Croisement de pois jaunes et verts : F1 et F2")
+_F(_T, "II.", 128, (0.56, 0.05, 0.93, 0.40), "Croisement de souris grises et blanches : F1 et F2")
+_F("Monohybridisme — codominance", "I.", 131, (0.36, 0.06, 0.65, 0.20), "Muflier : fleurs rouges × fleurs blanches → fleurs roses")
+_T = "Hérédité liée au sexe"
+_F(_T, "I.", 137, (0.42, 0.27, 0.91, 0.39), "Chromosomes de la drosophile femelle et mâle")
+_F(_T, "I.", 138, (0.38, 0.15, 0.90, 0.46), "Segments homologues et spécifiques des chromosomes X et Y")
+_F(_T, "II.", 137, (0.32, 0.44, 0.91, 0.80), "Croisements réciproques de drosophiles (couleur des yeux)")
+_F(_T, "III.", 158, (0.33, 0.04, 0.69, 0.23), "Gène porté par Z : génotypes, gamètes et échiquier")
+_T = "Dihybridisme"
+_F(_T, "II.", 143, (0.35, 0.74, 0.67, 0.89), "Parents, gamètes et F1 du dihybridisme")
+_F(_T, "II.", 144, (0.21, 0.06, 0.81, 0.39), "Échiquier de F2 : 9/16, 3/16, 3/16, 1/16")
+_F(_T, "III.", 144, (0.19, 0.62, 0.83, 0.75), "Échiquier du test-cross : 4 phénotypes à 1/4")
+_T = "Gènes liés"
+_F(_T, "I.", 147, (0.09, 0.76, 0.41, 0.91), "Liaison absolue : la F1 ne produit que 2 types de gamètes")
+_F(_T, "II.", 150, (0.65, 0.08, 0.92, 0.40), "Schéma d’un crossing-over")
+_F(_T, "II.", 152, (0.23, 0.48, 0.78, 0.71), "Gamètes de types parentaux et de types recombinés")
+_F(_T, "III.", 153, (0.26, 0.37, 0.75, 0.46), "Distance entre deux gènes sur le chromosome (15 cM)")
+_T = "Génétique humaine"
+_F(_T, "I.", 159, (0.19, 0.54, 0.83, 0.75), "Symboles utilisés dans les arbres généalogiques")
+_F(_T, "I.", 160, (0.23, 0.58, 0.78, 0.94), "Analyse de l’ADN : électrophorèse et sonde")
+_F(_T, "II.", 162, (0.47, 0.27, 0.92, 0.42), "Arbre généalogique d’une famille avec albinisme")
+_F(_T, "II.", 163, (0.36, 0.30, 0.91, 0.46), "Arbre généalogique : héméralopie (allèle dominant)")
+_T = "Anomalies chromosomiques"
+_F(_T, "I.", 168, (0.20, 0.65, 0.81, 0.91), "Caryotypes : syndrome de Turner et syndrome de Klinefelter")
+_F(_T, "II.", 168, (0.17, 0.23, 0.84, 0.50), "Non-disjonction et trisomie 21")
+_F(_T, "II.", 169, (0.21, 0.08, 0.80, 0.44), "Non-disjonction des chromosomes sexuels")

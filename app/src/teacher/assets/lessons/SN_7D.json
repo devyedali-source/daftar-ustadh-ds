@@ -54,7 +54,17 @@
       "Voies génitales : épididymes (canal pelotonné de 6 m, maturation des spermatozoïdes), canaux déférents, urètre (commun au sperme et à l’urine).",
       "Glandes annexes : vésicules séminales, prostate, glandes de Cowper : liquide séminal (fructose, ions, pH favorable).",
       "Pénis : deux corps caverneux et un corps spongieux (érection)."
-     ]
+     ],
+     "fig": {
+      "page": 11,
+      "rect": [
+       0.16,
+       0.21,
+       0.42,
+       0.41
+      ],
+      "caption": "Appareil génital de l’homme (coupe sagittale)"
+     }
     },
     {
      "h": "Appareil génital de l’homme",
@@ -93,7 +103,17 @@
       "Tubes séminifères (lieu de la spermatogenèse) entourés de tissu conjonctif.",
       "Entre les tubes : cellules de Leydig (sécrètent la testostérone) et capillaires.",
       "Dans la paroi des tubes : cellules de Sertoli (nourrissent et protègent les cellules germinales)."
-     ]
+     ],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.2,
+       0.24,
+       0.44,
+       0.47
+      ],
+      "caption": "Coupe longitudinale du testicule"
+     }
     },
     {
      "h": "Étapes de la spermatogenèse",
@@ -127,6 +147,20 @@
      ]
     },
     {
+     "h": "Document : Coupe transversale de tubes séminifères",
+     "lines": [],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.54,
+       0.24,
+       0.84,
+       0.47
+      ],
+      "caption": "Coupe transversale de tubes séminifères"
+     }
+    },
+    {
      "h": "III. La spermatogenèse",
      "lines": [
       "Se déroule de la périphérie vers la lumière du tube, de la puberté à la fin de la vie ; dure environ 74 jours.",
@@ -135,7 +169,45 @@
       "Maturation (méiose) : spermatocytes I → spermatocytes II (n) → spermatides (n).",
       "Différenciation (spermiogenèse) : spermatide → spermatozoïde (tête avec noyau et acrosome, pièce intermédiaire riche en mitochondries, flagelle).",
       "Un spermatocyte I donne 4 spermatozoïdes."
-     ]
+     ],
+     "fig": {
+      "page": 13,
+      "rect": [
+       0.12,
+       0.09,
+       0.66,
+       0.42
+      ],
+      "caption": "Paroi d’un tube séminifère : de la spermatogonie au spermatozoïde"
+     }
+    },
+    {
+     "h": "Document : Étapes et durée de la spermatogenèse (74 jours)",
+     "lines": [],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.17,
+       0.47,
+       0.84,
+       0.7
+      ],
+      "caption": "Étapes et durée de la spermatogenèse (74 jours)"
+     }
+    },
+    {
+     "h": "Document : Ultrastructure d’un spermatozoïde",
+     "lines": [],
+     "fig": {
+      "page": 16,
+      "rect": [
+       0.46,
+       0.09,
+       0.89,
+       0.42
+      ],
+      "caption": "Ultrastructure d’un spermatozoïde"
+     }
     },
     {
      "h": "À retenir",
@@ -260,7 +332,17 @@
      "lines": [
       "La testostérone freine la sécrétion de GnRH et de LH ; l’inhibine freine la FSH.",
       "Ce rétrocontrôle maintient un taux de testostérone à peu près constant."
-     ]
+     ],
+     "fig": {
+      "page": 18,
+      "rect": [
+       0.33,
+       0.63,
+       0.69,
+       0.95
+      ],
+      "caption": "Schéma fonctionnel de la régulation du testicule"
+     }
     },
     {
      "h": "Expériences",
@@ -368,7 +450,17 @@
      "lines": [
       "Deux ovaires (gonades) ; deux trompes de Fallope commençant par les pavillons (lieu de la fécondation) ; l’utérus (gestation) ; le vagin ; la vulve.",
       "Glandes annexes : glandes de Bartholin, glandes cervicales (glaire), glandes mammaires."
-     ]
+     ],
+     "fig": {
+      "page": 19,
+      "rect": [
+       0.16,
+       0.21,
+       0.61,
+       0.43
+      ],
+      "caption": "Appareil génital de la femme (vue de face)"
+     }
     },
     {
      "h": "II. L’ovaire et la folliculogenèse",
@@ -376,7 +468,45 @@
       "Zone corticale (follicules) et zone médullaire (vaisseaux).",
       "Follicule primordial (ovocyte I + cellules aplaties) → primaire → secondaire (granulosa pluristratifiée, zone pellucide, thèques) → cavitaire (antrum) → follicule mûr de De Graaf.",
       "Après l’ovulation, le follicule devient corps jaune."
-     ]
+     ],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.22,
+       0.22,
+       0.76,
+       0.45
+      ],
+      "caption": "Coupe d’ovaire : follicules et corps jaunes"
+     }
+    },
+    {
+     "h": "Document : La folliculogenèse chez la femme",
+     "lines": [],
+     "fig": {
+      "page": 21,
+      "rect": [
+       0.51,
+       0.22,
+       0.87,
+       0.83
+      ],
+      "caption": "La folliculogenèse chez la femme"
+     }
+    },
+    {
+     "h": "Document : Diamètres de l’ovocyte et du follicule, nombre de cellules folliculaires",
+     "lines": [],
+     "fig": {
+      "page": 23,
+      "rect": [
+       0.48,
+       0.06,
+       0.89,
+       0.43
+      ],
+      "caption": "Diamètres de l’ovocyte et du follicule, nombre de cellules folliculaires"
+     }
     },
     {
      "h": "III. L’ovogenèse",
@@ -386,7 +516,17 @@
       "Avant l’ovulation : fin de la division I → ovocyte II + 1er globule polaire ; blocage en métaphase II.",
       "La division II ne s’achève qu’en cas de fécondation (ovule + 2e globule polaire).",
       "Un ovocyte I donne un seul gamète."
-     ]
+     ],
+     "fig": {
+      "page": 21,
+      "rect": [
+       0.1,
+       0.24,
+       0.51,
+       0.69
+      ],
+      "caption": "Variation du nombre d’ovogonies et d’ovocytes dans les deux ovaires"
+     }
     },
     {
      "h": "Comparaison",
@@ -418,6 +558,34 @@
        "absente"
       ]
      ]
+    },
+    {
+     "h": "Document : Les étapes de l’ovogenèse",
+     "lines": [],
+     "fig": {
+      "page": 22,
+      "rect": [
+       0.14,
+       0.06,
+       0.79,
+       0.45
+      ],
+      "caption": "Les étapes de l’ovogenèse"
+     }
+    },
+    {
+     "h": "Document : Ovocyte II émis à l’ovulation",
+     "lines": [],
+     "fig": {
+      "page": 24,
+      "rect": [
+       0.13,
+       0.49,
+       0.86,
+       0.65
+      ],
+      "caption": "Ovocyte II émis à l’ovulation"
+     }
     },
     {
      "h": "À retenir",
@@ -500,7 +668,17 @@
       "Phase folliculaire (J1 à J14) : croissance des follicules ; un seul devient mûr, les autres dégénèrent.",
       "Ovulation (vers J14) : le follicule mûr éclate et libère l’ovocyte II ; elle a lieu 14 jours avant la fin du cycle.",
       "Phase lutéinique (J14 à J28) : le follicule rompu devient corps jaune (maximum vers J21) puis régresse en l’absence de fécondation."
-     ]
+     ],
+     "fig": {
+      "page": 27,
+      "rect": [
+       0.16,
+       0.15,
+       0.83,
+       0.33
+      ],
+      "caption": "Évolution des follicules au cours du cycle ovarien"
+     }
     },
     {
      "h": "Les cycles",
@@ -539,12 +717,36 @@
      ]
     },
     {
+     "h": "Document : Follicule mûr, ovulation et jeune corps jaune",
+     "lines": [],
+     "fig": {
+      "page": 28,
+      "rect": [
+       0.12,
+       0.58,
+       0.88,
+       0.9
+      ],
+      "caption": "Follicule mûr, ovulation et jeune corps jaune"
+     }
+    },
+    {
      "h": "II. Les hormones ovariennes",
      "lines": [
       "Œstrogènes (follicule) : faibles au début, pic juste avant l’ovulation, second sommet en phase lutéinique.",
       "Progestérone (corps jaune) : seulement en phase lutéinique, maximum vers J21.",
       "En fin de cycle, chute des deux hormones → règles."
-     ]
+     ],
+     "fig": {
+      "page": 29,
+      "rect": [
+       0.23,
+       0.15,
+       0.77,
+       0.28
+      ],
+      "caption": "Variation des taux d’œstrogènes et de progestérone au cours du cycle"
+     }
     },
     {
      "h": "III. Le cycle utérin et autres modifications",
@@ -554,7 +756,45 @@
       "Phase sécrétoire : glandes en tube de dentelle, dentelle utérine prête pour la nidation (progestérone).",
       "Glaire cervicale : fluide et perméable à l’ovulation, épaisse ensuite.",
       "Température : augmente de 0,3 à 0,5 °C après l’ovulation (progestérone)."
-     ]
+     ],
+     "fig": {
+      "page": 29,
+      "rect": [
+       0.14,
+       0.7,
+       0.88,
+       0.92
+      ],
+      "caption": "Évolution de la muqueuse utérine au cours du cycle"
+     }
+    },
+    {
+     "h": "Document : Variations de la glaire cervicale",
+     "lines": [],
+     "fig": {
+      "page": 31,
+      "rect": [
+       0.27,
+       0.1,
+       0.74,
+       0.41
+      ],
+      "caption": "Variations de la glaire cervicale"
+     }
+    },
+    {
+     "h": "Document : Courbe de température au cours du cycle",
+     "lines": [],
+     "fig": {
+      "page": 33,
+      "rect": [
+       0.09,
+       0.41,
+       0.9,
+       0.54
+      ],
+      "caption": "Courbe de température au cours du cycle"
+     }
     },
     {
      "h": "À retenir",
@@ -638,7 +878,31 @@
       "Antéhypophyse : FSH et LH ; posthypophyse : ocytocine et ADH.",
       "Hypophysectomie d’une ratte : atrophie des ovaires et de l’utérus ; greffe d’hypophyse : restauration.",
       "L’hypophyse agit sur l’utérus par l’intermédiaire des ovaires."
-     ]
+     ],
+     "fig": {
+      "page": 34,
+      "rect": [
+       0.18,
+       0.32,
+       0.82,
+       0.65
+      ],
+      "caption": "Relations hypothalamus–hypophyse (système porte)"
+     }
+    },
+    {
+     "h": "Document : Neurones à GnRH et cellules gonadotropes de l’antéhypophyse",
+     "lines": [],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.24,
+       0.14,
+       0.77,
+       0.38
+      ],
+      "caption": "Neurones à GnRH et cellules gonadotropes de l’antéhypophyse"
+     }
     },
     {
      "h": "II. Action des gonadostimulines",
@@ -646,7 +910,17 @@
       "FSH : croissance des follicules et sécrétion d’œstrogènes.",
       "Pic de LH (avec hausse de FSH) : déclenche l’ovulation (environ 36 h après).",
       "LH : formation et entretien du corps jaune."
-     ]
+     ],
+     "fig": {
+      "page": 36,
+      "rect": [
+       0.34,
+       0.53,
+       0.9,
+       0.73
+      ],
+      "caption": "Variation des taux de FSH et de LH au cours du cycle"
+     }
     },
     {
      "h": "III. Rétrocontrôles",
@@ -654,7 +928,17 @@
       "Œstrogènes à faible dose et progestérone : rétrocontrôle négatif sur l’hypothalamus et l’hypophyse.",
       "Œstrogènes à forte dose (pic préovulatoire) : rétrocontrôle positif → pic de LH → ovulation.",
       "En phase lutéinique, le rétrocontrôle négatif bloque le développement de nouveaux follicules."
-     ]
+     ],
+     "fig": {
+      "page": 39,
+      "rect": [
+       0.07,
+       0.04,
+       0.94,
+       0.91
+      ],
+      "caption": "Schéma bilan de la régulation du cycle sexuel"
+     }
     },
     {
      "h": "Synthèse des expériences",
@@ -784,7 +1068,31 @@
       "Réaction corticale : exocytose des granules corticaux → durcissement de la zone pellucide : blocage de la polyspermie.",
       "Activation de l’ovocyte II : fin de la méiose (2e globule polaire).",
       "Formation des pronucléi mâle et femelle, réplication, puis caryogamie : zygote 2n."
-     ]
+     ],
+     "fig": {
+      "page": 40,
+      "rect": [
+       0.09,
+       0.38,
+       0.9,
+       0.82
+      ],
+      "caption": "Les étapes de la fécondation"
+     }
+    },
+    {
+     "h": "Document : Réaction acrosomique et réaction corticale",
+     "lines": [],
+     "fig": {
+      "page": 42,
+      "rect": [
+       0.09,
+       0.04,
+       0.91,
+       0.4
+      ],
+      "caption": "Réaction acrosomique et réaction corticale"
+     }
     },
     {
      "h": "Quantité d’ADN",
@@ -892,7 +1200,31 @@
      "lines": [
       "Segmentation du zygote dans la trompe ; morula vers J4 ; blastocyste (trophoblaste, bouton embryonnaire).",
       "Nidation : implantation dans l’endomètre vers J7."
-     ]
+     ],
+     "fig": {
+      "page": 45,
+      "rect": [
+       0.48,
+       0.28,
+       0.9,
+       0.51
+      ],
+      "caption": "Du lieu de la fécondation à la nidation"
+     }
+    },
+    {
+     "h": "Document : Le blastocyste",
+     "lines": [],
+     "fig": {
+      "page": 46,
+      "rect": [
+       0.59,
+       0.1,
+       0.87,
+       0.24
+      ],
+      "caption": "Le blastocyste"
+     }
     },
     {
      "h": "II. Maintien de la gestation",
@@ -901,14 +1233,90 @@
       "Le placenta prend le relais vers la 11e semaine.",
       "Ces hormones bloquent les cycles (rétrocontrôle négatif).",
       "Placenta : échanges entre sang maternel et fœtal (O₂, nutriments, déchets) sans mélange ; barrière partielle (laisse passer alcool, drogues, certains virus)."
-     ]
+     ],
+     "fig": {
+      "page": 45,
+      "rect": [
+       0.36,
+       0.56,
+       0.96,
+       0.93
+      ],
+      "caption": "Le placenta : échanges entre la mère et le fœtus"
+     }
+    },
+    {
+     "h": "Document : Hormones du corps jaune et du placenta pendant la grossesse",
+     "lines": [],
+     "fig": {
+      "page": 47,
+      "rect": [
+       0.52,
+       0.23,
+       0.91,
+       0.5
+      ],
+      "caption": "Hormones du corps jaune et du placenta pendant la grossesse"
+     }
+    },
+    {
+     "h": "Document : Rôle de l’HCG et de la progestérone dans le maintien de la grossesse",
+     "lines": [],
+     "fig": {
+      "page": 50,
+      "rect": [
+       0.6,
+       0.17,
+       0.9,
+       0.44
+      ],
+      "caption": "Rôle de l’HCG et de la progestérone dans le maintien de la grossesse"
+     }
     },
     {
      "h": "III. Parturition et lactation",
      "lines": [
       "Accouchement : chute de la progestérone, contractions de l’utérus stimulées par l’ocytocine (réflexe neuro-hormonal) ; dilatation, expulsion, délivrance.",
       "Lactation : prolactine (production du lait) et ocytocine (éjection) stimulées par la tétée."
-     ]
+     ],
+     "fig": {
+      "page": 50,
+      "rect": [
+       0.11,
+       0.52,
+       0.89,
+       0.78
+      ],
+      "caption": "Déclenchement de la parturition"
+     }
+    },
+    {
+     "h": "Document : Anatomie du sein",
+     "lines": [],
+     "fig": {
+      "page": 52,
+      "rect": [
+       0.15,
+       0.69,
+       0.86,
+       0.94
+      ],
+      "caption": "Anatomie du sein"
+     }
+    },
+    {
+     "h": "Document : Contrôle neuro-hormonal de la lactation",
+     "lines": [],
+     "fig": {
+      "page": 54,
+      "rect": [
+       0.46,
+       0.47,
+       0.91,
+       0.82
+      ],
+      "caption": "Contrôle neuro-hormonal de la lactation"
+     }
     },
     {
      "h": "De l’œuf à l’embryon",
@@ -1024,7 +1432,17 @@
       "Diaphragme + spermicide.",
       "Pilule combinée (œstrogène + progestatif) : rétrocontrôle négatif permanent → FSH et LH basses, pas de pic de LH, pas d’ovulation ; glaire épaisse, endomètre peu favorable.",
       "Dispositif intra-utérin (stérilet) : empêche la nidation."
-     ]
+     ],
+     "fig": {
+      "page": 55,
+      "rect": [
+       0.52,
+       0.17,
+       0.92,
+       0.71
+      ],
+      "caption": "Mode d’action des pilules contraceptives"
+     }
     },
     {
      "h": "Méthodes",
@@ -1064,7 +1482,45 @@
      "lines": [
       "Causes d’infertilité : trompes bouchées, absence d’ovulation, spermatozoïdes peu nombreux ou peu mobiles.",
       "Stimulation ovarienne, insémination artificielle, fécondation in vitro avec transfert d’embryon (FIVETE), ICSI."
-     ]
+     ],
+     "fig": {
+      "page": 58,
+      "rect": [
+       0.13,
+       0.37,
+       0.87,
+       0.77
+      ],
+      "caption": "Causes de la stérilité masculine et féminine"
+     }
+    },
+    {
+     "h": "Document : Fécondation in vitro et transfert d’embryons (FIVETE)",
+     "lines": [],
+     "fig": {
+      "page": 57,
+      "rect": [
+       0.15,
+       0.5,
+       0.85,
+       0.79
+      ],
+      "caption": "Fécondation in vitro et transfert d’embryons (FIVETE)"
+     }
+    },
+    {
+     "h": "Document : Insémination artificielle",
+     "lines": [],
+     "fig": {
+      "page": 58,
+      "rect": [
+       0.2,
+       0.04,
+       0.81,
+       0.35
+      ],
+      "caption": "Insémination artificielle"
+     }
     },
     {
      "h": "À retenir",
@@ -1191,7 +1647,17 @@
       "Fleurs bisexuées (hermaphrodites) ou monosexuées (palmier dattier : pieds mâles et pieds femelles).",
       "Sur le réceptacle, de l’extérieur vers l’intérieur : calice (sépales), corolle (pétales) = périanthe ; androcée (étamines = filet + anthère) ; gynécée ou pistil (carpelles : stigmate, style, ovaire avec ovules).",
       "Formule florale et diagramme floral résument l’organisation."
-     ]
+     ],
+     "fig": {
+      "page": 89,
+      "rect": [
+       0.25,
+       0.62,
+       0.88,
+       0.87
+      ],
+      "caption": "Coupe schématique d’une fleur"
+     }
     },
     {
      "h": "Organisation de la fleur",
@@ -1225,12 +1691,64 @@
      ]
     },
     {
+     "h": "Document : Diagramme floral",
+     "lines": [],
+     "fig": {
+      "page": 90,
+      "rect": [
+       0.41,
+       0.45,
+       0.92,
+       0.67
+      ],
+      "caption": "Diagramme floral"
+     }
+    },
+    {
      "h": "II. Formation des grains de pollen",
      "lines": [
       "Anthère : 4 sacs polliniques ; cellules-mères (2n) → méiose → tétrades de microspores (n).",
       "Chaque microspore → grain de pollen à 2 cellules : cellule végétative et cellule reproductrice (qui donnera 2 gamètes mâles).",
       "Paroi : exine (externe) et intine (interne)."
-     ]
+     ],
+     "fig": {
+      "page": 91,
+      "rect": [
+       0.16,
+       0.09,
+       0.84,
+       0.47
+      ],
+      "caption": "Coupes transversales d’une anthère jeune et d’une anthère mûre"
+     }
+    },
+    {
+     "h": "Document : Formation des grains de pollen : méiose puis mitose",
+     "lines": [],
+     "fig": {
+      "page": 93,
+      "rect": [
+       0.44,
+       0.59,
+       0.91,
+       0.82
+      ],
+      "caption": "Formation des grains de pollen : méiose puis mitose"
+     }
+    },
+    {
+     "h": "Document : Structure d’un grain de pollen bicellulaire",
+     "lines": [],
+     "fig": {
+      "page": 93,
+      "rect": [
+       0.16,
+       0.04,
+       0.85,
+       0.28
+      ],
+      "caption": "Structure d’un grain de pollen bicellulaire"
+     }
     },
     {
      "h": "III. Formation du sac embryonnaire",
@@ -1238,7 +1756,17 @@
       "Ovule : téguments, micropyle, nucelle.",
       "Cellule-mère (2n) → méiose → 4 cellules dont 1 seule survit (macrospore n).",
       "3 mitoses → sac embryonnaire à 7 cellules et 8 noyaux : oosphère (gamète femelle) + 2 synergides, 2 noyaux polaires (cellule centrale), 3 antipodes."
-     ]
+     ],
+     "fig": {
+      "page": 95,
+      "rect": [
+       0.23,
+       0.23,
+       0.77,
+       0.8
+      ],
+      "caption": "Coupe longitudinale d’ovaire et types d’ovules"
+     }
     },
     {
      "h": "Formation des gamétophytes",
@@ -1270,6 +1798,34 @@
        "sac embryonnaire"
       ]
      ]
+    },
+    {
+     "h": "Document : Formation du sac embryonnaire",
+     "lines": [],
+     "fig": {
+      "page": 96,
+      "rect": [
+       0.21,
+       0.56,
+       0.8,
+       0.83
+      ],
+      "caption": "Formation du sac embryonnaire"
+     }
+    },
+    {
+     "h": "Document : Schéma du sac embryonnaire",
+     "lines": [],
+     "fig": {
+      "page": 97,
+      "rect": [
+       0.27,
+       0.18,
+       0.67,
+       0.42
+      ],
+      "caption": "Schéma du sac embryonnaire"
+     }
     },
     {
      "h": "À retenir",
@@ -1352,7 +1908,17 @@
       "Transport du pollen de l’anthère au stigmate.",
       "Directe (autogamie) : même fleur ; croisée (allogamie) : autre fleur, obligatoire chez les plantes à fleurs unisexuées.",
       "Agents : vent (anémogamie), insectes (entomogamie), homme (pollinisation artificielle du palmier)."
-     ]
+     ],
+     "fig": {
+      "page": 98,
+      "rect": [
+       0.09,
+       0.18,
+       0.92,
+       0.37
+      ],
+      "caption": "Autopollinisation et pollinisation croisée"
+     }
     },
     {
      "h": "II. La double fécondation",
@@ -1362,7 +1928,17 @@
       "1er gamète + oosphère (n) → zygote principal (2n) → embryon.",
       "2e gamète + 2 noyaux polaires → zygote accessoire (3n) → albumen (réserves).",
       "Double fécondation : caractéristique des Angiospermes."
-     ]
+     ],
+     "fig": {
+      "page": 99,
+      "rect": [
+       0.31,
+       0.28,
+       0.7,
+       0.47
+      ],
+      "caption": "Germination du grain de pollen"
+     }
     },
     {
      "h": "Double fécondation",
@@ -1386,12 +1962,36 @@
      ]
     },
     {
+     "h": "Document : Croissance du tube pollinique et double fécondation",
+     "lines": [],
+     "fig": {
+      "page": 100,
+      "rect": [
+       0.2,
+       0.24,
+       0.8,
+       0.6
+      ],
+      "caption": "Croissance du tube pollinique et double fécondation"
+     }
+    },
+    {
      "h": "III. Formation de la graine et du fruit",
      "lines": [
       "Ovule → graine (téguments + embryon + réserves : albumen ou cotylédons).",
       "Ovaire → fruit (paroi du fruit = péricarpe).",
       "La graine se déshydrate et entre en vie ralentie."
-     ]
+     ],
+     "fig": {
+      "page": 101,
+      "rect": [
+       0.16,
+       0.56,
+       0.85,
+       0.79
+      ],
+      "caption": "Formation de la graine"
+     }
     },
     {
      "h": "À retenir",
@@ -1473,7 +2073,17 @@
      "lines": [
       "Externes : eau, oxygène, température convenable (≈ 20 °C) ; la lumière n’est pas nécessaire en général.",
       "Internes : graine mûre, vivante, sortie de dormance (parfois levée par le froid)."
-     ]
+     ],
+     "fig": {
+      "page": 103,
+      "rect": [
+       0.2,
+       0.51,
+       0.82,
+       0.78
+      ],
+      "caption": "Conditions de germination des graines"
+     }
     },
     {
      "h": "II. Les étapes",
@@ -1482,14 +2092,62 @@
       "Reprise de l’activité : respiration intense, hydrolyse des réserves (amidon → glucose par l’amylase).",
       "Sortie de la radicule puis de la tigelle ; croissance irréversible.",
       "Germination épigée (haricot : cotylédons sortis du sol) ou hypogée (pois, maïs : cotylédons dans le sol)."
-     ]
+     ],
+     "fig": {
+      "page": 105,
+      "rect": [
+       0.21,
+       0.04,
+       0.8,
+       0.5
+      ],
+      "caption": "Étapes de la germination d’une graine de haricot"
+     }
+    },
+    {
+     "h": "Document : Germination épigée et germination hypogée",
+     "lines": [],
+     "fig": {
+      "page": 106,
+      "rect": [
+       0.21,
+       0.23,
+       0.81,
+       0.42
+      ],
+      "caption": "Germination épigée et germination hypogée"
+     }
     },
     {
      "h": "III. Cycle de développement d’une plante à fleurs",
      "lines": [
       "Plante 2n (sporophyte) → fleur → méiose → pollen et sac embryonnaire (gamétophytes n réduits) → double fécondation → graine → germination → nouvelle plante.",
       "Cycle haplo-diplophasique à haplophase très réduite."
-     ]
+     ],
+     "fig": {
+      "page": 106,
+      "rect": [
+       0.22,
+       0.54,
+       0.79,
+       0.86
+      ],
+      "caption": "Cycle de développement d’une angiosperme"
+     }
+    },
+    {
+     "h": "Document : Cycle chromosomique d’une plante à fleurs",
+     "lines": [],
+     "fig": {
+      "page": 107,
+      "rect": [
+       0.48,
+       0.07,
+       0.89,
+       0.39
+      ],
+      "caption": "Cycle chromosomique d’une plante à fleurs"
+     }
     },
     {
      "h": "Expériences",
@@ -1652,7 +2310,17 @@
       "Croisement de deux lignées pures : F1 uniforme (1re loi : uniformité des hybrides).",
       "F1 × F1 → F2 : 3/4 dominant, 1/4 récessif (2e loi : pureté des gamètes, chaque gamète reçoit un seul allèle).",
       "Échiquier de croisement pour prévoir les résultats."
-     ]
+     ],
+     "fig": {
+      "page": 125,
+      "rect": [
+       0.1,
+       0.1,
+       0.36,
+       0.57
+      ],
+      "caption": "Croisement de pois jaunes et verts : F1 et F2"
+     }
     },
     {
      "h": "Croisement F1 × F1 (souris)",
@@ -1674,6 +2342,20 @@
        "b//b [b] 1/4"
       ]
      ]
+    },
+    {
+     "h": "Document : Croisement de souris grises et blanches : F1 et F2",
+     "lines": [],
+     "fig": {
+      "page": 128,
+      "rect": [
+       0.56,
+       0.05,
+       0.93,
+       0.4
+      ],
+      "caption": "Croisement de souris grises et blanches : F1 et F2"
+     }
     },
     {
      "h": "III. Le test-cross",
@@ -1781,7 +2463,17 @@
       "Muflier : rouge × blanc → F1 100 % rose (phénotype intermédiaire).",
       "F2 : 1/4 rouge, 1/2 rose, 1/4 blanc : chaque génotype a son propre phénotype.",
       "Les deux allèles s’expriment (R = B)."
-     ]
+     ],
+     "fig": {
+      "page": 131,
+      "rect": [
+       0.36,
+       0.06,
+       0.65,
+       0.2
+      ],
+      "caption": "Muflier : fleurs rouges × fleurs blanches → fleurs roses"
+     }
     },
     {
      "h": "Muflier : codominance",
@@ -1922,7 +2614,31 @@
      "lines": [
       "Mammifères et drosophile : femelle XX (homogamétique), mâle XY (hétérogamétique).",
       "Oiseaux et papillons : mâle ZZ, femelle ZW (hétérogamétique)."
-     ]
+     ],
+     "fig": {
+      "page": 137,
+      "rect": [
+       0.42,
+       0.27,
+       0.91,
+       0.39
+      ],
+      "caption": "Chromosomes de la drosophile femelle et mâle"
+     }
+    },
+    {
+     "h": "Document : Segments homologues et spécifiques des chromosomes X et Y",
+     "lines": [],
+     "fig": {
+      "page": 138,
+      "rect": [
+       0.38,
+       0.15,
+       0.9,
+       0.46
+      ],
+      "caption": "Segments homologues et spécifiques des chromosomes X et Y"
+     }
     },
     {
      "h": "II. Gène porté par X",
@@ -1931,7 +2647,17 @@
       "Croisement réciproque : femelle blanche X^b X^b × mâle rouge X^R Y → femelles rouges (X^R X^b), mâles blancs (X^b Y).",
       "Résultats différents des croisements réciproques ⇒ gène lié au sexe, porté par le segment propre de X.",
       "Le mâle n’a qu’un allèle : il exprime toujours celui de son X, reçu de sa mère."
-     ]
+     ],
+     "fig": {
+      "page": 137,
+      "rect": [
+       0.32,
+       0.44,
+       0.91,
+       0.8
+      ],
+      "caption": "Croisements réciproques de drosophiles (couleur des yeux)"
+     }
     },
     {
      "h": "Drosophile (gène porté par X)",
@@ -1955,7 +2681,17 @@
      "h": "III. Gène porté par Z",
      "lines": [
       "Chez les oiseaux, c’est la femelle ZW qui n’a qu’un allèle et exprime toujours celui de son Z (reçu du père)."
-     ]
+     ],
+     "fig": {
+      "page": 158,
+      "rect": [
+       0.33,
+       0.04,
+       0.69,
+       0.23
+      ],
+      "caption": "Gène porté par Z : génotypes, gamètes et échiquier"
+     }
     },
     {
      "h": "À retenir",
@@ -2047,13 +2783,47 @@
       "Les deux gènes sont portés par deux paires de chromosomes différentes : ils sont indépendants.",
       "En anaphase I, les chromosomes se répartissent au hasard : l’hybride F1 donne 4 types de gamètes équiprobables (1/4 chacun) : LJ, Lv, rJ, rv.",
       "Apparition de phénotypes recombinés (lisse-vert, ridé-jaune) : brassage interchromosomique."
-     ]
+     ],
+     "fig": {
+      "page": 143,
+      "rect": [
+       0.35,
+       0.74,
+       0.67,
+       0.89
+      ],
+      "caption": "Parents, gamètes et F1 du dihybridisme"
+     }
+    },
+    {
+     "h": "Document : Échiquier de F2 : 9/16, 3/16, 3/16, 1/16",
+     "lines": [],
+     "fig": {
+      "page": 144,
+      "rect": [
+       0.21,
+       0.06,
+       0.81,
+       0.39
+      ],
+      "caption": "Échiquier de F2 : 9/16, 3/16, 3/16, 1/16"
+     }
     },
     {
      "h": "III. Test-cross",
      "lines": [
       "F1 × double récessif → 4 phénotypes en proportions égales (1/4 chacun) ⇒ gènes indépendants."
-     ]
+     ],
+     "fig": {
+      "page": 144,
+      "rect": [
+       0.19,
+       0.62,
+       0.83,
+       0.75
+      ],
+      "caption": "Échiquier du test-cross : 4 phénotypes à 1/4"
+     }
     },
     {
      "h": "Résultats",
@@ -2158,7 +2928,17 @@
       "Gris-longues × noir-vestigiales (lignées pures) → F1 gris-longues.",
       "Test-cross mâle F1 × femelle double récessive : seulement 2 phénotypes parentaux (50 % / 50 %).",
       "Les gènes sont sur le même chromosome ; chez le mâle drosophile il n’y a pas de crossing-over."
-     ]
+     ],
+     "fig": {
+      "page": 147,
+      "rect": [
+       0.09,
+       0.76,
+       0.41,
+       0.91
+      ],
+      "caption": "Liaison absolue : la F1 ne produit que 2 types de gamètes"
+     }
     },
     {
      "h": "Comparer les test-cross",
@@ -2191,7 +2971,31 @@
      "lines": [
       "Test-cross femelle F1 × mâle double récessif : 41,5 % + 41,5 % parentaux ; 8,5 % + 8,5 % recombinés.",
       "Phénotypes parentaux majoritaires ⇒ gènes liés ; recombinés dus au crossing-over en prophase I (brassage intrachromosomique)."
-     ]
+     ],
+     "fig": {
+      "page": 150,
+      "rect": [
+       0.65,
+       0.08,
+       0.92,
+       0.4
+      ],
+      "caption": "Schéma d’un crossing-over"
+     }
+    },
+    {
+     "h": "Document : Gamètes de types parentaux et de types recombinés",
+     "lines": [],
+     "fig": {
+      "page": 152,
+      "rect": [
+       0.23,
+       0.48,
+       0.78,
+       0.71
+      ],
+      "caption": "Gamètes de types parentaux et de types recombinés"
+     }
     },
     {
      "h": "III. Carte factorielle",
@@ -2200,7 +3004,17 @@
       "Distance entre deux gènes : 1 % de recombinés = 1 centimorgan (cM).",
       "Plus les gènes sont éloignés, plus le crossing-over est fréquent.",
       "Avec trois gènes, on les place sur une ligne (les distances s’additionnent)."
-     ]
+     ],
+     "fig": {
+      "page": 153,
+      "rect": [
+       0.26,
+       0.37,
+       0.75,
+       0.46
+      ],
+      "caption": "Distance entre deux gènes sur le chromosome (15 cM)"
+     }
     },
     {
      "h": "À retenir",
@@ -2282,7 +3096,17 @@
      "lines": [
       "Difficultés : 2n = 46, pas de croisements dirigés, génération longue, peu de descendants.",
       "Outils : arbre généalogique (pedigree), statistiques familiales, caryotype, électrophorèse, analyse de l’ADN."
-     ]
+     ],
+     "fig": {
+      "page": 159,
+      "rect": [
+       0.19,
+       0.54,
+       0.83,
+       0.75
+      ],
+      "caption": "Symboles utilisés dans les arbres généalogiques"
+     }
     },
     {
      "h": "Lire un pedigree",
@@ -2315,13 +3139,51 @@
      ]
     },
     {
+     "h": "Document : Analyse de l’ADN : électrophorèse et sonde",
+     "lines": [],
+     "fig": {
+      "page": 160,
+      "rect": [
+       0.23,
+       0.58,
+       0.78,
+       0.94
+      ],
+      "caption": "Analyse de l’ADN : électrophorèse et sonde"
+     }
+    },
+    {
      "h": "II. Analyse d’un arbre généalogique",
      "lines": [
       "Maladie récessive : deux parents sains ont un enfant atteint (saut de génération) ; parents hétérozygotes.",
       "Maladie dominante : tout enfant atteint a au moins un parent atteint ; pas de saut de génération.",
       "Autosomique ou liée à X : si une fille atteinte (récessif) a un père sain, le gène n’est pas lié à X ; un gène récessif lié à X touche surtout les garçons (fils atteint d’une mère conductrice).",
       "Gène porté par Y : transmis de père en fils uniquement."
-     ]
+     ],
+     "fig": {
+      "page": 162,
+      "rect": [
+       0.47,
+       0.27,
+       0.92,
+       0.42
+      ],
+      "caption": "Arbre généalogique d’une famille avec albinisme"
+     }
+    },
+    {
+     "h": "Document : Arbre généalogique : héméralopie (allèle dominant)",
+     "lines": [],
+     "fig": {
+      "page": 163,
+      "rect": [
+       0.36,
+       0.3,
+       0.91,
+       0.46
+      ],
+      "caption": "Arbre généalogique : héméralopie (allèle dominant)"
+     }
     },
     {
      "h": "III. Exemples",
@@ -2446,7 +3308,17 @@
       "Trisomies 13 et 18 : mort rapide de l’enfant.",
       "Syndrome de Turner (45, X0) : femme de petite taille, stérile.",
       "Syndrome de Klinefelter (47, XXY) : homme stérile, grand."
-     ]
+     ],
+     "fig": {
+      "page": 168,
+      "rect": [
+       0.2,
+       0.65,
+       0.81,
+       0.91
+      ],
+      "caption": "Caryotypes : syndrome de Turner et syndrome de Klinefelter"
+     }
     },
     {
      "h": "Anomalies de nombre",
@@ -2480,7 +3352,31 @@
       "Lors de la méiose (anaphase I ou II), deux chromosomes homologues ou deux chromatides ne se séparent pas.",
       "Gamète à n + 1 (24) et gamète à n − 1 (22).",
       "Gamète n + 1 + gamète normal n → zygote 2n + 1 (trisomie)."
-     ]
+     ],
+     "fig": {
+      "page": 168,
+      "rect": [
+       0.17,
+       0.23,
+       0.84,
+       0.5
+      ],
+      "caption": "Non-disjonction et trisomie 21"
+     }
+    },
+    {
+     "h": "Document : Non-disjonction des chromosomes sexuels",
+     "lines": [],
+     "fig": {
+      "page": 169,
+      "rect": [
+       0.21,
+       0.08,
+       0.8,
+       0.44
+      ],
+      "caption": "Non-disjonction des chromosomes sexuels"
+     }
     },
     {
      "h": "III. Anomalies de structure et dépistage",
