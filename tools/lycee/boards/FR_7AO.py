@@ -344,7 +344,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                         'éruptions reste constante.',
                                                                                         'Le changement climatique (multiplication des phénomènes extrêmes) y contribue, mais l’essentiel vient de '
                                                                                         'l’homme : aménagement anarchique de l’espace et modification du cycle naturel de l’eau.']},
-                                                                             {'h': 'Le texte', 'lines': [], 'fig': {'page': 28, 'rect': [0.06, 0.049, 0.94, 0.805], 'caption': ''}},
+                                                                             {'h': 'Le texte', 'lines': [], 'fig': {'page': 28, 'rect': [0.06, 0.049, 0.94, 0.797], 'caption': ''}},
                                                                              {'h': 'Compréhension',
                                                                               'lines': [],
                                                                               'table': [['Question', 'Réponse'],
@@ -420,7 +420,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                          'soumission, comme une « bête humaine », et lui impose le statut de « sous-homme ».',
                                                                          'Cette radicalisation est un trait de l’époque : jamais la volonté d’être libre n’a été aussi forte, ni l’oppression aussi '
                                                                          'violente.']},
-                                                              {'h': 'Le texte', 'lines': [], 'fig': {'page': 32, 'rect': [0.06, 0.049, 0.94, 0.795], 'caption': ''}},
+                                                              {'h': 'Le texte', 'lines': [], 'fig': {'page': 32, 'rect': [0.06, 0.049, 0.94, 0.787], 'caption': ''}},
                                                               {'h': 'Compréhension',
                                                                'lines': [],
                                                                'table': [['Question', 'Réponse'],
@@ -495,7 +495,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                             'La génétique enseigne que les individus, tous différents, ne peuvent être classés : la notion de « races » est '
                                                                             'arbitraire, la question du « meilleur » est sans réponse, et les tentatives d’« amélioration » biologique de l’homme ont '
                                                                             'été ridicules ou criminelles.']},
-                                                                 {'h': 'Le texte', 'lines': [], 'fig': {'page': 39, 'rect': [0.06, 0.049, 0.94, 0.775], 'caption': ''}},
+                                                                 {'h': 'Le texte', 'lines': [], 'fig': {'page': 39, 'rect': [0.06, 0.049, 0.94, 0.768], 'caption': ''}},
                                                                  {'h': 'Compréhension',
                                                                   'lines': [],
                                                                   'table': [['Question', 'Réponse'],
@@ -535,7 +535,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                      'La tornade de l’arrivée des étrangers annonce un grand hivernage : les enfants sont les meilleures graines et les champs les '
                                                                      'plus chers.',
                                                                      'Personne ne répond.']},
-                                                          {'h': 'Le texte', 'lines': [], 'fig': {'page': 41, 'rect': [0.06, 0.049, 0.94, 0.815], 'caption': ''}},
+                                                          {'h': 'Le texte', 'lines': [], 'fig': {'page': 41, 'rect': [0.06, 0.049, 0.94, 0.808], 'caption': ''}},
                                                           {'h': 'Compréhension',
                                                            'lines': [],
                                                            'table': [['Question', 'Réponse'],
@@ -633,7 +633,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                   'Maîtrisée, cette ouverture développe un regard critique et sélectif sur les valeurs héritées, aide à résister à '
                                                                                   'l’acculturation et à construire une civilisation de « l’universel multiple, diverse mais convergente ».']},
                                                                        {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 45, 'rect': [0.06, 0.049, 0.94, 0.932], 'caption': ''}},
-                                                                       {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 46, 'rect': [0.06, 0.052, 0.94, 0.176], 'caption': ''}},
+                                                                       {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 46, 'rect': [0.06, 0.052, 0.94, 0.17], 'caption': ''}},
                                                                        {'h': 'Compréhension',
                                                                         'lines': [],
                                                                         'table': [['Question', 'Réponse'],
@@ -723,7 +723,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                           '(I.',
                                                                                           'K.',
                                                                                           'Katoke, UNESCO-BREDA, 1981)']},
-                                                                               {'h': 'Le texte', 'lines': [], 'fig': {'page': 49, 'rect': [0.06, 0.049, 0.94, 0.835], 'caption': ''}},
+                                                                               {'h': 'Le texte', 'lines': [], 'fig': {'page': 49, 'rect': [0.06, 0.049, 0.94, 0.828], 'caption': ''}},
                                                                                {'h': 'Compréhension',
                                                                                 'lines': [],
                                                                                 'table': [['Question', 'Réponse'],
@@ -763,7 +763,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                         '; 3) il méprise sa propre culture, sa famille, sa religion, jusqu’à la haine de soi ; 4) l’autre le refuse le '
                                                                                         'plus souvent ; 5) désillusion et retour vers les sources (« Black is beautiful ») ; 6) si le retour est '
                                                                                         'impossible, c’est l’aliénation : « il a refusé l’Orient et l’Occident le refuse » (Memmi).']},
-                                                                             {'h': 'Le texte', 'lines': [], 'fig': {'page': 51, 'rect': [0.06, 0.049, 0.94, 0.815], 'caption': ''}},
+                                                                             {'h': 'Le texte', 'lines': [], 'fig': {'page': 51, 'rect': [0.06, 0.049, 0.94, 0.808], 'caption': ''}},
                                                                              {'h': 'Compréhension',
                                                                               'lines': [],
                                                                               'table': [['Question', 'Réponse'],
@@ -860,7 +860,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                                    'entrer dans la civilisation moderne exige la rationalité scientifique, technique et politique, qui '
                                                                                                    'oblige souvent à abandonner un passé culturel.',
                                                                                                    'D’où le paradoxe : comment se moderniser et retourner aux sources ?']},
-                                                                                        {'h': 'Le texte', 'lines': [], 'fig': {'page': 55, 'rect': [0.06, 0.049, 0.94, 0.575], 'caption': ''}},
+                                                                                        {'h': 'Le texte', 'lines': [], 'fig': {'page': 55, 'rect': [0.06, 0.049, 0.94, 0.885], 'caption': ''}},
                                                                                         {'h': 'Compréhension',
                                                                                          'lines': [],
                                                                                          'table': [['Question', 'Réponse'],
@@ -993,7 +993,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                'L’engagement porte non sur un avenir lointain et vague (laissé aux romanciers d’anticipation) mais sur l’avenir de '
                                                                                'notre époque : fin de la guerre, reconstruction, relations internationales, réformes sociales, révolution.',
                                                                                'Le silence face à la violence est une complicité avec le bourreau.']},
-                                                                    {'h': 'Le texte', 'lines': [], 'fig': {'page': 63, 'rect': [0.06, 0.049, 0.94, 0.595], 'caption': ''}},
+                                                                    {'h': 'Le texte', 'lines': [], 'fig': {'page': 63, 'rect': [0.06, 0.049, 0.94, 0.588], 'caption': ''}},
                                                                     {'h': 'Compréhension',
                                                                      'lines': [],
                                                                      'table': [['Question', 'Réponse'],
@@ -1125,7 +1125,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                'Il pense que la mondialisation non encadrée accroît les inégalités entre riches et pauvres et entre Nord et Sud ; certains dénoncent '
                                                                'l’effet de serre, les OGM, la pollution, les armes, et les grandes compagnies qui privilégient le profit.']},
                                                     {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 68, 'rect': [0.06, 0.049, 0.94, 0.944], 'caption': ''}},
-                                                    {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 69, 'rect': [0.06, 0.052, 0.94, 0.292], 'caption': ''}},
+                                                    {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 69, 'rect': [0.06, 0.052, 0.94, 0.286], 'caption': ''}},
                                                     {'h': 'Compréhension',
                                                      'lines': [],
                                                      'table': [['Question', 'Réponse'],
@@ -1214,7 +1214,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                 'L’ONU (« agenda pour le développement ») lie bonne gouvernance, capacité et intégrité des institutions, obligation de '
                                                                                 'rendre compte et transparence ; l’Union africaine a adopté la Charte africaine de la démocratie, des élections et de '
                                                                                 'la gouvernance.']},
-                                                                     {'h': 'Le texte', 'lines': [], 'fig': {'page': 72, 'rect': [0.06, 0.049, 0.94, 0.729], 'caption': ''}},
+                                                                     {'h': 'Le texte', 'lines': [], 'fig': {'page': 72, 'rect': [0.06, 0.049, 0.94, 0.722], 'caption': ''}},
                                                                      {'h': 'Compréhension',
                                                                       'lines': [],
                                                                       'table': [['Question', 'Réponse'],
@@ -1423,7 +1423,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                 'appelle à l’unité nationale dans « Solyo » : « un peuple sans unité est un peuple sans âme et sans force ».',
                                                                                 'Elle s’est produite aux États-Unis, en France, en Allemagne et en Algérie.']},
                                                                      {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 84, 'rect': [0.06, 0.049, 0.94, 0.947], 'caption': ''}},
-                                                                     {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 86, 'rect': [0.06, 0.049, 0.94, 0.942], 'caption': ''}},
+                                                                     {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 86, 'rect': [0.06, 0.049, 0.94, 0.82], 'caption': ''}},
                                                                      {'h': 'Compréhension',
                                                                       'lines': [],
                                                                       'table': [['Question', 'Réponse'],
@@ -1502,7 +1502,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                               '1er tercet : il espère, sans certitude, que les « fleurs nouvelles » (les poèmes) trouveront dans ce sol lavé leur aliment.',
                                                               '2e tercet : cri de douleur : « Le temps mange la vie », et l’« obscur ennemi » se nourrit de notre sang.',
                                                               'Le sonnet est un poème à forme fixe de 14 vers : deux quatrains et deux tercets.']},
-                                                   {'h': 'Le texte', 'lines': [], 'fig': {'page': 93, 'rect': [0.06, 0.049, 0.94, 0.599], 'caption': ''}},
+                                                   {'h': 'Le texte', 'lines': [], 'fig': {'page': 93, 'rect': [0.06, 0.049, 0.94, 0.592], 'caption': ''}},
                                                    {'h': 'Compréhension',
                                                     'lines': [],
                                                     'table': [['Question', 'Réponse'],
@@ -1537,8 +1537,8 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                           'Ousmane Moussa Diagana (1951-2001), professeur de littérature et de linguistique à l’université de Nouakchott, dédie '
                                                                           'Cherguiya à une femme du Sahel : poème lyrique de l’amour et du désir, aux images de cavalcade, de dunes et de bourrasques, '
                                                                           'où la femme aimée se confond avec le paysage du Sahel.']},
-                                                               {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 95, 'rect': [0.06, 0.049, 0.94, 0.416], 'caption': ''}},
-                                                               {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 96, 'rect': [0.06, 0.03, 0.94, 0.595], 'caption': ''}},
+                                                               {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 95, 'rect': [0.06, 0.049, 0.94, 0.41], 'caption': ''}},
+                                                               {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 96, 'rect': [0.06, 0.03, 0.94, 0.588], 'caption': ''}},
                                                                {'h': 'Compréhension',
                                                                 'lines': [],
                                                                 'table': [['Question', 'Réponse'],

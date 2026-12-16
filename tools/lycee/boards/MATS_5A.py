@@ -266,3 +266,34 @@ B("Chapitre 6 : Statistiques — mode, moyenne, médiane, dispersion, diagrammes
  [("Notes : 6, 8, 10, 10, 12, 14, 17. Moyenne, médiane, mode, étendue.", "x̄ = 77/7 = 11 ; médiane 10 ; mode 10 ; étendue 11."),
   ("Dans un diagramme circulaire, quel angle pour une fréquence de 25 % ?", "0,25 × 360° = 90°."),
   ("Série : 2 (3 fois), 4 (5 fois), 6 (2 fois). Calculer la variance.", "x̄ = 38/10 = 3,8 ; Σnx² = 12 + 80 + 72 = 164 ; V = 16,4 − 14,44 = 1,96 ; σ = 1,4.")])
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre 2 : Systèmes de deux équations à deux inconnues', 'II. Nombre', 43, [0.17, 0.31, 0.8, 0.575], 'Demi-plan solution de −2x + y + 1 > 0 (au-dessus de la droite d₁)')
+_fig('Chapitre 3 : Fonctions numériques — généralités', 'I. Vocabulaire', 50, [0.62, 0.225, 0.86, 0.375], 'Courbe représentative : point M(x ; f(x))')
+_fig('Chapitre 3 : Fonctions numériques — généralités', 'I. Vocabulaire', 50, [0.6, 0.54, 0.96, 0.92], 'Courbe de f(x) = x² − 4x − 4 tracée à partir du tableau de valeurs')
+_fig('Chapitre 3 : Fonctions numériques — généralités', 'III. Sens', 53, [0.13, 0.32, 0.54, 0.47], 'Tableau de variation de f(x) = x²')
+_fig('Chapitre 3 : Fonctions numériques — généralités', 'III. Sens', 53, [0.36, 0.56, 0.8, 0.89], 'Courbe de f(x) = x²')
+_fig('Chapitre 4 : Vecteurs dans le plan', 'I. Vecteurs', 70, [0.08, 0.21, 0.92, 0.39], 'Relation de Chasles et règle du parallélogramme')
+_fig('Chapitre 4 : Vecteurs dans le plan', 'II. Produit', 70, [0.08, 0.585, 0.92, 0.77], 'Vecteur k·u⃗ avec k > 0 et avec k < 0')
+_fig('Chapitre 4 : Droites dans un repère', 'I. Équations', 76, [0.16, 0.23, 0.81, 0.49], 'Droite (d) tracée à partir de deux points A et B')
+_fig('Chapitre 5 : Proportionnalité et pourcentages', 'I. Proportionnalité', 85, [0.07, 0.195, 0.93, 0.44], 'Situation de proportionnalité : droite passant par l’origine')
+_fig('Chapitre 6 : Statistiques — mode, moyenne, médiane, dispersion, diagrammes', 'III. Diagrammes', 101, [0.15, 0.51, 0.61, 0.735], 'Diagramme à bandes')
+_fig('Chapitre 6 : Statistiques — mode, moyenne, médiane, dispersion, diagrammes', 'III. Diagrammes', 102, [0.3, 0.5, 0.67, 0.725], 'Diagramme circulaire')

@@ -684,7 +684,17 @@
      "lines": [
       "Δ ≠ 0 : une solution unique ; Δ = 0 : aucune solution ou une infinité.",
       "Graphiquement : chaque équation est une droite ; la solution est le point d’intersection."
-     ]
+     ],
+     "fig": {
+      "page": 43,
+      "rect": [
+       0.17,
+       0.31,
+       0.8,
+       0.575
+      ],
+      "caption": "Demi-plan solution de −2x + y + 1 > 0 (au-dessus de la droite d₁)"
+     }
     },
     {
      "h": "À retenir",
@@ -767,7 +777,31 @@
       "Une fonction f associe à chaque x de son domaine Df un unique nombre f(x) : l’image de x.",
       "Antécédents de a : solutions de f(x) = a.",
       "Domaine : dénominateur ≠ 0 ; nombre sous la racine ≥ 0."
-     ]
+     ],
+     "fig": {
+      "page": 50,
+      "rect": [
+       0.62,
+       0.225,
+       0.86,
+       0.375
+      ],
+      "caption": "Courbe représentative : point M(x ; f(x))"
+     }
+    },
+    {
+     "h": "Courbe de f(x) = x² − 4x − 4 tracée à partir du tableau de valeurs",
+     "lines": [],
+     "fig": {
+      "page": 50,
+      "rect": [
+       0.6,
+       0.54,
+       0.96,
+       0.92
+      ],
+      "caption": "Courbe de f(x) = x² − 4x − 4 tracée à partir du tableau de valeurs"
+     }
     },
     {
      "h": "II. Parité et symétries",
@@ -782,7 +816,31 @@
      "lines": [
       "Taux d’accroissement : (f(b) − f(a))/(b − a).",
       "Positif sur I : f croissante ; négatif : f décroissante."
-     ]
+     ],
+     "fig": {
+      "page": 53,
+      "rect": [
+       0.13,
+       0.32,
+       0.54,
+       0.47
+      ],
+      "caption": "Tableau de variation de f(x) = x²"
+     }
+    },
+    {
+     "h": "Courbe de f(x) = x²",
+     "lines": [],
+     "fig": {
+      "page": 53,
+      "rect": [
+       0.36,
+       0.56,
+       0.8,
+       0.89
+      ],
+      "caption": "Courbe de f(x) = x²"
+     }
     },
     {
      "h": "À retenir",
@@ -968,7 +1026,17 @@
       "Un vecteur AB→ est défini par une direction, un sens, une norme (longueur AB).",
       "AB→ = DC→ ⇔ ABCD est un parallélogramme.",
       "Relation de Chasles : AB→ + BC→ = AC→."
-     ]
+     ],
+     "fig": {
+      "page": 70,
+      "rect": [
+       0.08,
+       0.21,
+       0.92,
+       0.39
+      ],
+      "caption": "Relation de Chasles et règle du parallélogramme"
+     }
     },
     {
      "h": "II. Produit par un réel, colinéarité",
@@ -976,7 +1044,17 @@
       "ku→ : même direction ; même sens si k > 0 ; norme |k| × ‖u→‖.",
       "u→ et v→ colinéaires ⇔ u→ = kv→.",
       "A, B, C alignés ⇔ AC→ = kAB→."
-     ]
+     ],
+     "fig": {
+      "page": 70,
+      "rect": [
+       0.08,
+       0.585,
+       0.92,
+       0.77
+      ],
+      "caption": "Vecteur k·u⃗ avec k > 0 et avec k < 0"
+     }
     },
     {
      "h": "III. Coordonnées",
@@ -1067,7 +1145,17 @@
       "m = (y_B − y_A)/(x_B − x_A).",
       "Équation cartésienne : ax + by + c = 0 ; vecteur directeur (−b ; a) ; vecteur normal (a ; b).",
       "M ∈ (AB) ⇔ AM→ et AB→ colinéaires."
-     ]
+     ],
+     "fig": {
+      "page": 76,
+      "rect": [
+       0.16,
+       0.23,
+       0.81,
+       0.49
+      ],
+      "caption": "Droite (d) tracée à partir de deux points A et B"
+     }
     },
     {
      "h": "II. Positions relatives",
@@ -1156,7 +1244,17 @@
       "Deux grandeurs sont proportionnelles si on passe de l’une à l’autre en multipliant par un même nombre (coefficient de proportionnalité).",
       "Produit en croix : a/b = c/d ⇔ a × d = b × c.",
       "Fonction linéaire f(x) = px : représentée par une droite passant par l’origine."
-     ]
+     ],
+     "fig": {
+      "page": 85,
+      "rect": [
+       0.07,
+       0.195,
+       0.93,
+       0.44
+      ],
+      "caption": "Situation de proportionnalité : droite passant par l’origine"
+     }
     },
     {
      "h": "II. Pourcentages",
@@ -1410,7 +1508,31 @@
      "h": "III. Diagrammes",
      "lines": [
       "Diagramme en bâtons (discret), histogramme (classes), diagramme circulaire : angle = fréquence × 360°."
-     ]
+     ],
+     "fig": {
+      "page": 101,
+      "rect": [
+       0.15,
+       0.51,
+       0.61,
+       0.735
+      ],
+      "caption": "Diagramme à bandes"
+     }
+    },
+    {
+     "h": "Diagramme circulaire",
+     "lines": [],
+     "fig": {
+      "page": 102,
+      "rect": [
+       0.3,
+       0.5,
+       0.67,
+       0.725
+      ],
+      "caption": "Diagramme circulaire"
+     }
     },
     {
      "h": "À retenir",

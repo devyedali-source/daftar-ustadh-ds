@@ -3523,7 +3523,17 @@
       "Système autonome (végétatif) : sympathique et parasympathique, involontaire (cœur, digestion…).",
       "Système nerveux central : encéphale (cerveau, cervelet, tronc cérébral) et moelle épinière, protégés par os, méninges (dure-mère, arachnoïde, pie-mère) et liquide céphalo-rachidien.",
       "Système nerveux périphérique : nerfs crâniens et rachidiens, ganglions."
-     ]
+     ],
+     "fig": {
+      "page": 193,
+      "rect": [
+       0.16,
+       0.29,
+       0.85,
+       0.63
+      ],
+      "caption": "Organisation du système nerveux cérébro-spinal et végétatif"
+     }
     },
     {
      "h": "Organisation",
@@ -3556,7 +3566,17 @@
      "lines": [
       "Substance grise centrale en papillon (cornes dorsales sensitives, ventrales motrices) ; substance blanche périphérique (fibres).",
       "31 paires de nerfs rachidiens, chacun formé d’une racine dorsale (avec ganglion spinal) et d’une racine ventrale."
-     ]
+     ],
+     "fig": {
+      "page": 194,
+      "rect": [
+       0.16,
+       0.41,
+       0.82,
+       0.68
+      ],
+      "caption": "Structure de la moelle épinière (coupe transversale)"
+     }
     },
     {
      "h": "III. Le neurone et le nerf",
@@ -3564,7 +3584,17 @@
       "Neurone : corps cellulaire (noyau), dendrites (reçoivent), axone (conduit) terminé par des arborisations ; gaine de myéline (cellules de Schwann, nœuds de Ranvier).",
       "Le neurone ne se divise pas.",
       "Nerf : faisceaux de fibres nerveuses (axones) entourés de tissu conjonctif ; nerf mixte (fibres sensitives et motrices)."
-     ]
+     ],
+     "fig": {
+      "page": 198,
+      "rect": [
+       0.38,
+       0.62,
+       0.9,
+       0.83
+      ],
+      "caption": "Corps cellulaire d’un neurone"
+     }
     },
     {
      "h": "Expériences de section",
@@ -3591,6 +3621,34 @@
        "corne antérieure (moteurs)"
       ]
      ]
+    },
+    {
+     "h": "Document : Différents types de neurones",
+     "lines": [],
+     "fig": {
+      "page": 199,
+      "rect": [
+       0.34,
+       0.08,
+       0.91,
+       0.33
+      ],
+      "caption": "Différents types de neurones"
+     }
+    },
+    {
+     "h": "Document : Coupe transversale d’un nerf rachidien ; fibres amyéliniques et myélinisées",
+     "lines": [],
+     "fig": {
+      "page": 196,
+      "rect": [
+       0.21,
+       0.17,
+       0.8,
+       0.36
+      ],
+      "caption": "Coupe transversale d’un nerf rachidien ; fibres amyéliniques et myélinisées"
+     }
     },
     {
      "h": "À retenir",
@@ -3674,7 +3732,31 @@
       "Excitant efficace : intensité supérieure au seuil, durée suffisante, établissement brusque.",
       "Rhéobase : intensité minimale efficace pour un temps long.",
       "Chronaxie : temps utile correspondant à une intensité égale à 2 fois la rhéobase ; mesure l’excitabilité (plus elle est courte, plus le tissu est excitable)."
-     ]
+     ],
+     "fig": {
+      "page": 200,
+      "rect": [
+       0.34,
+       0.29,
+       0.91,
+       0.55
+      ],
+      "caption": "Expérience de Helmholtz : excitabilité et conductibilité du nerf"
+     }
+    },
+    {
+     "h": "Document : Courbe intensité-durée : rhéobase et chronaxie",
+     "lines": [],
+     "fig": {
+      "page": 201,
+      "rect": [
+       0.27,
+       0.28,
+       0.75,
+       0.61
+      ],
+      "caption": "Courbe intensité-durée : rhéobase et chronaxie"
+     }
     },
     {
      "h": "II. Conductibilité",
@@ -3682,7 +3764,17 @@
       "L’influx se propage le long du nerf.",
       "Vitesse = distance entre deux points d’excitation / différence des temps de latence.",
       "Plus rapide dans les fibres myélinisées (conduction saltatoire de nœud en nœud) et de gros diamètre."
-     ]
+     ],
+     "fig": {
+      "page": 205,
+      "rect": [
+       0.14,
+       0.33,
+       0.88,
+       0.57
+      ],
+      "caption": "Mesure de la vitesse de propagation de l’influx"
+     }
     },
     {
      "h": "Facteurs de la vitesse",
@@ -3787,7 +3879,17 @@
       "Une microélectrode dans l’axone mesure une différence de potentiel constante d’environ −70 mV : intérieur négatif.",
       "Inégalité des ions : K⁺ plus concentré à l’intérieur, Na⁺ à l’extérieur.",
       "Dû aux canaux de fuite (très perméables au K⁺) et à la pompe Na⁺/K⁺ (3 Na⁺ sortent, 2 K⁺ entrent, consomme de l’ATP)."
-     ]
+     ],
+     "fig": {
+      "page": 207,
+      "rect": [
+       0.18,
+       0.33,
+       0.9,
+       0.76
+      ],
+      "caption": "Mise en évidence du potentiel de repos"
+     }
     },
     {
      "h": "Phases du PA et ions",
@@ -3821,6 +3923,20 @@
      ]
     },
     {
+     "h": "Document : Canaux de fuite et pompe Na⁺/K⁺ de la membrane",
+     "lines": [],
+     "fig": {
+      "page": 208,
+      "rect": [
+       0.42,
+       0.57,
+       0.92,
+       0.75
+      ],
+      "caption": "Canaux de fuite et pompe Na⁺/K⁺ de la membrane"
+     }
+    },
+    {
      "h": "II. Potentiel d’action",
      "lines": [
       "Naît si la stimulation atteint le seuil ; réponse en « tout ou rien », d’amplitude constante (≈ +30 mV au sommet).",
@@ -3828,7 +3944,17 @@
       "Repolarisation : fermeture des canaux Na⁺, ouverture des canaux K⁺, sortie de K⁺.",
       "Hyperpolarisation brève, puis retour au repos.",
       "Période réfractaire : la fibre est momentanément inexcitable."
-     ]
+     ],
+     "fig": {
+      "page": 210,
+      "rect": [
+       0.63,
+       0.16,
+       0.91,
+       0.29
+      ],
+      "caption": "Phases du potentiel d’action monophasique"
+     }
     },
     {
      "h": "Fibre et nerf",
@@ -3852,12 +3978,50 @@
      ]
     },
     {
+     "h": "Document : Mouvements d’ions au cours du potentiel d’action",
+     "lines": [],
+     "fig": {
+      "page": 210,
+      "rect": [
+       0.24,
+       0.4,
+       0.78,
+       0.83
+      ],
+      "caption": "Mouvements d’ions au cours du potentiel d’action"
+     }
+    },
+    {
      "h": "III. Codage et propagation",
      "lines": [
       "Le message nerveux est codé en fréquence de potentiels d’action (plus la stimulation est forte, plus la fréquence est élevée).",
       "Un nerf (plusieurs fibres) répond de façon graduée (recrutement des fibres).",
       "Le PA se propage de proche en proche par des courants locaux."
-     ]
+     ],
+     "fig": {
+      "page": 212,
+      "rect": [
+       0.08,
+       0.55,
+       0.89,
+       0.81
+      ],
+      "caption": "Propagation du potentiel d’action : fibre sans myéline et fibre myélinisée"
+     }
+    },
+    {
+     "h": "Document : Potentiel d’action composé d’un nerf",
+     "lines": [],
+     "fig": {
+      "page": 213,
+      "rect": [
+       0.4,
+       0.54,
+       0.9,
+       0.8
+      ],
+      "caption": "Potentiel d’action composé d’un nerf"
+     }
     },
     {
      "h": "À retenir",
@@ -3939,7 +4103,31 @@
      "lines": [
       "Élément présynaptique (bouton terminal avec vésicules de neurotransmetteur), fente synaptique (≈ 20 nm), élément postsynaptique (récepteurs).",
       "Synapse asymétrique : transmission dans un seul sens, avec un retard synaptique (≈ 0,5 ms)."
-     ]
+     ],
+     "fig": {
+      "page": 216,
+      "rect": [
+       0.39,
+       0.32,
+       0.9,
+       0.62
+      ],
+      "caption": "Structure d’une synapse chimique"
+     }
+    },
+    {
+     "h": "Document : Types de synapses : axo-dendritique, axo-somatique, axo-axonique",
+     "lines": [],
+     "fig": {
+      "page": 217,
+      "rect": [
+       0.53,
+       0.17,
+       0.91,
+       0.41
+      ],
+      "caption": "Types de synapses : axo-dendritique, axo-somatique, axo-axonique"
+     }
     },
     {
      "h": "II. Fonctionnement",
@@ -3950,7 +4138,17 @@
       "Synapse inhibitrice (GABA) : entrée de Cl⁻ → PPSI (hyperpolarisation).",
       "Le neurotransmetteur est ensuite dégradé (acétylcholinestérase) ou recapté.",
       "Message codé en concentration de neurotransmetteur."
-     ]
+     ],
+     "fig": {
+      "page": 218,
+      "rect": [
+       0.24,
+       0.09,
+       0.77,
+       0.53
+      ],
+      "caption": "Fonctionnement d’une synapse chimique"
+     }
     },
     {
      "h": "Synapses excitatrice et inhibitrice",
@@ -3979,11 +4177,49 @@
      ]
     },
     {
+     "h": "Document : Transmission neuromusculaire (acétylcholine)",
+     "lines": [],
+     "fig": {
+      "page": 220,
+      "rect": [
+       0.31,
+       0.68,
+       0.7,
+       0.9
+      ],
+      "caption": "Transmission neuromusculaire (acétylcholine)"
+     }
+    },
+    {
      "h": "III. Intégration",
      "lines": [
       "Le neurone postsynaptique additionne les PPSE et PPSI : sommation spatiale (plusieurs synapses en même temps) et temporelle (stimulations rapprochées d’une même synapse).",
       "Si le seuil est atteint au cône axonique, un PA naît."
-     ]
+     ],
+     "fig": {
+      "page": 219,
+      "rect": [
+       0.25,
+       0.17,
+       0.77,
+       0.37
+      ],
+      "caption": "Synapse excitatrice (PPSE) et synapse inhibitrice (PPSI)"
+     }
+    },
+    {
+     "h": "Document : Sommation des PPS sur le neurone postsynaptique",
+     "lines": [],
+     "fig": {
+      "page": 219,
+      "rect": [
+       0.23,
+       0.77,
+       0.79,
+       0.89
+      ],
+      "caption": "Sommation des PPS sur le neurone postsynaptique"
+     }
     },
     {
      "h": "À retenir",
@@ -4098,7 +4334,17 @@
      "lines": [
       "Récepteur (peau, fuseau neuromusculaire) → conducteur sensitif (fibre afférente) → centre nerveux (moelle épinière) → conducteur moteur (fibre efférente) → effecteur (muscle).",
       "Le réflexe disparaît si l’on supprime l’un de ces éléments."
-     ]
+     ],
+     "fig": {
+      "page": 230,
+      "rect": [
+       0.2,
+       0.16,
+       0.88,
+       0.48
+      ],
+      "caption": "Éléments anatomiques d’un arc réflexe"
+     }
     },
     {
      "h": "Éléments de l’arc réflexe",
@@ -4142,14 +4388,62 @@
       "Racine dorsale (postérieure) : sensitive ; corps cellulaires dans le ganglion spinal.",
       "Racine ventrale (antérieure) : motrice ; corps cellulaires dans la corne ventrale de la moelle.",
       "Méthode de dégénérescence wallérienne : la partie séparée du corps cellulaire dégénère."
-     ]
+     ],
+     "fig": {
+      "page": 224,
+      "rect": [
+       0.08,
+       0.4,
+       0.4,
+       0.92
+      ],
+      "caption": "Sections des racines et du nerf rachidien : dégénérescence"
+     }
     },
     {
      "h": "IV. Réflexe myotatique",
      "lines": [
       "Étirement du muscle → fuseau neuromusculaire → neurone sensitif → motoneurone (synapse unique : monosynaptique) → contraction du muscle étiré.",
       "Inhibition simultanée du muscle antagoniste par un interneurone inhibiteur (innervation réciproque)."
-     ]
+     ],
+     "fig": {
+      "page": 228,
+      "rect": [
+       0.49,
+       0.36,
+       0.91,
+       0.72
+      ],
+      "caption": "Le fuseau neuromusculaire"
+     }
+    },
+    {
+     "h": "Document : Circuit nerveux du réflexe myotatique",
+     "lines": [],
+     "fig": {
+      "page": 227,
+      "rect": [
+       0.2,
+       0.04,
+       0.81,
+       0.39
+      ],
+      "caption": "Circuit nerveux du réflexe myotatique"
+     }
+    },
+    {
+     "h": "Document : Innervation réciproque des muscles antagonistes",
+     "lines": [],
+     "fig": {
+      "page": 231,
+      "rect": [
+       0.17,
+       0.16,
+       0.85,
+       0.47
+      ],
+      "caption": "Innervation réciproque des muscles antagonistes"
+     }
     },
     {
      "h": "À retenir",
@@ -4233,7 +4527,17 @@
       "Cocaïne : bloque la recapture de la dopamine (et noradrénaline, sérotonine) : le neurotransmetteur reste actif plus longtemps, le système de récompense est suractivé (euphorie).",
       "Héroïne, morphine : imitent les endorphines.",
       "Cannabis (THC), alcool, tabac (nicotine imite l’acétylcholine)."
-     ]
+     ],
+     "fig": {
+      "page": 232,
+      "rect": [
+       0.21,
+       0.24,
+       0.79,
+       0.44
+      ],
+      "caption": "Action de la cocaïne sur la synapse"
+     }
     },
     {
      "h": "II. Effets",
@@ -4391,7 +4695,31 @@
       "Cœur humain : 2 oreillettes, 2 ventricules ; le ventricule gauche a la paroi la plus épaisse ; valvules ; vaisseaux coronaires.",
       "Cœur de grenouille : 2 oreillettes, 1 ventricule, sinus veineux, bulbe artériel.",
       "Myocarde : cellules musculaires striées à un noyau central, reliées par des disques intercalaires."
-     ]
+     ],
+     "fig": {
+      "page": 252,
+      "rect": [
+       0.1,
+       0.27,
+       0.46,
+       0.52
+      ],
+      "caption": "Coupe longitudinale du cœur"
+     }
+    },
+    {
+     "h": "Document : Structure du muscle cardiaque (fibres myocardiques)",
+     "lines": [],
+     "fig": {
+      "page": 253,
+      "rect": [
+       0.19,
+       0.2,
+       0.78,
+       0.49
+      ],
+      "caption": "Structure du muscle cardiaque (fibres myocardiques)"
+     }
     },
     {
      "h": "II. Le cycle cardiaque",
@@ -4399,7 +4727,31 @@
       "Systole auriculaire → systole ventriculaire → diastole générale.",
       "Cardiogramme : enregistrement des contractions (ressaut, montée, plateau, descente).",
       "Électrocardiogramme (ECG) : ondes P (oreillettes), QRS (ventricules), T (repolarisation)."
-     ]
+     ],
+     "fig": {
+      "page": 256,
+      "rect": [
+       0.13,
+       0.72,
+       0.88,
+       0.91
+      ],
+      "caption": "Les phases du cycle cardiaque"
+     }
+    },
+    {
+     "h": "Document : Cardiogramme et électrocardiogramme superposés",
+     "lines": [],
+     "fig": {
+      "page": 255,
+      "rect": [
+       0.31,
+       0.74,
+       0.7,
+       0.95
+      ],
+      "caption": "Cardiogramme et électrocardiogramme superposés"
+     }
     },
     {
      "h": "III. L’automatisme cardiaque",
@@ -4408,7 +4760,17 @@
       "Tissu nodal : nœud sinusal (pacemaker, rythme principal), nœud auriculo-ventriculaire, faisceau de His, réseau de Purkinje.",
       "Ligatures de Stannius (grenouille) : le sinus veineux impose le rythme ; les autres régions ont un rythme propre plus lent.",
       "Période réfractaire longue : pas de tétanos cardiaque."
-     ]
+     ],
+     "fig": {
+      "page": 262,
+      "rect": [
+       0.08,
+       0.04,
+       0.49,
+       0.24
+      ],
+      "caption": "Le tissu nodal du cœur"
+     }
     },
     {
      "h": "Ligatures de Stannius (grenouille)",
@@ -4452,6 +4814,20 @@
        "25 à 35"
       ]
      ]
+    },
+    {
+     "h": "Document : Cœur isolé et perfusé : il continue à battre",
+     "lines": [],
+     "fig": {
+      "page": 258,
+      "rect": [
+       0.4,
+       0.13,
+       0.88,
+       0.51
+      ],
+      "caption": "Cœur isolé et perfusé : il continue à battre"
+     }
     },
     {
      "h": "À retenir",
@@ -4534,7 +4910,17 @@
       "Parasympathique : centre cardiomodérateur bulbaire, nerfs pneumogastriques (X) ; stimulation → ralentissement (bradycardie) ; section → accélération (tonus modérateur permanent).",
       "Sympathique : centre cardioaccélérateur médullaire, nerfs sympathiques ; stimulation → accélération (tachycardie) et contractions plus fortes.",
       "Neurotransmetteurs : acétylcholine (X), noradrénaline (sympathique)."
-     ]
+     ],
+     "fig": {
+      "page": 262,
+      "rect": [
+       0.17,
+       0.46,
+       0.84,
+       0.83
+      ],
+      "caption": "Innervation extrinsèque du cœur (nerfs X et sympathiques)"
+     }
     },
     {
      "h": "Systèmes régulateurs",
@@ -4670,7 +5056,31 @@
       "Pression systolique (maximale, contraction du ventricule gauche) / diastolique (minimale) ; 12/8 en cm Hg.",
       "PA = débit cardiaque × résistance des vaisseaux ; dépend aussi de la volémie.",
       "Mesure : sphygmomanomètre et stéthoscope sur l’artère brachiale."
-     ]
+     ],
+     "fig": {
+      "page": 266,
+      "rect": [
+       0.09,
+       0.57,
+       0.62,
+       0.74
+      ],
+      "caption": "Mesure directe de la pression artérielle chez le chien"
+     }
+    },
+    {
+     "h": "Document : Variations de la pression artérielle",
+     "lines": [],
+     "fig": {
+      "page": 267,
+      "rect": [
+       0.13,
+       0.21,
+       0.88,
+       0.46
+      ],
+      "caption": "Variations de la pression artérielle"
+     }
     },
     {
      "h": "II. Régulation nerveuse (réflexe barorécepteur)",
@@ -4678,7 +5088,31 @@
       "Hausse de PA → barorécepteurs stimulés → centres bulbaires → parasympathique activé et sympathique inhibé → ralentissement du cœur et vasodilatation → baisse de PA.",
       "Baisse de PA → effet inverse : accélération du cœur, vasoconstriction → hausse de PA.",
       "Centre vasomoteur : contrôle le diamètre des artérioles par le sympathique."
-     ]
+     ],
+     "fig": {
+      "page": 272,
+      "rect": [
+       0.1,
+       0.29,
+       0.91,
+       0.75
+      ],
+      "caption": "Réflexe correcteur de l’hypertension"
+     }
+    },
+    {
+     "h": "Document : Réflexe correcteur de l’hypotension",
+     "lines": [],
+     "fig": {
+      "page": 274,
+      "rect": [
+       0.1,
+       0.4,
+       0.91,
+       0.85
+      ],
+      "caption": "Réflexe correcteur de l’hypotension"
+     }
     },
     {
      "h": "III. Hypertension",
@@ -4800,7 +5234,17 @@
       "Rénine : angiotensinogène (foie) → angiotensine.",
       "Angiotensine : vasoconstriction, stimulation des centres cardioaccélérateur et vasoconstricteur, sécrétion d’aldostérone.",
       "Aldostérone (corticosurrénales) : réabsorption du Na⁺ par le rein → rétention d’eau → hausse de volémie et de PA."
-     ]
+     ],
+     "fig": {
+      "page": 277,
+      "rect": [
+       0.28,
+       0.08,
+       0.73,
+       0.3
+      ],
+      "caption": "Régulation hormonale de la pression artérielle (rénine-angiotensine)"
+     }
     },
     {
      "h": "Données du malade (rénine, unités arbitraires)",
@@ -4827,12 +5271,36 @@
      ]
     },
     {
+     "h": "Document : Intervention des hormones dans la régulation de la pression artérielle",
+     "lines": [],
+     "fig": {
+      "page": 278,
+      "rect": [
+       0.19,
+       0.56,
+       0.79,
+       0.89
+      ],
+      "caption": "Intervention des hormones dans la régulation de la pression artérielle"
+     }
+    },
+    {
      "h": "II. Autres hormones",
      "lines": [
       "ADH (hormone antidiurétique, posthypophyse) : réabsorption d’eau → hausse de volémie.",
       "Adrénaline : accélère le cœur et contracte les vaisseaux.",
       "Facteur natriurétique auriculaire (oreillettes) : élimination de Na⁺ et d’eau → baisse de PA."
-     ]
+     ],
+     "fig": {
+      "page": 276,
+      "rect": [
+       0.17,
+       0.66,
+       0.85,
+       0.91
+      ],
+      "caption": "Hormones, origine et effets sur la pression artérielle"
+     }
     },
     {
      "h": "À retenir",
@@ -4959,7 +5427,17 @@
       "Souris vaccinée par l’anatoxine tétanique : survit ; son sérum protège une souris neuve : réponse à médiation humorale (RIMH), transférable par le sérum (anticorps).",
       "Cobaye immunisé contre le bacille de Koch (BCG) : immunité transférable par les lymphocytes et non par le sérum : réponse à médiation cellulaire (RIMC).",
       "Immunité spécifique : dirigée contre un antigène, acquise, transférable, avec mémoire."
-     ]
+     ],
+     "fig": {
+      "page": 294,
+      "rect": [
+       0.31,
+       0.29,
+       0.66,
+       0.6
+      ],
+      "caption": "Injections d’anatoxine tétanique et transferts chez des souris"
+     }
     },
     {
      "h": "Deux types de réponse",
@@ -4998,7 +5476,45 @@
       "Contre les antigènes extracellulaires (bactéries, toxines, virus libres).",
       "Effecteurs : anticorps sécrétés par les plasmocytes (issus des LB).",
       "Complexe immun antigène-anticorps : neutralisation puis phagocytose (rôle du complément)."
-     ]
+     ],
+     "fig": {
+      "page": 297,
+      "rect": [
+       0.32,
+       0.04,
+       0.69,
+       0.37
+      ],
+      "caption": "Structure d’un anticorps (IgG)"
+     }
+    },
+    {
+     "h": "Document : Antigène et déterminants antigéniques",
+     "lines": [],
+     "fig": {
+      "page": 298,
+      "rect": [
+       0.14,
+       0.09,
+       0.45,
+       0.35
+      ],
+      "caption": "Antigène et déterminants antigéniques"
+     }
+    },
+    {
+     "h": "Document : Électrophorèse des protéines du sérum : les gammaglobulines",
+     "lines": [],
+     "fig": {
+      "page": 296,
+      "rect": [
+       0.45,
+       0.49,
+       0.91,
+       0.75
+      ],
+      "caption": "Électrophorèse des protéines du sérum : les gammaglobulines"
+     }
     },
     {
      "h": "III. RIMC",
@@ -5089,7 +5605,17 @@
       "LB : reconnaissent directement l’antigène (anticorps membranaires).",
       "LT4 : reconnaissent l’antigène associé au CMH II ; LT8 : associé au CMH I (double reconnaissance).",
       "Sélection clonale : seuls les lymphocytes spécifiques sont activés."
-     ]
+     ],
+     "fig": {
+      "page": 301,
+      "rect": [
+       0.14,
+       0.15,
+       0.84,
+       0.7
+      ],
+      "caption": "Bilan de la réponse immunitaire spécifique"
+     }
     },
     {
      "h": "Les trois phases",
@@ -5114,12 +5640,50 @@
      ]
     },
     {
+     "h": "Document : Reconnaissance et présentation de l’antigène",
+     "lines": [],
+     "fig": {
+      "page": 302,
+      "rect": [
+       0.14,
+       0.14,
+       0.86,
+       0.41
+      ],
+      "caption": "Reconnaissance et présentation de l’antigène"
+     }
+    },
+    {
      "h": "II. Amplification et différenciation",
      "lines": [
       "Les LT4 activés sécrètent des interleukines (IL2) qui stimulent la multiplication des LB et des LT8 (coopération cellulaire).",
       "LB → plasmocytes (anticorps) + LB mémoire.",
       "LT8 → LT cytotoxiques + LT mémoire."
-     ]
+     ],
+     "fig": {
+      "page": 303,
+      "rect": [
+       0.08,
+       0.29,
+       0.91,
+       0.53
+      ],
+      "caption": "Amplification et différenciation des lymphocytes"
+     }
+    },
+    {
+     "h": "Document : Plasmocyte : cellule sécrétrice d’anticorps",
+     "lines": [],
+     "fig": {
+      "page": 302,
+      "rect": [
+       0.41,
+       0.73,
+       0.86,
+       0.96
+      ],
+      "caption": "Plasmocyte : cellule sécrétrice d’anticorps"
+     }
     },
     {
      "h": "III. Phase effectrice et mémoire",
@@ -5127,7 +5691,17 @@
       "Anticorps : complexes immuns éliminés par phagocytose ; LTc : lyse des cellules infectées.",
       "Réponse primaire (1er contact) : lente, faible.",
       "Réponse secondaire (2e contact) : plus rapide, plus forte, plus durable grâce aux cellules mémoires (base de la vaccination)."
-     ]
+     ],
+     "fig": {
+      "page": 303,
+      "rect": [
+       0.47,
+       0.58,
+       0.91,
+       0.92
+      ],
+      "caption": "Agglutination des antigènes par les anticorps (complexes immuns)"
+     }
     },
     {
      "h": "Réponses primaire et secondaire",
@@ -5159,6 +5733,34 @@
        "surtout IgG, plus affins"
       ]
      ]
+    },
+    {
+     "h": "Document : Destruction d’une cellule infectée par un lymphocyte T cytotoxique",
+     "lines": [],
+     "fig": {
+      "page": 304,
+      "rect": [
+       0.35,
+       0.26,
+       0.92,
+       0.51
+      ],
+      "caption": "Destruction d’une cellule infectée par un lymphocyte T cytotoxique"
+     }
+    },
+    {
+     "h": "Document : Réponse primaire et réponse secondaire",
+     "lines": [],
+     "fig": {
+      "page": 305,
+      "rect": [
+       0.08,
+       0.18,
+       0.9,
+       0.42
+      ],
+      "caption": "Réponse primaire et réponse secondaire"
+     }
     },
     {
      "h": "À retenir",
@@ -5242,7 +5844,17 @@
       "1er contact (sensibilisation) : production d’IgE qui se fixent sur les mastocytes.",
       "Contact suivant : l’allergène relie les IgE → les mastocytes libèrent l’histamine → urticaire, asthme, rhinite, œdème, parfois choc anaphylactique.",
       "Traitement : antihistaminiques, éviction de l’allergène, désensibilisation."
-     ]
+     ],
+     "fig": {
+      "page": 307,
+      "rect": [
+       0.1,
+       0.22,
+       0.89,
+       0.44
+      ],
+      "caption": "Mécanisme de l’hypersensibilité immédiate (allergie)"
+     }
     },
     {
      "h": "II. Les maladies auto-immunes",
@@ -5288,7 +5900,45 @@
       "VIH : rétrovirus qui infecte les LT4 (et macrophages).",
       "Phases : primo-infection, phase asymptomatique (séropositivité), SIDA déclaré (chute des LT4, maladies opportunistes).",
       "Transmission : sexuelle, sanguine, mère-enfant ; prévention : préservatif, matériel stérile, dépistage ; traitement : antirétroviraux."
-     ]
+     ],
+     "fig": {
+      "page": 310,
+      "rect": [
+       0.13,
+       0.22,
+       0.9,
+       0.6
+      ],
+      "caption": "Structure du VIH"
+     }
+    },
+    {
+     "h": "Document : Cycle de multiplication du VIH",
+     "lines": [],
+     "fig": {
+      "page": 311,
+      "rect": [
+       0.21,
+       0.04,
+       0.81,
+       0.62
+      ],
+      "caption": "Cycle de multiplication du VIH"
+     }
+    },
+    {
+     "h": "Document : Évolution de l’infection par le VIH",
+     "lines": [],
+     "fig": {
+      "page": 311,
+      "rect": [
+       0.3,
+       0.77,
+       0.71,
+       0.95
+      ],
+      "caption": "Évolution de l’infection par le VIH"
+     }
     },
     {
      "h": "À retenir",

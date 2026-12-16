@@ -19,7 +19,7 @@ BOARDS["Chimie – Chapitre I : Ressources organiques naturelles et analyse él�
   "Combustion du butane : C₄H₁₀ + 13/2 O₂ → 4 CO₂ + 5 H₂O.",
   "Buée sur un bécher froid : formation d’eau ⇒ présence de l’élément hydrogène.",
   "Eau de chaux troublée : formation de CO₂ ⇒ présence de l’élément carbone."],
-  "fig": {"page": 12, "rect": [0.25, 0.22, 0.69, 0.38], "caption": "Combustion du butane : buée et eau de chaux troublée"}},
+  "fig": {"page": 12, "rect": [0.25, 0.22, 0.78, 0.38], "caption": "Combustion du butane : buée et eau de chaux troublée"}},
  {"h": "V. Analyse quantitative", "lines": [
   "Composition centésimale massique : %C = 12x·100/M ; %H = y·100/M ; %O = 16z·100/M pour CₓHᵧO_z.",
   "Formule brute : 12x/%C = y/%H = 16z/%O = M/100.",
@@ -175,11 +175,11 @@ BOARDS["Chimie – Chapitre IV : Les composés aromatiques"] = [
   "Substitution par Cl₂ (catalyseur FeCl₃) : C₆H₆ + Cl₂ → C₆H₅Cl + HCl (chlorobenzène) ; dichlorobenzène : trois isomères ortho (1,2), méta (1,3), para (1,4).",
   "Nitration (HNO₃ + H₂SO₄, < 60 °C) : C₆H₆ + HO−NO₂ → C₆H₅NO₂ + H₂O (nitrobenzène).",
   "Sulfonation : C₆H₆ + HO−SO₃H → C₆H₅SO₃H + H₂O."],
-  "fig": {"page": 59, "rect": [0.03, 0.05, 0.62, 0.24], "caption": "Les trois isomères du dichlorobenzène"}},
+  "fig": {"page": 59, "rect": [0.12, 0.155, 0.82, 0.30], "caption": "Les trois isomères du dichlorobenzène"}},
  {"h": "IV. Quelques dérivés du benzène", "lines": [
   "Toluène C₆H₅−CH₃ ; phénol C₆H₅−OH ; acide benzoïque C₆H₅−COOH ; aniline (phénylamine) C₆H₅−NH₂.",
   "Trinitrotoluène (TNT) C₇H₅N₃O₆ : les dérivés polynitrés sont des explosifs."],
-  "fig": {"page": 60, "rect": [0.05, 0.74, 0.90, 0.97], "caption": "Le trinitrotoluène (TNT)"}},
+  "fig": {"page": 60, "rect": [0.05, 0.74, 0.9, 0.94], "caption": "Le trinitrotoluène (TNT)"}},
  {"h": "À retenir", "lines": [
   "Benzène C₆H₆ : plan, six électrons délocalisés.",
   "Il donne surtout des substitutions (Cl₂/FeCl₃, nitration, sulfonation), plus difficilement des additions."]},
@@ -241,7 +241,7 @@ BOARDS["Chimie – Chapitre V : Isomérie"] = [
  {"h": "IV. Stéréo-isomérie de configuration", "lines": [
   "Énantiomères : images l’une de l’autre dans un miroir, non superposables ; molécule chirale grâce à un carbone asymétrique C* (4 groupes différents). Ex. : acide lactique CH₃−C*H(OH)−COOH.",
   "Diastéréo-isomères Z/E : autour d’une double liaison portant deux groupes différents sur chaque carbone ; Z : H du même côté, E : de part et d’autre ((2Z)- et (2E)-but-2-ène)."],
-  "fig": {"page": 76, "rect": [0.05, 0.17, 0.80, 0.52], "caption": "Deux énantiomères, images l’un de l’autre dans un miroir"}},
+  "fig": {"page": 76, "rect": [0.10, 0.24, 0.84, 0.45], "caption": "Deux énantiomères, images l’un de l’autre dans un miroir"}},
  {"h": "À retenir", "lines": [
   "Constitution : chaîne, position, fonction.",
   "Configuration : énantiomères (C*) et isomères Z/E ; conformation : rotation autour des liaisons simples."]},
@@ -304,7 +304,7 @@ BOARDS["Chimie – Chapitre VI : Classification des couples et prévision des r�
   "Un métal M₁ est plus réducteur que M₂ s’il réagit avec les ions M₂ⁿ⁺.",
   "Couple H⁺/H₂ : 2H⁺ + 2e⁻ ⇄ H₂. Les ions H⁺ oxydent Pb, Ni, Fe, Zn, Al, Mg… mais pas Cu, Ag, Hg, Pt, Au.",
   "Classement (pouvoir oxydant croissant vers le haut) : … Mg²⁺/Mg, Al³⁺/Al, Zn²⁺/Zn, Fe²⁺/Fe, Ni²⁺/Ni, Pb²⁺/Pb, H⁺/H₂, Cu²⁺/Cu, Ag⁺/Ag, Au³⁺/Au."],
-  "fig": {"page": 91, "rect": [0.57, 0.50, 0.93, 0.88], "caption": "Classification électrochimique des couples ion métallique/métal"}},
+  "fig": {"page": 91, "rect": [0.60, 0.61, 0.92, 0.89], "caption": "Classification électrochimique des couples ion métallique/métal"}},
  {"h": "III. Prévision des réactions : règle du gamma", "lines": [
   "La réaction naturelle se fait entre l’oxydant le plus fort et le réducteur le plus fort ; elle donne l’oxydant et le réducteur les plus faibles.",
   "Placer les deux couples sur l’axe (oxydant le plus fort en haut, oxydants à gauche) ; le tracé en forme de γ donne les réactifs (branche descendante) et les produits.",
@@ -315,7 +315,8 @@ BOARDS["Chimie – Chapitre VI : Classification des couples et prévision des r�
   "MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O ; Fe²⁺ → Fe³⁺ + e⁻ (× 5).",
   "Bilan : 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.",
   "Équivalence : la première goutte de MnO₄⁻ en excès donne une teinte rose persistante ; n(Fe²⁺) = 5 n(MnO₄⁻) ⇒ C₁V₁ = 5 C₂V₂.",
-  "En général : n₂·C_ox·V_ox = n₁·C_red·V_red (n : nombres d’électrons échangés)."]},
+  "En général : n₂·C_ox·V_ox = n₁·C_red·V_red (n : nombres d’électrons échangés)."],
+  "fig": {"page": 93, "rect": [0.69, 0.33, 0.92, 0.455], "caption": "Dosage des ions Fe²⁺ par le permanganate : avant et à l’équivalence (teinte rose persistante)"}},
  {"h": "À retenir", "lines": [
   "Oxydant fort ↔ réducteur conjugué faible.",
   "Règle du gamma : oxydant le plus fort + réducteur le plus fort.",
@@ -343,7 +344,7 @@ BOARDS["Chimie – Chapitre VII : Piles et potentiels d’oxydoréduction"] = [
   "Bilan : Cu²⁺ + Zn → Zn²⁺ + Cu ; notation : (−) Zn | Zn²⁺ || Cu²⁺ | Cu (+).",
   "Le pont salin assure la neutralité électrique de chaque demi-pile (migration des ions).",
   "f.é.m. mesurée : E = 1,10 V."],
-  "fig": {"page": 103, "rect": [0.41, 0.27, 0.90, 0.58], "caption": "Fonctionnement de la pile Daniell"}},
+  "fig": {"page": 103, "rect": [0.44, 0.29, 0.90, 0.61], "caption": "Fonctionnement de la pile Daniell"}},
  {"h": "III. Potentiel d’oxydoréduction", "lines": [
   "Référence : électrode standard à hydrogène (ESH), potentiel 0 V (pH = 0, P = 1 bar) ; en pratique : électrode au calomel saturé (E = 0,24 V).",
   "Potentiel du couple Mⁿ⁺/M : f.é.m. de la pile {couple ; ESH} ; standard E° si [Mⁿ⁺] = 1 mol·L⁻¹.",
@@ -381,7 +382,7 @@ BOARDS["Chimie – Chapitre VII : Électrolyse"] = [
   "Anode : dégagement de dichlore (décolore l’indigo) : 2Cl⁻ → Cl₂ + 2e⁻.",
   "Cathode : dégagement de dihydrogène ; le BBT devient bleu (OH⁻) : 2H₂O + 2e⁻ → H₂ + 2OH⁻ (Na⁺ n’est pas réduit).",
   "Bilan : 2H₂O + 2Cl⁻ → H₂ + Cl₂ + 2OH⁻ : on obtient H₂, Cl₂ et la soude."],
-  "fig": {"page": 109, "rect": [0.77, 0.47, 0.97, 0.85], "caption": "Électrolyse d’une solution de chlorure de sodium dans un tube en U"}},
+  "fig": {"page": 109, "rect": [0.59, 0.47, 0.93, 0.85], "caption": "Électrolyse d’une solution de chlorure de sodium dans un tube en U"}},
  {"h": "III. Applications de l’électrolyse", "lines": [
   "Préparation ou purification de métaux (zinc, aluminium ; purification du cuivre à anode soluble).",
   "Préparation de dichlore, dihydrogène et soude.",

@@ -983,7 +983,8 @@
      "lines": [
       "Deux épiphyses (têtes) et une diaphyse (corps).",
       "Épiphyses : cartilage et os spongieux à moelle rouge.",
-      "Diaphyse : canal médullaire à moelle jaune et os compact recouvert du périoste."
+      "Diaphyse : canal médullaire à moelle jaune et os compact recouvert du périoste.",
+      "Os compact : partie externe très dense (résistance) ; os spongieux : travées qui allègent l’os ; périoste : membrane externe qui permet la croissance en épaisseur et la réparation des fractures."
      ],
      "fig": {
       "page": 45,
@@ -998,7 +999,11 @@
     },
     {
      "h": "Composition chimique",
-     "lines": [],
+     "lines": [
+      "Os plongé dans l’acide chlorhydrique dilué (10 jours) : il garde sa forme mais devient mou et flexible ; il a perdu ses sels minéraux.",
+      "Os brûlé jusqu’à calcination : il devient blanc, léger et friable ; il a perdu sa matière organique (osséine).",
+      "La résistance de l’os compact est due à la liaison étroite entre l’osséine (souple) et les sels minéraux (rigides)."
+     ],
      "table": [
       [
        "Constituant",
@@ -1111,7 +1116,9 @@
     },
     {
      "h": "Propriétés",
-     "lines": [],
+     "lines": [
+      "L’élasticité du muscle strié est limitée : un étirement trop important l’empêche de retrouver sa longueur initiale."
+     ],
      "table": [
       [
        "Propriété",
@@ -1129,7 +1136,17 @@
        "Élasticité",
        "Reprendre sa longueur initiale (limitée)"
       ]
-     ]
+     ],
+     "fig": {
+      "page": 51,
+      "rect": [
+       0.1,
+       0.2,
+       0.9,
+       0.49
+      ],
+      "caption": "Expériences : contractilité et élasticité du muscle"
+     }
     },
     {
      "h": "Application 1",
@@ -1245,12 +1262,34 @@
     },
     {
      "h": "À retenir",
-     "lines": [
-      "Synarthrose : crâne.",
-      "Amphiarthrose : vertèbres.",
-      "Diarthrose : coude."
-     ],
-     "auto": true
+     "lines": [],
+     "auto": true,
+     "table": [
+      [
+       "Type",
+       "Mobilité",
+       "Élément de liaison",
+       "Exemple"
+      ],
+      [
+       "Synarthrose",
+       "Nulle",
+       "Suture",
+       "Crâne"
+      ],
+      [
+       "Amphiarthrose",
+       "Faible",
+       "Cartilage",
+       "Vertèbres"
+      ],
+      [
+       "Diarthrose",
+       "Importante",
+       "Capsule + synovie",
+       "Coude"
+      ]
+     ]
     },
     {
      "h": "Application 1",
@@ -1315,20 +1354,34 @@
      "lines": [],
      "table": [
       [
-       "Déformation",
-       "Description"
+       "Type",
+       "Sens de la déformation",
+       "Plan",
+       "Aspect"
+      ],
+      [
+       "Colonne normale",
+       "Courbures équilibrées",
+       "Sagittal",
+       "Posture correcte"
       ],
       [
        "Scoliose",
-       "Déviation latérale en « S » ou en « C »"
+       "Déviation latérale (en « S » ou en « C »)",
+       "Frontal",
+       "Colonne déviée"
       ],
       [
        "Cyphose",
-       "Courbure excessive vers l’arrière (dos voûté)"
+       "Courbure vers l’arrière",
+       "Sagittal",
+       "Dos voûté"
       ],
       [
        "Lordose",
-       "Courbure exagérée vers l’avant (lombaire)"
+       "Courbure vers l’avant (lombaire)",
+       "Sagittal",
+       "Dos cambré"
       ]
      ],
      "fig": {
@@ -1390,7 +1443,30 @@
        0.862
       ],
       "caption": "Luxation et entorse"
-     }
+     },
+     "table": [
+      [
+       "Situation",
+       "État des os",
+       "État des ligaments",
+       "Mobilité",
+       "Douleur"
+      ],
+      [
+       "Hanche luxée",
+       "Déplacés",
+       "Lésés",
+       "Impossible",
+       "Très forte"
+      ],
+      [
+       "Entorse de cheville",
+       "En place",
+       "Étirement/déchirure",
+       "Limitée",
+       "Présente"
+      ]
+     ]
     },
     {
      "h": "Application 1",
@@ -1657,7 +1733,8 @@
     {
      "h": "Les déchets",
      "lines": [
-      "Ordures ménagères (plastiques, cartons, bouteilles…) et déchets des voitures, usines et agriculture (CO₂, soufre, plomb, engrais, pesticides)."
+      "Ordures ménagères (plastiques, cartons, bouteilles…) et déchets des voitures, usines et agriculture (CO₂, soufre, plomb, engrais, pesticides).",
+      "Temps de dégradation : déchets biodégradables (verts, papiers) moins d’un an ; métaux environ 10 ans ; plastiques et polystyrènes 100 à 1 000 ans."
      ],
      "fig": {
       "page": 80,
@@ -1695,16 +1772,10 @@
     {
      "h": "À retenir",
      "lines": [
+      "Déchets industriels et agricoles.",
+      "Traitement : enfouir, recycler, brûler.",
       "Le tri des déchets et la collecte séparée des déchets biomédicaux dangereux réduisent les risques pour la santé."
      ]
-    },
-    {
-     "h": "À retenir",
-     "lines": [
-      "Déchets industriels et agricoles.",
-      "Traitement : enfouir, recycler, brûler."
-     ],
-     "auto": true
     },
     {
      "h": "Application 1",
@@ -1806,8 +1877,11 @@
      }
     },
     {
-     "h": "Illustrations",
-     "lines": [],
+     "h": "Les criquets pèlerins",
+     "lines": [
+      "Pendant la saison des pluies, ils se reproduisent rapidement et forment des essaims de dizaines de millions d’individus qui avancent d’environ 20 km/h.",
+      "Un essaim peut dévorer jusqu’à 100 000 tonnes de plantes en une journée : graves pertes pour l’agriculture et l’élevage."
+     ],
      "fig": {
       "page": 89,
       "rect": [
@@ -1822,7 +1896,8 @@
     {
      "h": "À retenir",
      "lines": [
-      "Sécheresse : le désert avance de 6 km par an."
+      "Sécheresse : le désert avance d’environ 6 km par an ; 75 % du territoire est saharien.",
+      "Feux de brousse : entre 2008 et 2019, environ 1 946 842 hectares de pâturages brûlés."
      ],
      "auto": true
     },
@@ -1920,6 +1995,22 @@
        0.628
       ],
       "caption": "Formation du granite"
+     }
+    },
+    {
+     "h": "Affleurement du granite",
+     "lines": [
+      "1) Naissance du magma granitique en profondeur ; 2) les montagnes se soulèvent ; 3) l’érosion attaque les reliefs ; 4) le granite affleure ; 5) l’érosion use les reliefs ; 6) le granite affleure sur de grandes surfaces."
+     ],
+     "fig": {
+      "page": 103,
+      "rect": [
+       0.09,
+       0.655,
+       0.92,
+       0.81
+      ],
+      "caption": "Étapes de l’affleurement du granite"
      }
     },
     {
@@ -2344,12 +2435,12 @@
       "Fusion en profondeur → nouveau magma : le cycle n’a ni début ni fin."
      ],
      "fig": {
-      "page": 128,
+      "page": 138,
       "rect": [
-       0.394,
-       0.64,
-       0.911,
-       0.938
+       0.095,
+       0.075,
+       0.905,
+       0.455
       ],
       "caption": "Le cycle des roches"
      }
