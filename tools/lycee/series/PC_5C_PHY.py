@@ -143,3 +143,99 @@ SERIES["Physique – Chapitre VIII : Dipôles actifs — générateurs"] = [
  {"k": "int", "src": "", "q": "Un panneau solaire se comporte comme un générateur de f.é.m. 18 V et de résistance interne 1,5 Ω. Il alimente une pompe assimilée à un résistor de 7,5 Ω.\n1) Calculer l’intensité et la tension aux bornes de la pompe.\n2) Quelle est la puissance reçue par la pompe ?\n3) Pour quelle résistance de la pompe la puissance reçue serait-elle maximale ?",
   "a": "1) I = 18/(7,5 + 1,5) = 2 A ; U = 7,5 × 2 = 15 V.\n2) P = UI = 30 W.\n3) P(R) = RE²/(R + r)² est maximale pour R = r = 1,5 Ω (P = 54 W), mais le rendement n’est alors que de 50 %."},
 ]
+
+
+# Exercices supplémentaires (k = "extra"), communs aux manuels 5C et 5D (mêmes chapitres) ;
+# insérés après les exercices du manuel. Calculs vérifiés numériquement.
+EXTRA = {
+"Physique – Chapitre I : Notion de force et étalonnage d’un ressort": [
+ ("Deux forces concourantes F₁ = 6 N et F₂ = 8 N font entre elles un angle α = 60°.\n1) Calculer l’intensité de leur résultante R⃗.\n2) Calculer l’angle β que fait R⃗ avec F⃗₁.",
+  "1) R² = F₁² + F₂² + 2F₁F₂ cos α = 36 + 64 + 2 × 6 × 8 × 0,5 = 148 ⇒ R ≈ 12,2 N.\n2) Dans le parallélogramme : tan β = F₂ sin α/(F₁ + F₂ cos α) = 8 × 0,866/(6 + 4) ≈ 0,693 ⇒ β ≈ 34,7°."),
+ ("Une force F⃗₁ d’intensité 50 N fait un angle de 30° avec l’axe Ox. On lui ajoute la force F⃗₂ de composantes (−20 N ; 10 N).\n1) Composantes de F⃗₁.\n2) Composantes, intensité et direction (angle avec Ox) de la résultante R⃗ = F⃗₁ + F⃗₂.",
+  "1) F₁x = 50 cos 30° ≈ 43,3 N ; F₁y = 50 sin 30° = 25 N.\n2) Rx = 43,3 − 20 = 23,3 N ; Ry = 25 + 10 = 35 N.\nR = √(23,3² + 35²) ≈ 42,0 N ; tan θ = 35/23,3 ⇒ θ ≈ 56,3° avec Ox."),
+ ("Pour étalonner un ressort on suspend des masses et on mesure sa longueur (g = 10 N/kg) :\nm (g) : 0 ; 100 ; 200 ; 300\nl (cm) : 12,0 ; 14,5 ; 17,0 ; 19,5\n1) Calculer la tension T et l’allongement Δl pour chaque mesure. Que peut-on conclure ?\n2) Calculer la raideur k et la longueur à vide l₀.\n3) Longueur du ressort pour une masse de 250 g ? Masse qui donne une longueur de 20 cm ?",
+  "1) T = mg : 0 ; 1 ; 2 ; 3 N. Δl = l − l₀ : 0 ; 2,5 ; 5,0 ; 7,5 cm. T/Δl est constant : la tension est proportionnelle à l’allongement (loi de Hooke T = kΔl).\n2) k = 1/0,025 = 40 N/m ; l₀ = 12,0 cm.\n3) T = 2,5 N ⇒ Δl = 2,5/40 = 0,0625 m ⇒ l = 18,25 cm.\nl = 20 cm ⇒ Δl = 0,08 m ⇒ T = 40 × 0,08 = 3,2 N ⇒ m = 0,32 kg = 320 g."),
+ ("Deux forces parallèles de sens opposés, F₁ = 40 N appliquée en A et F₂ = 10 N appliquée en B, avec AB = 60 cm.\nDéterminer les caractéristiques de leur résultante (intensité, sens, point d’application C).",
+  "R = F₁ − F₂ = 30 N, de même direction et de même sens que F⃗₁ (la plus grande).\nC est sur la droite (AB), à l’extérieur du segment, du côté de A, tel que F₁ × CA = F₂ × CB avec CB = CA + 60 cm :\n40 × CA = 10 × (CA + 60) ⇒ 30 × CA = 600 ⇒ CA = 20 cm (et CB = 80 cm)."),
+],
+"Physique – Chapitre II : La poussée d’Archimède": [
+ ("Un cube d’aluminium de 5 cm d’arête (ρ = 2700 kg/m³) est suspendu à un dynamomètre puis complètement immergé dans l’eau (ρ = 1000 kg/m³ ; g = 10 N/kg).\n1) Poids du cube.\n2) Intensité de la poussée d’Archimède.\n3) Indication du dynamomètre dans l’eau (poids apparent).",
+  "V = 5³ = 125 cm³ = 1,25 × 10⁻⁴ m³.\n1) P = ρ V g = 2700 × 1,25 × 10⁻⁴ × 10 ≈ 3,38 N.\n2) Fₐ = ρ_eau V g = 1000 × 1,25 × 10⁻⁴ × 10 = 1,25 N.\n3) Pₐ = P − Fₐ ≈ 3,38 − 1,25 ≈ 2,13 N."),
+ ("Un caillou pèse 2,0 N dans l’air, 1,2 N complètement immergé dans l’eau et 1,36 N complètement immergé dans un liquide L (g = 10 N/kg).\n1) Poussée d’Archimède dans l’eau ; en déduire le volume du caillou.\n2) Masse volumique du liquide L.\n3) Masse volumique du caillou.",
+  "1) Fₐ = 2,0 − 1,2 = 0,8 N = ρ_eau V g ⇒ V = 0,8/(1000 × 10) = 8,0 × 10⁻⁵ m³ = 80 cm³.\n2) Fₐ′ = 2,0 − 1,36 = 0,64 N ⇒ ρ_L = 0,64/(8,0 × 10⁻⁵ × 10) = 800 kg/m³.\n3) m = 0,20 kg ⇒ ρ = 0,20/8,0 × 10⁻⁵ = 2500 kg/m³."),
+ ("Une planche de bois (ρ = 700 kg/m³) de dimensions 2 m × 0,5 m × 0,1 m flotte à plat sur l’eau douce (g = 10 N/kg).\n1) Hauteur immergée de la planche.\n2) Quelle charge maximale peut-on poser sur la planche sans qu’elle soit totalement immergée ?",
+  "1) À l’équilibre P = Fₐ : ρ_bois × S × H × g = ρ_eau × S × h × g ⇒ h = (700/1000) × 10 cm = 7 cm.\n2) V = 2 × 0,5 × 0,1 = 0,1 m³ ; poids de la planche : 700 × 0,1 × 10 = 700 N. Poussée maximale (planche entièrement immergée) : 1000 × 0,1 × 10 = 1000 N.\nCharge maximale : 1000 − 700 = 300 N (soit 30 kg)."),
+ ("Un ballon contient 10 m³ d’hélium (ρ = 0,18 kg/m³) ; son enveloppe et sa nacelle ont une masse de 5 kg. L’air a une masse volumique de 1,29 kg/m³ (g = 10 N/kg).\n1) Poussée d’Archimède exercée par l’air sur le ballon (on néglige le volume de l’enveloppe).\n2) Le ballon peut-il s’élever ? Quelle masse maximale peut-il emporter ?",
+  "1) Fₐ = ρ_air V g = 1,29 × 10 × 10 = 129 N.\n2) Poids : hélium 0,18 × 10 × 10 = 18 N ; enveloppe 50 N ; total 68 N < 129 N : le ballon s’élève.\nCharge maximale : 129 − 68 = 61 N, soit 6,1 kg."),
+],
+"Physique – Chapitre III : Moment d’une force et solide mobile autour d’un axe": [
+ ("On serre un écrou avec une clé de 25 cm en exerçant une force de 40 N à l’extrémité de la clé.\n1) Moment de la force si elle est perpendiculaire à la clé.\n2) Moment si la force fait un angle de 60° avec la clé.\n3) Quelle force perpendiculaire faut-il exercer à 20 cm de l’axe pour obtenir le même moment qu’en 1) ?",
+  "1) M = F × d = 40 × 0,25 = 10 N·m.\n2) Bras de levier d = 0,25 × sin 60° ≈ 0,217 m ⇒ M ≈ 40 × 0,217 ≈ 8,7 N·m.\n3) F′ = M/d′ = 10/0,20 = 50 N."),
+ ("Une barre homogène AB de longueur 1 m et de poids 20 N peut tourner autour d’un axe horizontal (Δ) passant par O, avec OA = 30 cm. On suspend en A un corps de poids P′ pour maintenir la barre horizontale.\n1) Faire l’inventaire des forces appliquées à la barre.\n2) Calculer P′ à l’aide du théorème des moments.\n3) Calculer la réaction de l’axe.",
+  "1) Le poids P⃗ de la barre appliqué en G (milieu, AG = 50 cm) ; la force P⃗′ en A ; la réaction R⃗ de l’axe en O.\n2) OG = 50 − 30 = 20 cm. Moments par rapport à (Δ) : P′ × OA − P × OG = 0 ⇒ P′ = 20 × 0,20/0,30 ≈ 13,3 N (R⃗ passe par l’axe : moment nul).\n3) Les forces sont verticales : R = P + P′ ≈ 20 + 13,3 = 33,3 N, verticale vers le haut."),
+ ("Un treuil est formé d’un cylindre de rayon r = 10 cm sur lequel s’enroule une corde qui soutient une charge de 600 N ; on le fait tourner avec une manivelle de longueur L = 40 cm.\nQuelle force minimale, perpendiculaire à la manivelle, faut-il exercer pour maintenir la charge en équilibre ?",
+  "Théorème des moments par rapport à l’axe du treuil : F × L = P × r ⇒ F = 600 × 0,10/0,40 = 150 N. Le treuil divise la force à fournir par L/r = 4."),
+ ("Avec un pied-de-biche de longueur 1,2 m on soulève une pierre qui exerce une force f = 2200 N à 10 cm du point d’appui O. L’ouvrier agit perpendiculairement à l’autre extrémité, à 1,1 m de O.\n1) Quelle force F l’ouvrier doit-il exercer ?\n2) Que gagne-t-on en rapprochant le point d’appui de la pierre ?",
+  "1) À l’équilibre : F × 1,1 = f × 0,10 ⇒ F = 2200 × 0,10/1,1 = 200 N.\n2) Le bras de levier de f diminue et celui de F augmente : la force à exercer est plus faible (machine simple : le levier)."),
+],
+"Physique – Chapitre IV : Conjugaison, grandissement et instruments d’optique": [
+ ("Un objet AB de 2 cm est placé à 30 cm devant une lentille convergente de distance focale f′ = 10 cm (OA = −30 cm).\n1) Position de l’image A′B′ (relation de conjugaison).\n2) Grandissement, taille et nature de l’image.",
+  "1) 1/OA′ − 1/OA = 1/f′ ⇒ 1/OA′ = 1/10 − 1/30 = 2/30 ⇒ OA′ = 15 cm.\n2) γ = OA′/OA = 15/(−30) = −0,5 ⇒ A′B′ = −0,5 × 2 = −1 cm : image réelle, renversée, deux fois plus petite (1 cm)."),
+ ("Un objet est placé à 6 cm devant une lentille convergente de distance focale 10 cm (OA = −6 cm).\n1) Position et nature de l’image.\n2) Grandissement. Quel instrument réalise-t-on ainsi ?",
+  "1) 1/OA′ = 1/10 + 1/(−6) = −1/15 ⇒ OA′ = −15 cm : image virtuelle, du même côté que l’objet.\n2) γ = OA′/OA = (−15)/(−6) = 2,5 : image droite, 2,5 fois plus grande ; la lentille est utilisée en loupe (objet entre F et O)."),
+ ("On obtient sur un écran une image nette, renversée et de même taille que l’objet lorsque l’objet et l’écran sont tous deux à 40 cm de la lentille.\n1) Nature de la lentille. 2) Distance focale et vergence. 3) Grandissement.",
+  "1) L’image est réelle (sur un écran) : lentille convergente.\n2) OA = −40 cm ; OA′ = 40 cm : 1/f′ = 1/40 + 1/40 = 1/20 ⇒ f′ = 20 cm ; C = 1/0,20 = 5 δ.\n3) γ = 40/(−40) = −1 (l’objet est à 2f′)."),
+ ("On accole une lentille convergente de vergence C₁ = 10 δ et une lentille divergente de vergence C₂ = −4 δ.\n1) Vergence et distance focale du système.\n2) Un objet est placé à 50 cm devant le système : position de l’image et grandissement.",
+  "1) C = C₁ + C₂ = 6 δ : système convergent, f′ = 1/6 m ≈ 16,7 cm.\n2) 1/OA′ = C + 1/OA = 6 + 1/(−0,50) = 4 ⇒ OA′ = 0,25 m = 25 cm ; γ = 0,25/(−0,50) = −0,5 (image réelle, renversée)."),
+],
+"Physique – Chapitre V : Force et champ électrostatique": [
+ ("Trois charges ponctuelles sont alignées sur un axe : qA = +2 μC en x = 0, qB = −1 μC en x = 10 cm et qC = +1 μC en x = 20 cm (k = 9 × 10⁹ SI).\nDéterminer les forces exercées sur qC par qA et par qB, puis la force totale sur qC.",
+  "F(A/C) = k qA qC/AC² = 9 × 10⁹ × 2 × 10⁻⁶ × 1 × 10⁻⁶/0,20² = 0,45 N, répulsive (vers les x croissants).\nF(B/C) = 9 × 10⁹ × 1 × 10⁻⁶ × 1 × 10⁻⁶/0,10² = 0,90 N, attractive (vers B, x décroissants).\nForce totale : 0,90 − 0,45 = 0,45 N, dirigée vers les x décroissants (vers B)."),
+ ("Deux charges q₁ = +4 μC et q₂ = +1 μC sont fixées en A et B distants de 30 cm. Où faut-il placer une troisième charge q₃ pour qu’elle soit en équilibre (force totale nulle) ? Ce résultat dépend-il du signe de q₃ ?",
+  "Les forces de q₁ et q₂ sur q₃ doivent être opposées : q₃ est entre A et B, à la distance x de A.\nk q₁ q₃/x² = k q₂ q₃/(0,30 − x)² ⇒ 4/x² = 1/(0,30 − x)² ⇒ 2(0,30 − x) = x ⇒ x = 0,20 m.\nq₃ est à 20 cm de A (10 cm de B). Le résultat ne dépend ni du signe ni de la valeur de q₃."),
+ ("Une charge ponctuelle q = −2 nC est placée en O (k = 9 × 10⁹ SI ; e = 1,6 × 10⁻¹⁹ C).\n1) Caractéristiques du champ électrostatique en un point M situé à 3 cm de O.\n2) Force subie par un proton placé en M.",
+  "1) E = k|q|/r² = 9 × 10⁹ × 2 × 10⁻⁹/(0,03)² = 2,0 × 10⁴ V/m ; direction OM, dirigé de M vers O (charge négative).\n2) F = eE = 1,6 × 10⁻¹⁹ × 2,0 × 10⁴ = 3,2 × 10⁻¹⁵ N, même sens que E⃗ (proton positif) : vers O."),
+ ("Une petite boule de masse m = 2 g portant la charge q = 5 × 10⁻⁸ C est suspendue à un fil isolant dans un champ électrostatique uniforme horizontal E = 2 × 10⁵ V/m (g = 10 N/kg).\n1) Intensité de la force électrique et du poids.\n2) Angle d’inclinaison du fil à l’équilibre et tension du fil.",
+  "1) F = qE = 5 × 10⁻⁸ × 2 × 10⁵ = 1,0 × 10⁻² N (horizontale) ; P = mg = 2 × 10⁻³ × 10 = 2,0 × 10⁻² N.\n2) Équilibre sous trois forces : tan θ = F/P = 0,5 ⇒ θ ≈ 26,6° ; T = √(F² + P²) ≈ 2,24 × 10⁻² N."),
+],
+"Physique – Chapitre VI : Intensité et tension électriques": [
+ ("Un chargeur débite un courant constant de 2,5 A pendant 20 min (e = 1,6 × 10⁻¹⁹ C).\n1) Quantité d’électricité transportée.\n2) Nombre d’électrons correspondant.",
+  "1) Q = I × t = 2,5 × 1200 = 3000 C.\n2) N = Q/e = 3000/1,6 × 10⁻¹⁹ ≈ 1,9 × 10²² électrons."),
+ ("Le courant principal I = 1,2 A d’un circuit se partage entre trois branches en dérivation. Les ampèremètres des deux premières branches indiquent I₁ = 0,5 A et I₂ = 0,3 A.\n1) Énoncer la loi utilisée. 2) Calculer I₃.",
+  "1) Loi des nœuds : la somme des intensités des courants qui arrivent à un nœud est égale à la somme des intensités de ceux qui en partent.\n2) I = I₁ + I₂ + I₃ ⇒ I₃ = 1,2 − 0,5 − 0,3 = 0,4 A."),
+ ("Dans un circuit on mesure U_AB = +6 V et U_BC = −2 V.\n1) Calculer U_AC et U_CA.\n2) On prend le potentiel de C comme référence (V_C = 0) : calculer V_A et V_B.",
+  "1) Additivité des tensions : U_AC = U_AB + U_BC = 6 + (−2) = 4 V ; U_CA = −4 V.\n2) U_AC = V_A − V_C ⇒ V_A = 4 V ; U_BC = V_B − V_C ⇒ V_B = −2 V. Vérification : U_AB = V_A − V_B = 6 V."),
+ ("L’aiguille d’un ampèremètre à cadran de 100 divisions s’arrête sur la division 64 ; le calibre utilisé est 500 mA.\n1) Intensité mesurée.\n2) L’appareil possède aussi les calibres 1 A et 100 mA : lequel faut-il préférer pour cette mesure ? Pourquoi ?",
+  "1) I = calibre × lecture/échelle = 500 × 64/100 = 320 mA.\n2) Le calibre 100 mA est trop petit (320 mA > 100 mA : l’appareil serait endommagé). Le calibre 500 mA est le plus petit calibre supérieur à la valeur mesurée : il donne la mesure la plus précise (meilleur que 1 A)."),
+],
+"Physique – Chapitre VII : Dipôles passifs": [
+ ("Deux résistors R₁ = 40 Ω et R₂ = 60 Ω montés en dérivation sont placés en série avec R₃ = 26 Ω ; l’ensemble est alimenté sous U = 10 V.\n1) Résistance équivalente. 2) Intensité du courant principal. 3) Tension aux bornes de l’association (R₁, R₂) et intensités I₁ et I₂.",
+  "1) R₁₂ = R₁R₂/(R₁ + R₂) = 2400/100 = 24 Ω ; Req = 24 + 26 = 50 Ω.\n2) I = U/Req = 10/50 = 0,2 A.\n3) U₁₂ = R₁₂ I = 24 × 0,2 = 4,8 V ; I₁ = 4,8/40 = 0,12 A ; I₂ = 4,8/60 = 0,08 A (I₁ + I₂ = 0,2 A)."),
+ ("Un conducteur ohmique est traversé par un courant de 0,25 A quand la tension à ses bornes vaut 6 V.\n1) Résistance du conducteur.\n2) Tension à ses bornes quand il est traversé par 150 mA.\n3) Allure de sa caractéristique U = f(I).",
+  "1) R = U/I = 6/0,25 = 24 Ω.\n2) U = R I = 24 × 0,150 = 3,6 V.\n3) Une droite passant par l’origine, de coefficient directeur R = 24 Ω (dipôle linéaire et symétrique)."),
+ ("Un diviseur de tension est formé de R₁ = 1 kΩ et R₂ = 2 kΩ en série, alimentés sous U = 9 V.\nCalculer l’intensité du courant et la tension U₂ aux bornes de R₂.",
+  "I = U/(R₁ + R₂) = 9/3000 = 3 × 10⁻³ A = 3 mA ; U₂ = R₂ I = 2000 × 3 × 10⁻³ = 6 V (soit U × R₂/(R₁ + R₂))."),
+ ("Une diode Zener de tension Uz = 5,6 V, montée en inverse, doit être traversée par 20 mA. On l’alimente avec un générateur de 12 V à travers un résistor de protection R.\nCalculer R.",
+  "Loi d’additivité des tensions : U = U_R + Uz ⇒ U_R = 12 − 5,6 = 6,4 V ; R = U_R/I = 6,4/0,020 = 320 Ω."),
+],
+"Physique – Chapitre VIII : Dipôles actifs — générateurs": [
+ ("Une pile (E = 4,5 V ; r = 1,5 Ω) alimente un résistor R = 7,5 Ω.\n1) Intensité du courant. 2) Tension aux bornes de la pile. 3) Intensité de court-circuit.",
+  "1) Loi de Pouillet : I = E/(R + r) = 4,5/9 = 0,5 A.\n2) U_PN = E − r I = 4,5 − 1,5 × 0,5 = 3,75 V (= R I).\n3) Icc = E/r = 4,5/1,5 = 3 A."),
+ ("Pour un générateur linéaire on mesure U = 8,8 V quand il débite 0,4 A et U = 8,0 V quand il débite 1,2 A.\nDéterminer sa f.é.m. E et sa résistance interne r ; écrire sa caractéristique.",
+  "U = E − r I : 8,8 = E − 0,4 r et 8,0 = E − 1,2 r ⇒ 0,8 r = 0,8 ⇒ r = 1 Ω ; E = 8,8 + 0,4 = 9,2 V.\nCaractéristique : U = 9,2 − I (U en V, I en A)."),
+ ("Un générateur (E = 12 V ; r = 2 Ω) alimente un électrolyseur (E′ = 2 V ; r′ = 3 Ω).\n1) Intensité du courant. 2) Tension commune U aux bornes des deux dipôles ; vérifier avec la loi de l’électrolyseur.",
+  "1) I = (E − E′)/(r + r′) = (12 − 2)/5 = 2 A.\n2) U = E − r I = 12 − 4 = 8 V ; électrolyseur : U = E′ + r′ I = 2 + 6 = 8 V."),
+ ("Quatre piles identiques (E = 1,5 V ; r = 0,5 Ω) sont associées en série et alimentent un moteur (E′ = 3 V ; r′ = 1 Ω) en série avec un résistor R = 6 Ω.\n1) Caractéristiques du générateur équivalent. 2) Intensité du courant. 3) Puissance électrique transformée en puissance mécanique par le moteur.",
+  "1) Eₑ = 4 × 1,5 = 6 V ; rₑ = 4 × 0,5 = 2 Ω.\n2) I = (Eₑ − E′)/(rₑ + r′ + R) = (6 − 3)/9 ≈ 0,33 A.\n3) P = E′ I = 3 × 0,333 ≈ 1 W."),
+],
+}
+
+
+def _apply_extra(series, extra):
+    for t, items in extra.items():
+        lst = series[t]
+        i = next((j for j, e in enumerate(lst) if e["k"] == "int"), len(lst))
+        series[t] = lst[:i] + [dict(k="extra", src="", q=q, a=a) for q, a in items] + lst[i:]
+
+
+_apply_extra(SERIES, EXTRA)

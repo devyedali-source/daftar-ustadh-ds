@@ -143,3 +143,10 @@ SERIES["Physique – Chapitre VIII : Dipôles actifs — générateurs"] = [
  {"k": "int", "src": "", "q": "Un panneau solaire se comporte comme un générateur de f.é.m. 18 V et de résistance interne 1,5 Ω. Il alimente une pompe assimilée à un résistor de 7,5 Ω.\n1) Calculer l’intensité et la tension aux bornes de la pompe.\n2) Quelle est la puissance reçue par la pompe ?\n3) Pour quelle résistance de la pompe la puissance reçue serait-elle maximale ?",
   "a": "1) I = 18/(7,5 + 1,5) = 2 A ; U = 7,5 × 2 = 15 V.\n2) P = UI = 30 W.\n3) P(R) = RE²/(R + r)² est maximale pour R = r = 1,5 Ω (P = 54 W), mais le rendement n’est alors que de 50 %."},
 ]
+
+
+# Exercices supplémentaires communs avec le manuel 5C (définis dans series/PC_5C_PHY.py).
+import importlib.util as _u, os as _os
+_s = _u.spec_from_file_location("_series_5c", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "PC_5C_PHY.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m)
+_m._apply_extra(SERIES, _m.EXTRA)
