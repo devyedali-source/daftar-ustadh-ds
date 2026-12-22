@@ -52,7 +52,17 @@
       "On coupe une amibe en deux : le fragment nucléé régénère la partie manquante, se nourrit et se divise ; le fragment anucléé survit quelques jours puis meurt.",
       "Greffe d’un noyau de la même espèce dans une amibe énucléée : survie et division ; noyau d’une autre espèce : survie courte, pas de division.",
       "Conclusion : le noyau est indispensable à la vie et à la reproduction de la cellule."
-     ]
+     ],
+     "fig": {
+      "page": 11,
+      "rect": [
+       0.52,
+       0.3,
+       0.91,
+       0.43
+      ],
+      "caption": "Mérotomie de l’amibe : partie nucléée et partie anucléée"
+     }
     },
     {
      "h": "Expériences",
@@ -92,7 +102,45 @@
       "Seul le fragment contenant le rhizoïde (noyau) survit et régénère l’algue entière.",
       "Greffe croisée : un noyau d’A. mediterranea (chapeau lisse) placé dans A. crenulata (chapeau crénelé) donne, après régénération, un chapeau lisse.",
       "La forme du chapeau dépend de l’espèce qui a fourni le noyau."
-     ]
+     ],
+     "fig": {
+      "page": 11,
+      "rect": [
+       0.44,
+       0.49,
+       0.91,
+       0.71
+      ],
+      "caption": "Section de l’acétabulaire : le fragment nucléé régénère l’algue"
+     }
+    },
+    {
+     "h": "Document : Acetabularia mediterranea et Acetabularia crenulata",
+     "lines": [],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.47,
+       0.13,
+       0.91,
+       0.35
+      ],
+      "caption": "Acetabularia mediterranea et Acetabularia crenulata"
+     }
+    },
+    {
+     "h": "Document : Échange de noyaux entre deux espèces d’acétabulaires",
+     "lines": [],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.12,
+       0.48,
+       0.89,
+       0.795
+      ],
+      "caption": "Échange de noyaux entre deux espèces d’acétabulaires"
+     }
     },
     {
      "h": "III. Transfert de noyau (Gurdon)",
@@ -182,7 +230,45 @@
       "Caryotype : photographie ou dessin des chromosomes d’une cellule classés par paires selon la taille et la position du centromère.",
       "Homme : 46 chromosomes = 22 paires d’autosomes + 1 paire de chromosomes sexuels (XX femme, XY homme).",
       "Cellule diploïde : 2n chromosomes (paires d’homologues) ; gamète haploïde : n chromosomes."
-     ]
+     ],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.18,
+       0.156,
+       0.827,
+       0.43
+      ],
+      "caption": "Étapes de réalisation d’un caryotype"
+     }
+    },
+    {
+     "h": "Document : Caryotypes humains",
+     "lines": [],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.098,
+       0.56,
+       0.892,
+       0.784
+      ],
+      "caption": "Caryotypes humains"
+     }
+    },
+    {
+     "h": "Document : Structure d’un chromosome",
+     "lines": [],
+     "fig": {
+      "page": 16,
+      "rect": [
+       0.182,
+       0.256,
+       0.825,
+       0.549
+      ],
+      "caption": "Structure d’un chromosome"
+     }
     },
     {
      "h": "II. L’ADN, support de l’information",
@@ -190,7 +276,17 @@
       "Le vert de méthyle colore l’ADN : il est localisé dans le noyau.",
       "Transformation bactérienne (Griffith, Avery) : des pneumocoques R (non virulents) vivants + S tués deviennent S virulents ; seul l’ADN des S (pas les protéines, pas l’ARN) transmet ce caractère.",
       "L’ADN est le support de l’information génétique."
-     ]
+     ],
+     "fig": {
+      "page": 19,
+      "rect": [
+       0.098,
+       0.372,
+       0.905,
+       0.632
+      ],
+      "caption": "L’ADN, support de l’information génétique : expériences sur les bactéries"
+     }
     },
     {
      "h": "III. Structure de l’ADN",
@@ -199,14 +295,48 @@
       "Double hélice (Watson et Crick, 1953) : deux brins antiparallèles complémentaires reliés par leurs bases : A–T (2 liaisons H), G–C (3 liaisons H).",
       "Chargaff : A = T et G = C ; (A + G)/(T + C) = 1.",
       "La séquence des bases constitue le message génétique ; un gène est un segment d’ADN."
-     ]
+     ],
+     "fig": {
+      "page": 17,
+      "rect": [
+       0.104,
+       0.383,
+       0.897,
+       0.692
+      ],
+      "caption": "Structure de la molécule d’ADN"
+     }
+    },
+    {
+     "h": "Document : Les nucléotides de l’ADN",
+     "lines": [],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.098,
+       0.518,
+       0.906,
+       0.737
+      ],
+      "caption": "Les nucléotides de l’ADN"
+     }
     },
     {
      "h": "IV. Réplication de l’ADN",
      "lines": [
       "En phase S de l’interphase, l’ADN se duplique : les deux brins se séparent et chacun sert de modèle (ADN polymérase).",
       "Réplication semi-conservative (Meselson et Stahl) : chaque molécule fille contient un brin ancien et un brin nouveau."
-     ]
+     ],
+     "fig": {
+      "page": 21,
+      "rect": [
+       0.098,
+       0.537,
+       0.901,
+       0.737
+      ],
+      "caption": "Les trois modèles de réplication de l’ADN"
+     }
     },
     {
      "h": "Meselson et Stahl (azote ¹⁵N puis ¹⁴N)",
@@ -233,6 +363,34 @@
        "valide le modèle semi-conservatif"
       ]
      ]
+    },
+    {
+     "h": "Document : Expérience de Meselson et Stahl",
+     "lines": [],
+     "fig": {
+      "page": 22,
+      "rect": [
+       0.489,
+       0.109,
+       0.905,
+       0.313
+      ],
+      "caption": "Expérience de Meselson et Stahl"
+     }
+    },
+    {
+     "h": "Document : Interprétation : réplication semi-conservative",
+     "lines": [],
+     "fig": {
+      "page": 22,
+      "rect": [
+       0.102,
+       0.426,
+       0.905,
+       0.686
+      ],
+      "caption": "Interprétation : réplication semi-conservative"
+     }
     },
     {
      "h": "À retenir",
@@ -314,7 +472,17 @@
       "Le phénotype dépend des protéines (enzymes, hormones, protéines de structure).",
       "Une protéine est une chaîne d’acides aminés dont l’ordre est codé par un gène.",
       "Ex : drépanocytose : un acide aminé changé dans l’hémoglobine → globules rouges en faucille."
-     ]
+     ],
+     "fig": {
+      "page": 23,
+      "rect": [
+       0.185,
+       0.153,
+       0.823,
+       0.335
+      ],
+      "caption": "Du gène à la protéine et au phénotype"
+     }
     },
     {
      "h": "II. Les ARN",
@@ -323,7 +491,45 @@
       "ARN messager (ARNm) : copie d’un gène, porte l’information vers les ribosomes.",
       "ARN de transfert (ARNt) : porte un acide aminé et un anticodon.",
       "ARN ribosomique (ARNr) : constituant des ribosomes."
-     ]
+     ],
+     "fig": {
+      "page": 24,
+      "rect": [
+       0.112,
+       0.71,
+       0.895,
+       0.934
+      ],
+      "caption": "Comparaison ADN / ARN"
+     }
+    },
+    {
+     "h": "Document : Le ribosome",
+     "lines": [],
+     "fig": {
+      "page": 25,
+      "rect": [
+       0.191,
+       0.778,
+       0.814,
+       0.935
+      ],
+      "caption": "Le ribosome"
+     }
+    },
+    {
+     "h": "Document : L’ARN de transfert",
+     "lines": [],
+     "fig": {
+      "page": 26,
+      "rect": [
+       0.118,
+       0.668,
+       0.917,
+       0.83
+      ],
+      "caption": "L’ARN de transfert"
+     }
     },
     {
      "h": "III. Le code génétique",
@@ -332,7 +538,17 @@
       "4³ = 64 codons pour 20 acides aminés : le code est redondant (plusieurs codons pour un même acide aminé).",
       "AUG : codon initiateur (méthionine) ; UAA, UAG, UGA : codons stop (non-sens).",
       "Le code est universel (le même chez presque tous les êtres vivants) et non chevauchant."
-     ]
+     ],
+     "fig": {
+      "page": 28,
+      "rect": [
+       0.098,
+       0.063,
+       0.912,
+       0.349
+      ],
+      "caption": "Le code génétique"
+     }
     },
     {
      "h": "ADN et ARN",
@@ -447,7 +663,31 @@
       "Elle assemble des ribonucléotides complémentaires du brin transcrit (A→U, T→A, G→C, C→G).",
       "Le pré-ARNm subit une maturation : épissage (élimination des introns, assemblage des exons).",
       "L’ARNm mature sort du noyau par les pores nucléaires."
-     ]
+     ],
+     "fig": {
+      "page": 29,
+      "rect": [
+       0.149,
+       0.653,
+       0.823,
+       0.882
+      ],
+      "caption": "La transcription"
+     }
+    },
+    {
+     "h": "Document : Transcription et épissage chez les eucaryotes",
+     "lines": [],
+     "fig": {
+      "page": 31,
+      "rect": [
+       0.11,
+       0.07,
+       0.89,
+       0.26
+      ],
+      "caption": "Transcription et épissage chez les eucaryotes"
+     }
     },
     {
      "h": "II. La traduction (cytoplasme)",
@@ -456,7 +696,17 @@
       "Initiation : le ribosome s’assemble sur l’ARNm au codon AUG ; l’ARNt-méthionine s’y fixe.",
       "Élongation : un ARNt dont l’anticodon est complémentaire du codon suivant apporte son acide aminé ; une liaison peptidique se forme ; le ribosome avance d’un codon.",
       "Terminaison : au codon stop, la chaîne est libérée et le ribosome se dissocie."
-     ]
+     ],
+     "fig": {
+      "page": 31,
+      "rect": [
+       0.18,
+       0.52,
+       0.84,
+       0.73
+      ],
+      "caption": "Mécanisme de la traduction au niveau du ribosome"
+     }
     },
     {
      "h": "Deux étapes",
@@ -481,6 +731,20 @@
        "chaîne polypeptidique"
       ]
      ]
+    },
+    {
+     "h": "Document : Étapes de la traduction : initiation, élongation, terminaison",
+     "lines": [],
+     "fig": {
+      "page": 32,
+      "rect": [
+       0.12,
+       0.445,
+       0.89,
+       0.865
+      ],
+      "caption": "Étapes de la traduction : initiation, élongation, terminaison"
+     }
     },
     {
      "h": "À retenir",
@@ -562,7 +826,17 @@
       "Mutation : modification accidentelle, rare et héréditaire de la séquence des nucléotides de l’ADN.",
       "Elle crée un nouvel allèle et peut modifier la protéine (structure, forme, fonction).",
       "Agents mutagènes : rayons UV, X, radioactivité, certaines substances chimiques."
-     ]
+     ],
+     "fig": {
+      "page": 35,
+      "rect": [
+       0.255,
+       0.708,
+       0.753,
+       0.848
+      ],
+      "caption": "Agents mutagènes et erreurs de réplication"
+     }
     },
     {
      "h": "II. Types de mutations ponctuelles",
@@ -570,7 +844,17 @@
       "Substitution : un nucléotide est remplacé par un autre.",
       "Délétion : perte d’un nucléotide ; insertion (addition) : ajout d’un nucléotide : décalage du cadre de lecture.",
       "Inversion : retournement d’une séquence."
-     ]
+     ],
+     "fig": {
+      "page": 35,
+      "rect": [
+       0.129,
+       0.075,
+       0.859,
+       0.306
+      ],
+      "caption": "Types de mutations ponctuelles : substitution, délétion, addition"
+     }
     },
     {
      "h": "III. Conséquences",
@@ -580,7 +864,17 @@
       "Non-sens : apparition d’un codon stop : protéine raccourcie.",
       "Décalage du cadre : tous les acides aminés suivants changent.",
       "Les mutations des cellules germinales sont transmises à la descendance."
-     ]
+     ],
+     "fig": {
+      "page": 36,
+      "rect": [
+       0.098,
+       0.37,
+       0.912,
+       0.653
+      ],
+      "caption": "Conséquences des mutations sur la protéine"
+     }
     },
     {
      "h": "Conséquences d’une substitution",
@@ -689,7 +983,17 @@
       "Génie génétique : techniques permettant d’isoler, couper, coller, cloner et transférer des gènes.",
       "Possible car l’ADN et le code génétique sont universels.",
       "Transgénèse : introduction d’un gène étranger ; on obtient un OGM (organisme génétiquement modifié)."
-     ]
+     ],
+     "fig": {
+      "page": 38,
+      "rect": [
+       0.175,
+       0.095,
+       0.844,
+       0.328
+      ],
+      "caption": "Principe du transfert de gènes"
+     }
     },
     {
      "h": "II. Les outils",
@@ -698,7 +1002,17 @@
       "ADN ligase : soude les fragments d’ADN (consomme de l’ATP).",
       "Transcriptase inverse : fabrique un ADN complémentaire (ADNc) à partir d’un ARNm (gène sans introns).",
       "Vecteurs : plasmides (petits ADN circulaires bactériens) ou virus."
-     ]
+     ],
+     "fig": {
+      "page": 42,
+      "rect": [
+       0.166,
+       0.181,
+       0.841,
+       0.421
+      ],
+      "caption": "Enzymes de restriction et plasmide"
+     }
     },
     {
      "h": "Outils",
@@ -737,14 +1051,48 @@
       "2) Couper le plasmide par la même enzyme et y insérer le gène avec la ligase : plasmide recombiné.",
       "3) Introduire le plasmide dans la bactérie (transformation).",
       "4) Sélectionner les bactéries transformées (gène de résistance à un antibiotique) et les cultiver : elles produisent la protéine."
-     ]
+     ],
+     "fig": {
+      "page": 43,
+      "rect": [
+       0.301,
+       0.549,
+       0.707,
+       0.844
+      ],
+      "caption": "Étapes de fabrication d’une bactérie transgénique"
+     }
+    },
+    {
+     "h": "Document : Clonage du gène et sélection des bactéries transformées",
+     "lines": [],
+     "fig": {
+      "page": 44,
+      "rect": [
+       0.108,
+       0.526,
+       0.9,
+       0.873
+      ],
+      "caption": "Clonage du gène et sélection des bactéries transformées"
+     }
     },
     {
      "h": "IV. Applications et risques",
      "lines": [
       "Médicaments (insuline, hormone de croissance, vaccins), plantes résistantes (maïs Bt), thérapie génique.",
       "Risques : dissémination de gènes, effets sur la santé et l’environnement : nécessité d’une réglementation."
-     ]
+     ],
+     "fig": {
+      "page": 48,
+      "rect": [
+       0.098,
+       0.342,
+       0.895,
+       0.603
+      ],
+      "caption": "Production de l’insuline humaine par génie génétique"
+     }
     },
     {
      "h": "À retenir",
@@ -827,7 +1175,17 @@
       "Anaphase : les centromères se clivent ; les chromatides sœurs migrent vers les pôles opposés.",
       "Télophase : décondensation, réapparition des noyaux, disparition du fuseau, division du cytoplasme (cytodiérèse).",
       "Cellule animale : étranglement ; cellule végétale : formation d’une paroi (phragmoplaste)."
-     ]
+     ],
+     "fig": {
+      "page": 52,
+      "rect": [
+       0.098,
+       0.258,
+       0.889,
+       0.717
+      ],
+      "caption": "Phases de la mitose : cellule animale et cellule végétale"
+     }
     },
     {
      "h": "Phases de la mitose",
@@ -861,7 +1219,17 @@
       "Cycle = interphase + mitose.",
       "Interphase : G1 (croissance), S (réplication de l’ADN), G2 (préparation de la division).",
       "Quantité d’ADN : q en G1 → 2q après S → q dans chaque cellule fille."
-     ]
+     ],
+     "fig": {
+      "page": 54,
+      "rect": [
+       0.098,
+       0.155,
+       0.903,
+       0.585
+      ],
+      "caption": "Quantité d’ADN par noyau au cours du cycle cellulaire"
+     }
     },
     {
      "h": "III. Rôle",
@@ -951,7 +1319,17 @@
       "Deux divisions successives précédées d’une seule réplication : une cellule 2n → quatre cellules n.",
       "Division I (réductionnelle) : prophase I : appariement des homologues en bivalents (tétrades), chiasmas ; métaphase I : bivalents de part et d’autre de la plaque équatoriale ; anaphase I : séparation des homologues ; télophase I : deux cellules à n chromosomes à deux chromatides.",
       "Division II (équationnelle) : comme une mitose : séparation des chromatides : quatre cellules à n chromosomes à une chromatide."
-     ]
+     ],
+     "fig": {
+      "page": 56,
+      "rect": [
+       0.098,
+       0.4,
+       0.901,
+       0.745
+      ],
+      "caption": "Les étapes de la méiose"
+     }
     },
     {
      "h": "Méiose I et II",
@@ -985,12 +1363,64 @@
      ]
     },
     {
+     "h": "Document : Principe de la méiose : division réductionnelle puis équationnelle",
+     "lines": [],
+     "fig": {
+      "page": 55,
+      "rect": [
+       0.101,
+       0.557,
+       0.907,
+       0.81
+      ],
+      "caption": "Principe de la méiose : division réductionnelle puis équationnelle"
+     }
+    },
+    {
+     "h": "Document : Quantité d’ADN et nombre de chromosomes au cours de la méiose",
+     "lines": [],
+     "fig": {
+      "page": 58,
+      "rect": [
+       0.098,
+       0.291,
+       0.9,
+       0.552
+      ],
+      "caption": "Quantité d’ADN et nombre de chromosomes au cours de la méiose"
+     }
+    },
+    {
      "h": "II. Le brassage génétique",
      "lines": [
       "Brassage interchromosomique (anaphase I) : répartition au hasard des chromosomes homologues : 2ⁿ combinaisons (2²³ chez l’Homme).",
       "Brassage intrachromosomique (prophase I) : crossing-over au niveau des chiasmas : échange de portions de chromatides entre homologues.",
       "Résultat : gamètes génétiquement différents."
-     ]
+     ],
+     "fig": {
+      "page": 59,
+      "rect": [
+       0.104,
+       0.466,
+       0.89,
+       0.638
+      ],
+      "caption": "Brassage intrachromosomique : crossing-over"
+     }
+    },
+    {
+     "h": "Document : Brassage interchromosomique : deux dispositions possibles en métaphase I",
+     "lines": [],
+     "fig": {
+      "page": 60,
+      "rect": [
+       0.107,
+       0.494,
+       0.9,
+       0.72
+      ],
+      "caption": "Brassage interchromosomique : deux dispositions possibles en métaphase I"
+     }
     },
     {
      "h": "III. Comparaison mitose / méiose",
@@ -1081,7 +1511,31 @@
       "Pénétration d’un seul spermatozoïde (cône de fécondation).",
       "Activation de l’ovule : formation de la membrane de fécondation qui empêche la polyspermie.",
       "Caryogamie : fusion des pronucléi mâle et femelle → cellule-œuf (zygote)."
-     ]
+     ],
+     "fig": {
+      "page": 62,
+      "rect": [
+       0.134,
+       0.619,
+       0.873,
+       0.91
+      ],
+      "caption": "Étapes de la fécondation chez l’oursin"
+     }
+    },
+    {
+     "h": "Document : Fécondation chez l’oursin : de la rencontre des gamètes à la caryogamie",
+     "lines": [],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.137,
+       0.063,
+       0.871,
+       0.343
+      ],
+      "caption": "Fécondation chez l’oursin : de la rencontre des gamètes à la caryogamie"
+     }
     },
     {
      "h": "II. Conséquences",
@@ -1089,7 +1543,17 @@
       "Rétablissement de la diploïdie : n + n = 2n (n chromosomes paternels, n maternels).",
       "Détermination du sexe : spermatozoïde X → XX (fille) ; spermatozoïde Y → XY (garçon).",
       "Brassage : union au hasard des gamètes ⇒ œuf unique."
-     ]
+     ],
+     "fig": {
+      "page": 67,
+      "rect": [
+       0.1,
+       0.135,
+       0.905,
+       0.421
+      ],
+      "caption": "Quantité d’ADN de l’ovocyte I au zygote"
+     }
     },
     {
      "h": "À retenir",
@@ -1178,7 +1642,17 @@
       "Cycle diplophasique : l’individu est diploïde, seuls les gamètes sont haploïdes ; méiose juste avant la fécondation (Homme, animaux, Fucus).",
       "Cycle haplophasique : l’individu est haploïde, seul le zygote est diploïde ; méiose juste après la fécondation (Spirogyre, conjugaison).",
       "Cycle haplo-diplophasique : alternance d’un sporophyte (2n) et d’un gamétophyte (n) (fougère, mousses, plantes à fleurs)."
-     ]
+     ],
+     "fig": {
+      "page": 68,
+      "rect": [
+       0.22,
+       0.224,
+       0.788,
+       0.46
+      ],
+      "caption": "Cycle de développement du fucus"
+     }
     },
     {
      "h": "Trois cycles",
@@ -1207,10 +1681,76 @@
      ]
     },
     {
+     "h": "Document : Cycle de développement d’une fougère (polypode)",
+     "lines": [],
+     "fig": {
+      "page": 68,
+      "rect": [
+       0.23,
+       0.713,
+       0.777,
+       0.915
+      ],
+      "caption": "Cycle de développement d’une fougère (polypode)"
+     }
+    },
+    {
+     "h": "Document : Cycle de développement de la spirogyre",
+     "lines": [],
+     "fig": {
+      "page": 69,
+      "rect": [
+       0.098,
+       0.497,
+       0.898,
+       0.723
+      ],
+      "caption": "Cycle de développement de la spirogyre"
+     }
+    },
+    {
      "h": "III. Représentation",
      "lines": [
       "On dessine un cycle avec deux arcs : haplophase (n) et diplophase (2n), séparés par la fécondation et la méiose."
-     ]
+     ],
+     "fig": {
+      "page": 70,
+      "rect": [
+       0.214,
+       0.203,
+       0.793,
+       0.416
+      ],
+      "caption": "Cycle diplophasique"
+     }
+    },
+    {
+     "h": "Document : Cycle haplophasique",
+     "lines": [],
+     "fig": {
+      "page": 70,
+      "rect": [
+       0.264,
+       0.586,
+       0.743,
+       0.745
+      ],
+      "caption": "Cycle haplophasique"
+     }
+    },
+    {
+     "h": "Document : Cycle haplo-diplophasique",
+     "lines": [],
+     "fig": {
+      "page": 71,
+      "rect": [
+       0.115,
+       0.075,
+       0.892,
+       0.235
+      ],
+      "caption": "Cycle haplo-diplophasique"
+     }
     },
     {
      "h": "À retenir",
@@ -1264,7 +1804,17 @@
      "k": "book",
      "src": "p. 72, ex. 2",
      "q": "On cultive des cellules somatiques et on mesure la quantité d’ADN par cellule ; à un temps t, on ajoute de la colchicine. Que représentent la phase où la quantité d’ADN double, et celle où elle est divisée par deux ? Quelle est l’action de la colchicine ?",
-     "a": "Le doublement correspond à la réplication (phase S) ; la division par deux à la mitose (anaphase-télophase). La colchicine empêche la formation du fuseau : les chromosomes ne se séparent pas, la quantité d’ADN reste doublée (et peut doubler encore au cycle suivant, polyploïdie)."
+     "a": "Le doublement correspond à la réplication (phase S) ; la division par deux à la mitose (anaphase-télophase). La colchicine empêche la formation du fuseau : les chromosomes ne se séparent pas, la quantité d’ADN reste doublée (et peut doubler encore au cycle suivant, polyploïdie).",
+     "fig": {
+      "page": 72,
+      "rect": [
+       0.09,
+       0.32,
+       0.9,
+       0.5
+      ],
+      "caption": "Quantité d’ADN par cellule en fonction du temps (colchicine ajoutée)"
+     }
     },
     {
      "k": "extra",
@@ -1277,6 +1827,30 @@
      "src": "",
      "q": "Expliquer comment la méiose et la fécondation assurent à la fois la stabilité du caryotype et la diversité des individus.",
      "a": "La méiose divise par deux le nombre de chromosomes (gamètes à n) et la fécondation le rétablit (cellule-œuf à 2n) : le caryotype est stable. Le brassage inter- et intrachromosomique de la méiose et la rencontre au hasard des gamètes créent des combinaisons d’allèles nouvelles."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Le brin transcrit d’un fragment de gène a la séquence : 3’ TAC GGA TTC ACA CGA ATT 5’.\n1) Écrire la séquence de l’ARNm correspondant.\n2) À l’aide du code génétique, écrire la séquence des acides aminés.\n3) Une mutation remplace le 2e nucléotide du 4e triplet (C) par un T. Quelle est la conséquence ?",
+     "a": "1) ARNm (complémentaire du brin transcrit, U à la place de T) : 5’ AUG CCU AAG UGU GCU UAA 3’.\n2) AUG : Met ; CCU : Pro ; AAG : Lys ; UGU : Cys ; GCU : Ala ; UAA : codon stop. Peptide : Met – Pro – Lys – Cys – Ala.\n3) Le triplet ACA devient ATA ; le codon UGU devient UAU (Tyr) : la cystéine est remplacée par la tyrosine (mutation faux-sens). La protéine a un acide aminé différent, ce qui peut modifier sa forme et son activité."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Chez une espèce, 2n = 8.\n1) Combien de types de gamètes différents un individu peut-il produire par le seul brassage interchromosomique ?\n2) Même question chez l’homme (2n = 46).\n3) Pourquoi le nombre réel de gamètes différents est-il encore plus grand ?",
+     "a": "1) n = 4 paires : 2⁴ = 16 types de gamètes.\n2) n = 23 : 2²³ = 8 388 608 types de gamètes (plus de 8 millions).\n3) Le brassage intrachromosomique (crossing-over en prophase I) échange des segments entre chromatides homologues : il crée de nouvelles combinaisons d’allèles sur un même chromosome. Puis la fécondation associe au hasard deux gamètes."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Dans une cellule dont 2n = 6, la quantité d’ADN est Q = 6 pg en G1.\nPréciser la quantité d’ADN et le nombre de chromosomes (et de chromatides par chromosome) : a) en G2 ; b) en métaphase de mitose ; c) dans chaque cellule fille de mitose ; d) en métaphase I de méiose ; e) à la fin de la division I ; f) dans chaque gamète.",
+     "a": "a) G2 : 12 pg ; 6 chromosomes à 2 chromatides.\nb) Métaphase de mitose : 12 pg ; 6 chromosomes à 2 chromatides.\nc) Cellule fille de mitose : 6 pg ; 6 chromosomes à 1 chromatide.\nd) Métaphase I : 12 pg ; 6 chromosomes à 2 chromatides (3 paires de bivalents).\ne) Fin de division I : 6 pg ; 3 chromosomes à 2 chromatides (cellule haploïde).\nf) Gamète : 3 pg ; 3 chromosomes à 1 chromatide."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Chez une algue, la méiose a lieu juste après la formation du zygote ; toutes les autres cellules sont haploïdes. Chez les mammifères, la méiose a lieu lors de la formation des gamètes.\n1) Nommer le type de cycle de chacun.\n2) Représenter chaque cycle par un schéma simple (phase haploïde et phase diploïde).\n3) Quel est le cycle de la fougère ? Justifier.",
+     "a": "1) Algue : cycle haplophasique (le zygote est la seule cellule diploïde). Mammifères : cycle diplophasique (seuls les gamètes sont haploïdes).\n2) Haplophasique : individu (n) → gamètes (n) → fécondation → zygote (2n) → méiose → spores (n) → individu (n). Diplophasique : individu (2n) → méiose → gamètes (n) → fécondation → zygote (2n) → individu (2n).\n3) Haplo-diplophasique : la plante feuillée (sporophyte, 2n) produit des spores par méiose ; la spore donne un prothalle (gamétophyte, n) qui produit les gamètes ; le zygote redonne un sporophyte. Les deux phases sont développées."
     },
     {
      "k": "int",
@@ -1344,14 +1918,34 @@
       "Sarcomère : unité contractile comprise entre deux stries Z.",
       "Myofilaments épais : myosine (bande A) ; myofilaments fins : actine (fixés aux stries Z).",
       "Bande I : actine seule ; zone H : myosine seule ; reste de la bande A : actine + myosine."
-     ]
+     ],
+     "fig": {
+      "page": 85,
+      "rect": [
+       0.098,
+       0.074,
+       0.913,
+       0.239
+      ],
+      "caption": "Structure du sarcomère : bandes A et I, strie Z, zone H"
+     }
     },
     {
      "h": "III. Réticulum et tubules T",
      "lines": [
       "Le sarcolemme s’enfonce en tubules transverses (T) au contact du réticulum sarcoplasmique (riche en Ca²⁺) : triades.",
       "Fibre cardiaque : striée, un seul noyau central, cellules reliées par des disques intercalaires."
-     ]
+     ],
+     "fig": {
+      "page": 85,
+      "rect": [
+       0.098,
+       0.34,
+       0.902,
+       0.601
+      ],
+      "caption": "Ultrastructure d’une fibre musculaire : myofibrilles, réticulum et tubules T"
+     }
     },
     {
      "h": "Comparaison",
@@ -1464,7 +2058,17 @@
      "lines": [
       "Glucose (C₆) → 2 acides pyruviques (C₃).",
       "Produit 2 ATP et 2 NADH,H⁺ ; ne nécessite pas d’O₂."
-     ]
+     ],
+     "fig": {
+      "page": 88,
+      "rect": [
+       0.6,
+       0.06,
+       0.91,
+       0.15
+      ],
+      "caption": "Bilan de la glycolyse"
+     }
     },
     {
      "h": "II. La respiration (mitochondrie)",
@@ -1473,7 +2077,17 @@
       "Décarboxylation oxydative : pyruvate → acétyl-CoA (C₂) + CO₂.",
       "Cycle de Krebs (matrice) : l’acétyl-CoA est complètement oxydé : CO₂, transporteurs réduits (NADH,H⁺, FADH₂), 1 ATP par tour.",
       "Chaîne respiratoire (crêtes de la membrane interne) : les transporteurs sont réoxydés ; O₂ accepteur final → H₂O ; synthèse d’ATP (phosphorylation oxydative)."
-     ]
+     ],
+     "fig": {
+      "page": 93,
+      "rect": [
+       0.146,
+       0.069,
+       0.861,
+       0.263
+      ],
+      "caption": "Structure de la mitochondrie"
+     }
     },
     {
      "h": "Étapes de la respiration",
@@ -1500,6 +2114,34 @@
        "H₂O, environ 36 ATP"
       ]
      ]
+    },
+    {
+     "h": "Document : Cycle de Krebs : bilan",
+     "lines": [],
+     "fig": {
+      "page": 92,
+      "rect": [
+       0.1,
+       0.42,
+       0.92,
+       0.55
+      ],
+      "caption": "Cycle de Krebs : bilan"
+     }
+    },
+    {
+     "h": "Document : Chaîne respiratoire : bilan",
+     "lines": [],
+     "fig": {
+      "page": 92,
+      "rect": [
+       0.092,
+       0.743,
+       0.902,
+       0.886
+      ],
+      "caption": "Chaîne respiratoire : bilan"
+     }
     },
     {
      "h": "III. Bilan",
@@ -1597,7 +2239,45 @@
       "Lactique (bactéries du lait, muscle en effort intense) : pyruvate → acide lactique ; C₆H₁₂O₆ → 2 CH₃–CHOH–COOH.",
       "Alcoolique (levures) : pyruvate → éthanal + CO₂ → éthanol ; C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂.",
       "Mise en évidence de l’éthanol : bichromate de potassium (orange → vert) ; CO₂ : eau de chaux troublée."
-     ]
+     ],
+     "fig": {
+      "page": 95,
+      "rect": [
+       0.516,
+       0.131,
+       0.908,
+       0.342
+      ],
+      "caption": "Mise en évidence de la fermentation alcoolique"
+     }
+    },
+    {
+     "h": "Document : Fermentation lactique",
+     "lines": [],
+     "fig": {
+      "page": 91,
+      "rect": [
+       0.108,
+       0.548,
+       0.9,
+       0.774
+      ],
+      "caption": "Fermentation lactique"
+     }
+    },
+    {
+     "h": "Document : Bilan de la fermentation alcoolique",
+     "lines": [],
+     "fig": {
+      "page": 96,
+      "rect": [
+       0.574,
+       0.448,
+       0.909,
+       0.65
+      ],
+      "caption": "Bilan de la fermentation alcoolique"
+     }
     },
     {
      "h": "III. Comparaison avec la respiration",
@@ -1761,7 +2441,31 @@
       "L’hydrolyse de l’ATP provoque le pivotement des têtes : les filaments d’actine glissent vers le centre du sarcomère.",
       "Un nouvel ATP détache la myosine ; le cycle recommence tant que le Ca²⁺ est présent.",
       "Relâchement : le Ca²⁺ est repompé dans le réticulum (transport actif)."
-     ]
+     ],
+     "fig": {
+      "page": 110,
+      "rect": [
+       0.117,
+       0.126,
+       0.89,
+       0.36
+      ],
+      "caption": "Rôle de la tropomyosine et du Ca²⁺ dans la contraction"
+     }
+    },
+    {
+     "h": "Document : Contraction de myofibrilles selon la présence d’ATP et de Ca²⁺",
+     "lines": [],
+     "fig": {
+      "page": 107,
+      "rect": [
+       0.122,
+       0.451,
+       0.88,
+       0.718
+      ],
+      "caption": "Contraction de myofibrilles selon la présence d’ATP et de Ca²⁺"
+     }
     },
     {
      "h": "À retenir",
@@ -1842,7 +2546,17 @@
       "Chaleur initiale : libérée pendant la secousse (fraction de seconde), de grande amplitude ; chaleur de contraction, de maintien et de relâchement ; due à des réactions anaérobies (hydrolyse de l’ATP et de la phosphocréatine).",
       "Chaleur retardée : plus faible mais durable (plusieurs minutes) après la secousse ; due à des réactions surtout aérobies (respiration) qui régénèrent les réserves.",
       "En absence d’O₂, la chaleur retardée diminue fortement."
-     ]
+     ],
+     "fig": {
+      "page": 104,
+      "rect": [
+       0.098,
+       0.173,
+       0.909,
+       0.387
+      ],
+      "caption": "Chaleur initiale et chaleur retardée"
+     }
     },
     {
      "h": "Deux types de chaleur",
@@ -1925,7 +2639,17 @@
      "k": "book",
      "src": "p. 108, ex. 5",
      "q": "On cultive de la levure dans un liquide sucré, flacon A ouvert, flacon B fermé ; on compte les cellules. Quel flacon donne la plus forte multiplication ? Pourquoi ?",
-     "a": "Le flacon ouvert A (dioxygène disponible) : la levure respire et tire beaucoup plus d’énergie du glucose, elle se multiplie davantage. Dans B, l’O₂ s’épuise, la levure fermente et se multiplie peu."
+     "a": "Le flacon ouvert A (dioxygène disponible) : la levure respire et tire beaucoup plus d’énergie du glucose, elle se multiplie davantage. Dans B, l’O₂ s’épuise, la levure fermente et se multiplie peu.",
+     "fig": {
+      "page": 108,
+      "rect": [
+       0.565,
+       0.41,
+       0.91,
+       0.615
+      ],
+      "caption": "Nombre de levures dans les flacons A (ouvert) et B (fermé)"
+     }
     },
     {
      "k": "extra",
@@ -1938,6 +2662,30 @@
      "src": "",
      "q": "Distinguer chaleur initiale et chaleur retardée lors de la contraction musculaire.",
      "a": "La chaleur initiale est dégagée pendant la contraction (hydrolyse de l’ATP, réactions anaérobies rapides) ; la chaleur retardée apparaît après, pendant la récupération, et nécessite du dioxygène (respiration qui reconstitue les réserves)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "1) Combien de molécules d’ATP sont produites par la dégradation d’une molécule de glucose : a) par respiration ; b) par fermentation ?\n2) Calculer combien de fois plus de glucose une levure doit consommer en anaérobiose pour produire la même quantité d’ATP.\n3) Pourquoi le rendement de la fermentation est-il faible ?",
+     "a": "1) a) 38 ATP (2 par la glycolyse + 2 par le cycle de Krebs + 34 par la chaîne respiratoire). b) 2 ATP (glycolyse seulement).\n2) 38 ÷ 2 = 19 fois plus de glucose.\n3) La dégradation est incomplète : il reste beaucoup d’énergie dans les produits (éthanol ou acide lactique), alors que la respiration oxyde complètement le glucose en CO₂ et H₂O."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On mesure dans un muscle de grenouille isolé la quantité d’ATP et de phosphocréatine avant et après une série de contractions : 1) muscle normal : ATP inchangé, phosphocréatine diminuée ; 2) muscle traité par un poison qui bloque l’enzyme utilisant la phosphocréatine : ATP diminué, phosphocréatine inchangée.\nInterpréter ces résultats.",
+     "a": "1) Pendant la contraction, l’ATP est hydrolysé, mais il est aussitôt régénéré à partir de la phosphocréatine : phosphocréatine + ADP → créatine + ATP. Le taux d’ATP reste donc constant, la phosphocréatine baisse.\n2) Si cette régénération est bloquée, l’ATP consommé n’est plus remplacé : son taux diminue. L’ATP est donc la source directe d’énergie de la contraction, la phosphocréatine une réserve qui régénère rapidement l’ATP."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une fibre musculaire est perméabilisée et placée dans des milieux différents : a) ATP sans Ca²⁺ : relâchée ; b) ATP + Ca²⁺ : contraction ; c) Ca²⁺ sans ATP : contracture permanente (rigidité).\n1) Quel est le rôle du Ca²⁺ ?\n2) Quels sont les deux rôles de l’ATP ?\n3) D’où vient le Ca²⁺ dans une fibre au repos et en activité ?",
+     "a": "1) Le Ca²⁺ se fixe sur la troponine ; la tropomyosine se déplace et démasque les sites de fixation de l’actine : les têtes de myosine peuvent s’y fixer (déclenchement de la contraction).\n2) L’hydrolyse de l’ATP fournit l’énergie du pivotement des têtes de myosine (glissement des filaments) ; la fixation d’un nouvel ATP détache la tête de myosine de l’actine : sans ATP, les ponts restent fixés (rigidité, comme la rigidité cadavérique).\n3) Au repos, le Ca²⁺ est stocké dans le réticulum sarcoplasmique ; l’arrivée du potentiel d’action par les tubules T le libère dans le hyaloplasme."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un muscle fournit un travail mécanique de 30 J et dégage en même temps 70 J de chaleur.\n1) Calculer l’énergie totale dépensée et le rendement du muscle.\n2) Pourquoi a-t-on chaud pendant l’effort ?\n3) Quelle chaleur apparaît après la fin de la contraction et à quoi correspond-elle ?",
+     "a": "1) Énergie dépensée = 30 + 70 = 100 J ; rendement = 30 ÷ 100 = 30 %.\n2) La plus grande partie de l’énergie (70 %) est perdue sous forme de chaleur : la température du corps s’élève, et la transpiration permet d’éliminer cette chaleur.\n3) La chaleur retardée, plus durable : elle correspond aux réactions de régénération de l’ATP et de la phosphocréatine (respiration, fermentation) après la contraction ; la chaleur initiale accompagne la contraction et le relâchement."
     },
     {
      "k": "int",
@@ -2006,7 +2754,17 @@
       "La chaleur interne (désintégration d’éléments radioactifs) crée des courants de convection dans le manteau.",
       "Courants ascendants sous les dorsales, descendants au niveau des zones de subduction.",
       "La direction des plaques dépend du sens des courants ; leur vitesse, de l’intensité des courants."
-     ]
+     ],
+     "fig": {
+      "page": 116,
+      "rect": [
+       0.273,
+       0.354,
+       0.734,
+       0.608
+      ],
+      "caption": "Courants de convection dans le manteau"
+     }
     },
     {
      "h": "III. Les frontières de plaques",
@@ -2015,7 +2773,17 @@
       "Convergentes : les plaques se rapprochent : subduction, obduction, collision (destruction ou épaississement de lithosphère).",
       "Transformantes (coulissantes) : les plaques glissent l’une contre l’autre (faille de San Andreas).",
       "Séismes et volcans jalonnent ces frontières."
-     ]
+     ],
+     "fig": {
+      "page": 117,
+      "rect": [
+       0.09,
+       0.393,
+       0.891,
+       0.94
+      ],
+      "caption": "Les frontières de plaques"
+     }
     },
     {
      "h": "Types de frontières",
@@ -2124,7 +2892,17 @@
       "Reliefs sous-marins de dizaines de milliers de km ; sommet à 2,5–3 km de profondeur, environ 2 km au-dessus des fonds océaniques.",
       "Au centre : un fossé d’effondrement (rift) limité par des failles normales : signe d’une distension.",
       "Exemples : dorsale médio-atlantique, dorsale de l’océan Indien."
-     ]
+     ],
+     "fig": {
+      "page": 119,
+      "rect": [
+       0.098,
+       0.161,
+       0.895,
+       0.46
+      ],
+      "caption": "Dorsale océanique et ouverture d’un océan"
+     }
     },
     {
      "h": "II. Activité des dorsales",
@@ -2224,14 +3002,34 @@
       "Une plaque océanique, dense (d ≈ 3,2), plonge sous une autre plaque (continentale d ≈ 2,7, ou océanique) au niveau d’une fosse océanique.",
       "Séismes de plus en plus profonds le long du plan de plongée (plan de Bénioff).",
       "Fusion partielle en profondeur → magma → volcans explosifs (cordillère des Andes, arcs insulaires du Japon)."
-     ]
+     ],
+     "fig": {
+      "page": 121,
+      "rect": [
+       0.098,
+       0.078,
+       0.907,
+       0.351
+      ],
+      "caption": "Subduction"
+     }
     },
     {
      "h": "II. Obduction",
      "lines": [
       "Inverse de la subduction : un fragment de lithosphère océanique chevauche une croûte continentale.",
       "Il en reste des ophiolites, témoins d’anciens océans (Oman, Nouvelle-Calédonie)."
-     ]
+     ],
+     "fig": {
+      "page": 122,
+      "rect": [
+       0.113,
+       0.212,
+       0.909,
+       0.461
+      ],
+      "caption": "Obduction"
+     }
     },
     {
      "h": "III. Collision",
@@ -2239,7 +3037,17 @@
       "Après la fermeture d’un océan, deux continents de faible densité s’affrontent sans subduction.",
       "Ex : plaque indienne contre plaque eurasienne → Himalaya (fermeture de la Téthys).",
       "Indices : plis, failles inverses, chevauchements, charriages, épaississement de la croûte, suture ophiolitique, métamorphisme, granites, séismes violents."
-     ]
+     ],
+     "fig": {
+      "page": 123,
+      "rect": [
+       0.113,
+       0.374,
+       0.909,
+       0.723
+      ],
+      "caption": "Collision : formation d’une chaîne de montagnes"
+     }
     },
     {
      "h": "Trois types de convergence",
@@ -2355,7 +3163,17 @@
       "Anticlinal : pli en voûte ; les couches les plus anciennes au cœur.",
       "Synclinal : pli en creux ; les couches les plus récentes au cœur.",
       "Charnière (zone de courbure maximale), flancs, plan axial, axe du pli ; longueur d’onde et amplitude."
-     ]
+     ],
+     "fig": {
+      "page": 124,
+      "rect": [
+       0.098,
+       0.633,
+       0.9,
+       0.91
+      ],
+      "caption": "Éléments d’un pli"
+     }
     },
     {
      "h": "III. Types de plis",
@@ -2365,7 +3183,17 @@
       "Pli déversé : plan axial incliné, flancs pendant dans le même sens.",
       "Pli couché : plan axial presque horizontal ; flanc inverse étiré.",
       "Pli-faille : le flanc inverse se rompt."
-     ]
+     ],
+     "fig": {
+      "page": 126,
+      "rect": [
+       0.13,
+       0.155,
+       0.909,
+       0.456
+      ],
+      "caption": "Types de plis"
+     }
     },
     {
      "h": "Types de plis",
@@ -2479,7 +3307,17 @@
       "Faille : déformation cassante ; cassure le long de laquelle deux compartiments se sont déplacés (diaclase : cassure sans déplacement).",
       "Elle se forme surtout dans les parties superficielles de la croûte.",
       "Éléments : plan de faille (miroir de faille), toit (compartiment au-dessus du plan), mur (au-dessous), rejet (déplacement)."
-     ]
+     ],
+     "fig": {
+      "page": 127,
+      "rect": [
+       0.102,
+       0.64,
+       0.905,
+       0.853
+      ],
+      "caption": "Éléments d’une faille"
+     }
     },
     {
      "h": "II. Types de failles",
@@ -2487,7 +3325,17 @@
       "Faille normale : distension ; le toit descend par rapport au mur ; allongement ; fossés d’effondrement (grabens) et horsts (rift africain, dorsales).",
       "Faille inverse : compression ; le toit monte et chevauche le mur ; raccourcissement ; chevauchements des chaînes de montagnes.",
       "Décrochement : déplacement horizontal des compartiments (failles transformantes)."
-     ]
+     ],
+     "fig": {
+      "page": 128,
+      "rect": [
+       0.098,
+       0.734,
+       0.902,
+       0.888
+      ],
+      "caption": "Faille normale, faille inverse et faille coulissante"
+     }
     },
     {
      "h": "Types de failles",
@@ -2579,6 +3427,30 @@
      "src": "",
      "q": "Un pli dont les couches les plus anciennes sont au cœur est-il un anticlinal ou un synclinal ? Quelle contrainte l’a formé ?",
      "a": "Un anticlinal ; il résulte d’une compression (raccourcissement) de roches au comportement souple."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une faille a un rejet vertical de 120 m. Elle s’est formée en 400 000 ans.\n1) Calculer la vitesse moyenne du déplacement en mm par an.\n2) Le compartiment soulevé est celui situé au-dessus du plan de faille (toit). De quel type de faille s’agit-il ? Quelle contrainte l’a formée ?",
+     "a": "1) 120 m = 120 000 mm ; 120 000 ÷ 400 000 = 0,3 mm par an.\n2) Le toit monte par rapport au mur : c’est une faille inverse, formée par une contrainte de compression (raccourcissement de la croûte), comme dans les zones de convergence."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On observe sur une coupe géologique une succession de couches A (la plus ancienne) à D (la plus récente) déformées en une série d’ondulations. Au cœur du bombement on trouve A, au cœur du creux on trouve D.\n1) Nommer le bombement et le creux.\n2) Quelle contrainte a formé ces plis ? Dans quel contexte de plaques ?\n3) Comment distinguer un pli droit d’un pli déjeté ?",
+     "a": "1) Bombement à cœur de couches anciennes : anticlinal ; creux à cœur de couches récentes : synclinal.\n2) Une compression horizontale ; on les rencontre dans les chaînes de montagnes formées par subduction ou collision (convergence).\n3) Dans un pli droit, le plan axial est vertical et les deux flancs sont symétriques ; dans un pli déjeté, le plan axial est incliné et les flancs ont des pendages différents."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "La lithosphère océanique de l’océan Pacifique plonge sous l’Amérique du Sud. On relève des foyers de séismes à 30 km, 150 km et 400 km de profondeur, de plus en plus loin de la fosse vers l’est.\n1) Comment s’appelle cette répartition des foyers ?\n2) Que montre-t-elle ?\n3) Quels types de volcanisme et de relief observe-t-on au-dessus ?",
+     "a": "1) Le plan de Wadati-Benioff (plan incliné de foyers sismiques).\n2) Qu’une plaque lithosphérique rigide plonge obliquement dans le manteau : c’est la subduction de la plaque Nazca sous la plaque sud-américaine.\n3) Un volcanisme explosif (andésitique) et une chaîne de montagnes (cordillère des Andes) le long de la fosse océanique."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Au niveau d’une dorsale, on mesure l’âge des basaltes : à 0 km de l’axe : 0 an ; à 50 km : 2,5 millions d’années ; à 100 km : 5 millions d’années (de chaque côté de la dorsale).\n1) Calculer la vitesse d’expansion de chaque côté en cm/an, puis la vitesse totale d’écartement.\n2) Pourquoi les roches les plus jeunes sont-elles au niveau de l’axe ?",
+     "a": "1) 100 km = 10 000 000 cm en 5 000 000 ans : 2 cm/an de chaque côté ; écartement total = 4 cm/an.\n2) Le magma remonte et se solidifie au niveau de l’axe de la dorsale : il forme une nouvelle lithosphère océanique qui s’écarte ensuite de part et d’autre (divergence) ; plus on s’éloigne de l’axe, plus le plancher est ancien."
     },
     {
      "k": "int",

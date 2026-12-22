@@ -549,3 +549,117 @@ BOARDS = {'Unité I : Localisation de l’information génétique': [{'h': 'Situ
                                                          {'h': 'Application 3',
                                                           'lines': ['Quel type de faille trouve-t-on dans les chaînes de montagnes de collision ? Pourquoi ?',
                                                                     'Solution : des failles inverses (chevauchements), car la collision provoque une compression.']}]}
+
+
+def _F(t, h, page, rect, caption):
+    """يضع رسم الكتاب في القسم الذي يشرحه (القسم الذي يبدأ عنوانه بـ h)؛ رسم ثانٍ للقسم نفسه يوضع في قسم «Document» بعده."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    secs = BOARDS[ks[0]]
+    i = [j for j, s in enumerate(secs) if s["h"].startswith(h)][0]
+    f = {"page": page, "rect": list(rect), "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and secs[j]["h"].startswith(("Document", "وثيقة")):
+        j += 1
+    ar = any("؀" <= c <= "ۿ" for c in ks[0])
+    secs.insert(j, {"h": ("وثيقة : " if ar else "Document : ") + caption, "lines": [], "fig": f})
+
+
+def _R(t, old, new):
+    """تصحيح نص في سطور درس (بالرجوع إلى صفحة الكتاب)."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    n = 0
+    for s in BOARDS[ks[0]]:
+        for i, l in enumerate(s.get("lines", [])):
+            if old in l:
+                s["lines"][i] = l.replace(old, new)
+                n += 1
+    assert n, (t, old)
+
+_T = "Localisation de l’information"
+_F(_T, "I.", 11, (0.52, 0.30, 0.91, 0.43), "Mérotomie de l’amibe : partie nucléée et partie anucléée")
+_F(_T, "II.", 11, (0.44, 0.49, 0.91, 0.71), "Section de l’acétabulaire : le fragment nucléé régénère l’algue")
+_F(_T, "II.", 12, (0.47, 0.13, 0.91, 0.35), "Acetabularia mediterranea et Acetabularia crenulata")
+_F(_T, "II.", 12, (0.12, 0.48, 0.89, 0.795), "Échange de noyaux entre deux espèces d’acétabulaires")
+_T = "Chromosomes, caryotype et ADN"
+_F(_T, "I.", 14, (0.180, 0.156, 0.827, 0.430), "Étapes de réalisation d’un caryotype")
+_F(_T, "I.", 14, (0.098, 0.560, 0.892, 0.784), "Caryotypes humains")
+_F(_T, "I.", 16, (0.182, 0.256, 0.825, 0.549), "Structure d’un chromosome")
+_F(_T, "II.", 19, (0.098, 0.372, 0.905, 0.632), "L’ADN, support de l’information génétique : expériences sur les bactéries")
+_F(_T, "III.", 17, (0.104, 0.383, 0.897, 0.692), "Structure de la molécule d’ADN")
+_F(_T, "III.", 20, (0.098, 0.518, 0.906, 0.737), "Les nucléotides de l’ADN")
+_F(_T, "IV.", 21, (0.098, 0.537, 0.901, 0.737), "Les trois modèles de réplication de l’ADN")
+_F(_T, "IV.", 22, (0.489, 0.109, 0.905, 0.313), "Expérience de Meselson et Stahl")
+_F(_T, "IV.", 22, (0.102, 0.426, 0.905, 0.686), "Interprétation : réplication semi-conservative")
+_T = "Expression de l’information génétique"
+_F(_T, "I.", 23, (0.185, 0.153, 0.823, 0.335), "Du gène à la protéine et au phénotype")
+_F(_T, "II.", 24, (0.112, 0.710, 0.895, 0.934), "Comparaison ADN / ARN")
+_F(_T, "II.", 25, (0.191, 0.778, 0.814, 0.935), "Le ribosome")
+_F(_T, "II.", 26, (0.118, 0.668, 0.917, 0.830), "L’ARN de transfert")
+_F(_T, "III.", 28, (0.098, 0.063, 0.912, 0.349), "Le code génétique")
+_T = "Biosynthèse des protéines"
+_F(_T, "I.", 29, (0.149, 0.653, 0.823, 0.882), "La transcription")
+_F(_T, "I.", 31, (0.11, 0.07, 0.89, 0.26), "Transcription et épissage chez les eucaryotes")
+_F(_T, "II.", 31, (0.18, 0.52, 0.84, 0.73), "Mécanisme de la traduction au niveau du ribosome")
+_F(_T, "II.", 32, (0.12, 0.445, 0.89, 0.865), "Étapes de la traduction : initiation, élongation, terminaison")
+_T = "Les mutations"
+_F(_T, "I.", 35, (0.255, 0.708, 0.753, 0.848), "Agents mutagènes et erreurs de réplication")
+_F(_T, "II.", 35, (0.129, 0.075, 0.859, 0.306), "Types de mutations ponctuelles : substitution, délétion, addition")
+_F(_T, "III.", 36, (0.098, 0.370, 0.912, 0.653), "Conséquences des mutations sur la protéine")
+_T = "Transfert de gènes"
+_F(_T, "I.", 38, (0.175, 0.095, 0.844, 0.328), "Principe du transfert de gènes")
+_F(_T, "II.", 42, (0.166, 0.181, 0.841, 0.421), "Enzymes de restriction et plasmide")
+_F(_T, "III.", 43, (0.301, 0.549, 0.707, 0.844), "Étapes de fabrication d’une bactérie transgénique")
+_F(_T, "III.", 44, (0.108, 0.526, 0.900, 0.873), "Clonage du gène et sélection des bactéries transformées")
+_F(_T, "IV.", 48, (0.098, 0.342, 0.895, 0.603), "Production de l’insuline humaine par génie génétique")
+_T = "La mitose et le cycle"
+_F(_T, "I.", 52, (0.098, 0.258, 0.889, 0.717), "Phases de la mitose : cellule animale et cellule végétale")
+_F(_T, "II.", 54, (0.098, 0.155, 0.903, 0.585), "Quantité d’ADN par noyau au cours du cycle cellulaire")
+_T = "La méiose et le brassage"
+_F(_T, "I.", 56, (0.098, 0.400, 0.901, 0.745), "Les étapes de la méiose")
+_F(_T, "I.", 55, (0.101, 0.557, 0.907, 0.810), "Principe de la méiose : division réductionnelle puis équationnelle")
+_F(_T, "I.", 58, (0.098, 0.291, 0.900, 0.552), "Quantité d’ADN et nombre de chromosomes au cours de la méiose")
+_F(_T, "II.", 59, (0.104, 0.466, 0.890, 0.638), "Brassage intrachromosomique : crossing-over")
+_F(_T, "II.", 60, (0.107, 0.494, 0.900, 0.720), "Brassage interchromosomique : deux dispositions possibles en métaphase I")
+_T = "Unité I : La fécondation"
+_F(_T, "I.", 62, (0.134, 0.619, 0.873, 0.910), "Étapes de la fécondation chez l’oursin")
+_F(_T, "I.", 63, (0.137, 0.063, 0.871, 0.343), "Fécondation chez l’oursin : de la rencontre des gamètes à la caryogamie")
+_F(_T, "II.", 67, (0.100, 0.135, 0.905, 0.421), "Quantité d’ADN de l’ovocyte I au zygote")
+_T = "Cycles de développement"
+_F(_T, "II.", 68, (0.220, 0.224, 0.788, 0.460), "Cycle de développement du fucus")
+_F(_T, "II.", 68, (0.230, 0.713, 0.777, 0.915), "Cycle de développement d’une fougère (polypode)")
+_F(_T, "II.", 69, (0.098, 0.497, 0.898, 0.723), "Cycle de développement de la spirogyre")
+_F(_T, "III.", 70, (0.214, 0.203, 0.793, 0.416), "Cycle diplophasique")
+_F(_T, "III.", 70, (0.264, 0.586, 0.743, 0.745), "Cycle haplophasique")
+_F(_T, "III.", 71, (0.115, 0.075, 0.892, 0.235), "Cycle haplo-diplophasique")
+_T = "Ultrastructure de la cellule musculaire"
+_F(_T, "II.", 85, (0.098, 0.074, 0.913, 0.239), "Structure du sarcomère : bandes A et I, strie Z, zone H")
+_F(_T, "III.", 85, (0.098, 0.340, 0.902, 0.601), "Ultrastructure d’une fibre musculaire : myofibrilles, réticulum et tubules T")
+_T = "Glycolyse et respiration"
+_F(_T, "I.", 88, (0.60, 0.06, 0.91, 0.15), "Bilan de la glycolyse")
+_F(_T, "II.", 93, (0.146, 0.069, 0.861, 0.263), "Structure de la mitochondrie")
+_F(_T, "II.", 92, (0.10, 0.42, 0.92, 0.55), "Cycle de Krebs : bilan")
+_F(_T, "II.", 92, (0.092, 0.743, 0.902, 0.886), "Chaîne respiratoire : bilan")
+_T = "Les fermentations"
+_F(_T, "II.", 95, (0.516, 0.131, 0.908, 0.342), "Mise en évidence de la fermentation alcoolique")
+_F(_T, "II.", 91, (0.108, 0.548, 0.900, 0.774), "Fermentation lactique")
+_F(_T, "II.", 96, (0.574, 0.448, 0.909, 0.650), "Bilan de la fermentation alcoolique")
+_F("Utilisation de l’ATP", "III.", 110, (0.117, 0.126, 0.890, 0.360), "Rôle de la tropomyosine et du Ca²⁺ dans la contraction")
+_F("Utilisation de l’ATP", "III.", 107, (0.122, 0.451, 0.880, 0.718), "Contraction de myofibrilles selon la présence d’ATP et de Ca²⁺")
+_F("Phénomènes thermiques", "I.", 104, (0.098, 0.173, 0.909, 0.387), "Chaleur initiale et chaleur retardée")
+_T = "Plaques lithosphériques, convection"
+_F(_T, "II.", 116, (0.273, 0.354, 0.734, 0.608), "Courants de convection dans le manteau")
+_F(_T, "III.", 117, (0.090, 0.393, 0.891, 0.940), "Les frontières de plaques")
+_F("Mouvements de divergence", "I.", 119, (0.098, 0.161, 0.895, 0.460), "Dorsale océanique et ouverture d’un océan")
+_T = "Mouvements de convergence"
+_F(_T, "I.", 121, (0.098, 0.078, 0.907, 0.351), "Subduction")
+_F(_T, "II.", 122, (0.113, 0.212, 0.909, 0.461), "Obduction")
+_F(_T, "III.", 123, (0.113, 0.374, 0.909, 0.723), "Collision : formation d’une chaîne de montagnes")
+_F("les plis", "II.", 124, (0.098, 0.633, 0.900, 0.910), "Éléments d’un pli")
+_F("les plis", "III.", 126, (0.130, 0.155, 0.909, 0.456), "Types de plis")
+_F("les failles", "I.", 127, (0.102, 0.640, 0.905, 0.853), "Éléments d’une faille")
+_F("les failles", "II.", 128, (0.098, 0.734, 0.902, 0.888), "Faille normale, faille inverse et faille coulissante")

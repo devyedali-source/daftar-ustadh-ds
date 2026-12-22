@@ -133,6 +133,8 @@ SERIES["Chapitre 8 : Lois continues, fluctuation et estimation"] = [
 ]
 
 
+
+
 # extras-mats-v2 : 4 exercices supplémentaires par série (mêmes thèmes, solutions vérifiées par calcul)
 def _add(t, items):
     L = SERIES[t]
@@ -164,8 +166,8 @@ _add('Chapitre 2 : Limites, continuité et dérivation', [
   "a": "a) Quantité conjuguée : x/(√(4x² + x) + 2x) = 1/(√(4 + 1/x) + 2) → 1/4.\nb) sin(3x)/x = 3 × sin(3x)/(3x) → 3.\nc) (√(x + 3) − 2)/(x − 1) = (x + 3 − 4)/((x − 1)(√(x + 3) + 2)) = 1/(√(x + 3) + 2) → 1/4."
  },
  {
-  "q": "f(x) = x³ − 3x + 1.\n1) Montrer que l’équation f(x) = 0 admet une unique solution α dans [0 ; 1].\n2) Donner un encadrement de α d’amplitude 0,1.",
-  "a": "1) f′(x) = 3x² − 3 = 3(x − 1)(x + 1) < 0 sur ]0 ; 1[ : f est continue et strictement décroissante sur [0 ; 1]. f(0) = 1 > 0 et f(1) = −1 < 0 : d’après le théorème des valeurs intermédiaires (bijection), l’équation a une unique solution α dans [0 ; 1].\n2) f(0,3) = 0,027 − 0,9 + 1 = 0,127 > 0 ; f(0,4) = 0,064 − 1,2 + 1 = −0,136 < 0 : 0,3 < α < 0,4."
+  "q": "f(x) = x³ − 4x + 2.\n1) Montrer que l’équation f(x) = 0 admet une unique solution α dans [0 ; 1].\n2) Donner un encadrement de α d’amplitude 0,1.",
+  "a": "1) f′(x) = 3x² − 4 < 0 sur [0 ; 1] (car 3x² ≤ 3) : f est continue et strictement décroissante sur [0 ; 1]. f(0) = 2 > 0 et f(1) = −1 < 0 : d’après le théorème des valeurs intermédiaires (bijection), l’équation a une unique solution α dans [0 ; 1].\n2) f(0,5) = 0,125 − 2 + 2 = 0,125 > 0 ; f(0,6) = 0,216 − 2,4 + 2 = −0,184 < 0 : 0,5 < α < 0,6."
  },
  {
   "q": "g(x) = (2x + 1)/(x − 1) sur ]1 ; +∞[.\n1) Montrer que g réalise une bijection de ]1 ; +∞[ sur un intervalle J à préciser.\n2) Expliciter g⁻¹(y) pour y ∈ J.",
@@ -196,8 +198,8 @@ _add('Chapitre 3 : Étude des fonctions', [
 ])
 _add('Chapitre 4 : Fonctions logarithme népérien et exponentielle', [
  {
-  "q": "Résoudre dans ℝ : a) e^(2x) − 5eˣ + 6 = 0 ; b) ln(x − 1) + ln(x + 1) = ln 3 ; c) e^(x) > 3.",
-  "a": "a) X = eˣ > 0 : X² − 5X + 6 = 0 ⇔ X = 2 ou X = 3 ⇔ x = ln 2 ou x = ln 3.\nb) Il faut x > 1. ln((x − 1)(x + 1)) = ln 3 ⇔ x² − 1 = 3 ⇔ x = 2 (x = −2 exclu). S = {2}.\nc) eˣ > 3 ⇔ x > ln 3 : S = ]ln 3 ; +∞[."
+  "q": "Résoudre dans ℝ : a) e^(2x) − 5eˣ + 6 = 0 ; b) ln(x + 3) + ln(x − 1) = ln 5 ; c) e^(x) > 3.",
+  "a": "a) X = eˣ > 0 : X² − 5X + 6 = 0 ⇔ X = 2 ou X = 3 ⇔ x = ln 2 ou x = ln 3.\nb) Il faut x > 1. ln((x + 3)(x − 1)) = ln 5 ⇔ x² + 2x − 3 = 5 ⇔ x² + 2x − 8 = 0 ⇔ x = 2 ou x = −4 (exclu). S = {2}.\nc) eˣ > 3 ⇔ x > ln 3 : S = ]ln 3 ; +∞[."
  },
  {
   "q": "f(x) = x e^(−x).\n1) Calculer les limites de f en −∞ et en +∞.\n2) Étudier les variations de f.\n3) Montrer que la fonction F(x) = −(x + 1)e^(−x) est une primitive de f.",
@@ -232,8 +234,8 @@ _add('Chapitre 5 : Suites numériques — limites, convergence, suites adjacente
 ])
 _add('Chapitre 6 : Techniques d’intégration et calcul d’aires', [
  {
-  "q": "Calculer par parties : a) I = ∫₀¹ x eˣ dx ; b) J = ∫₁^e x ln x dx.",
-  "a": "a) u = x, v′ = eˣ : I = [x eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1.\nb) u = ln x, v′ = x : J = [(x²/2) ln x]₁^e − ∫₁^e x/2 dx = e²/2 − [x²/4]₁^e = e²/2 − (e² − 1)/4 = (e² + 1)/4."
+  "q": "Calculer par parties : a) I = ∫₀^π x sin x dx ; b) J = ∫₁^e x ln x dx.",
+  "a": "a) u = x, v′ = sin x : I = [−x cos x]₀^π + ∫₀^π cos x dx = π + [sin x]₀^π = π.\nb) u = ln x, v′ = x : J = [(x²/2) ln x]₁^e − ∫₁^e x/2 dx = e²/2 − [x²/4]₁^e = e²/2 − (e² − 1)/4 = (e² + 1)/4."
  },
  {
   "q": "1) Vérifier que 1/(x(x + 1)) = 1/x − 1/(x + 1).\n2) En déduire K = ∫₁² dx/(x(x + 1)).",
@@ -258,8 +260,8 @@ _add('Chapitre 7 : Équations différentielles', [
   "a": "Solution constante : y = 4. Solutions générales : y(x) = Ce^(−x) + 4. y(0) = C + 4 = 1 ⇒ C = −3 : y(x) = 4 − 3e^(−x). Limite en +∞ : 4."
  },
  {
-  "q": "Résoudre y″ + 9y = 0, puis trouver la solution telle que y(0) = 1 et y′(0) = 6.",
-  "a": "y(x) = A cos 3x + B sin 3x. y(0) = A = 1 ; y′(x) = −3A sin 3x + 3B cos 3x, y′(0) = 3B = 6 ⇒ B = 2. y(x) = cos 3x + 2 sin 3x."
+  "q": "Résoudre y″ + 9y = 0, puis trouver la solution dont la courbe passe par le point (π/6 ; 2) avec une tangente horizontale en ce point.",
+  "a": "y(x) = A cos 3x + B sin 3x. y(π/6) = A cos(π/2) + B sin(π/2) = B = 2 ; y′(x) = −3A sin 3x + 3B cos 3x, y′(π/6) = −3A = 0 ⇒ A = 0. y(x) = 2 sin 3x."
  },
  {
   "q": "Résoudre : a) y″ − 4y′ + 4y = 0 avec y(0) = 1 et y′(0) = 0 ; b) y″ + 2y′ + 5y = 0.",

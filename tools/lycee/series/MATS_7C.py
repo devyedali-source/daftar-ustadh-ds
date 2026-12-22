@@ -248,6 +248,8 @@ SERIES["Chapitre 15 : Lois continues, fluctuation et estimation"] = [
 ]
 
 
+
+
 # extras-mats-v2 : 4 exercices supplémentaires par série (mêmes thèmes, solutions vérifiées par calcul)
 def _add(t, items):
     L = SERIES[t]
@@ -369,12 +371,12 @@ _add('Chapitre 7 : Techniques d’intégration, aires et volumes', [
   "a": "u = x², v′ = eˣ : I = [x²eˣ]₀¹ − 2∫₀¹ x eˣ dx = e − 2J.\nJ = ∫₀¹ x eˣ dx = [x eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1.\nI = e − 2."
  },
  {
-  "q": "Calculer : a) ∫₀¹ x/(x² + 1) dx ; b) ∫₀^π sin³x dx (écrire sin³x = sin x − sin x cos²x).",
-  "a": "a) Forme u′/(2u) : [(1/2)ln(x² + 1)]₀¹ = (ln 2)/2.\nb) ∫₀^π (sin x − sin x cos²x) dx = [−cos x + cos³x/3]₀^π = (1 − 1/3) − (−1 + 1/3) = 4/3."
+  "q": "Calculer : a) ∫₁² (2x + 1)/(x² + x) dx ; b) ∫₀^π sin³x dx (écrire sin³x = sin x − sin x cos²x).",
+  "a": "a) Forme u′/u avec u = x² + x > 0 sur [1 ; 2] : [ln(x² + x)]₁² = ln 6 − ln 2 = ln 3.\nb) ∫₀^π (sin x − sin x cos²x) dx = [−cos x + cos³x/3]₀^π = (1 − 1/3) − (−1 + 1/3) = 4/3."
  },
  {
-  "q": "Calculer le volume du solide engendré par la rotation autour de (Ox) de l’arc y = √x, 0 ≤ x ≤ 4.",
-  "a": "V = ∫₀⁴ π(√x)² dx = π∫₀⁴ x dx = π[x²/2]₀⁴ = 8π unités de volume."
+  "q": "Calculer le volume du solide engendré par la rotation autour de (Ox) de l’arc de sinusoïde y = sin x, 0 ≤ x ≤ π.",
+  "a": "V = ∫₀^π π sin²x dx = π∫₀^π (1 − cos 2x)/2 dx = π[x/2 − sin(2x)/4]₀^π = π²/2 unités de volume."
  },
  {
   "q": "Calculer l’aire du domaine compris entre la courbe de y = eˣ, la droite y = x + 1 et les droites x = 0 et x = 1 (on admettra eˣ ≥ x + 1).",
@@ -391,8 +393,8 @@ _add('Chapitre 8 : Équations différentielles', [
   "a": "r² − 5r + 6 = 0 ⇔ r = 2 ou r = 3 : y = Ae^(2x) + Be^(3x). y(0) = A + B = 0 ; y′(0) = 2A + 3B = 1 ⇒ B = 1, A = −1. y(x) = e^(3x) − e^(2x)."
  },
  {
-  "q": "Résoudre : a) y″ + 4y′ + 13y = 0 ; b) y″ + 4y = 0 avec y(0) = 2 et y′(0) = 0.",
-  "a": "a) r² + 4r + 13 = 0 : Δ = −36, r = −2 ± 3i : y(x) = e^(−2x)(A cos 3x + B sin 3x).\nb) y = A cos 2x + B sin 2x ; y(0) = A = 2 ; y′(0) = 2B = 0 : y(x) = 2cos 2x."
+  "q": "Résoudre : a) y″ + 4y′ + 13y = 0 ; b) y″ + 16y = 0 avec y(0) = 0 et y′(0) = 8.",
+  "a": "a) r² + 4r + 13 = 0 : Δ = −36, r = −2 ± 3i : y(x) = e^(−2x)(A cos 3x + B sin 3x).\nb) y = A cos 4x + B sin 4x ; y(0) = A = 0 ; y′(0) = 4B = 8 ⇒ B = 2 : y(x) = 2sin 4x."
  },
  {
   "q": "(E) : y″ − 3y′ + 2y = 2x.\n1) Trouver une solution particulière de la forme g(x) = ax + b.\n2) Résoudre (E).",
@@ -491,16 +493,16 @@ _add('Chapitre 13 : Courbes paramétrées', [
 ])
 _add('Chapitre 14 : Les coniques', [
  {
-  "q": "Déterminer la nature et les éléments de la conique 9x² + 25y² = 225.",
-  "a": "x²/25 + y²/9 = 1 : ellipse, a = 5, b = 3, c = √(25 − 9) = 4, e = 4/5. Sommets (±5 ; 0), (0 ; ±3) ; foyers (±4 ; 0) ; directrices x = ±a²/c = ±25/4."
+  "q": "Déterminer la nature et les éléments (sommets, foyers, excentricité, directrices) de la conique 4x² + y² = 16.",
+  "a": "x²/4 + y²/16 = 1 : ellipse d’axe focal (Oy) (le plus grand dénominateur est sous y²). a = 2, b = 4, c = √(16 − 4) = 2√3.\nSommets (±2 ; 0) et (0 ; ±4) ; foyers (0 ; ±2√3) ; e = c/b = √3/2 ; directrices y = ±b²/c = ±8√3/3."
  },
  {
-  "q": "Donner le foyer, la directrice et l’axe de la parabole y² = 8x, puis l’équation de la tangente au point A(2 ; 4).",
-  "a": "y² = 2px avec p = 4 : foyer F(2 ; 0), directrice x = −2, axe (Ox), sommet O.\nTangente en (x₀ ; y₀) : yy₀ = p(x + x₀) : 4y = 4(x + 2) ⇔ y = x + 2."
+  "q": "Donner le foyer et la directrice de la parabole x² = −12y, vérifier que M(6 ; −3) lui appartient et donner l’équation de la tangente en M.",
+  "a": "x² = 2py avec p = −6 : foyer F(0 ; p/2) = (0 ; −3), directrice y = −p/2 = 3 ; axe (Oy), parabole tournée vers le bas.\n6² = 36 = −12 × (−3) ✓. Tangente en M(x₀ ; y₀) : xx₀ = p(y + y₀) ⇔ 6x = −6(y − 3) ⇔ y = −x + 3."
  },
  {
-  "q": "Hyperbole H : x²/16 − y²/9 = 1. Donner ses sommets, foyers, excentricité et asymptotes.",
-  "a": "a = 4, b = 3, c = √(16 + 9) = 5. Sommets (±4 ; 0) ; foyers (±5 ; 0) ; e = 5/4 ; asymptotes y = ±(3/4)x ; directrices x = ±16/5."
+  "q": "Hyperbole H : −x²/9 + y²/16 = 1. Donner son axe focal, ses sommets, ses foyers, son excentricité et ses asymptotes.",
+  "a": "Cas −x²/a² + y²/b² = 1 avec a = 3, b = 4 : axe focal (Oy). c = √(9 + 16) = 5.\nSommets (0 ; ±4) ; foyers (0 ; ±5) ; e = c/b = 5/4 ; directrices y = ±b²/c = ±16/5 ; asymptotes y = ±(4/3)x."
  },
  {
   "q": "Réduire l’équation x² + 4y² − 2x + 16y + 13 = 0 et reconnaître la courbe.",

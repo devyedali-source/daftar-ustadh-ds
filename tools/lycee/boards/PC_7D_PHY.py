@@ -21,7 +21,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                                        'Trajectoire : ensemble des positions successives occupées par M ; son équation s’obtient '
                                                                                        'en éliminant t entre x(t) et y(t).'],
                                                                              'fig': {'page': 10,
-                                                                                     'rect': [0.575, 0.605, 0.983, 0.935],
+                                                                                     'rect': [0.53, 0.56, 0.86, 0.745],
                                                                                      'caption': 'Repère d’espace (O, i⃗, j⃗, k⃗) et coordonnées de M'}},
                                                                             {'h': 'III. Vitesse',
                                                                              'lines': ['Vitesse moyenne entre t₁ et t₂ : V⃗m = (OM⃗₂ − OM⃗₁)/(t₂ − t₁) = ΔOM⃗/Δt.',
@@ -30,7 +30,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                                        'Caractéristiques de V⃗ : origine M, direction tangente à la trajectoire, sens du '
                                                                                        'mouvement, valeur V en m·s⁻¹.'],
                                                                              'fig': {'page': 11,
-                                                                                     'rect': [0.524, 0.391, 0.923, 0.621],
+                                                                                     'rect': [0.52, 0.41, 0.86, 0.55],
                                                                                      'caption': 'Vitesse moyenne entre M(t₁) et M(t₂)'}},
                                                                             {'h': 'IV. Accélération',
                                                                              'lines': ['Accélération moyenne : a⃗m = ΔV⃗/Δt ; accélération instantanée : a⃗ = dV⃗/dt = d²OM⃗/dt².',
@@ -308,7 +308,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                                              'Après S : plus de force ⇒ mouvement rectiligne uniforme suivant la tangente en S.',
                                                                                              'Déflexion sur un écran placé à la distance D des plaques : O’I = (D + l/2) tan α.'],
                                                                                    'fig': {'page': 46,
-                                                                                           'rect': [0.33, 0.2, 0.86, 0.45],
+                                                                                           'rect': [0.39, 0.23, 0.88, 0.445],
                                                                                            'caption': 'Déviation angulaire α et déflexion O’I sur l’écran'}},
                                                                                   {'h': 'À retenir',
                                                                                    'lines': ['E = U/d ; F⃗ = q E⃗ ; a = q U/(m d).',
@@ -351,7 +351,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                    'référentiel géocentrique.',
                                                                    'Seule force : F⃗ = G m M / r² · n⃗ (n⃗ : vecteur unitaire centripète).'],
                                                          'fig': {'page': 57,
-                                                                 'rect': [0.5, 0.106, 0.87, 0.356],
+                                                                 'rect': [0.53, 0.105, 0.87, 0.29],
                                                                  'caption': 'Satellite sur une orbite circulaire de rayon r = R + h'}},
                                                         {'h': 'III. Pesanteur à l’altitude h',
                                                          'lines': ['Le poids est la force de gravitation : m g = G m M / r² ⇒ g = G M / (R + h)².',
@@ -420,7 +420,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                                                        'Conventions : ⊗ vecteur entrant dans le plan de la figure ; ⊙ vecteur '
                                                                                                        'sortant.'],
                                                                                              'fig': {'page': 66,
-                                                                                                     'rect': [0.686, 0.383, 0.816, 0.503],
+                                                                                                     'rect': [0.70, 0.385, 0.86, 0.49],
                                                                                                      'caption': 'Règle de la main droite pour le sens de F⃗'}},
                                                                                             {'h': 'III. Mouvement dans un champ uniforme (V⃗₀ ⊥ B⃗)',
                                                                                              'lines': ['En O, à t = 0 : V⃗₀ // Ox, B⃗ // Oz ; poids négligeable devant F⃗.',
@@ -457,7 +457,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                                                        'Distance entre les impacts : A₁A₂ = 2(r₁ − r₂) = √(8U/(q B²)) (√m₁ − '
                                                                                                        '√m₂).'],
                                                                                              'fig': {'page': 69,
-                                                                                                     'rect': [0.413, 0.292, 0.874, 0.583],
+                                                                                                     'rect': [0.45, 0.30, 0.88, 0.57],
                                                                                                      'caption': 'Spectrographe de masse : séparation des ions de masses m₁ et m₂'}},
                                                                                             {'h': 'À retenir',
                                                                                              'lines': ['F⃗ = q V⃗ ∧ B⃗ ; F = |q| V B sin α ; F⃗ ne travaille pas.',
@@ -500,7 +500,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                                            'R.I.T : v² = ω² (X_m² − x²).',
                                                                                            'Aux extrémités (x = ±X_m) : v = 0 ; au centre (x = 0) : v = ±ω X_m = ±V_max.'],
                                                                                  'fig': {'page': 90,
-                                                                                         'rect': [0.425, 0.68, 0.874, 0.88],
+                                                                                         'rect': [0.44, 0.70, 0.885, 0.88],
                                                                                          'caption': 'Variations de x(t) et v(t) pour x = X_m cos ωt'}},
                                                                                 {'h': 'II. Pendule élastique vertical',
                                                                                  'lines': ['Solide de masse m accroché à un ressort de raideur k, de longueur à vide l₀ ; axe x’x '
@@ -762,7 +762,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                                              'En lumière ordinaire : des lignes en forme d’hyperboles, les franges '
                                                                                              'd’interférence.'],
                                                                                    'fig': {'page': 153,
-                                                                                           'rect': [0.461, 0.615, 0.792, 0.836],
+                                                                                           'rect': [0.49, 0.62, 0.855, 0.82],
                                                                                            'caption': 'Point M à d₁ de S₁ et d₂ de S₂ dans le champ d’interférences'}},
                                                                                   {'h': 'III. Étude théorique',
                                                                                    'lines': ['y_M1 = a cos(ω t − 2π d₁/λ + φ_S) ; y_M2 = a cos(ω t − 2π d₂/λ + φ_S).',
@@ -837,7 +837,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                                                       'plus petites valeurs de k₁ et k₂).',
                                                                                       'Coïncidence des franges sombres : (2k₁ + 1) λ₁ = (2k₂ + 1) λ₂.'],
                                                                             'fig': {'page': 168,
-                                                                                    'rect': [0.493, 0.405, 0.853, 0.745],
+                                                                                    'rect': [0.53, 0.405, 0.87, 0.745],
                                                                                     'caption': 'Franges d’une radiation rouge et d’une radiation verte'}},
                                                                            {'h': 'VI. Lumière blanche',
                                                                             'lines': ['On observe une frange centrale blanche entourée de quelques franges irisées, puis un blanc '
@@ -953,7 +953,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                     'lines': ['2ᵉ loi : I_s est proportionnelle à la puissance P du faisceau ; U₀ n’en dépend pas.',
                                                               '3ᵉ loi : l’énergie cinétique maximale des électrons ne dépend que de ν et croît de façon affine avec ν (U₀ = f(ν) '
                                                               'est une droite).'],
-                                                    'fig': {'page': 195, 'rect': [0.51, 0.67, 0.879, 0.831], 'caption': 'Potentiel d’arrêt U₀ en fonction de la fréquence ν'}},
+                                                    'fig': {'page': 195, 'rect': [0.55, 0.675, 0.86, 0.83], 'caption': 'Potentiel d’arrêt U₀ en fonction de la fréquence ν'}},
                                                    {'h': 'III. Interprétation d’Einstein (1905)',
                                                     'lines': ['La théorie ondulatoire ne peut pas expliquer l’existence d’une fréquence seuil.',
                                                               'La lumière est formée de photons d’énergie E = h ν (h = 6,62·10⁻³⁴ J·s).',
@@ -1022,7 +1022,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique du point — vitesse et accél
                                                               'De même : n = n₀ e^(−λt) et m = m₀ e^(−λt).',
                                                               'Activité : A = −dN/dt = λ N = A₀ e^(−λt) (en becquerel, Bq ; 1 Ci = 3,7·10¹⁰ Bq).',
                                                               'Période (demi-vie) : N(T) = N₀/2 ⇒ T = ln 2/λ ; après n périodes, N = N₀/2ⁿ.'],
-                                                    'fig': {'page': 214, 'rect': [0.49, 0.655, 0.89, 0.87], 'caption': 'Décroissance de N(t) : N₀/2 à t = T, N₀/4 à t = 2T'}},
+                                                    'fig': {'page': 214, 'rect': [0.53, 0.68, 0.88, 0.85], 'caption': 'Décroissance de N(t) : N₀/2 à t = T, N₀/4 à t = 2T'}},
                                                    {'h': 'VII. Applications',
                                                     'lines': ['Médecine : scintigraphie, radiothérapie, traceurs.',
                                                               'Datation (carbone 14), géologie, centrales nucléaires (fission), industrie et agriculture.',

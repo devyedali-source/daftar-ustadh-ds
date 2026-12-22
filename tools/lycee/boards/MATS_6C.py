@@ -408,7 +408,7 @@ BOARDS["Chapitre 6 : Angles orientés de vecteurs"] = [
   "Solution : 29π/6 = 5π − π/6 = 4π + 5π/6 ⇒ 5π/6 ; −17π/4 = −4π − π/4 ⇒ −π/4."]},
  {"h": "Application 2", "lines": [
   "ABC équilatéral direct. Donner une mesure de (AB→ ; AC→), (BA→ ; AC→) et (CA→ ; BC→).",
-  "Solution : π/3 ; (BA→ ; AC→) = π + π/3 = 4π/3 ≡ −2π/3 ; (CA→ ; BC→) = (CA→ ; CB→) + π = −π/3 + π = 2π/3."]},
+  "Solution : π/3 ; (BA→ ; AC→) = π + π/3 = 4π/3 ≡ −2π/3 ; (CA→ ; BC→) = (CA→ ; CB→) + π = π/3 + π = 4π/3 ≡ −2π/3."]},
  {"h": "Application 3", "lines": [
   "ABC est un triangle, H le pied de la hauteur issue de A et K le pied de la hauteur issue de B. Montrer que A, B, H, K sont cocycliques.",
   "Solution : AHB et AKB sont rectangles en H et en K ⇒ H et K sont sur le cercle de diamètre [AB]."]},

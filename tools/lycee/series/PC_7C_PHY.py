@@ -54,7 +54,7 @@ SERIES["Physique – Chapitre III : Pendule élastique (oscillateur harmonique l
 ]
 
 SERIES["Physique – Chapitre IV : Force de Laplace"] = [
- {"k": "book", "src": "p. 120, ex. 1", "q": "Une tige de cuivre de 20 g est suspendue à deux ressorts (k = 5 N/m chacun, l₀ = 15 cm) ; un courant de 5 A la traverse ; le champ B = 0,6 T agit sur 8 cm (g = 10 m/s²). 1) Longueur des ressorts sans courant. 2) Force de Laplace et longueur si B est parallèle à la tige, perpendiculaire « rentrant » ou « sortant ». 3) Valeur de B pour que la force compense le poids.",
+ {"fig": {"page": 120, "rect": [0.64, 0.13, 0.88, 0.30], "caption": "Tige MN suspendue à deux ressorts, en partie dans le champ B"}, "k": "book", "src": "p. 120, ex. 1", "q": "Une tige de cuivre de 20 g est suspendue à deux ressorts (k = 5 N/m chacun, l₀ = 15 cm) ; un courant de 5 A la traverse ; le champ B = 0,6 T agit sur 8 cm (g = 10 m/s²). 1) Longueur des ressorts sans courant. 2) Force de Laplace et longueur si B est parallèle à la tige, perpendiculaire « rentrant » ou « sortant ». 3) Valeur de B pour que la force compense le poids.",
   "a": "1) Allongement mg/(2k) = 2 cm : 17 cm.\n2) F = IℓB = 0,24 N. B parallèle à la tige : F = 0, 17 cm. Force vers le bas : (0,2 + 0,24)/10 = 4,4 cm ⇒ 19,4 cm ; vers le haut : −0,4 cm ⇒ 14,6 cm.\n3) IℓB = mg ⇒ B = 0,5 T ; ressorts à leur longueur à vide, 15 cm."},
  {"k": "book", "src": "p. 120, ex. 2", "q": "Une tige de 10 cm et 10 g roule sans frottement sur deux rails horizontaux ; I = 0,5 A ; B = 0,8 T vertical. 1) Force. 2) Nature et équation du mouvement. 3) Angle d’inclinaison des rails pour l’équilibre.",
   "a": "1) F = IℓB = 0,04 N, horizontale, perpendiculaire à la tige.\n2) a = F/m = 4 m/s² : x = 2t² (m.r.u.a.).\n3) mg sin α = F ⇒ sin α = 0,4 ⇒ α ≈ 23,6°."},
@@ -67,7 +67,7 @@ SERIES["Physique – Chapitre IV : Force de Laplace"] = [
 ]
 
 SERIES["Physique – Chapitre V : Induction électromagnétique"] = [
- {"k": "book", "src": "p. 136, ex. 2", "q": "Bobine inductrice : E = 6 V, rhéostat 1 Ω, bobine de 20 cm, r = 2 Ω, 100 spires. Bobine induite (à l’intérieur) : 1000 spires de section 2 cm², R = 3 Ω. 1) Courant inducteur. 2) Champ dans l’inductrice. 3) Flux dans la bobine induite. 4) f.é.m. moyenne et courant induit si le courant inducteur s’annule en 50 ms.",
+ {"fig": {"page": 136, "rect": [0.71, 0.39, 0.89, 0.535], "caption": "Circuit inducteur (générateur, rhéostat, bobine) et bobine induite reliée au galvanomètre"}, "k": "book", "src": "p. 136, ex. 2", "q": "Bobine inductrice : E = 6 V, rhéostat 1 Ω, bobine de 20 cm, r = 2 Ω, 100 spires. Bobine induite (à l’intérieur) : 1000 spires de section 2 cm², R = 3 Ω. 1) Courant inducteur. 2) Champ dans l’inductrice. 3) Flux dans la bobine induite. 4) f.é.m. moyenne et courant induit si le courant inducteur s’annule en 50 ms.",
   "a": "1) I = 6/3 = 2 A.\n2) B = μ₀NI/ℓ ≈ 1,26 × 10⁻³ T.\n3) Φ = N₂BS₂ ≈ 2,5 × 10⁻⁴ Wb.\n4) e = ΔΦ/Δt ≈ 5,0 × 10⁻³ V ; i = e/R ≈ 1,7 mA, dans un sens qui crée un champ de même sens que le champ inducteur qui disparaît (loi de Lenz)."},
  {"k": "extra", "src": "", "q": "Une tige de 20 cm glisse à 2 m/s sur des rails dans un champ vertical de 0,5 T ; le circuit a une résistance de 0,4 Ω. f.é.m., courant induit et force de Laplace.",
   "a": "e = Bℓv = 0,2 V ; i = 0,5 A ; F = iℓB = 0,05 N, opposée au déplacement (Lenz)."},
@@ -80,7 +80,7 @@ SERIES["Physique – Chapitre V : Induction électromagnétique"] = [
 ]
 
 SERIES["Physique – Chapitre VI : Auto-induction et circuit RL"] = [
- {"k": "book", "src": "p. 155, ex. 1", "q": "On approche un aimant d’une bobine reliée à un microampèremètre. 1) Phénomène observé. 2) Inducteur et induit. 3) Avec un GBF triangulaire, montrer que la tension aux bornes d’une bobine idéale vaut u = L di/dt.",
+ {"fig": {"page": 155, "rect": [0.53, 0.14, 0.86, 0.265], "caption": "Aimant droit approché d’une bobine reliée à un microampèremètre"}, "k": "book", "src": "p. 155, ex. 1", "q": "On approche un aimant d’une bobine reliée à un microampèremètre. 1) Phénomène observé. 2) Inducteur et induit. 3) Avec un GBF triangulaire, montrer que la tension aux bornes d’une bobine idéale vaut u = L di/dt.",
   "a": "1) Induction : un courant traverse le circuit pendant le mouvement.\n2) Inducteur : l’aimant ; induit : la bobine.\n3) Le courant variable crée un flux propre variable Φ = Li ; la f.é.m. d’auto-induction est e = −L di/dt et, pour une bobine sans résistance, u = L di/dt (une tension en créneaux pour un courant triangulaire)."},
  {"k": "extra", "src": "", "q": "Une bobine (L = 0,5 H ; r = 10 Ω) est en série avec R = 40 Ω sous E = 10 V. Constante de temps, intensité en régime permanent et énergie emmagasinée.",
   "a": "τ = L/(R + r) = 0,01 s ; I = 10/50 = 0,2 A ; W = ½LI² = 0,01 J."},
@@ -214,3 +214,178 @@ SERIES["Physique – Chapitre XV : Réactions nucléaires"] = [
  {"k": "int", "src": "", "q": "Pour dater un bois ancien, on mesure son activité en carbone 14 (T = 5730 ans) : elle vaut 25 % de celle d’un bois vivant.\n1) Quel est l’âge du bois ?\n2) Pourquoi ne peut-on pas dater ainsi un objet de 500 000 ans ?",
   "a": "1) 25 % = (1/2)² : âge ≈ 2 × 5730 = 11 460 ans.\n2) Après près de 90 demi-vies, il ne reste pratiquement plus de carbone 14 mesurable."},
 ]
+
+
+# Exercices supplémentaires (k = "extra"), 4 par série, communs aux manuels 7C et 7D
+# (appliqués par thème : le texte du titre après « Chapitre … : »). Calculs vérifiés numériquement.
+_T = "Physique – Chapitre "
+EXTRA = {
+_T + "I : Relation fondamentale de la dynamique": [
+ ("Un solide de masse m = 2 kg est tiré vers le haut d’un plan incliné de 30° par une force F = 20 N parallèle au plan ; la force de frottement vaut f = 2 N (g = 10 m/s²). Il part du repos.\n1) Faire le bilan des forces et appliquer la R.F.D.\n2) Calculer l’accélération.\n3) Vitesse et distance parcourue au bout de 3 s.",
+  "1) Forces : poids P⃗, réaction normale R⃗n, force F⃗, frottement f⃗ (vers le bas du plan). R.F.D : P⃗ + R⃗n + F⃗ + f⃗ = m a⃗.\n2) Projection sur l’axe dirigé vers le haut du plan : F − m g sin 30° − f = m a ⇒ a = (20 − 10 − 2)/2 = 4 m/s².\n3) v = a t = 12 m/s ; x = ½ a t² = 18 m."),
+ ("Un solide S₁ (m₁ = 3 kg) glisse sans frottement sur une table horizontale ; il est relié par un fil inextensible, passant sur une poulie de masse négligeable, à un solide S₂ (m₂ = 1 kg) qui pend verticalement (g = 10 m/s²).\n1) Appliquer la R.F.D à chaque solide.\n2) Calculer l’accélération du système et la tension du fil.",
+  "1) S₁ (axe horizontal) : T = m₁ a ; S₂ (axe vertical descendant) : m₂ g − T = m₂ a.\n2) En additionnant : m₂ g = (m₁ + m₂) a ⇒ a = 10/4 = 2,5 m/s² ; T = m₁ a = 7,5 N (inférieure au poids de S₂, 10 N)."),
+ ("Une voiture de 1 000 kg roulant à 72 km/h freine et s’arrête sur 40 m (mouvement rectiligne uniformément retardé).\n1) Calculer la décélération.\n2) Intensité de la force de freinage supposée constante.\n3) Durée du freinage.",
+  "1) v₀ = 20 m/s ; 0 − v₀² = 2 a d ⇒ a = −400/80 = −5 m/s².\n2) R.F.D sur l’axe du mouvement : −F = m a ⇒ F = 1 000 × 5 = 5 000 N.\n3) t = −v₀/a = 4 s."),
+ ("Une personne de 60 kg est debout sur un pèse-personne dans un ascenseur (g = 10 m/s²). Calculer l’indication N du pèse-personne (réaction du plancher) dans les cas suivants :\na) l’ascenseur monte à vitesse constante ;\nb) il démarre vers le bas avec une accélération de 2 m/s² ;\nc) il s’arrête en descendant avec une décélération de 2 m/s².",
+  "R.F.D sur l’axe vertical ascendant : N − m g = m a_z.\na) a_z = 0 ⇒ N = 600 N.\nb) a_z = −2 m/s² ⇒ N = 60 × 8 = 480 N.\nc) En descente qui ralentit, a⃗ est dirigé vers le haut : a_z = +2 m/s² ⇒ N = 60 × 12 = 720 N."),
+],
+_T + "II : Particule chargée dans un champ magnétique — force de Lorentz": [
+ ("Un proton (m = 1,67 × 10⁻²⁷ kg ; q = 1,6 × 10⁻¹⁹ C) pénètre avec la vitesse V₀ = 10⁶ m/s perpendiculairement à un champ magnétique uniforme B = 0,2 T.\n1) Intensité de la force de Lorentz.\n2) Nature du mouvement ; rayon de la trajectoire.\n3) Période du mouvement.",
+  "1) F = q V₀ B = 1,6 × 10⁻¹⁹ × 10⁶ × 0,2 = 3,2 × 10⁻¹⁴ N.\n2) Mouvement circulaire uniforme dans le plan perpendiculaire à B⃗ ; r = m V₀/(q B) = 1,67 × 10⁻²¹/3,2 × 10⁻²⁰ ≈ 5,2 × 10⁻² m.\n3) T = 2π m/(q B) ≈ 3,3 × 10⁻⁷ s."),
+ ("Des électrons (m = 9,1 × 10⁻³¹ kg ; e = 1,6 × 10⁻¹⁹ C) partent sans vitesse de la cathode et sont accélérés par une tension U = 500 V. Ils pénètrent ensuite perpendiculairement dans un champ B = 2 × 10⁻³ T.\n1) Vitesse des électrons à la sortie de l’accélérateur.\n2) Rayon de leur trajectoire circulaire.\n3) Le travail de la force de Lorentz est-il nul ? Que peut-on dire de l’énergie cinétique ?",
+  "1) ½ m V² = e U ⇒ V = √(2 e U/m) = √(2 × 1,6 × 10⁻¹⁹ × 500/9,1 × 10⁻³¹) ≈ 1,33 × 10⁷ m/s.\n2) r = m V/(e B) ≈ 9,1 × 10⁻³¹ × 1,33 × 10⁷/(3,2 × 10⁻²²) ≈ 3,8 × 10⁻² m.\n3) Oui : F⃗ ⊥ V⃗ à chaque instant ; l’énergie cinétique (et la valeur de la vitesse) reste constante."),
+ ("Dans un spectrographe de masse, des ions ³⁹K⁺ et ⁴¹K⁺ (m ≈ A × 1,67 × 10⁻²⁷ kg ; q = 1,6 × 10⁻¹⁹ C) sont accélérés sous U = 2 000 V puis déviés par un champ B = 0,5 T ; ils décrivent un demi-cercle avant de frapper la plaque photographique.\n1) Exprimer le rayon r en fonction de m, U, q et B.\n2) Calculer r₁ et r₂.\n3) Distance entre les deux points d’impact.",
+  "1) ½ m V₀² = q U et r = m V₀/(q B) ⇒ r = (1/B) √(2 m U/q).\n2) ³⁹K⁺ : r₁ = 2 × √(2 × 6,51 × 10⁻²⁶ × 2 000/1,6 × 10⁻¹⁹) ≈ 8,07 × 10⁻² m ; ⁴¹K⁺ : r₂ ≈ 8,27 × 10⁻² m.\n3) d = 2(r₂ − r₁) ≈ 4,1 × 10⁻³ m ≈ 4,1 mm."),
+ ("Un électron de vitesse V₀ = 2 × 10⁷ m/s entre perpendiculairement dans une zone de champ magnétique uniforme B = 10⁻³ T, de largeur l = 2 cm (mₑ = 9,1 × 10⁻³¹ kg ; e = 1,6 × 10⁻¹⁹ C).\n1) Rayon de la trajectoire dans la zone de champ.\n2) Déviation angulaire α à la sortie de la zone.\n3) Nature du mouvement après la sortie.",
+  "1) r = m V₀/(e B) = 9,1 × 10⁻³¹ × 2 × 10⁷/(1,6 × 10⁻²²) ≈ 0,114 m.\n2) sin α = l/r = 0,02/0,114 ≈ 0,176 ⇒ α ≈ 10,1°.\n3) Hors du champ la force est nulle (poids négligé) : mouvement rectiligne uniforme suivant la tangente au point de sortie."),
+],
+_T + "III : Pendule élastique (oscillateur harmonique libre)": [
+ ("Un solide de masse m = 0,5 kg, fixé à un ressort horizontal de raideur k = 50 N/m, glisse sans frottement. On l’écarte de 3 cm de sa position d’équilibre et on le lâche sans vitesse à t = 0.\n1) Équation différentielle du mouvement.\n2) Pulsation propre, période propre et équation horaire x(t).\n3) Vitesse maximale et énergie mécanique.",
+  "1) R.F.D sur l’axe : −k x = m x’’ ⇒ x’’ + (k/m) x = 0.\n2) ω₀ = √(50/0,5) = 10 rad/s ; T₀ = 2π/ω₀ ≈ 0,628 s. À t = 0, x = X_m = 0,03 m et v = 0 ⇒ φ = 0 : x = 0,03 cos(10 t).\n3) V_max = ω₀ X_m = 0,3 m/s ; Em = ½ k X_m² = ½ × 50 × 0,03² = 0,0225 J."),
+ ("On suspend un solide de masse 200 g à un ressort vertical de raideur 40 N/m (g = 10 m/s²).\n1) Allongement du ressort à l’équilibre.\n2) On tire le solide de 2 cm vers le bas et on le lâche : montrer que le mouvement est rectiligne sinusoïdal et calculer sa période.",
+  "1) m g = k Δl ⇒ Δl = 0,2 × 10/40 = 0,05 m = 5 cm.\n2) R.F.D (origine à l’équilibre, axe vers le bas) : m g − k(Δl + x) = m x’’ ⇒ x’’ + (k/m) x = 0 : mouvement rectiligne sinusoïdal d’amplitude 2 cm ; T₀ = 2π √(m/k) = 2π √(0,2/40) ≈ 0,444 s."),
+ ("Un pendule élastique horizontal (m = 200 g ; k = 20 N/m) est à sa position d’équilibre ; à t = 0 on lui communique la vitesse v₀ = 0,5 m/s dans le sens positif.\n1) Pulsation propre.\n2) Amplitude du mouvement.\n3) Équation horaire x(t).",
+  "1) ω₀ = √(20/0,2) = 10 rad/s.\n2) Au passage par l’équilibre v = V_max = ω₀ X_m ⇒ X_m = 0,5/10 = 0,05 m.\n3) x = 0,05 cos(10 t + φ) ; x(0) = 0 ⇒ cos φ = 0 ; v(0) = −0,5 sin φ > 0 ⇒ sin φ < 0 ⇒ φ = −π/2 : x = 0,05 cos(10 t − π/2)."),
+ ("On mesure la durée de 20 oscillations d’un pendule élastique de masse m = 100 g : on trouve 12,56 s.\n1) Période propre et pulsation propre.\n2) Raideur du ressort.\n3) Période si l’on remplace le solide par un solide de 400 g.",
+  "1) T₀ = 12,56/20 = 0,628 s ; ω₀ = 2π/T₀ = 10 rad/s.\n2) k = m ω₀² = 0,1 × 100 = 10 N/m.\n3) T’ = 2π √(0,4/10) ≈ 1,257 s = 2 T₀ (la période est proportionnelle à √m)."),
+],
+_T + "IV : Force de Laplace": [
+ ("Une tige conductrice horizontale est suspendue par deux fils légers ; une portion de longueur l = 5 cm est placée dans un champ magnétique horizontal B = 0,2 T perpendiculaire à la tige. La tige a une masse m = 10 g et elle est parcourue par I = 5 A (g = 10 N/kg).\n1) Caractéristiques de la force de Laplace.\n2) Angle dont les fils s’écartent de la verticale à l’équilibre.",
+  "1) Point d’application : milieu de la portion dans le champ ; direction horizontale, perpendiculaire à la tige et à B⃗ ; sens donné par la règle de la main droite ; F = I l B = 5 × 0,05 × 0,2 = 0,05 N.\n2) Équilibre sous P⃗, F⃗ et les tensions : tan θ = F/P = 0,05/0,1 = 0,5 ⇒ θ ≈ 26,6°."),
+ ("Une tige de masse 20 g et de longueur l = 10 cm repose sur deux rails parallèles inclinés de 30° sur l’horizontale ; elle est parcourue par un courant I et placée dans un champ uniforme B = 0,5 T perpendiculaire au plan des rails. On néglige les frottements (g = 10 N/kg).\nQuelle intensité I faut-il pour que la tige reste en équilibre ? Préciser le sens de la force de Laplace.",
+  "La force de Laplace est parallèle aux rails ; elle doit être dirigée vers le haut de la pente et compenser la composante du poids : I l B = m g sin 30° ⇒ I = 0,02 × 10 × 0,5/(0,1 × 0,5) = 2 A."),
+ ("Un conducteur rectiligne de longueur 20 cm, parcouru par un courant de 3 A, est placé dans un champ magnétique uniforme de 0,4 T.\nCalculer l’intensité de la force de Laplace lorsque le conducteur fait avec B⃗ un angle de : a) 90° ; b) 60° ; c) 0°.",
+  "F = I l B sin α : a) F = 3 × 0,2 × 0,4 = 0,24 N ; b) F = 0,24 × sin 60° ≈ 0,21 N ; c) F = 0 (conducteur parallèle au champ)."),
+ ("Le cadre rectangulaire d’un moteur comporte N = 100 spires ; ses côtés actifs, de longueur l = 5 cm, sont placés dans un champ magnétique radial B = 0,2 T ; la largeur du cadre est d = 4 cm et il est parcouru par I = 1 A.\n1) Intensité de la force de Laplace sur chaque côté actif.\n2) Moment du couple moteur.\n3) Rôle du commutateur.",
+  "1) F = N I l B = 100 × 1 × 0,05 × 0,2 = 1 N sur chaque côté (forces opposées).\n2) Les deux forces forment un couple de moment M = F × d = 1 × 0,04 = 0,04 N·m.\n3) Il inverse le courant à chaque demi-tour pour que le couple garde le même sens et que la rotation continue."),
+],
+_T + "V : Induction électromagnétique": [
+ ("Une bobine de 500 spires de surface 10 cm², de résistance totale (avec le circuit) 10 Ω, est placée dans un champ uniforme B = 0,2 T parallèle à son axe. On annule le champ en 0,05 s.\n1) Variation du flux.\n2) f.é.m. induite moyenne et intensité du courant induit.\n3) Quantité d’électricité induite.",
+  "1) Φ₁ = N B S = 500 × 0,2 × 10⁻³ = 0,1 Wb ; Φ₂ = 0 ⇒ ΔΦ = −0,1 Wb.\n2) e_m = −ΔΦ/Δt = 0,1/0,05 = 2 V ; i = e/R = 0,2 A.\n3) Q = |ΔΦ|/R = 0,01 C (= i Δt)."),
+ ("Une tige conductrice de longueur l = 10 cm se déplace à vitesse constante v = 2 m/s sur deux rails horizontaux reliés par un résistor ; le circuit, de résistance totale R = 0,5 Ω, est placé dans un champ vertical uniforme B = 0,5 T.\n1) Exprimer la variation de surface du circuit, puis la f.é.m. induite.\n2) Intensité du courant induit.\n3) Caractéristiques de la force de Laplace subie par la tige ; conclure avec la loi de Lenz.",
+  "1) Pendant dt la surface varie de dS = l v dt ⇒ |e| = |dΦ/dt| = B l v = 0,5 × 0,1 × 2 = 0,1 V.\n2) i = |e|/R = 0,2 A.\n3) F = i l B = 0,2 × 0,1 × 0,5 = 0,01 N, horizontale, de sens opposé à la vitesse : elle s’oppose au mouvement qui crée le courant (loi de Lenz)."),
+ ("Une bobine plate de 100 spires de surface 100 cm² tourne à 10 tours par seconde dans un champ uniforme B = 0,05 T perpendiculaire à son axe de rotation.\n1) Expression du flux Φ(t) (à t = 0 le champ est perpendiculaire au plan de la bobine).\n2) Expression de la f.é.m. induite ; valeur maximale et valeur efficace.",
+  "1) ω = 2π × 10 ≈ 62,8 rad/s ; Φ = N B S cos ω t = 100 × 0,05 × 0,01 cos(62,8 t) = 0,05 cos(62,8 t) (Wb).\n2) e = −dΦ/dt = N B S ω sin ω t ; E_m = 0,05 × 62,8 ≈ 3,14 V ; E = E_m/√2 ≈ 2,22 V."),
+ ("On approche le pôle nord d’un aimant de la face d’une bobine fermée sur un microampèremètre, puis on l’éloigne.\n1) Quelle face (nord ou sud) la bobine présente-t-elle à l’aimant dans chaque cas ? Justifier par la loi de Lenz.\n2) Y a-t-il attraction ou répulsion ?\n3) Que se passe-t-il si l’aimant reste immobile ?",
+  "1) À l’approche le flux augmente : le courant induit crée une face nord face à l’aimant ; à l’éloignement le flux diminue : la bobine présente une face sud.\n2) Approche : répulsion (deux faces nord) ; éloignement : attraction. Dans les deux cas la bobine s’oppose au mouvement de l’aimant.\n3) Le flux ne varie pas : pas de courant induit."),
+],
+_T + "VI : Auto-induction et circuit RL": [
+ ("Un solénoïde de longueur 50 cm et de rayon 2 cm comporte 1 000 spires (μ₀ = 4π × 10⁻⁷ SI).\n1) Calculer son inductance.\n2) Énergie magnétique emmagasinée lorsqu’il est parcouru par un courant de 2 A.",
+  "1) L = μ₀ N² π R²/l = 4π × 10⁻⁷ × 10⁶ × π × 4 × 10⁻⁴/0,5 ≈ 3,16 × 10⁻³ H.\n2) E = ½ L i² = ½ × 3,16 × 10⁻³ × 4 ≈ 6,3 × 10⁻³ J."),
+ ("Une bobine idéale (L = 0,1 H ; r = 0) est traversée par un courant qui croît linéairement de 0 à 0,5 A en 10 ms puis reste constant.\n1) Tension aux bornes de la bobine pendant chaque phase.\n2) Valeur de la f.é.m. d’auto-induction pendant la première phase ; interpréter son signe.",
+  "1) Phase 1 : u = L di/dt = 0,1 × 0,5/0,01 = 5 V ; phase 2 : di/dt = 0 ⇒ u = 0.\n2) e = −L di/dt = −5 V : elle s’oppose à l’augmentation du courant (loi de Lenz)."),
+ ("Un dipôle RL (L = 0,2 H ; résistance totale R_T = 100 Ω) est soumis à une tension E = 12 V à t = 0.\n1) Constante de temps et intensité en régime permanent.\n2) À quelle date l’intensité atteint-elle la moitié de sa valeur finale ?",
+  "1) τ = L/R_T = 2 × 10⁻³ s = 2 ms ; I_P = E/R_T = 0,12 A.\n2) I_P/2 = I_P(1 − e^(−t/τ)) ⇒ e^(−t/τ) = ½ ⇒ t = τ ln 2 ≈ 1,39 ms."),
+ ("Dans le circuit précédent, le régime permanent étant atteint (I₀ = 0,12 A), on supprime le générateur à t = 0 (le circuit reste fermé sur R_T).\n1) Expression de i(t) ; valeur à t = 2τ.\n2) Énergie dissipée par effet Joule pendant toute la rupture.",
+  "1) i = I₀ e^(−t/τ) ; i(2τ) = 0,12 e⁻² ≈ 1,6 × 10⁻² A.\n2) Toute l’énergie magnétique est dissipée : W = ½ L I₀² = ½ × 0,2 × 0,12² = 1,44 × 10⁻³ J."),
+],
+_T + "VII : Condensateur et circuit RC": [
+ ("Un condensateur de 470 μF, initialement déchargé, est chargé à travers R = 1 kΩ par un générateur de f.é.m. E = 10 V.\n1) Constante de temps.\n2) Intensité du courant à t = 0.\n3) Tension aux bornes du condensateur à t = 1 s.",
+  "1) τ = R C = 10³ × 470 × 10⁻⁶ = 0,47 s.\n2) À t = 0, u_C = 0 ⇒ i₀ = E/R = 10 mA.\n3) u_C = E(1 − e^(−t/τ)) = 10(1 − e^(−1/0,47)) ≈ 8,8 V."),
+ ("Un condensateur de 10 μF chargé sous 12 V se décharge dans un résistor de 100 kΩ.\n1) Énergie initialement emmagasinée.\n2) Expression de u_C(t) ; date à laquelle u_C = 6 V.\n3) Que devient l’énergie du condensateur ?",
+  "1) E = ½ C U² = ½ × 10⁻⁵ × 144 = 7,2 × 10⁻⁴ J.\n2) τ = R C = 1 s ; u_C = 12 e^(−t) ; u_C = 6 V ⇒ t = τ ln 2 ≈ 0,69 s.\n3) Elle est dissipée par effet Joule dans le résistor."),
+ ("Lors de la charge d’un condensateur à travers un résistor R = 2 kΩ, la tangente à l’origine de la courbe u_C(t) coupe l’asymptote u_C = E à t = 20 ms.\n1) Que représente cette date ?\n2) En déduire la capacité C.\n3) Au bout de combien de temps la charge est-elle pratiquement terminée ?",
+  "1) La constante de temps τ = R C = 20 ms.\n2) C = τ/R = 0,02/2 000 = 10⁻⁵ F = 10 μF.\n3) Après environ 5τ = 100 ms."),
+ ("On charge un condensateur de 100 μF, initialement déchargé, avec un générateur de courant constant I = 0,2 mA.\n1) Charge et tension au bout de 5 s.\n2) Énergie emmagasinée à cet instant.\n3) La tension de claquage est 25 V : au bout de combien de temps faut-il arrêter la charge ?",
+  "1) q = I t = 0,2 × 10⁻³ × 5 = 10⁻³ C ; u = q/C = 10 V.\n2) E = ½ C u² = ½ × 10⁻⁴ × 100 = 5 × 10⁻³ J.\n3) q_max = C × 25 = 2,5 × 10⁻³ C ⇒ t = q_max/I = 12,5 s."),
+],
+_T + "VIII : Oscillations électriques libres (LC et RLC)": [
+ ("Un circuit LC est formé d’un condensateur de 1 μF et d’une bobine idéale de 40 mH.\nCalculer la pulsation propre, la période propre et la fréquence propre des oscillations.",
+  "ω₀ = 1/√(L C) = 1/√(4 × 10⁻⁸) = 5 000 rad/s ; T₀ = 2π/ω₀ ≈ 1,26 ms ; N₀ = 1/T₀ ≈ 796 Hz."),
+ ("Le condensateur du circuit précédent est chargé sous U₀ = 6 V, puis relié à la bobine à t = 0.\n1) Charge maximale et expression de q(t).\n2) Intensité maximale du courant et énergie totale de l’oscillateur.",
+  "1) Q_m = C U₀ = 6 × 10⁻⁶ C ; q(0) = Q_m et i(0) = 0 ⇒ q = 6 × 10⁻⁶ cos(5 000 t).\n2) I_m = ω₀ Q_m = 0,03 A ; E = ½ C U₀² = ½ × 10⁻⁶ × 36 = 1,8 × 10⁻⁵ J (= ½ L I_m²)."),
+ ("On veut réaliser un oscillateur LC de fréquence propre 1 000 Hz avec un condensateur de 0,25 μF.\nQuelle inductance doit avoir la bobine ?",
+  "N₀ = 1/(2π √(L C)) ⇒ L = 1/(4π² N₀² C) = 1/(4π² × 10⁶ × 2,5 × 10⁻⁷) ≈ 0,101 H."),
+ ("Un condensateur de 2 μF chargé sous 10 V est relié à une bobine (L = 0,5 H) de résistance r. Après quelques oscillations, la tension maximale aux bornes du condensateur n’est plus que de 6 V.\n1) Énergie initiale et énergie à cet instant (à un maximum de u_C, i = 0).\n2) Que devient l’énergie perdue ?\n3) Calculer la résistance critique du circuit.",
+  "1) E₀ = ½ C U₀² = ½ × 2 × 10⁻⁶ × 100 = 10⁻⁴ J ; E₁ = ½ × 2 × 10⁻⁶ × 36 = 3,6 × 10⁻⁵ J.\n2) 6,4 × 10⁻⁵ J ont été dissipés par effet Joule dans la résistance : c’est l’amortissement.\n3) R_C = 2 √(L/C) = 2 √(0,5/2 × 10⁻⁶) = 1 000 Ω."),
+],
+_T + "IX : Oscillations électriques forcées — circuit RLC en régime sinusoïdal": [
+ ("Un circuit RLC série (R = 40 Ω ; L = 0,1 H ; C = 50 μF) est alimenté sous une tension efficace U = 220 V de fréquence 50 Hz.\n1) Impédances de la bobine et du condensateur.\n2) Impédance du circuit et intensité efficace.\n3) Déphasage de u par rapport à i. Le circuit est-il inductif ou capacitif ?",
+  "1) ω = 100π ≈ 314 rad/s ; Z_L = L ω ≈ 31,4 Ω ; Z_C = 1/(C ω) ≈ 63,7 Ω.\n2) Z = √(40² + (31,4 − 63,7)²) ≈ 51,4 Ω ; I = U/Z ≈ 4,28 A.\n3) tan φ = (31,4 − 63,7)/40 ≈ −0,81 ⇒ φ ≈ −0,68 rad (≈ −39°) : circuit capacitif (u en retard sur i)."),
+ ("Un circuit RLC série (R = 10 Ω ; L = 0,1 H ; C = 10 μF) est alimenté sous U = 5 V efficaces, de fréquence variable.\n1) Fréquence de résonance.\n2) Intensité efficace à la résonance.\n3) Facteur de qualité et tension efficace aux bornes du condensateur à la résonance. Commenter.",
+  "1) ω₀ = 1/√(L C) = 1 000 rad/s ⇒ N₀ = ω₀/2π ≈ 159 Hz.\n2) Z = R ⇒ I₀ = U/R = 0,5 A.\n3) Q = L ω₀/R = 100/10 = 10 ; U_C = Q U = 50 V : dix fois la tension du générateur (surtension)."),
+ ("Sur l’écran d’un oscilloscope on observe u(t) (voie 1) et u_R(t) (voie 2). La période occupe 10 divisions et le décalage entre les deux courbes 1 division (balayage 1 ms/div) ; u_R atteint son maximum après u.\n1) Période et fréquence.\n2) Déphasage entre u et i. Lequel est en avance ?",
+  "1) T = 10 ms ; N = 100 Hz.\n2) |φ| = 2π Δt/T = 2π × 1/10 ≈ 0,63 rad (36°) ; u atteint son maximum le premier : u est en avance sur i (circuit inductif)."),
+ ("Une bobine est alimentée sous une tension continue de 12 V : elle est traversée par 0,6 A. Sous une tension alternative de 12 V efficaces et de fréquence 50 Hz, elle est traversée par 0,3 A efficaces.\nCalculer sa résistance r, son impédance Z et son inductance L.",
+  "En continu la bobine se comporte comme un conducteur ohmique : r = 12/0,6 = 20 Ω. En alternatif : Z = 12/0,3 = 40 Ω = √(r² + (Lω)²) ⇒ Lω = √(1 600 − 400) ≈ 34,6 Ω ⇒ L = 34,6/(100π) ≈ 0,11 H."),
+],
+_T + "X : Propagation d’un mouvement vibratoire (milieu unidimensionnel)": [
+ ("L’extrémité S d’une corde vibre à 100 Hz avec une amplitude de 3 mm : y_S = 3 × 10⁻³ cos(200π t). La célérité des ondes est 20 m/s et il n’y a pas de réflexion.\n1) Longueur d’onde.\n2) Équation du mouvement d’un point M situé à 0,5 m de S. Comparer avec S.\n3) Comment vibre un point situé à 0,35 m de S par rapport à S ?",
+  "1) λ = V/N = 0,2 m.\n2) y_M = 3 × 10⁻³ cos(200π t − 2π × 0,5/0,2) = 3 × 10⁻³ cos(200π t − 5π) = −3 × 10⁻³ cos(200π t), pour t ≥ 0,025 s : M vibre en opposition de phase avec S (0,5 m = 2,5 λ).\n3) 0,35 m = 1,75 λ = 7λ/4 : quadrature de phase."),
+ ("Une corde de longueur 2,5 m et de masse 25 g est tendue par une force de 10 N ; une lame vibrante fait vibrer son extrémité à 50 Hz.\n1) Masse linéique et célérité des ondes.\n2) Longueur d’onde.",
+  "1) μ = 0,025/2,5 = 0,01 kg/m ; V = √(F/μ) = √(1 000) ≈ 31,6 m/s.\n2) λ = V/N ≈ 0,63 m."),
+ ("Un disque portant une seule tache tourne à 30 tours par seconde. On l’éclaire avec un stroboscope de fréquence N’ réglable.\n1) Pour quelles fréquences N’ ≤ 30 Hz voit-on une tache immobile ? Quelle est la plus grande ?\n2) Qu’observe-t-on pour N’ = 60 Hz ? pour N’ = 29 Hz ?",
+  "1) Immobilité si N = k N’ : N’ = 30 Hz, 15 Hz, 10 Hz, 7,5 Hz… ; la plus grande est 30 Hz (= N).\n2) N’ = 60 Hz = 2N : deux taches immobiles diamétralement opposées. N’ = 29 Hz : N légèrement supérieur à N’ : la tache semble tourner lentement dans le sens réel, à 1 tour par seconde."),
+ ("Le front d’un ébranlement transversal créé à l’extrémité d’une longue corde atteint un point situé à 3 m de la source au bout de 0,15 s. L’ébranlement dure 0,01 s.\n1) Célérité de l’ébranlement.\n2) Longueur de la portion de corde déformée à un instant donné.\n3) Cette propagation transporte-t-elle de la matière ?",
+  "1) V = 3/0,15 = 20 m/s.\n2) l = V × θ = 20 × 0,01 = 0,2 m.\n3) Non : chaque point vibre sur place ; seule l’énergie se propage."),
+],
+_T + "XI : Interférences mécaniques à la surface d’un liquide": [
+ ("Deux pointes S₁ et S₂ frappent en phase la surface de l’eau à 25 Hz ; la célérité des ondes est 0,5 m/s.\n1) Longueur d’onde.\n2) Comment vibrent les points M (d₁ = 7 cm ; d₂ = 12 cm) et N (d₁ = 8 cm ; d₂ = 12 cm) ?",
+  "1) λ = V/N = 0,02 m = 2 cm.\n2) M : δ = 5 cm = 2,5 λ = (2 × 2 + 1) λ/2 : M est immobile. N : δ = 4 cm = 2 λ : amplitude maximale."),
+ ("Pour S₁S₂ = 7 cm et λ = 2 cm, déterminer le nombre de franges d’amplitude maximale et le nombre de franges d’amplitude nulle qui coupent le segment S₁S₂.",
+  "Maximum : −7 < k λ < 7 ⇒ −3,5 < k < 3,5 ⇒ k = −3 … 3 : 7 franges (la médiatrice et 6 hyperboles).\nAmplitude nulle : −7 < (2k + 1) λ/2 < 7 ⇒ −4 < k < 3 ⇒ k = −3 … 2 : 6 franges."),
+ ("Sur le segment S₁S₂, deux points immobiles consécutifs sont distants de 4 mm ; la fréquence des vibrations est 50 Hz.\nCalculer la longueur d’onde et la célérité des ondes.",
+  "Les franges consécutives de même nature sont distantes de λ/2 sur S₁S₂ : λ/2 = 4 mm ⇒ λ = 8 mm ; V = λ N = 0,008 × 50 = 0,4 m/s."),
+ ("Les deux sources vibrent avec la même amplitude a = 2 mm ; λ = 1 cm. Calculer l’amplitude de vibration d’un point M tel que d₂ − d₁ = 0,25 cm.",
+  "A = 2a |cos(π δ/λ)| = 4 × |cos(π × 0,25)| = 4 × 0,707 ≈ 2,8 mm."),
+],
+_T + "XII : Interférences lumineuses (fentes de Young)": [
+ ("Dans une expérience de Young, a = 0,5 mm et D = 1,5 m. On mesure 18 mm pour 10 interfranges.\nCalculer l’interfrange et la longueur d’onde de la lumière utilisée.",
+  "i = 18/10 = 1,8 mm ; λ = i a/D = 1,8 × 10⁻³ × 0,5 × 10⁻³/1,5 = 6 × 10⁻⁷ m = 0,6 μm."),
+ ("On éclaire les fentes (a = 1 mm ; D = 2 m) avec une lumière de longueur d’onde 500 nm.\n1) Interfrange.\n2) Nature des points d’abscisses x = 4,5 mm et x = 6 mm.",
+  "1) i = λ D/a = 5 × 10⁻⁷ × 2/10⁻³ = 10⁻³ m = 1 mm.\n2) x = 4,5 mm : p = x/i = 4,5 (demi-entier) : frange sombre. x = 6 mm : p = 6 : frange brillante d’ordre 6."),
+ ("On éclaire le dispositif (a = 1 mm ; D = 2 m) en lumière blanche (0,4 μm ≤ λ ≤ 0,8 μm). Quelles radiations donnent une frange brillante au point d’abscisse x = 3 mm ?",
+  "Frange brillante : a x/D = k λ ⇒ λ = a x/(k D) = 1,5 × 10⁻⁶/k (m). k = 2 : 0,75 μm ; k = 3 : 0,5 μm ; k = 1 (1,5 μm) et k ≥ 4 (≤ 0,375 μm) sont hors du visible. Deux radiations : 0,75 μm et 0,5 μm."),
+ ("Les fentes (a = 1 mm ; D = 1 m) sont éclairées simultanément par deux radiations λ₁ = 0,64 μm et λ₂ = 0,48 μm.\nÀ quelle distance de la frange centrale observe-t-on la première coïncidence de franges brillantes ?",
+  "k₁ λ₁ = k₂ λ₂ ⇒ k₁/k₂ = 0,48/0,64 = 3/4 ⇒ k₁ = 3 et k₂ = 4. x = 3 λ₁ D/a = 3 × 0,64 × 10⁻⁶ × 1/10⁻³ = 1,92 × 10⁻³ m ≈ 1,9 mm."),
+],
+_T + "XIII : Niveaux d’énergie de l’atome d’hydrogène": [
+ ("Les niveaux d’énergie de l’atome d’hydrogène sont Eₙ = −13,6/n² (eV) ; h = 6,62 × 10⁻³⁴ J·s ; c = 3 × 10⁸ m/s ; 1 eV = 1,6 × 10⁻¹⁹ J.\nCalculer l’énergie et la longueur d’onde du photon émis lors de la transition n = 4 → n = 2. À quelle série appartient cette raie ?",
+  "ΔE = E₄ − E₂ = −0,85 + 3,4 = 2,55 eV = 4,08 × 10⁻¹⁹ J ; λ = h c/ΔE ≈ 4,87 × 10⁻⁷ m = 487 nm (visible, série de Balmer)."),
+ ("Calculer les longueurs d’onde limites de la série de Lyman (plus courte : n = ∞ → 1 ; plus longue : n = 2 → 1). Dans quel domaine se trouvent ces raies ?",
+  "Plus courte : ΔE = 13,6 eV ⇒ λ = h c/ΔE ≈ 9,13 × 10⁻⁸ m = 91,3 nm. Plus longue : ΔE = 10,2 eV ⇒ λ ≈ 1,22 × 10⁻⁷ m = 122 nm. Domaine ultraviolet."),
+ ("Un atome d’hydrogène dans l’état fondamental absorbe un photon de 12,09 eV.\n1) Sur quel niveau passe-t-il ?\n2) Combien de raies différentes peut-il émettre en revenant à l’état fondamental ? Les citer.\n3) Calculer la longueur d’onde de la raie 3 → 2 avec la relation 1/λ = R_H (1/p² − 1/n²) (R_H = 1,09 × 10⁷ m⁻¹).",
+  "1) E = −13,6 + 12,09 = −1,51 eV = E₃ : niveau n = 3.\n2) Trois raies : 3 → 1, 3 → 2 et 2 → 1.\n3) 1/λ = 1,09 × 10⁷ (1/4 − 1/9) ≈ 1,51 × 10⁶ m⁻¹ ⇒ λ ≈ 661 nm (rouge)."),
+ ("Un atome d’hydrogène est sur le niveau n = 2.\n1) Quelle énergie minimale faut-il lui fournir pour l’ioniser ?\n2) Il reçoit un photon de 5 eV : que se passe-t-il ? Énergie cinétique de l’électron libéré.\n3) Reçoit-il un photon de 2 eV ?",
+  "1) E_ion = 0 − E₂ = 3,4 eV.\n2) 5 eV > 3,4 eV : l’atome est ionisé ; Ec = 5 − 3,4 = 1,6 eV.\n3) −3,4 + 2 = −1,4 eV ne correspond à aucun niveau (E₃ = −1,51 eV ; E₄ = −0,85 eV) et l’énergie est insuffisante pour l’ionisation : le photon n’est pas absorbé."),
+],
+_T + "XIV : Effet photoélectrique": [
+ ("La longueur d’onde seuil du potassium est λ₀ = 540 nm (h = 6,62 × 10⁻³⁴ J·s ; c = 3 × 10⁸ m/s ; e = 1,6 × 10⁻¹⁹ C ; mₑ = 9,1 × 10⁻³¹ kg). On l’éclaire avec λ = 400 nm.\n1) Travail d’extraction en eV.\n2) Énergie cinétique maximale des électrons et potentiel d’arrêt.\n3) Vitesse maximale des électrons émis.",
+  "1) W₀ = h c/λ₀ ≈ 3,68 × 10⁻¹⁹ J ≈ 2,30 eV.\n2) E = h c/λ ≈ 3,10 eV ; Ec_max = 3,10 − 2,30 ≈ 0,80 eV ; U₀ ≈ 0,80 V.\n3) v_max = √(2 Ec_max/m) ≈ √(2 × 1,29 × 10⁻¹⁹/9,1 × 10⁻³¹) ≈ 5,3 × 10⁵ m/s."),
+ ("Pour une cellule photoélectrique, on mesure le potentiel d’arrêt pour deux fréquences : ν₁ = 6 × 10¹⁴ Hz ⇒ U₀₁ = 0,58 V ; ν₂ = 8 × 10¹⁴ Hz ⇒ U₀₂ = 1,41 V (e = 1,6 × 10⁻¹⁹ C).\n1) Montrer que U₀ = (h/e)(ν − ν₀).\n2) En déduire une valeur de la constante de Planck et la fréquence seuil.",
+  "1) h ν = W₀ + Ec_max et Ec_max = e U₀ ⇒ U₀ = (h/e) ν − h ν₀/e.\n2) h/e = (1,41 − 0,58)/(2 × 10¹⁴) = 4,15 × 10⁻¹⁵ V·s ⇒ h ≈ 6,64 × 10⁻³⁴ J·s. ν₀ = ν₁ − U₀₁/(h/e) = 6 × 10¹⁴ − 0,58/4,15 × 10⁻¹⁵ ≈ 4,6 × 10¹⁴ Hz."),
+ ("Une cellule éclairée par une lumière de longueur d’onde 500 nm et de puissance P = 1 mW débite un courant de saturation I_s = 2 μA (h = 6,62 × 10⁻³⁴ J·s ; c = 3 × 10⁸ m/s ; e = 1,6 × 10⁻¹⁹ C).\n1) Nombre d’électrons émis par seconde.\n2) Nombre de photons reçus par seconde.\n3) Rendement quantique de la cellule.",
+  "1) n’ = I_s/e = 2 × 10⁻⁶/1,6 × 10⁻¹⁹ = 1,25 × 10¹³ électrons/s.\n2) n = P λ/(h c) = 10⁻³ × 5 × 10⁻⁷/(1,986 × 10⁻²⁵) ≈ 2,5 × 10¹⁵ photons/s.\n3) r = n’/n ≈ 5 × 10⁻³ = 0,5 %."),
+ ("Une lame de zinc (λ₀ = 370 nm) est éclairée par un rayonnement ultraviolet de longueur d’onde 250 nm (h = 6,62 × 10⁻³⁴ J·s ; c = 3 × 10⁸ m/s ; e = 1,6 × 10⁻¹⁹ C).\n1) Y a-t-il effet photoélectrique ? Justifier.\n2) Travail d’extraction et énergie des photons (en eV).\n3) Potentiel d’arrêt.",
+  "1) Oui : λ = 250 nm < λ₀ = 370 nm.\n2) W₀ = h c/λ₀ ≈ 3,35 eV ; E = h c/λ ≈ 4,97 eV.\n3) e U₀ = E − W₀ ≈ 1,61 eV ⇒ U₀ ≈ 1,61 V."),
+],
+_T + "XV : Réactions nucléaires": [
+ ("Le radium 226 subit une désintégration α : ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. Masses : m(Ra) = 225,9771 u ; m(Rn) = 221,9703 u ; m(He) = 4,0015 u ; 1 u = 931,5 MeV/c².\n1) Vérifier les lois de conservation.\n2) Énergie libérée par une désintégration.",
+  "1) A : 226 = 222 + 4 ; Z : 88 = 86 + 2.\n2) Δm = 225,9771 − 221,9703 − 4,0015 = 0,0053 u ⇒ E = 0,0053 × 931,5 ≈ 4,94 MeV."),
+ ("Réaction de fusion : ²₁H + ³₁H → ⁴₂He + ¹₀n. Masses : m(²H) = 2,01355 u ; m(³H) = 3,01550 u ; m(⁴He) = 4,00150 u ; m(n) = 1,00866 u ; 1 u = 931,5 MeV/c².\n1) Calculer la perte de masse.\n2) Énergie libérée par une réaction (en MeV).",
+  "1) Δm = (2,01355 + 3,01550) − (4,00150 + 1,00866) = 0,01889 u.\n2) E = 0,01889 × 931,5 ≈ 17,6 MeV."),
+ ("Calculer l’énergie de liaison et l’énergie de liaison par nucléon du noyau d’hélium ⁴₂He (m = 4,0015 u ; m_p = 1,007276 u ; m_n = 1,008665 u ; 1 u = 931,5 MeV/c²). Comparer avec le deutérium (1,16 MeV/nucléon).",
+  "Δm = 2 × 1,007276 + 2 × 1,008665 − 4,0015 ≈ 0,03038 u ; E_l ≈ 0,03038 × 931,5 ≈ 28,3 MeV ; E_l/A ≈ 7,08 MeV/nucléon : le noyau d’hélium est beaucoup plus stable que le deutérium."),
+ ("Un échantillon contient m₀ = 1 μg d’iode 131 (T = 8 jours ; N_A = 6,02 × 10²³ mol⁻¹).\n1) Nombre initial de noyaux.\n2) Constante radioactive et activité initiale.\n3) Activité au bout de 16 jours.",
+  "1) N₀ = (10⁻⁶/131) × 6,02 × 10²³ ≈ 4,6 × 10¹⁵ noyaux.\n2) λ = ln 2/T = 0,693/(8 × 86 400) ≈ 1,0 × 10⁻⁶ s⁻¹ ; A₀ = λ N₀ ≈ 4,6 × 10⁹ Bq.\n3) 16 jours = 2T ⇒ A = A₀/4 ≈ 1,15 × 10⁹ Bq."),
+],
+}
+
+
+def _topic(t):
+    return t.split(" : ", 1)[1] if " : " in t else t
+
+
+def _apply_extra(series, extra):
+    by_topic = {_topic(t): items for t, items in extra.items()}
+    for t in list(series):
+        items = by_topic.get(_topic(t))
+        if not items:
+            continue
+        lst = series[t]
+        i = next((j for j, e in enumerate(lst) if e["k"] == "int"), len(lst))
+        series[t] = lst[:i] + [dict(k="extra", src="", q=q, a=a) for q, a in items] + lst[i:]
+
+
+_apply_extra(SERIES, EXTRA)

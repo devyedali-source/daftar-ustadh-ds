@@ -224,3 +224,25 @@ B("Chimie – Chapitre 4 : Les engrais",
  [("Un sac de 50 kg d’engrais NPK 15-10-20 : masse d’azote ?", "15 % de 50 kg = 7,5 kg."),
   ("Pourcentage d’azote dans l’urée CO(NH₂)₂ (M = 60 g/mol).", "28/60 ≈ 46,7 %."),
   ("Qu’est-ce que l’eutrophisation ?", "l’enrichissement excessif des eaux en nutriments qui provoque la prolifération d’algues et l’asphyxie du milieu.")])
+
+
+# Rappel des figures du manuel, placées dans la section qui les explique.
+def F(t, h, page, rect, caption):
+    sec = next(s for s in BOARDS[t] if s["h"] == h)
+    assert "fig" not in sec, (t, h)
+    sec["fig"] = {"page": page, "rect": rect, "caption": caption}
+
+_L = "Physique – Chapitre 1 : Travail d’une force"
+F(_L, "I. Définition", 12, [0.09, 0.55, 0.90, 0.77], "Force constante F⃗ faisant l’angle α avec le déplacement AB⃗")
+F(_L, "II. Nature du travail", 13, [0.10, 0.095, 0.90, 0.25], "Travail moteur (α < 90°), nul (α = 90°) ou résistant (α > 90°)")
+F(_L, "III. Cas particuliers", 13, [0.64, 0.36, 0.90, 0.53], "Travail du poids entre A et B : il ne dépend que de z_A − z_B")
+_L = "Physique – Chapitre 3 : Sources et formes d’énergie"
+F(_L, "III. Conservation et chaîne d’énergie", 37, [0.11, 0.44, 0.88, 0.71], "Chaînes d’énergie d’une lampe solaire (charge le jour, décharge la nuit)")
+_L = "Chimie – Chapitre 1 : Les alcanes"
+F(_L, "III. Isomérie", 50, [0.09, 0.47, 0.90, 0.83], "Les deux isomères de C₄H₁₀ : butane et isobutane (2-méthylpropane)")
+_L = "Chimie – Chapitre 1 : Alcènes, alcynes et composés aromatiques"
+F(_L, "III. Composés aromatiques", 54, [0.21, 0.16, 0.80, 0.28], "Structure du benzène C₆H₆ et noyau benzénique")
+_L = "Chimie – Chapitre 2 : Combustion et substitution"
+F(_L, "II. Substitution", 63, [0.09, 0.80, 0.90, 0.94], "Chloration du méthane : rien dans l’obscurité, réaction à la lumière")
+_L = "Chimie – Chapitre 2 : Addition et polymérisation"
+F(_L, "I. Addition", 66, [0.18, 0.27, 0.76, 0.36], "L’éthylène décolore l’eau de brome (réaction d’addition)")

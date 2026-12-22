@@ -53,14 +53,34 @@
       "Un objet peut réfléchir, transmettre ou absorber la lumière (corps opaque, transparent, translucide).",
       "Dans un milieu homogène et transparent, la lumière se propage en ligne droite : rayon lumineux, faisceau.",
       "Vitesse dans le vide : c = 3 × 10⁸ m/s."
-     ]
+     ],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.12,
+       0.49,
+       0.77,
+       0.63
+      ],
+      "caption": "Absorption, réflexion et transmission de la lumière"
+     }
     },
     {
      "h": "II. Lois de la réflexion",
      "lines": [
       "Le rayon réfléchi est dans le plan d’incidence (formé par le rayon incident et la normale).",
       "Angle de réflexion = angle d’incidence : r = i (angles mesurés par rapport à la normale)."
-     ]
+     ],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.08,
+       0.19,
+       0.92,
+       0.37
+      ],
+      "caption": "Première et deuxième lois de la réflexion"
+     }
     },
     {
      "h": "III. Miroir plan",
@@ -150,7 +170,17 @@
       "Réfraction : changement de direction de la lumière quand elle passe d’un milieu transparent à un autre.",
       "Indice de réfraction : n = c/v (v : vitesse dans le milieu) ; n ≥ 1.",
       "n(air) ≈ 1 ; n(eau) = 1,33 ; n(verre) = 1,5 ; n(diamant) = 2,4."
-     ]
+     ],
+     "fig": {
+      "page": 15,
+      "rect": [
+       0.75,
+       0.1,
+       0.93,
+       0.29
+      ],
+      "caption": "Cuillère « brisée » dans un verre d’eau"
+     }
     },
     {
      "h": "III. Indice de réfraction",
@@ -188,7 +218,17 @@
       "Le rayon réfracté est dans le plan d’incidence.",
       "n₁ sin i₁ = n₂ sin i₂.",
       "Si n₂ > n₁ (passage vers un milieu plus réfringent), le rayon se rapproche de la normale."
-     ]
+     ],
+     "fig": {
+      "page": 18,
+      "rect": [
+       0.09,
+       0.33,
+       0.8,
+       0.71
+      ],
+      "caption": "Réfraction : rayon incident, normale, rayon réfracté et plan d’incidence"
+     }
     },
     {
      "h": "III. Réflexion totale",
@@ -279,7 +319,17 @@
       "Le violet est le plus dévié, le rouge le moins.",
       "La lumière blanche est polychromatique (mélange de radiations) ; la lumière d’un laser est monochromatique.",
       "Arc-en-ciel : réfraction + réflexion de la lumière solaire dans les gouttes d’eau."
-     ]
+     ],
+     "fig": {
+      "page": 26,
+      "rect": [
+       0.58,
+       0.3,
+       0.94,
+       0.45
+      ],
+      "caption": "Décomposition de la lumière blanche par un prisme"
+     }
     },
     {
      "h": "II. Rayonnements invisibles",
@@ -287,7 +337,17 @@
       "Infrarouge (IR) : au-delà du rouge ; effet thermique (télécommandes, caméras thermiques).",
       "Ultraviolet (UV) : au-delà du violet ; bronzage, stérilisation, mais dangereux pour la peau et les yeux.",
       "Rayons X : radiographie ; dangereux à forte dose : protection obligatoire."
-     ]
+     ],
+     "fig": {
+      "page": 27,
+      "rect": [
+       0.15,
+       0.29,
+       0.9,
+       0.42
+      ],
+      "caption": "Spectre visible (400 à 800 nm) entre l’ultraviolet et l’infrarouge"
+     }
     },
     {
      "h": "IV. Rayonnements invisibles",
@@ -395,7 +455,17 @@
       "Une force peut mettre en mouvement, modifier un mouvement ou déformer un objet.",
       "Caractéristiques : point d’application, direction (droite d’action), sens, valeur (newton N, mesurée au dynamomètre).",
       "Représentation : un vecteur (flèche) à l’échelle."
-     ]
+     ],
+     "fig": {
+      "page": 39,
+      "rect": [
+       0.57,
+       0.13,
+       0.92,
+       0.32
+      ],
+      "caption": "Représentation d’une force par un vecteur : point d’application, direction, sens, valeur"
+     }
     },
     {
      "h": "II. Le poids",
@@ -411,7 +481,17 @@
       "Même direction et sens contraires : R = |F₁ − F₂|.",
       "Perpendiculaires : R = √(F₁² + F₂²).",
       "Cas général : règle du parallélogramme."
-     ]
+     ],
+     "fig": {
+      "page": 40,
+      "rect": [
+       0.69,
+       0.22,
+       0.95,
+       0.32
+      ],
+      "caption": "Résultante R⃗ de deux forces concourantes (règle du parallélogramme)"
+     }
     },
     {
      "h": "À retenir",
@@ -492,13 +572,33 @@
      "lines": [
       "Un solide soumis à deux forces est en équilibre si elles ont même direction, sens contraires et même valeur.",
       "Ressort : tension T = k × Δl (k : raideur en N/m) ; à l’équilibre k Δl = m g."
-     ]
+     ],
+     "fig": {
+      "page": 49,
+      "rect": [
+       0.74,
+       0.29,
+       0.93,
+       0.49
+      ],
+      "caption": "Solide suspendu à un ressort : allongement Δl, tension T⃗ et poids P⃗"
+     }
     },
     {
      "h": "II. Équilibre sous trois forces",
      "lines": [
       "Les trois forces sont dans un même plan, concourantes, et leur somme vectorielle est nulle : la ligne polygonale forme un triangle fermé."
-     ]
+     ],
+     "fig": {
+      "page": 55,
+      "rect": [
+       0.66,
+       0.58,
+       0.94,
+       0.8
+      ],
+      "caption": "Solide en équilibre sur un plan incliné : P⃗, R⃗ et f⃗"
+     }
     },
     {
      "h": "III. Poussée d’Archimède",
@@ -506,7 +606,17 @@
       "Tout corps plongé dans un liquide subit une force verticale vers le haut égale au poids du liquide déplacé.",
       "Fₐ = ρ × V × g (ρ : masse volumique du liquide ; V : volume immergé).",
       "Le corps flotte si Fₐ peut équilibrer son poids ; il coule si son poids est plus grand."
-     ]
+     ],
+     "fig": {
+      "page": 51,
+      "rect": [
+       0.69,
+       0.55,
+       0.9,
+       0.7
+      ],
+      "caption": "Le dynamomètre indique moins quand l’objet est plongé dans l’eau"
+     }
     },
     {
      "h": "À retenir",
@@ -589,7 +699,17 @@
       "Intensité I en ampères (A) ; mesurée avec un ampèremètre branché en série.",
       "I = Q/t (Q : quantité d’électricité en coulombs) ; nombre d’électrons N = Q/e (e = 1,6 × 10⁻¹⁹ C).",
       "Circuit en série : même intensité partout ; en dérivation : I = I₁ + I₂ (loi des nœuds)."
-     ]
+     ],
+     "fig": {
+      "page": 65,
+      "rect": [
+       0.55,
+       0.09,
+       0.95,
+       0.25
+      ],
+      "caption": "Loi des nœuds : I_G = I₁ + I₂"
+     }
     },
     {
      "h": "II. La tension",
@@ -597,7 +717,17 @@
       "Tension U en volts (V) ; mesurée avec un voltmètre branché en dérivation.",
       "Tension aux bornes d’un fil de connexion ≈ 0.",
       "En série : U = U₁ + U₂ ; en dérivation : même tension aux bornes des branches."
-     ]
+     ],
+     "fig": {
+      "page": 67,
+      "rect": [
+       0.7,
+       0.09,
+       0.95,
+       0.28
+      ],
+      "caption": "Dipôles en dérivation : même tension U₁ = U₂ = U_AB"
+     }
     },
     {
      "h": "À retenir",
@@ -678,7 +808,17 @@
      "lines": [
       "Un conducteur traversé par un courant s’échauffe (effet Joule).",
       "Applications : radiateur, fer à repasser, lampe à incandescence, fusible."
-     ]
+     ],
+     "fig": {
+      "page": 74,
+      "rect": [
+       0.7,
+       0.15,
+       0.94,
+       0.32
+      ],
+      "caption": "Fil de fer chauffé au rouge par le courant (effet Joule)"
+     }
     },
     {
      "h": "II. Effet magnétique",
@@ -692,7 +832,17 @@
      "lines": [
       "Le courant provoque des réactions chimiques dans certaines solutions : électrolyse.",
       "Applications : galvanoplastie (dépôt de métal), charge des batteries, production de métaux."
-     ]
+     ],
+     "fig": {
+      "page": 75,
+      "rect": [
+       0.61,
+       0.45,
+       0.95,
+       0.76
+      ],
+      "caption": "Électrolyse de l’eau : dihydrogène à la cathode, dioxygène à l’anode"
+     }
     },
     {
      "h": "IV. Sécurité",
@@ -803,7 +953,17 @@
      "lines": [
       "Molécule : atomes liés par des liaisons covalentes (mise en commun d’électrons).",
       "Ion : atome ou groupe ayant gagné (anion) ou perdu (cation) des électrons : Na⁺, Cl⁻."
-     ]
+     ],
+     "fig": {
+      "page": 94,
+      "rect": [
+       0.6,
+       0.36,
+       0.94,
+       0.52
+      ],
+      "caption": "Cation sodium Na⁺ et anion oxygène O²⁻"
+     }
     },
     {
      "h": "À retenir",
@@ -900,7 +1060,17 @@
      "lines": [
       "Vm = 22,4 L/mol (0 °C) ; 24 L/mol (20 °C).",
       "n = V/Vm."
-     ]
+     ],
+     "fig": {
+      "page": 103,
+      "rect": [
+       0.18,
+       0.07,
+       0.77,
+       0.25
+      ],
+      "caption": "Une mole de gaz différents (He, NH₃, O₂) occupe le même volume"
+     }
     },
     {
      "h": "IV. Équation chimique",

@@ -177,6 +177,7 @@ SERIES["Chapitre X : Statistique — échantillonnage"] = [
 ]
 
 
+
 # extras-mats-v2 : 4 exercices supplémentaires par série (mêmes thèmes, solutions vérifiées par calcul)
 def _add(t, items):
     L = SERIES[t]
@@ -204,16 +205,16 @@ _add('Chapitre I : Fractions rationnelles et éléments simples', [
 ])
 _add('Chapitre II : Exercices (équations, systèmes, matrices)', [
  {
-  "q": "Résoudre par la méthode de Gauss : x + y + z = 6 ; 2x − y + z = 3 ; x + 2y − z = 2.",
-  "a": "L₂ ← L₂ − 2L₁ : −3y − z = −9 ; L₃ ← L₃ − L₁ : y − 2z = −4.\nDe la dernière : y = 2z − 4 ; alors −3(2z − 4) − z = −9 ⇔ −7z = −21 ⇔ z = 3 ; y = 2 ; x = 6 − 2 − 3 = 1.\nS = {(1 ; 2 ; 3)}."
+  "q": "Résoudre par la méthode de Gauss : x + 2y + z = 8 ; 2x − y + z = 3 ; x + y − z = 0.",
+  "a": "L₂ ← L₂ − 2L₁ : −5y − z = −13 ; L₃ ← L₃ − L₁ : −y − 2z = −8.\nDe la dernière : y = 8 − 2z ; alors −5(8 − 2z) − z = −13 ⇔ 9z = 27 ⇔ z = 3 ; y = 2 ; x = 8 − 4 − 3 = 1.\nS = {(1 ; 2 ; 3)}."
  },
  {
   "q": "A = (2 1 ; 5 3) (matrice 2 × 2).\n1) Calculer det A et A⁻¹.\n2) En déduire la solution du système 2x + y = 4 ; 5x + 3y = 9.",
   "a": "1) det A = 2 × 3 − 1 × 5 = 1 ≠ 0. A⁻¹ = (1/1)(3 −1 ; −5 2) = (3 −1 ; −5 2).\n2) X = A⁻¹B : x = 3 × 4 − 1 × 9 = 3 ; y = −5 × 4 + 2 × 9 = −2. S = {(3 ; −2)}."
  },
  {
-  "q": "Calculer le déterminant de M = (1 2 0 ; 0 1 3 ; 2 0 1) par développement suivant la première ligne. Le système MX = B a-t-il une solution unique ?",
-  "a": "det M = 1 × |1 3 ; 0 1| − 2 × |0 3 ; 2 1| + 0 = 1 × 1 − 2 × (0 − 6) = 1 + 12 = 13.\ndet M ≠ 0 : pour tout second membre B, le système a une solution unique (Cramer)."
+  "q": "Calculer le déterminant de M = (2 1 0 ; 1 3 −1 ; 0 2 1) par développement suivant la première ligne. Le système MX = B a-t-il une solution unique ?",
+  "a": "det M = 2 × |3 −1 ; 2 1| − 1 × |1 −1 ; 0 1| + 0 = 2 × (3 + 2) − 1 × (1 − 0) = 10 − 1 = 9.\ndet M ≠ 0 : pour tout second membre B, le système a une solution unique (Cramer)."
  },
  {
   "q": "Un client achète 7 sacs de céréales : des sacs de type A à 200 UM et des sacs de type B à 300 UM. Il paie 1700 UM.\n1) Écrire un système de deux équations.\n2) Combien a-t-il acheté de sacs de chaque type ?",

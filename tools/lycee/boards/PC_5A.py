@@ -186,3 +186,37 @@ B("Chimie – Chapitre 2 : Quantité de matière",
  [("Quantité de matière dans 36 g d’eau.", "n = 36/18 = 2 mol."),
   ("Nombre de molécules dans 0,5 mol de CO₂.", "0,5 × 6,02 × 10²³ = 3,01 × 10²³."),
   ("Volume occupé par 0,25 mol de dioxygène à 0 °C.", "0,25 × 22,4 = 5,6 L.")])
+
+
+# Rappel des figures du manuel, placées dans la section qui les explique.
+def F(t, h, page, rect, caption):
+    sec = next(s for s in BOARDS[t] if s["h"] == h)
+    assert "fig" not in sec, (t, h)
+    sec["fig"] = {"page": page, "rect": rect, "caption": caption}
+
+_L = "Optique – Chapitre 1 : La lumière — comportement et réflexion"
+F(_L, "I. Comportement de la lumière", 12, [0.12, 0.49, 0.77, 0.63], "Absorption, réflexion et transmission de la lumière")
+F(_L, "II. Lois de la réflexion", 14, [0.08, 0.19, 0.92, 0.37], "Première et deuxième lois de la réflexion")
+_L = "Optique – Chapitre 1 : La réfraction de la lumière"
+F(_L, "I. Le phénomène", 15, [0.75, 0.10, 0.93, 0.29], "Cuillère « brisée » dans un verre d’eau")
+F(_L, "II. Lois de Descartes", 18, [0.09, 0.33, 0.80, 0.71], "Réfraction : rayon incident, normale, rayon réfracté et plan d’incidence")
+_L = "Optique – Chapitre 1 : Dispersion de la lumière blanche et rayonnements"
+F(_L, "I. Dispersion par un prisme", 26, [0.58, 0.30, 0.94, 0.45], "Décomposition de la lumière blanche par un prisme")
+F(_L, "II. Rayonnements invisibles", 27, [0.15, 0.29, 0.90, 0.42], "Spectre visible (400 à 800 nm) entre l’ultraviolet et l’infrarouge")
+_L = "Mécanique – Chapitre 2 : Les forces"
+F(_L, "I. Effets et caractéristiques", 39, [0.57, 0.13, 0.92, 0.32], "Représentation d’une force par un vecteur : point d’application, direction, sens, valeur")
+F(_L, "III. Résultante de deux forces", 40, [0.69, 0.22, 0.95, 0.32], "Résultante R⃗ de deux forces concourantes (règle du parallélogramme)")
+_L = "Mécanique – Chapitre 2 : Équilibre d’un solide et poussée d’Archimède"
+F(_L, "I. Équilibre sous deux forces", 49, [0.74, 0.29, 0.93, 0.49], "Solide suspendu à un ressort : allongement Δl, tension T⃗ et poids P⃗")
+F(_L, "II. Équilibre sous trois forces", 55, [0.66, 0.58, 0.94, 0.80], "Solide en équilibre sur un plan incliné : P⃗, R⃗ et f⃗")
+F(_L, "III. Poussée d’Archimède", 51, [0.69, 0.55, 0.90, 0.70], "Le dynamomètre indique moins quand l’objet est plongé dans l’eau")
+_L = "Électricité – Chapitre 3 : Intensité et tension"
+F(_L, "I. L’intensité du courant", 65, [0.55, 0.09, 0.95, 0.25], "Loi des nœuds : I_G = I₁ + I₂")
+F(_L, "II. La tension", 67, [0.70, 0.09, 0.95, 0.28], "Dipôles en dérivation : même tension U₁ = U₂ = U_AB")
+_L = "Électricité – Chapitre 4 : Les effets du courant électrique"
+F(_L, "I. Effet thermique", 74, [0.70, 0.15, 0.94, 0.32], "Fil de fer chauffé au rouge par le courant (effet Joule)")
+F(_L, "III. Effet chimique", 75, [0.61, 0.45, 0.95, 0.76], "Électrolyse de l’eau : dihydrogène à la cathode, dioxygène à l’anode")
+_L = "Chimie – Chapitre 1 : Structure de la matière"
+F(_L, "IV. Molécules et ions", 94, [0.6, 0.36, 0.94, 0.52], "Cation sodium Na⁺ et anion oxygène O²⁻")
+_L = "Chimie – Chapitre 2 : Quantité de matière"
+F(_L, "III. Volume molaire des gaz", 103, [0.18, 0.07, 0.77, 0.25], "Une mole de gaz différents (He, NH₃, O₂) occupe le même volume")

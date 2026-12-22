@@ -274,3 +274,284 @@ SERIES["Chapitre 15 : Probabilités"] = [
  {"k": "int", "src": "", "q": "Une usine fabrique des pièces sur deux machines : A produit 60 % des pièces dont 2 % sont défectueuses ; B produit 40 % des pièces dont 5 % sont défectueuses.\n1) Quelle est la probabilité qu’une pièce prise au hasard soit défectueuse ?\n2) Une pièce est défectueuse : quelle est la probabilité qu’elle vienne de A ?",
   "a": "1) p(D) = 0,6 × 0,02 + 0,4 × 0,05 = 0,012 + 0,02 = 0,032.\n2) p_D(A) = 0,012/0,032 = 0,375."},
 ]
+
+
+
+
+# extras-mats-v2 : 4 exercices supplémentaires par série (mêmes thèmes, solutions vérifiées par calcul)
+def _add(t, items):
+    L = SERIES[t]
+    i = max(k for k, e in enumerate(L) if e['k'] != 'int') + 1
+    L[i:i] = [{'k': 'extra', 'src': '', 'q': e['q'], 'a': e['a']} for e in items]
+
+
+_add('Chapitre 1 : Exercices (polynômes et fractions)', [
+ {
+  "q": "P(x) = 2x³ − x² − 13x − 6.\n1) Vérifier que 3 est racine de P.\n2) Factoriser P(x) en produit de trois facteurs du premier degré.\n3) Résoudre P(x) ≤ 0.",
+  "a": "1) P(3) = 54 − 9 − 39 − 6 = 0.\n2) Hörner avec 3 : P(x) = (x − 3)(2x² + 5x + 2) ; Δ = 25 − 16 = 9, racines −2 et −1/2 : P(x) = (x − 3)(x + 2)(2x + 1).\n3) Tableau de signes : P(x) ≤ 0 ⇔ x ∈ ]−∞ ; −2] ∪ [−1/2 ; 3]."
+ },
+ {
+  "q": "Effectuer la division euclidienne de A(x) = x⁴ + 2x³ − x + 3 par B(x) = x² + 1.",
+  "a": "x⁴ + 2x³ − x + 3 = (x² + 1)(x²) + 2x³ − x² − x + 3 ; puis 2x³ − x² − x + 3 = (x² + 1)(2x) − x² − 3x + 3 ; puis −x² − 3x + 3 = (x² + 1)(−1) − 3x + 4.\nQ(x) = x² + 2x − 1 et R(x) = −3x + 4 (deg R < 2)."
+ },
+ {
+  "q": "Le polynôme x³ − 6x² + 11x − 6 a trois racines a, b, c.\n1) Sans les calculer, donner a + b + c, ab + bc + ca et abc.\n2) En déduire a² + b² + c².\n3) Vérifier en trouvant les racines (1 est racine évidente).",
+  "a": "1) a + b + c = 6 ; ab + bc + ca = 11 ; abc = 6.\n2) a² + b² + c² = (a + b + c)² − 2(ab + bc + ca) = 36 − 22 = 14.\n3) x³ − 6x² + 11x − 6 = (x − 1)(x² − 5x + 6) = (x − 1)(x − 2)(x − 3) : 1 + 4 + 9 = 14 ✓."
+ },
+ {
+  "q": "P(x) = x³ + mx² − 4x + 4.\n1) Déterminer m pour que P soit divisible par x − 2.\n2) Pour cette valeur, factoriser P(x).",
+  "a": "1) P(2) = 8 + 4m − 8 + 4 = 4m + 4 = 0 ⇔ m = −1.\n2) P(x) = x³ − x² − 4x + 4 = x²(x − 1) − 4(x − 1) = (x − 1)(x − 2)(x + 2)."
+ }
+])
+_add('Chapitre 2 : Exercices (équations, systèmes, matrices)', [
+ {
+  "q": "Résoudre dans ℝ : x⁴ − 13x² + 36 = 0 (équation bicarrée).",
+  "a": "On pose X = x² ≥ 0 : X² − 13X + 36 = 0, Δ = 169 − 144 = 25, X = 4 ou X = 9.\nx² = 4 ⇔ x = ±2 ; x² = 9 ⇔ x = ±3. S = {−3 ; −2 ; 2 ; 3}."
+ },
+ {
+  "q": "Résoudre dans ℝ : √(x + 5) = x − 1.",
+  "a": "Conditions : x + 5 ≥ 0 et x − 1 ≥ 0, donc x ≥ 1. En élevant au carré : x + 5 = x² − 2x + 1 ⇔ x² − 3x − 4 = 0 ⇔ x = 4 ou x = −1. Seul x = 4 vérifie x ≥ 1 (√9 = 3 ✓). S = {4}."
+ },
+ {
+  "q": "On considère le système 2x + 3y = 12 ; x − y = 1.\n1) Écrire le système sous la forme AX = B et calculer det A.\n2) Calculer A⁻¹ et résoudre le système.",
+  "a": "1) A = (2 3 ; 1 −1), B = (12 ; 1). det A = −2 − 3 = −5 ≠ 0.\n2) A⁻¹ = (1/−5)(−1 −3 ; −1 2) = (1/5)(1 3 ; 1 −2). X = A⁻¹B : x = (12 + 3)/5 = 3 ; y = (12 − 2)/5 = 2. S = {(3 ; 2)}."
+ },
+ {
+  "q": "Le prix d’un ticket de concert est x UM. À 500 UM, 300 personnes viennent ; chaque baisse de 50 UM attire 60 personnes de plus. Pour un prix x = 500 − 50k (k entier), la recette est R = (500 − 50k)(300 + 60k).\n1) Développer R en fonction de k.\n2) Pour quelles valeurs de k la recette dépasse-t-elle 162 000 UM ?",
+  "a": "1) R = 150 000 + 30 000k − 15 000k − 3000k² = −3000k² + 15 000k + 150 000.\n2) R > 162 000 ⇔ −3000k² + 15 000k − 12 000 > 0 ⇔ k² − 5k + 4 < 0 ⇔ (k − 1)(k − 4) < 0 ⇔ 1 < k < 4. Donc k = 2 ou k = 3 (prix 400 UM ou 350 UM, recette 168 000 UM dans les deux cas)."
+ }
+])
+_add('Chapitre 3 : Continuité et théorème des valeurs intermédiaires', [
+ {
+  "q": "Montrer que l’équation x³ − 3x − 3 = 0 admet une unique solution α dans [2 ; 3] et donner un encadrement de α d’amplitude 0,1.",
+  "a": "f(x) = x³ − 3x − 3 : f′(x) = 3(x² − 1) > 0 sur [2 ; 3] ; f continue et strictement croissante ; f(2) = −1 < 0 et f(3) = 15 > 0 : solution unique α (théorème des valeurs intermédiaires).\nf(2,1) = 9,261 − 6,3 − 3 = −0,039 < 0 et f(2,2) = 10,648 − 6,6 − 3 = 1,048 > 0 : 2,1 < α < 2,2."
+ },
+ {
+  "q": "Calculer : a) lim (x → 2) (x³ − 8)/(x − 2) ; b) lim (x → 0) (√(x² + 9) − 3)/x² ; c) lim (x → 0) (1 − cos 2x)/x².",
+  "a": "a) x³ − 8 = (x − 2)(x² + 2x + 4) : limite 4 + 4 + 4 = 12.\nb) Conjuguée : x²/(x²(√(x² + 9) + 3)) = 1/(√(x² + 9) + 3) → 1/6.\nc) 1 − cos 2x = 2sin²x : 2(sin x/x)² → 2."
+ },
+ {
+  "q": "Calculer : a) lim (x → +∞) (√(x² + 4x) − x) ; b) lim (x → −∞) (x + 1)/√(x² + 1).",
+  "a": "a) 4x/(√(x² + 4x) + x) = 4/(√(1 + 4/x) + 1) → 2.\nb) Pour x < 0, √(x² + 1) = −x√(1 + 1/x²) : (x + 1)/√(x² + 1) = (1 + 1/x)/(−√(1 + 1/x²)) → −1."
+ },
+ {
+  "q": "f(x) = (x² + ax − 2)/(x − 1) pour x ≠ 1.\n1) Pour quelle valeur de a la fonction f admet-elle une limite finie en 1 ?\n2) Préciser alors le prolongement par continuité de f en 1.",
+  "a": "1) Le dénominateur tend vers 0 ; une limite finie exige que le numérateur s’annule en 1 : 1 + a − 2 = 0 ⇔ a = 1.\n2) x² + x − 2 = (x − 1)(x + 2) : f(x) = x + 2 → 3. Le prolongement est f(1) = 3."
+ }
+])
+_add('Chapitre 4 : Barycentre d’un système de points pondérés', [
+ {
+  "q": "Dans un repère, A(1 ; 0) et B(6 ; 5). Déterminer les coordonnées du barycentre G de {(A ; 2), (B ; 3)} et vérifier que G ∈ [AB].",
+  "a": "x_G = (2 × 1 + 3 × 6)/5 = 4 ; y_G = (0 + 15)/5 = 3. G(4 ; 3). Les coefficients sont de même signe : G ∈ [AB] (AG→ = (3/5)AB→)."
+ },
+ {
+  "q": "A(0 ; 0), B(6 ; 0), C(0 ; 6). G = bar{(A ; 1), (B ; 2), (C ; −1)}.\n1) Calculer les coordonnées de G.\n2) Réduire le vecteur MA→ + 2MB→ − MC→.",
+  "a": "1) Somme des coefficients 2 : x_G = (0 + 12 − 0)/2 = 6 ; y_G = (0 + 0 − 6)/2 = −3. G(6 ; −3).\n2) MA→ + 2MB→ − MC→ = 2MG→ pour tout point M."
+ },
+ {
+  "q": "A et B sont deux points tels que AB = 4 et I est le milieu de [AB].\n1) Montrer que pour tout point M : MA² − MB² = 2IM⃗ · AB⃗.\n2) Déterminer l’ensemble des points M tels que MA² − MB² = 12.",
+  "a": "1) MA² − MB² = (MA⃗ − MB⃗) · (MA⃗ + MB⃗) avec MA⃗ − MB⃗ = BA⃗ et MA⃗ + MB⃗ = 2MI⃗ : MA² − MB² = 2MI⃗ · BA⃗ = 2IM⃗ · AB⃗.\n2) 2IM⃗ · AB⃗ = 12 ⇔ IM⃗ · AB⃗ = 6. Si H est le projeté orthogonal de M sur (AB) : IH × AB = 6 avec H du côté de B, soit IH = 3/2. L’ensemble est la droite perpendiculaire à (AB) passant par le point H de [IB] tel que IH = 1,5."
+ },
+ {
+  "q": "A et B sont deux points tels que AB = 3. G = bar{(A ; 2), (B ; −1)}.\n1) Placer G (exprimer AG→ en fonction de AB→).\n2) Montrer que 2MA² − MB² = MG² + 2GA² − GB² puis déterminer l’ensemble des M tels que 2MA² − MB² = −18.",
+  "a": "1) AG→ = (−1/1)AB→ = −AB→ : G est le symétrique de B par rapport à A ; GA = 3, GB = 6.\n2) En introduisant G : 2MA² − MB² = (2 − 1)MG² + 2GA² − GB² (car 2GA→ − GB→ = 0⃗) = MG² + 18 − 36 = MG² − 18.\n2MA² − MB² = −18 ⇔ MG² = 0 ⇔ M = G : l’ensemble est réduit au point G."
+ }
+])
+_add('Chapitre 5 : Primitives', [
+ {
+  "q": "Déterminer une primitive sur l’intervalle indiqué de : a) f(x) = x³ − 3x² + 2 sur ℝ ; b) g(x) = 1/(2x + 1)² sur ]−1/2 ; +∞[ ; c) h(x) = x(x² + 1)³ sur ℝ.",
+  "a": "a) F(x) = x⁴/4 − x³ + 2x.\nb) Forme u′/u² avec u = 2x + 1 : G(x) = −1/(2(2x + 1)).\nc) Forme (1/2)u′u³ avec u = x² + 1 : H(x) = (x² + 1)⁴/8."
+ },
+ {
+  "q": "Déterminer une primitive de : a) f(x) = 1/√(2x − 1) sur ]1/2 ; +∞[ ; b) g(x) = sin 3x + cos 2x sur ℝ.",
+  "a": "a) Forme u′/(2√u) avec u = 2x − 1 (u′ = 2) : F(x) = √(2x − 1).\nb) G(x) = −cos(3x)/3 + sin(2x)/2."
+ },
+ {
+  "q": "Déterminer la primitive F de f(x) = 3x² − 2x + 3 sur ℝ telle que F(1) = 5.",
+  "a": "Les primitives sont F(x) = x³ − x² + 3x + C. F(1) = 1 − 1 + 3 + C = 3 + C = 5 ⇒ C = 2. F(x) = x³ − x² + 3x + 2."
+ },
+ {
+  "q": "f(x) = (x − 1)/(x + 2).\n1) Calculer f′(x).\n2) En déduire une primitive de 3/(x + 2)² sur ]−2 ; +∞[.\n3) Équation de la tangente à la courbe de g(x) = x² − 3x au point d’abscisse 2.",
+  "a": "1) f′(x) = ((x + 2) − (x − 1))/(x + 2)² = 3/(x + 2)².\n2) f est donc une primitive de 3/(x + 2)² (de même que −3/(x + 2)).\n3) g(2) = −2 ; g′(x) = 2x − 3, g′(2) = 1 : y = (x − 2) − 2 = x − 4."
+ }
+])
+_add('Chapitre 6 : Angles orientés de vecteurs', [
+ {
+  "q": "Donner la mesure principale de : a) 37π/6 ; b) −29π/4 ; c) 2025π.",
+  "a": "a) 37π/6 = 6π + π/6 : mesure principale π/6.\nb) −29π/4 = −8π + 3π/4 : 3π/4.\nc) 2025π = 2024π + π = 1012 × 2π + π : π."
+ },
+ {
+  "q": "u⃗, v⃗, w⃗ sont des vecteurs non nuls tels que (u⃗ ; v⃗) = 2π/3 et (u⃗ ; w⃗) = −π/4. Calculer (v⃗ ; w⃗) puis (−v⃗ ; w⃗).",
+  "a": "Chasles : (v⃗ ; w⃗) = (v⃗ ; u⃗) + (u⃗ ; w⃗) = −2π/3 − π/4 = −11π/12 [2π].\n(−v⃗ ; w⃗) = (v⃗ ; w⃗) + π = π/12 [2π]."
+ },
+ {
+  "q": "ABCD est un carré direct de centre O. Donner la mesure principale de : (AB→ ; AD→) ; (OA→ ; OB→) ; (AB→ ; CD→) ; (AC→ ; AB→).",
+  "a": "(AB→ ; AD→) = π/2 (carré direct) ; (OA→ ; OB→) = π/2 (diagonales perpendiculaires, rotation directe de A vers B) ; CD→ = −AB→ donc (AB→ ; CD→) = π ; (AC→ ; AB→) = −π/4 (la diagonale fait un angle de π/4 avec le côté)."
+ },
+ {
+  "q": "A, B, C sont trois points distincts. Montrer que A, B, C sont alignés si et seulement si (AB→ ; AC→) = 0 [π]. Application : si (AB→ ; AC→) = 5π/6 et (AC→ ; AD→) = π/6, que dire de A, B, D ?",
+  "a": "AB→ et AC→ sont colinéaires ⇔ leur angle vaut 0 ou π [2π] ⇔ (AB→ ; AC→) = 0 [π] ⇔ A, B, C alignés.\nApplication : (AB→ ; AD→) = 5π/6 + π/6 = π : AB→ et AD→ sont de sens contraires ; A, B, D sont alignés et A est entre B et D."
+ }
+])
+_add('Chapitre 7 : Formules trigonométriques et équations', [
+ {
+  "q": "Résoudre dans [0 ; 2π[ : 2sin²x + sin x − 1 = 0.",
+  "a": "X = sin x : 2X² + X − 1 = 0 ⇔ X = 1/2 ou X = −1.\nsin x = 1/2 ⇔ x = π/6 ou x = 5π/6 ; sin x = −1 ⇔ x = 3π/2. S = {π/6 ; 5π/6 ; 3π/2}."
+ },
+ {
+  "q": "1) Montrer que sin x − cos x = √2 sin(x − π/4).\n2) Résoudre dans ]−π ; π] : sin x − cos x = 1.",
+  "a": "1) √2 sin(x − π/4) = √2(sin x × √2/2 − cos x × √2/2) = sin x − cos x.\n2) sin(x − π/4) = 1/√2 = sin(π/4) ⇔ x − π/4 = π/4 + 2kπ ou x − π/4 = π − π/4 + 2kπ ⇔ x = π/2 + 2kπ ou x = π + 2kπ. Dans ]−π ; π] : S = {π/2 ; π}."
+ },
+ {
+  "q": "En remarquant que π/12 = π/3 − π/4, calculer sin(π/12) et cos(π/12).",
+  "a": "sin(π/12) = sin(π/3)cos(π/4) − cos(π/3)sin(π/4) = (√3/2)(√2/2) − (1/2)(√2/2) = (√6 − √2)/4.\ncos(π/12) = cos(π/3)cos(π/4) + sin(π/3)sin(π/4) = (√2 + √6)/4."
+ },
+ {
+  "q": "Linéariser sin⁴x (exprimer sin⁴x en fonction de cos 2x et cos 4x).",
+  "a": "sin²x = (1 − cos 2x)/2, donc sin⁴x = (1 − 2cos 2x + cos²2x)/4 et cos²2x = (1 + cos 4x)/2.\nsin⁴x = (1 − 2cos 2x)/4 + (1 + cos 4x)/8 = 3/8 − (1/2)cos 2x + (1/8)cos 4x."
+ }
+])
+_add('Chapitre 8 : Produit scalaire et applications', [
+ {
+  "q": "Dans un triangle ABC, AB = 5, AC = 8 et l’angle Â mesure π/3.\n1) Calculer AB→ · AC→.\n2) Calculer BC.",
+  "a": "1) AB→ · AC→ = 5 × 8 × cos(π/3) = 20.\n2) Al-Kashi : BC² = 25 + 64 − 2 × 20 = 49, BC = 7."
+ },
+ {
+  "q": "Dans un repère orthonormé, u⃗(3 ; −1) et v⃗(2 ; 4).\n1) Calculer u⃗ · v⃗, ‖u⃗‖ et ‖v⃗‖.\n2) En déduire cos(u⃗ ; v⃗).",
+  "a": "1) u⃗ · v⃗ = 6 − 4 = 2 ; ‖u⃗‖ = √10 ; ‖v⃗‖ = √20 = 2√5.\n2) cos(u⃗ ; v⃗) = 2/(√10 × 2√5) = 1/√50 = √2/10 ≈ 0,141."
+ },
+ {
+  "q": "1) Calculer la distance du point A(1 ; 2) à la droite D : 3x − 4y + 10 = 0.\n2) Déterminer le centre et le rayon du cercle C : x² + y² − 4x + 6y − 3 = 0.",
+  "a": "1) d = |3 − 8 + 10|/√(9 + 16) = 5/5 = 1.\n2) (x − 2)² + (y + 3)² = 3 + 4 + 9 = 16 : centre Ω(2 ; −3), rayon 4."
+ },
+ {
+  "q": "ABC est un triangle avec AB = 6, AC = 8, BC = 10 et I milieu de [BC]. Calculer la longueur de la médiane AI (théorème de la médiane).",
+  "a": "AB² + AC² = 2AI² + BC²/2 ⇔ 36 + 64 = 2AI² + 50 ⇔ AI² = 25 ⇔ AI = 5. (Le triangle est rectangle en A et AI = BC/2.)"
+ }
+])
+_add('Chapitre 9 : Étude et représentation de fonctions', [
+ {
+  "q": "f(x) = (x² + x + 4)/(x + 1).\n1) Écrire f(x) = x + c/(x + 1).\n2) Asymptotes de la courbe.\n3) Variations de f.",
+  "a": "1) x² + x + 4 = x(x + 1) + 4 : f(x) = x + 4/(x + 1).\n2) Asymptote verticale x = −1 ; asymptote oblique y = x (f(x) − x → 0 en ±∞).\n3) f′(x) = 1 − 4/(x + 1)² = (x − 1)(x + 3)/(x + 1)². Croissante sur ]−∞ ; −3], décroissante sur [−3 ; −1[ et ]−1 ; 1], croissante sur [1 ; +∞[. Maximum local f(−3) = −5, minimum local f(1) = 3."
+ },
+ {
+  "q": "f(x) = x³ − 3x + 2.\n1) Factoriser f(x).\n2) Dresser le tableau de variations.\n3) Discuter selon m le nombre de solutions de f(x) = m.",
+  "a": "1) f(1) = 0 : f(x) = (x − 1)(x² + x − 2) = (x − 1)²(x + 2).\n2) f′(x) = 3(x − 1)(x + 1) : croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante sur [1 ; +∞[ ; maximum f(−1) = 4, minimum f(1) = 0.\n3) m < 0 ou m > 4 : 1 solution ; m = 0 ou m = 4 : 2 solutions ; 0 < m < 4 : 3 solutions."
+ },
+ {
+  "q": "f(x) = √(x² − 2x + 5).\n1) Montrer que f est définie sur ℝ.\n2) Montrer que les droites y = x − 1 et y = −x + 1 sont asymptotes respectivement en +∞ et en −∞.",
+  "a": "1) x² − 2x + 5 = (x − 1)² + 4 > 0.\n2) f(x) − (x − 1) = 4/(√((x − 1)² + 4) + (x − 1)) → 0 en +∞. En −∞, f(x) − (−x + 1) = 4/(√((x − 1)² + 4) − (x − 1)) → 0. D’où les deux asymptotes obliques."
+ },
+ {
+  "q": "f(x) = 2sin x + sin 2x sur [0 ; π].\n1) Montrer que f′(x) = 2(2cos x − 1)(cos x + 1).\n2) Dresser le tableau de variations de f sur [0 ; π].",
+  "a": "1) f′(x) = 2cos x + 2cos 2x = 2(cos x + 2cos²x − 1) = 2(2cos x − 1)(cos x + 1).\n2) cos x + 1 ≥ 0 ; 2cos x − 1 > 0 ⇔ x < π/3. f croissante sur [0 ; π/3], décroissante sur [π/3 ; π]. f(0) = 0, f(π/3) = √3 + √3/2 = 3√3/2, f(π) = 0."
+ }
+])
+_add('Chapitre 10 : Raisonnement par récurrence et limites de suites', [
+ {
+  "q": "Démontrer par récurrence que pour tout entier naturel n, 5ⁿ − 1 est divisible par 4.",
+  "a": "Initialisation : 5⁰ − 1 = 0, divisible par 4.\nHérédité : si 5ⁿ − 1 = 4k, alors 5ⁿ⁺¹ − 1 = 5 × 5ⁿ − 1 = 5(4k + 1) − 1 = 20k + 4 = 4(5k + 1).\nConclusion : vrai pour tout n."
+ },
+ {
+  "q": "u₀ = 3 et uₙ₊₁ = (uₙ + 4)/2. On pose vₙ = uₙ − 4.\n1) Montrer que (vₙ) est géométrique.\n2) Exprimer uₙ en fonction de n et calculer lim uₙ.\n3) Montrer que (uₙ) est croissante.",
+  "a": "1) vₙ₊₁ = (uₙ + 4)/2 − 4 = (uₙ − 4)/2 = vₙ/2 : raison 1/2, v₀ = −1.\n2) uₙ = 4 − (1/2)ⁿ → 4.\n3) uₙ₊₁ − uₙ = −(1/2)ⁿ⁺¹ + (1/2)ⁿ = (1/2)ⁿ⁺¹ > 0."
+ },
+ {
+  "q": "Calculer les limites : a) (2n + 3)/(n − 1) ; b) n − √(n² − n) ; c) (2ⁿ + 3ⁿ)/3ⁿ.",
+  "a": "a) (2 + 3/n)/(1 − 1/n) → 2.\nb) n/(n + √(n² − n)) = 1/(1 + √(1 − 1/n)) → 1/2.\nc) (2/3)ⁿ + 1 → 1."
+ },
+ {
+  "q": "1) Calculer la somme des 20 premiers nombres impairs 1 + 3 + … + 39.\n2) Calculer S = 3 + 6 + 12 + … + 1536 (termes d’une suite géométrique).",
+  "a": "1) Suite arithmétique de raison 2, 20 termes : S = 20 × (1 + 39)/2 = 400.\n2) Raison 2, premier terme 3 ; 1536 = 3 × 2⁹ : 10 termes. S = 3(2¹⁰ − 1)/(2 − 1) = 3 × 1023 = 3069."
+ }
+])
+_add('Chapitre 11 : Rotations, homothéties et applications', [
+ {
+  "q": "Dans un repère orthonormé direct, r est la rotation de centre O et d’angle −π/2.\n1) Déterminer l’image de A(2 ; 3) et de B(−1 ; 4).\n2) Vérifier que OA = OA′ et que OA⃗ · OA′⃗ = 0.",
+  "a": "1) r(x ; y) = (y ; −x) : A′(3 ; −2) ; B′(4 ; 1).\n2) OA = OA′ = √13 ; OA⃗ · OA′⃗ = 2 × 3 + 3 × (−2) = 0 : l’angle (OA⃗ ; OA′⃗) est bien droit."
+ },
+ {
+  "q": "h est l’homothétie de centre A(1 ; 1) et de rapport −2. Déterminer l’image de B(3 ; 2), puis l’image du cercle de centre B et de rayon 1.",
+  "a": "AB′→ = −2AB→ = −2(2 ; 1) = (−4 ; −2) : B′(−3 ; −1).\nL’image du cercle est le cercle de centre B′(−3 ; −1) et de rayon |−2| × 1 = 2."
+ },
+ {
+  "q": "ABC est un triangle équilatéral direct. Quelle est l’image de B par la rotation de centre A et d’angle π/3 ? En déduire la nature de R(A ; π/3) ∘ R(A ; −π/3).",
+  "a": "AB = AC et (AB→ ; AC→) = π/3 : la rotation R(A ; π/3) transforme B en C.\nR(A ; π/3) ∘ R(A ; −π/3) est la rotation de centre A d’angle 0 : c’est l’identité."
+ },
+ {
+  "q": "Soit la rotation r de centre Ω(1 ; 0) et d’angle π/3. Déterminer les coordonnées de l’image O′ de l’origine O.",
+  "a": "En complexes : z′ = ω + e^(iπ/3)(z − ω) avec ω = 1 et z = 0 : z′ = 1 − (1/2 + i√3/2) = 1/2 − i√3/2. O′(1/2 ; −√3/2). (On vérifie ΩO′ = ΩO = 1.)"
+ }
+])
+_add('Chapitre 12 : Vecteurs et géométrie dans l’espace', [
+ {
+  "q": "A(2 ; 0 ; 1), B(1 ; 1 ; 0), C(0 ; 2 ; 3).\n1) Montrer que A, B, C ne sont pas alignés.\n2) Montrer que n⃗(1 ; 1 ; 0) est normal au plan (ABC) et donner une équation de ce plan.",
+  "a": "1) AB→(−1 ; 1 ; −1) et AC→(−2 ; 2 ; 2) ne sont pas colinéaires (rapports −1/−2 = 1/2 mais −1/2 ≠ 1/2 pour z).\n2) n⃗ · AB→ = −1 + 1 + 0 = 0 et n⃗ · AC→ = −2 + 2 + 0 = 0 : n⃗ est normal. (ABC) : x + y + d = 0 avec A : 2 + d = 0 ⇒ x + y − 2 = 0."
+ },
+ {
+  "q": "Déterminer le point d’intersection de la droite D : x = 1 + 2t, y = −t, z = 3 + t (t ∈ ℝ) et du plan P : x + y + z = 6.",
+  "a": "(1 + 2t) + (−t) + (3 + t) = 6 ⇔ 4 + 2t = 6 ⇔ t = 1. Point d’intersection I(3 ; −1 ; 4)."
+ },
+ {
+  "q": "Calculer la distance du point A(1 ; 2 ; 3) au plan P : 2x − y + 2z + 1 = 0.",
+  "a": "d = |2 × 1 − 2 + 2 × 3 + 1|/√(4 + 1 + 4) = 7/3."
+ },
+ {
+  "q": "Les vecteurs u⃗(1 ; −2 ; 3) et v⃗(4 ; 5 ; 2) sont-ils orthogonaux ? Donner une représentation paramétrique de la droite passant par A(0 ; 1 ; −1) de vecteur directeur u⃗.",
+  "a": "u⃗ · v⃗ = 4 − 10 + 6 = 0 : ils sont orthogonaux.\nDroite : x = t, y = 1 − 2t, z = −1 + 3t (t ∈ ℝ)."
+ }
+])
+_add('Chapitre 13 : Dénombrement', [
+ {
+  "q": "Une course réunit 8 coureurs.\n1) Combien de podiums (1er, 2e, 3e) possibles ?\n2) Combien de groupes de 3 qualifiés (sans ordre) ?",
+  "a": "1) Arrangements : A₈³ = 8 × 7 × 6 = 336.\n2) Combinaisons : C₈³ = 56."
+ },
+ {
+  "q": "Une classe compte 7 garçons et 5 filles. On forme une délégation de 4 élèves.\n1) Combien de délégations comportent 2 garçons et 2 filles ?\n2) Combien comportent au moins 2 filles ?",
+  "a": "1) C₇² × C₅² = 21 × 10 = 210.\n2) Total C₁₂⁴ = 495 ; 0 fille : C₇⁴ = 35 ; 1 fille : C₅¹ × C₇³ = 5 × 35 = 175. Au moins 2 filles : 495 − 35 − 175 = 285."
+ },
+ {
+  "q": "Combien de nombres de 3 chiffres (le premier non nul) peut-on former ? Combien ont leurs trois chiffres distincts ? Combien ont au moins deux chiffres égaux ?",
+  "a": "Total : 9 × 10 × 10 = 900. Chiffres distincts : 9 × 9 × 8 = 648. Au moins deux chiffres égaux : 900 − 648 = 252."
+ },
+ {
+  "q": "Déterminer le coefficient de x² dans le développement de (2x − 1)⁵.",
+  "a": "Terme général C₅ᵏ (2x)ᵏ (−1)⁵⁻ᵏ. Pour k = 2 : C₅² × 2² × (−1)³ = 10 × 4 × (−1) = −40."
+ }
+])
+_add('Chapitre 14 : Échantillonnage et intervalle de fluctuation', [
+ {
+  "q": "Une pièce est supposée équilibrée (p = 0,5). Sur 100 lancers, on obtient 61 « Pile ».\n1) Donner l’intervalle de fluctuation au seuil 95 %.\n2) Peut-on considérer la pièce équilibrée ?",
+  "a": "1) n = 100 ≥ 25, 0,2 ≤ p ≤ 0,8 : I = [0,5 − 1/√100 ; 0,5 + 1/√100] = [0,4 ; 0,6].\n2) f = 0,61 ∉ I : on rejette l’hypothèse au seuil 95 % ; la pièce est probablement truquée (risque d’erreur 5 %)."
+ },
+ {
+  "q": "Dans une ville, 60 % des familles possèdent une voiture. Dans un quartier, sur 150 familles, 81 en possèdent une. Le quartier est-il conforme à la ville au seuil 95 % ?",
+  "a": "I = [0,6 − 1/√150 ; 0,6 + 1/√150] ≈ [0,518 ; 0,682]. f = 81/150 = 0,54 ∈ I : on ne rejette pas l’hypothèse ; le quartier est conforme."
+ },
+ {
+  "q": "Quelle taille minimale n d’échantillon faut-il pour que l’intervalle de fluctuation [p − 1/√n ; p + 1/√n] ait une amplitude au plus égale à 0,1 ? Que devient cette taille si l’on veut une amplitude deux fois plus petite ?",
+  "a": "Amplitude 2/√n ≤ 0,1 ⇔ √n ≥ 20 ⇔ n ≥ 400. Pour une amplitude 0,05 : √n ≥ 40 ⇔ n ≥ 1600 (il faut 4 fois plus d’observations)."
+ },
+ {
+  "q": "Un fabricant annonce 20 % de pièces de qualité supérieure. Sur 625 pièces contrôlées, 105 sont de qualité supérieure. L’annonce est-elle crédible ?",
+  "a": "n = 625, p = 0,2 : 1/√625 = 0,04, I = [0,16 ; 0,24]. f = 105/625 = 0,168 ∈ I : l’annonce est compatible avec l’observation au seuil 95 %."
+ }
+])
+_add('Chapitre 15 : Probabilités', [
+ {
+  "q": "Une urne contient 4 boules rouges et 6 boules noires. On tire simultanément 2 boules.\n1) Probabilité d’avoir 2 rouges.\n2) Probabilité d’avoir une boule de chaque couleur.\n3) Probabilité d’avoir au moins une rouge.",
+  "a": "card Ω = C₁₀² = 45.\n1) C₄²/45 = 6/45 = 2/15.\n2) 4 × 6/45 = 24/45 = 8/15.\n3) 1 − C₆²/45 = 1 − 15/45 = 2/3."
+ },
+ {
+  "q": "Une usine : 30 % des pièces viennent de l’atelier A (2 % défectueuses), 70 % de l’atelier B (5 % défectueuses).\n1) Probabilité qu’une pièce soit défectueuse.\n2) Une pièce est défectueuse : probabilité qu’elle vienne de A.",
+  "a": "1) P(D) = 0,3 × 0,02 + 0,7 × 0,05 = 0,006 + 0,035 = 0,041.\n2) P_D(A) = 0,006/0,041 = 6/41 ≈ 0,146."
+ },
+ {
+  "q": "On lance deux pièces équilibrées. On gagne 5 UM si on obtient deux « Pile », 1 UM pour un seul « Pile », et on perd 4 UM si on n’obtient aucun « Pile ». X est le gain.\n1) Loi de X.\n2) Espérance de X. Le jeu est-il favorable ?",
+  "a": "1) Ω = {PP ; PF ; FP ; FF} équiprobables : P(X = 5) = 1/4 ; P(X = 1) = 2/4 = 1/2 ; P(X = −4) = 1/4.\n2) E(X) = 5/4 + 1/2 − 1 = 3/4 = 0,75 UM > 0 : le jeu est favorable au joueur."
+ },
+ {
+  "q": "A et B sont deux événements indépendants avec P(A) = 1/2 et P(B) = 1/3. Calculer P(A ∩ B), P(A ∪ B) et P(Ā ∩ B̄).",
+  "a": "P(A ∩ B) = (1/2)(1/3) = 1/6. P(A ∪ B) = 1/2 + 1/3 − 1/6 = 2/3. P(Ā ∩ B̄) = 1 − P(A ∪ B) = 1/3 (= (1/2)(2/3))."
+ }
+])

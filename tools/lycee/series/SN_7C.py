@@ -405,3 +405,172 @@ SERIES = {'Unité I : Maîtrise de la procréation': [{'k': 'book',
                                                                        'contaminée.\n'
                                                                        '3) Éloigner les latrines, les eaux usées et les animaux du puits ; construire une margelle et un couvercle, cimenter les '
                                                                        'abords ; traiter l’eau (chloration, ébullition) et la faire analyser régulièrement.'}]}
+
+
+def _key(t):
+    ks = [k for k in SERIES if t in k]
+    assert len(ks) == 1, t
+    return ks[0]
+
+
+def _G(t, src, page, rect, caption):
+    """يضيف رسم الكتاب إلى تمرين السلسلة الذي مصدره src."""
+    es = [e for e in SERIES[_key(t)] if e.get("src", "").startswith(src)]
+    assert len(es) == 1, src
+    es[0]["fig"] = {"page": page, "rect": list(rect), "caption": caption}
+
+
+def _X(t, q, a):
+    """تمرين إضافي (extra) بعد تمارين الكتاب، قبل الوضعية الإدماجية."""
+    L = SERIES[_key(t)]
+    i = next((j for j, e in enumerate(L) if e["k"] == "int"), len(L))
+    L.insert(i, {"k": "extra", "src": "", "q": q, "a": a})
+
+
+_G("Maîtrise de la procréation", "p. 75-76, ex. 13", 76, (0.15, 0.35, 0.84, 0.64), "Parabioses : (a) rat normal + rat castré ; (b) rat castré + rat hypophysectomisé")
+
+_T = "Maîtrise de la procréation"
+_X(_T, "On mesure la quantité d’ADN (en pg) par noyau de différentes cellules d’un testicule humain : spermatogonie avant réplication : 6,6 ; "
+       "spermatocyte I : 13,2 ; spermatocyte II : 6,6 ; spermatide : 3,3 ; spermatozoïde : 3,3.\n"
+       "1) Placer ces cellules dans l’ordre de la spermatogenèse et nommer les phases.\n"
+       "2) Expliquer le passage de 6,6 à 13,2 pg, puis de 13,2 à 6,6 pg et de 6,6 à 3,3 pg.\n"
+       "3) Combien de spermatozoïdes donne un spermatocyte I ? Quelle est leur formule chromosomique ?",
+   "1) Spermatogonie (phase de multiplication) → spermatocyte I (phase d’accroissement) → spermatocytes II puis spermatides (phase de maturation = méiose) "
+   "→ spermatozoïdes (spermiogenèse, sans division).\n"
+   "2) 6,6 → 13,2 pg : réplication de l’ADN (phase S) pendant l’accroissement. 13,2 → 6,6 pg : division réductionnelle (séparation des chromosomes homologues). "
+   "6,6 → 3,3 pg : division équationnelle (séparation des chromatides). La spermiogenèse ne change pas la quantité d’ADN (3,3 pg).\n"
+   "3) Un spermatocyte I donne 4 spermatides, donc 4 spermatozoïdes haploïdes : 2 de formule (22 + X) et 2 de formule (22 + Y).")
+_X(_T, "Une femme a des cycles réguliers de 32 jours. Ses dernières règles ont commencé le 1er mars. La phase lutéale dure toujours 14 jours ; "
+       "les spermatozoïdes restent fécondants 3 jours dans les voies génitales et l’ovocyte II environ 24 heures.\n"
+       "1) À quelle date a lieu l’ovulation ?\n"
+       "2) Déterminer la période pendant laquelle un rapport peut être fécondant.\n"
+       "3) Comment la courbe de température permet-elle de repérer l’ovulation ? Expliquer.",
+   "1) Phase folliculaire = 32 − 14 = 18 jours : l’ovulation a lieu le 18e jour du cycle, soit le 18 mars.\n"
+   "2) Un rapport est fécondant s’il a lieu au plus 3 jours avant l’ovulation (survie des spermatozoïdes) et jusqu’à 1 jour après (survie de l’ovocyte) : "
+   "du 15 au 19 mars environ.\n"
+   "3) Après l’ovulation, la température s’élève de 0,3 à 0,5 °C et reste haute pendant toute la phase lutéale : la progestérone sécrétée par le corps jaune "
+   "a un effet hyperthermisant. L’ovulation se situe juste avant cette montée (le point le plus bas de la courbe).")
+_X(_T, "Chez une ratte adulte : (a) l’ablation des deux ovaires provoque l’atrophie de l’utérus et une forte hausse de la FSH et de la LH ; "
+       "(b) l’injection d’une faible dose d’œstradiol à la ratte opérée fait baisser la FSH et la LH ; "
+       "(c) l’injection d’une forte dose d’œstradiol provoque au contraire une décharge brutale de LH.\n"
+       "Interpréter chaque résultat et préciser à quel moment du cycle chaque situation se rencontre naturellement.",
+   "(a) Les ovaires sécrètent des hormones (œstrogènes, progestérone) nécessaires au développement de l’utérus ; ils freinent normalement l’hypophyse : "
+   "sans ovaires, ce frein disparaît et FSH et LH augmentent.\n"
+   "(b) À faible concentration, l’œstradiol exerce un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire : c’est le cas pendant la première "
+   "partie de la phase folliculaire (et, avec la progestérone, pendant la phase lutéale).\n"
+   "(c) À forte concentration, l’œstradiol exerce un rétrocontrôle positif : c’est le pic d’œstradiol de la fin de la phase folliculaire (follicule mûr) "
+   "qui déclenche le pic de LH, puis l’ovulation environ 36 heures après.")
+_X(_T, "Lors d’une fécondation in vitro (FIVETE), on administre d’abord à la femme une hormone qui bloque son hypophyse, puis des injections "
+       "de FSH, puis une injection de LH (ou d’HCG) environ 36 heures avant le prélèvement des ovocytes.\n"
+       "1) Pourquoi bloque-t-on l’hypophyse ?\n2) Quel est le rôle des injections de FSH ?\n3) Pourquoi injecte-t-on de la LH à la fin ?",
+   "1) Pour supprimer le cycle naturel de la femme (pas de pic de LH spontané ni d’ovulation imprévue) et contrôler totalement la stimulation.\n"
+   "2) La FSH stimule la croissance de plusieurs follicules à la fois (au lieu d’un seul), donc permet d’obtenir plusieurs ovocytes.\n"
+   "3) Elle imite le pic de LH qui déclenche la maturation finale des follicules et de l’ovocyte : on prélève les ovocytes juste avant "
+   "l’ovulation, environ 36 heures après.")
+_T = "Anomalies chromosomiques"
+_X(_T, "Chez le cobaye, le pelage noir est dominant sur le pelage blanc. Un éleveur possède un mâle noir et veut savoir s’il est de race pure.\n"
+       "1) Quel croisement doit-il faire ? Pourquoi ?\n"
+       "2) Donner les résultats attendus dans chaque hypothèse (échiquiers).\n"
+       "3) Il obtient 7 petits noirs et 6 blancs. Conclure.",
+   "1) Un test-cross : croiser le mâle noir avec une femelle blanche (homozygote récessive b//b), qui ne donne que des gamètes b ; les phénotypes des "
+   "descendants révèlent alors directement les gamètes du mâle.\n"
+   "2) Si le mâle est N//N : gamètes N → descendants tous N//b [noir]. S’il est N//b : gamètes 1/2 N, 1/2 b → 1/2 N//b [noir] et 1/2 b//b [blanc].\n"
+   "3) 7 noirs et 6 blancs ≈ 1/2 – 1/2 : le mâle est hétérozygote N//b, il n’est pas de race pure.")
+_X(_T, "Chez la tomate, la tige pourpre (A) domine la tige verte (a) et la feuille découpée (C) domine la feuille entière (c). On croise deux races pures : "
+       "tige pourpre-feuille découpée × tige verte-feuille entière. La F1 est autofécondée ; la F2 compte 912 pourpres-découpées, 297 pourpres-entières, "
+       "289 vertes-découpées et 102 vertes-entières.\n"
+       "1) Phénotype et génotype de la F1 ?\n2) Calculer les effectifs théoriques attendus si les gènes sont indépendants. Conclure.\n"
+       "3) Quel test-cross permettrait de confirmer ? Résultats attendus ?",
+   "1) F1 : tige pourpre, feuille découpée ; génotype A//a C//c (dihybride).\n"
+   "2) Total = 912 + 297 + 289 + 102 = 1 600. Gènes indépendants → proportions 9/16, 3/16, 3/16, 1/16, soit 900, 300, 300 et 100. Les effectifs observés "
+   "en sont très proches : les deux gènes sont indépendants (sur deux paires de chromosomes différentes) ; la F1 a produit 4 types de gamètes équiprobables "
+   "(AC, Ac, aC, ac).\n"
+   "3) F1 × double récessif (a//a c//c) : on attend 4 phénotypes en proportions égales (1/4 chacun) : pourpre-découpée, pourpre-entière, verte-découpée, "
+   "verte-entière.")
+_X(_T, "Chez la drosophile, le corps gris (b⁺) domine le corps noir (b) et les ailes longues (vg⁺) dominent les ailes vestigiales (vg). Une femelle F1 "
+       "hétérozygote, issue de parents de race pure gris-longs × noirs-vestigiaux, est croisée avec un mâle noir-vestigial. On obtient : 965 gris-longs, "
+       "944 noirs-vestigiaux, 206 gris-vestigiaux, 185 noirs-longs.\n"
+       "1) Les gènes sont-ils indépendants ? Justifier.\n2) Expliquer l’apparition des phénotypes minoritaires.\n"
+       "3) Calculer le pourcentage de recombinaison et en déduire la distance entre les deux gènes.",
+   "1) Non : un test-cross avec des gènes indépendants donnerait 4 phénotypes à 25 % chacun ; ici les deux phénotypes parentaux sont très majoritaires : "
+   "les gènes sont liés (sur le même chromosome) ; génotype de la F1 : b⁺ vg⁺ // b vg.\n"
+   "2) Les phénotypes recombinés (gris-vestigiaux et noirs-longs) viennent de gamètes recombinés b⁺ vg et b vg⁺ formés par crossing-over entre les deux "
+   "gènes pendant la prophase I de la méiose chez la femelle.\n"
+   "3) Total = 2 300 ; recombinés = 206 + 185 = 391 ; 391 ÷ 2 300 × 100 = 17 %. Distance = 17 cM (centimorgans).")
+_X(_T, "Le daltonisme est dû à un allèle récessif d porté par le chromosome X. Une femme de vision normale, dont le père était daltonien, épouse un homme "
+       "de vision normale.\n"
+       "1) Donner les génotypes de la femme et de son mari.\n"
+       "2) Quelle est la probabilité pour ce couple d’avoir : a) une fille daltonienne ; b) un garçon daltonien ; c) un enfant daltonien ?",
+   "1) La femme a reçu de son père un X portant d : elle est conductrice X^N X^d (vision normale car N domine). Le mari : X^N Y.\n"
+   "2) Gamètes de la femme : 1/2 X^N, 1/2 X^d ; du mari : 1/2 X^N, 1/2 Y. Enfants : 1/4 X^N X^N, 1/4 X^N X^d (filles normales), 1/4 X^N Y (garçon normal), "
+   "1/4 X^d Y (garçon daltonien).\n"
+   "a) 0 (toute fille reçoit le X^N du père). b) Parmi les garçons : 1/2. c) Parmi tous les enfants : 1/4.")
+
+_T = "Danger des psychotropes"
+_X(_T, "On excite un nerf et on enregistre le potentiel d’action avec deux électrodes réceptrices R1 et R2 placées à 3 cm et à 9 cm de l’électrode "
+       "excitatrice. Le potentiel apparaît en R1 1,5 ms et en R2 3,5 ms après l’excitation.\n"
+       "1) Calculer la vitesse de l’influx nerveux.\n"
+       "2) Pourquoi utilise-t-on deux électrodes réceptrices plutôt qu’une seule ?\n"
+       "3) Une autre fibre de même diamètre conduit à 100 m/s. Quelle différence de structure peut l’expliquer ?",
+   "1) v = d ÷ t = (9 − 3) cm ÷ (3,5 − 1,5) ms = 0,06 m ÷ 0,002 s = 30 m/s.\n"
+   "2) Le temps mesuré avec une seule électrode comprend un temps de latence (excitation, déclenchement du potentiel d’action) ; en faisant la "
+   "différence entre deux électrodes, ce temps s’élimine et on ne garde que le temps de propagation sur 6 cm.\n"
+   "3) La fibre rapide est myélinisée : l’influx saute d’un nœud de Ranvier à l’autre (conduction saltatoire), ce qui est beaucoup plus rapide que la "
+   "propagation de proche en proche d’une fibre sans myéline.")
+_X(_T, "On cherche, pour différentes durées d’excitation, l’intensité minimale (en V) qui provoque une réponse d’un nerf : 0,1 ms : 9,0 ; 0,2 ms : 5,0 ; "
+       "0,4 ms : 3,0 ; 0,8 ms : 2,0 ; 1,6 ms : 1,5 ; 3,2 ms : 1,25 ; 10 ms : 1,08 ; 20 ms : 1,04.\n"
+       "1) Tracer la courbe intensité-durée.\n2) Déterminer la rhéobase et la chronaxie de ce nerf.\n"
+       "3) Un autre nerf a une rhéobase de 1,0 V et une chronaxie de 0,3 ms. Lequel est le plus excitable ? Justifier.",
+   "1) La courbe est une branche d’hyperbole décroissante qui tend vers une asymptote horizontale.\n"
+   "2) Rhéobase = intensité minimale avec une durée longue = valeur de l’asymptote ≈ 1,0 V. Chronaxie = durée nécessaire avec une intensité égale à "
+   "2 fois la rhéobase (2,0 V) = 0,8 ms.\n"
+   "3) Avec la même rhéobase, le second nerf a une chronaxie plus petite (0,3 ms < 0,8 ms) : il réagit à des excitations plus brèves, il est plus excitable.")
+_X(_T, "Au niveau de la jonction neuromusculaire, le neurotransmetteur est l’acétylcholine (ACh), détruite dans la fente par une enzyme, "
+       "l’acétylcholinestérase. Le curare se fixe sur les récepteurs à ACh sans les activer ; l’ésérine bloque l’acétylcholinestérase.\n"
+       "Prévoir et expliquer la réponse du muscle à une excitation de son nerf moteur : 1) en présence de curare ; 2) en présence d’ésérine.",
+   "1) Curare : l’ACh est bien libérée mais ne peut plus se fixer sur ses récepteurs (ils sont occupés) : les canaux ne s’ouvrent pas, pas de dépolarisation "
+   "de la fibre musculaire, le muscle ne se contracte pas (paralysie) bien que le nerf conduise l’influx.\n"
+   "2) Ésérine : l’ACh libérée n’est plus détruite ; elle reste fixée sur les récepteurs et continue à dépolariser la membrane : la contraction est "
+   "prolongée et renforcée (contractures, spasmes). Cela montre que l’arrêt du message synaptique dépend de la destruction du neurotransmetteur.")
+_X(_T, "Dans un axone géant de calmar : [Na⁺] = 50 mmol/L à l’intérieur et 440 mmol/L à l’extérieur ; [K⁺] = 400 mmol/L à l’intérieur et 20 mmol/L "
+       "à l’extérieur. Le potentiel de repos est −70 mV.\n"
+       "1) Comparer les concentrations de part et d’autre de la membrane.\n2) Quel mécanisme maintient ces différences ? Quelle énergie utilise-t-il ?\n"
+       "3) Prévoir l’effet du cyanure (qui bloque la production d’ATP) sur le potentiel de repos, et celui de la tétrodotoxine (qui bloque les canaux Na⁺ "
+       "voltage-dépendants) sur le potentiel d’action.",
+   "1) Le Na⁺ est environ 9 fois plus concentré dehors ; le K⁺ est 20 fois plus concentré dedans.\n"
+   "2) Les ions diffusent passivement par les canaux de fuite (Na⁺ entre, K⁺ sort) ; la pompe Na⁺/K⁺ les ramène en permanence contre leur gradient "
+   "(3 Na⁺ sortis pour 2 K⁺ entrés) : c’est un transport actif qui consomme de l’ATP.\n"
+   "3) Cyanure : plus d’ATP, la pompe s’arrête ; les fuites ne sont plus compensées, les gradients s’effacent peu à peu et le potentiel de repos diminue "
+   "progressivement jusqu’à disparaître. Tétrodotoxine : le Na⁺ ne peut plus entrer massivement, pas de dépolarisation : plus de potentiel d’action, "
+   "mais le potentiel de repos est conservé.")
+
+_T = "ressources hydrogéologiques"
+_X(_T, "Un forage traverse : 0-20 m : sable ; 20-60 m : grès saturé d’eau ; 60-80 m : argile ; 80-150 m : calcaire fissuré saturé d’eau ; "
+       "au-delà : granite.\n"
+       "1) Repérer les aquifères et dire s’ils sont libres ou captifs.\n2) Quelle est l’épaisseur de chaque aquifère ?\n"
+       "3) Pourquoi le granite ne contient-il pas de nappe importante ?",
+   "1) Le grès (20-60 m), sous le sable perméable, contient une nappe libre ; le calcaire fissuré (80-150 m), sous l’argile imperméable, "
+   "contient une nappe captive.\n"
+   "2) Nappe libre : 60 − 20 = 40 m ; nappe captive : 150 − 80 = 70 m.\n"
+   "3) Le granite est une roche du socle, compacte, peu poreuse : l’eau ne peut y circuler que dans quelques fractures (aquifère faible).")
+_X(_T, "Le pétrole se forme à partir de matière organique accumulée au fond des mers.\n"
+       "1) Classer dans l’ordre les étapes : migration ; dépôt de matière organique ; transformation sous l’effet de la chaleur et de la pression ; "
+       "piégeage sous une roche imperméable ; enfouissement.\n"
+       "2) Définir roche mère, roche réservoir et roche couverture.\n3) Pourquoi le pétrole est-il une ressource non renouvelable ?",
+   "1) Dépôt de matière organique → enfouissement → transformation (chaleur, pression, absence d’oxygène) → migration → piégeage.\n"
+   "2) Roche mère : roche où s’est formé le pétrole (riche en matière organique). Roche réservoir : roche poreuse et perméable où il s’accumule "
+   "(grès, calcaire). Roche couverture : roche imperméable qui l’empêche de remonter (argile, sel).\n"
+   "3) Sa formation demande des millions d’années : on le consomme beaucoup plus vite qu’il ne se forme.")
+_X(_T, "Dans la prospection sismique, un camion émet des vibrations ; l’onde réfléchie par une couche revient à la surface au bout de 0,8 s. "
+       "La vitesse moyenne des ondes dans les roches est de 2 500 m/s.\n"
+       "1) Calculer la profondeur de la couche réfléchissante.\n2) Pourquoi cette méthode est-elle utile avant de forer ?",
+   "1) L’onde fait l’aller-retour : distance parcourue = 2 500 × 0,8 = 2 000 m ; profondeur = 2 000 ÷ 2 = 1 000 m.\n"
+   "2) Elle permet de connaître la forme et la profondeur des couches (anticlinaux, failles, dômes de sel) et de repérer les pièges possibles "
+   "sans forer : on choisit ensuite l’emplacement du forage, qui coûte très cher.")
+_X(_T, "Le minerai de fer de la Kédia d’Idjil est surtout de l’hématite (Fe₂O₃).\n"
+       "1) Calculer le pourcentage massique de fer dans l’hématite pure (Fe = 56 ; O = 16).\n"
+       "2) Un minerai contient 65 % de fer. Est-ce de l’hématite pure ? Expliquer.\n"
+       "3) Dans quel ensemble géologique se trouve ce gisement ? De quel âge sont ses roches ?",
+   "1) M(Fe₂O₃) = 2×56 + 3×16 = 160 g/mol ; % Fe = 112 ÷ 160 × 100 = 70 %.\n"
+   "2) Non : 65 % < 70 % ; le minerai contient aussi des impuretés (surtout du quartz), qui diminuent la teneur en fer.\n"
+   "3) Dans la dorsale Rgueïbat (socle du craton ouest-africain), formée de roches très anciennes du Précambrien.")

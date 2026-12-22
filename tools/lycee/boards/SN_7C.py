@@ -626,3 +626,158 @@ _B("Unité IV : Les ressources hydrogéologiques de la Mauritanie",
  [("Pourquoi l’eau d’une nappe fossile doit-elle être utilisée avec prudence ?", "elle se renouvelle très peu : sa surexploitation l’épuise."),
   ("Pourquoi la nappe phréatique est-elle plus facilement polluée que la nappe captive ?", "elle est proche de la surface et non protégée par une couche imperméable."),
   ("Citer deux barrages sur le fleuve Sénégal.", "Manantali et Diama.")])
+
+
+def _F(t, h, page, rect, caption):
+    """يضع رسم الكتاب في القسم الذي يشرحه (القسم الذي يبدأ عنوانه بـ h)؛ رسم ثانٍ للقسم نفسه يوضع في قسم «Document» بعده."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    secs = BOARDS[ks[0]]
+    i = [j for j, s in enumerate(secs) if s["h"].startswith(h)][0]
+    f = {"page": page, "rect": list(rect), "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and secs[j]["h"].startswith(("Document", "وثيقة")):
+        j += 1
+    ar = any("؀" <= c <= "ۿ" for c in ks[0])
+    secs.insert(j, {"h": ("وثيقة : " if ar else "Document : ") + caption, "lines": [], "fig": f})
+
+
+def _R(t, old, new):
+    """تصحيح نص في سطور درس (بالرجوع إلى صفحة الكتاب)."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    n = 0
+    for s in BOARDS[ks[0]]:
+        for i, l in enumerate(s.get("lines", [])):
+            if old in l:
+                s["lines"][i] = l.replace(old, new)
+                n += 1
+    assert n, (t, old)
+
+_T = "Appareil génital mâle"
+_F(_T, "I.", 11, (0.118, 0.157, 0.879, 0.412), "Appareil génital de l’homme")
+_F(_T, "II.", 12, (0.329, 0.520, 0.663, 0.799), "Coupe longitudinale du testicule")
+_F(_T, "II.", 13, (0.282, 0.561, 0.709, 0.855), "Coupe de tubes séminifères")
+_F(_T, "III.", 15, (0.112, 0.160, 0.874, 0.422), "Étapes et durée de la spermatogenèse (74 jours)")
+_F(_T, "III.", 14, (0.106, 0.071, 0.873, 0.507), "Spermatogenèse et spermiogenèse")
+_F(_T, "III.", 16, (0.371, 0.366, 0.874, 0.748), "Schéma d’un spermatozoïde")
+_F("Fonction endocrine du testicule", "II.", 21, (0.121, 0.102, 0.872, 0.765), "Schéma fonctionnel de la régulation du testicule")
+_T = "Appareil génital femelle"
+_F(_T, "I.", 22, (0.11, 0.17, 0.88, 0.47), "Appareil génital de la femme")
+_F(_T, "II.", 23, (0.178, 0.505, 0.814, 0.711), "Coupe d’ovaire : follicules et corps jaunes")
+_F(_T, "II.", 24, (0.501, 0.390, 0.842, 0.884), "Les étapes de la folliculogenèse")
+_F(_T, "II.", 26, (0.416, 0.096, 0.846, 0.435), "Diamètres de l’ovocyte et du follicule, nombre de cellules folliculaires")
+_F(_T, "III.", 24, (0.123, 0.409, 0.478, 0.742), "Nombre d’ovogonies et d’ovocytes dans les deux ovaires")
+_F(_T, "III.", 25, (0.116, 0.088, 0.864, 0.521), "Les étapes de l’ovogenèse")
+_F(_T, "III.", 27, (0.279, 0.399, 0.879, 0.542), "Ovocyte II émis à l’ovulation")
+_T = "Les cycles sexuels"
+_F(_T, "I.", 30, (0.142, 0.575, 0.849, 0.743), "Évolution des follicules au cours du cycle ovarien")
+_F(_T, "I.", 32, (0.114, 0.090, 0.878, 0.403), "Follicule mûr, ovulation et corps jaune")
+_F(_T, "II.", 33, (0.109, 0.135, 0.892, 0.312), "Variations des hormones ovariennes au cours du cycle")
+_F(_T, "III.", 34, (0.123, 0.367, 0.875, 0.580), "Évolution de l’endomètre au cours du cycle")
+_F(_T, "III.", 37, (0.199, 0.458, 0.799, 0.842), "Variations de la glaire cervicale")
+_F(_T, "III.", 39, (0.11, 0.16, 0.86, 0.28), "Courbe de température au cours du cycle")
+_T = "Régulation hormonale du cycle"
+_F(_T, "I.", 39, (0.166, 0.499, 0.827, 0.835), "Le complexe hypothalamo-hypophysaire")
+_F(_T, "II.", 41, (0.53, 0.65, 0.89, 0.78), "Variations de la FSH et de la LH au cours du cycle")
+_F(_T, "III.", 44, (0.117, 0.101, 0.876, 0.842), "Relations hypothalamus – hypophyse – ovaire – utérus")
+_T = "Unité I : La fécondation"
+_F(_T, "II.", 45, (0.319, 0.153, 0.895, 0.395), "Pénétration du spermatozoïde et réaction corticale")
+_F(_T, "II.", 47, (0.121, 0.069, 0.869, 0.484), "Étapes de la fécondation")
+_F(_T, "II.", 49, (0.154, 0.484, 0.836, 0.686), "Quantité d’ADN au cours de la fécondation")
+_T = "Gestation, parturition"
+_F(_T, "I.", 51, (0.216, 0.124, 0.777, 0.702), "Du lieu de la fécondation à la nidation")
+_F(_T, "I.", 52, (0.61, 0.17, 0.88, 0.30), "Le blastocyste")
+_F(_T, "II.", 53, (0.487, 0.198, 0.879, 0.466), "Le placenta : échanges entre sang maternel et sang fœtal")
+_F(_T, "II.", 53, (0.490, 0.593, 0.877, 0.862), "Hormones du corps jaune et du placenta pendant la grossesse")
+_F(_T, "II.", 54, (0.568, 0.642, 0.883, 0.899), "Rôle de l’HCG et de la progestérone dans le maintien de la grossesse")
+_F(_T, "III.", 55, (0.10, 0.10, 0.89, 0.42), "Déclenchement de la parturition")
+_F(_T, "III.", 57, (0.106, 0.572, 0.879, 0.815), "Anatomie du sein")
+_F(_T, "III.", 59, (0.248, 0.509, 0.738, 0.902), "Contrôle neuro-hormonal de la lactation")
+_T = "Maîtrise de la procréation"
+_F(_T, "I.", 60, (0.629, 0.546, 0.878, 0.875), "Mode d’action de la pilule combinée")
+_F(_T, "III.", 63, (0.179, 0.353, 0.812, 0.681), "Causes de stérilité masculine et féminine")
+_F(_T, "III.", 62, (0.112, 0.576, 0.879, 0.890), "Fécondation in vitro et transfert d’embryon (FIVETE)")
+_F(_T, "III.", 63, (0.243, 0.090, 0.748, 0.333), "Insémination artificielle")
+_T = "Notions de base et monohybridisme"
+_F(_T, "II.", 79, (0.135, 0.158, 0.472, 0.508), "Croisement de pois jaunes × pois verts : F1 et F2")
+_F("codominance, gène létal", "I.", 85, (0.32, 0.55, 0.66, 0.71), "Fleurs blanches × fleurs rouges → F1 100 % roses")
+_T = "Hérédité liée au sexe"
+_F(_T, "I.", 88, (0.554, 0.204, 0.872, 0.386), "Segments spécifiques et homologues des chromosomes X et Y")
+_F(_T, "II.", 87, (0.50, 0.46, 0.86, 0.59), "Croisement de drosophiles : femelles aux yeux rouges × mâles aux yeux blancs")
+_F(_T, "II.", 87, (0.498, 0.614, 0.852, 0.729), "Croisement réciproque : femelles aux yeux blancs × mâles aux yeux rouges")
+_F(_T, "II.", 91, (0.155, 0.448, 0.815, 0.643), "Échiquiers des croisements réciproques (gène porté par X)")
+_F(_T, "III.", 110, (0.55, 0.34, 0.88, 0.51), "Gène porté par Z : échiquier de croisement")
+_T = "Dihybridisme"
+_F(_T, "II.", 98, (0.251, 0.087, 0.723, 0.350), "Échiquier de F2 : 9/16, 3/16, 3/16, 1/16")
+_F(_T, "III.", 98, (0.163, 0.535, 0.814, 0.658), "Échiquier du test-cross : 4 phénotypes à 1/4")
+_T = "Gènes liés"
+_F(_T, "I.", 101, (0.112, 0.496, 0.607, 0.693), "Liaison absolue : la F1 ne produit que 2 types de gamètes")
+_F(_T, "II.", 102, (0.578, 0.095, 0.868, 0.450), "Schéma d’un crossing-over")
+_F(_T, "II.", 103, (0.240, 0.122, 0.746, 0.408), "Liaison partielle : échiquier du test-cross")
+_F(_T, "III.", 106, (0.25, 0.155, 0.73, 0.23), "Distance entre deux gènes sur le chromosome (15 cM)")
+_T = "Génétique humaine"
+_F(_T, "I.", 111, (0.218, 0.426, 0.767, 0.599), "Symboles utilisés dans les arbres généalogiques")
+_F(_T, "I.", 112, (0.313, 0.640, 0.870, 0.856), "Analyse de l’ADN par électrophorèse")
+_F(_T, "II.", 115, (0.57, 0.64, 0.86, 0.75), "Exemple d’arbre généalogique")
+_F(_T, "III.", 117, (0.61, 0.32, 0.88, 0.48), "Groupes sanguins : donneur et receveur universels")
+_T = "Anomalies chromosomiques"
+_F(_T, "I.", 120, (0.104, 0.329, 0.863, 0.583), "Caryotype d’un sujet atteint de trisomie 21")
+_F(_T, "I.", 121, (0.205, 0.213, 0.768, 0.457), "Syndrome de Turner et syndrome de Klinefelter")
+_F(_T, "II.", 120, (0.099, 0.602, 0.868, 0.903), "Non-disjonction en méiose I et en méiose II")
+_F(_T, "II.", 121, (0.233, 0.481, 0.738, 0.804), "Origine des anomalies des chromosomes sexuels")
+_T = "Organisation du système nerveux"
+_F(_T, "I.", 141, (0.119, 0.153, 0.877, 0.516), "Organisation du système nerveux")
+_F(_T, "II.", 142, (0.119, 0.479, 0.875, 0.758), "Structure de la moelle épinière")
+_F(_T, "II.", 145, (0.122, 0.408, 0.447, 0.766), "Sections des racines : dégénérescence")
+_F(_T, "III.", 147, (0.403, 0.091, 0.876, 0.277), "Corps cellulaire d’un neurone")
+_F(_T, "III.", 147, (0.346, 0.382, 0.853, 0.595), "Différents types de neurones")
+_F(_T, "III.", 146, (0.110, 0.652, 0.880, 0.894), "Schéma d’un neurone")
+_F(_T, "III.", 144, (0.182, 0.454, 0.813, 0.662), "Coupe d’un nerf ; fibres myélinisées et amyéliniques")
+_T = "Propriétés du tissu nerveux"
+_F(_T, "I.", 148, (0.395, 0.438, 0.906, 0.664), "Expérience de Helmholtz : excitabilité et conductibilité")
+_F(_T, "I.", 149, (0.466, 0.569, 0.867, 0.844), "Courbe intensité-durée : rhéobase et chronaxie")
+_F(_T, "II.", 151, (0.220, 0.420, 0.767, 0.904), "Mesure de la vitesse de propagation de l’influx")
+_T = "Le message nerveux"
+_F(_T, "I.", 156, (0.203, 0.141, 0.865, 0.491), "Enregistrement du potentiel de repos")
+_F(_T, "I.", 157, (0.158, 0.663, 0.821, 0.883), "Canaux de fuite et pompe Na⁺/K⁺")
+_F(_T, "II.", 162, (0.232, 0.220, 0.771, 0.458), "Phases du potentiel d’action")
+_F(_T, "II.", 163, (0.112, 0.201, 0.870, 0.733), "Mouvements d’ions au cours du potentiel d’action")
+_F(_T, "III.", 169, (0.110, 0.502, 0.857, 0.734), "Codage du message nerveux en fréquence (corpuscule de Pacini)")
+_F(_T, "III.", 166, (0.115, 0.603, 0.877, 0.848), "Propagation du potentiel d’action : fibre amyélinique et myélinisée")
+_F(_T, "III.", 168, (0.433, 0.137, 0.882, 0.357), "Potentiel d’action composé d’un nerf")
+_T = "Les synapses"
+_F(_T, "I.", 171, (0.423, 0.310, 0.880, 0.578), "Structure d’une synapse chimique")
+_F(_T, "I.", 172, (0.547, 0.144, 0.883, 0.353), "Types de synapses")
+_F(_T, "II.", 173, (0.245, 0.492, 0.749, 0.876), "Fonctionnement d’une synapse chimique")
+_F(_T, "II.", 177, (0.194, 0.523, 0.798, 0.859), "Transmission neuromusculaire")
+_F(_T, "III.", 175, (0.121, 0.150, 0.876, 0.469), "Synapses excitatrices (PPSE) et inhibitrices (PPSI)")
+_F(_T, "III.", 176, (0.131, 0.154, 0.867, 0.293), "Sommation temporelle et spatiale des PPS")
+_F("Danger des psychotropes", "I.", 179, (0.106, 0.228, 0.869, 0.469), "Action de la cocaïne sur une synapse à dopamine")
+_T = "Notions préliminaires"
+_F(_T, "I.", 191, (0.142, 0.161, 0.836, 0.525), "Les branches de la géologie")
+_F(_T, "III.", 194, (0.203, 0.216, 0.790, 0.778), "Les ères géologiques")
+_F(_T, "III.", 195, (0.182, 0.510, 0.794, 0.654), "Ères et périodes géologiques")
+_T = "Les grands ensembles géologiques"
+_F(_T, "I.", 196, (0.130, 0.179, 0.860, 0.719), "Les grands ensembles géologiques de la Mauritanie")
+_F(_T, "II.", 199, (0.487, 0.576, 0.881, 0.915), "Ressources minières de la Mauritanie")
+_T = "Les ressources minières"
+_F(_T, "I.", 200, (0.453, 0.428, 0.881, 0.629), "La magnétite")
+_F(_T, "I.", 200, (0.401, 0.657, 0.880, 0.881), "Train minéralier transportant le fer de Zouérate")
+_F(_T, "II.", 202, (0.59, 0.12, 0.86, 0.30), "Pépite d’or")
+_F(_T, "III.", 203, (0.412, 0.123, 0.857, 0.335), "Salines de N’Térert (Trarza)")
+_F(_T, "III.", 204, (0.221, 0.149, 0.771, 0.561), "Gisements et indices miniers de la Mauritanie")
+_T = "Le pétrole et le gaz"
+_F(_T, "I.", 205, (0.188, 0.492, 0.805, 0.669), "Formation du pétrole")
+_F(_T, "II.", 208, (0.61, 0.31, 0.89, 0.43), "Roche mère, roche réservoir, roche couverture et migration")
+_F(_T, "II.", 207, (0.312, 0.525, 0.660, 0.823), "Différents pièges à pétrole")
+_F(_T, "III.", 209, (0.167, 0.192, 0.824, 0.508), "Prospection sismique à terre")
+_F(_T, "III.", 214, (0.462, 0.406, 0.879, 0.760), "Distillation fractionnée du pétrole brut")
+_T = "ressources hydrogéologiques"
+_F(_T, "I.", 216, (0.190, 0.689, 0.803, 0.901), "Coupe géologique montrant une nappe libre et une nappe captive")
+_F(_T, "I.", 217, (0.114, 0.099, 0.858, 0.293), "Alimentation d’une nappe et sens d’écoulement de l’eau")
+_F(_T, "II.", 220, (0.384, 0.324, 0.881, 0.799), "Types d’aquifères de la Mauritanie")
+_F(_T, "II.", 219, (0.437, 0.102, 0.846, 0.419), "Cours d’eau pérennes et non pérennes de la Mauritanie")

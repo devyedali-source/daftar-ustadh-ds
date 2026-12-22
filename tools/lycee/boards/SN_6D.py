@@ -729,3 +729,144 @@ BOARDS["Chapitre V : Phénomènes thermiques de la contraction musculaire"] = [
   "Expliquer le frisson quand on a froid.",
   "Solution : de petites contractions musculaires involontaires produisent de la chaleur."]},
 ]
+
+
+def _F(t, h, page, rect, caption):
+    """يضع رسم الكتاب في القسم الذي يشرحه (القسم الذي يبدأ عنوانه بـ h)؛ رسم ثانٍ للقسم نفسه يوضع في قسم «Document» بعده."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    secs = BOARDS[ks[0]]
+    i = [j for j, s in enumerate(secs) if s["h"].startswith(h)][0]
+    f = {"page": page, "rect": list(rect), "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and secs[j]["h"].startswith(("Document", "وثيقة")):
+        j += 1
+    ar = any("؀" <= c <= "ۿ" for c in ks[0])
+    secs.insert(j, {"h": ("وثيقة : " if ar else "Document : ") + caption, "lines": [], "fig": f})
+
+
+def _R(t, old, new):
+    """تصحيح نص في سطور درس (بالرجوع إلى صفحة الكتاب)."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    n = 0
+    for s in BOARDS[ks[0]]:
+        for i, l in enumerate(s.get("lines", [])):
+            if old in l:
+                s["lines"][i] = l.replace(old, new)
+                n += 1
+    assert n, (t, old)
+
+_T = "Localisation de l’information"
+_F(_T, "I.", 9, (0.537, 0.225, 0.909, 0.513), "Mérotomie et greffe de noyau chez l’amibe")
+_F(_T, "II.", 9, (0.099, 0.742, 0.907, 0.933), "Section de l’acétabulaire")
+_F(_T, "II.", 10, (0.582, 0.108, 0.912, 0.440), "Échange de noyaux entre deux espèces d’acétabulaires")
+_F(_T, "III.", 10, (0.328, 0.729, 0.908, 0.867), "Expérience de Gurdon : transfert de noyau chez le xénope")
+_T = "Chromosomes, caryotype et ADN"
+_F(_T, "I.", 12, (0.550, 0.440, 0.905, 0.603), "Étapes de réalisation d’un caryotype")
+_F(_T, "I.", 12, (0.092, 0.655, 0.906, 0.879), "Chromosome et caryotypes humains")
+_F(_T, "I.", 13, (0.613, 0.256, 0.900, 0.418), "Schéma d’un chromosome")
+_F(_T, "II.", 14, (0.630, 0.676, 0.903, 0.935), "L’ADN, support de l’information génétique : expériences sur les pneumocoques")
+_F(_T, "III.", 15, (0.092, 0.064, 0.906, 0.307), "Structure de la double hélice d’ADN")
+_F(_T, "III.", 15, (0.092, 0.659, 0.908, 0.828), "Composition en bases de l’ADN de différentes espèces")
+_F(_T, "IV.", 16, (0.526, 0.384, 0.909, 0.643), "Les trois modèles de réplication de l’ADN")
+_F(_T, "IV.", 17, (0.304, 0.063, 0.688, 0.263), "Expérience de Meselson et Stahl")
+_F(_T, "IV.", 20, (0.478, 0.339, 0.908, 0.537), "Le complexe enzymatique de réplication")
+_F("Expression de l’information", "III.", 24, (0.112, 0.351, 0.888, 0.669), "Le code génétique")
+_T = "Biosynthèse des protéines"
+_F(_T, "I.", 26, (0.106, 0.489, 0.894, 0.721), "La transcription")
+_F(_T, "II.", 27, (0.534, 0.656, 0.908, 0.939), "Initiation de la traduction")
+_F(_T, "II.", 28, (0.585, 0.106, 0.908, 0.495), "Élongation de la chaîne polypeptidique")
+_F(_T, "II.", 28, (0.601, 0.529, 0.908, 0.748), "Terminaison de la traduction")
+_F(_T, "II.", 29, (0.105, 0.369, 0.911, 0.610), "Schéma bilan de la traduction : polysome")
+_T = "Transfert de gènes"
+_F(_T, "II.", 33, (0.136, 0.317, 0.877, 0.538), "Coupure de l’ADN par une enzyme de restriction")
+_F(_T, "II.", 33, (0.094, 0.583, 0.908, 0.734), "Extrémités cohésives")
+_F(_T, "III.", 31, (0.358, 0.295, 0.912, 0.676), "Étapes du transfert et du clonage d’un gène")
+_T = "La mitose et le cycle"
+_F(_T, "I.", 36, (0.092, 0.224, 0.910, 0.506), "Les phases de la mitose")
+_F(_T, "II.", 38, (0.102, 0.105, 0.412, 0.249), "Le cycle cellulaire")
+_F(_T, "II.", 38, (0.497, 0.105, 0.843, 0.246), "Quantité d’ADN au cours du cycle cellulaire")
+_T = "La méiose et le brassage"
+_F(_T, "I.", 39, (0.092, 0.274, 0.908, 0.691), "Les étapes de la méiose")
+_F(_T, "I.", 41, (0.516, 0.392, 0.905, 0.596), "Variation de la quantité d’ADN au cours de la méiose")
+_F(_T, "II.", 41, (0.44, 0.82, 0.91, 0.93), "Brassage intrachromosomique : crossing-over")
+_F(_T, "II.", 42, (0.579, 0.479, 0.906, 0.653), "Brassage interchromosomique : deux dispositions possibles")
+_T = "Chapitre I : La fécondation"
+_F(_T, "I.", 43, (0.091, 0.230, 0.874, 0.572), "Étapes de la fécondation chez l’oursin")
+_F(_T, "I.", 46, (0.177, 0.204, 0.825, 0.394), "Fécondation chez l’espèce humaine")
+_F(_T, "II.", 46, (0.318, 0.646, 0.900, 0.896), "Quantité d’ADN de l’ovocyte I au zygote")
+_T = "Cycles de développement"
+_F(_T, "II.", 47, (0.089, 0.661, 0.506, 0.933), "Cycle de développement du fucus")
+_F(_T, "II.", 48, (0.094, 0.420, 0.575, 0.852), "Cycle de développement d’une fougère")
+_F(_T, "II.", 49, (0.095, 0.339, 0.470, 0.594), "Cycle de développement de la spirogyre")
+_F(_T, "III.", 50, (0.609, 0.083, 0.907, 0.239), "Cycle diplophasique")
+_F(_T, "III.", 50, (0.58, 0.34, 0.89, 0.51), "Cycle haplophasique")
+_F(_T, "III.", 50, (0.327, 0.757, 0.702, 0.928), "Cycle haplo-diplophasique")
+_T = "La glycémie — définitions"
+_F(_T, "I.", 72, (0.61, 0.57, 0.91, 0.75), "Glucomètre et accessoires")
+_F(_T, "II.", 73, (0.543, 0.627, 0.886, 0.880), "Expérience du foie lavé (Claude Bernard)")
+_F(_T, "II.", 74, (0.514, 0.519, 0.908, 0.931), "Vascularisation du foie")
+_F(_T, "II.", 75, (0.29, 0.28, 0.71, 0.345), "Glycogénogenèse et glycogénolyse")
+_T = "Le pancréas, les hormones"
+_F(_T, "I.", 78, (0.608, 0.063, 0.909, 0.292), "Localisation du pancréas")
+_F(_T, "I.", 76, (0.599, 0.063, 0.909, 0.263), "Structure du pancréas : acini et îlots de Langerhans")
+_F(_T, "II.", 76, (0.54, 0.54, 0.91, 0.68), "Glycémie après ablation totale du pancréas")
+_F(_T, "II.", 77, (0.576, 0.130, 0.904, 0.287), "Glycémie d’un chien au pancréas « branché » puis « débranché »")
+_F(_T, "II.", 77, (0.537, 0.427, 0.908, 0.772), "Effets de l’injection d’insuline et de glucagon sur la glycémie")
+_T = "Régulation de la glycémie et diabète"
+_F(_T, "I.", 82, (0.194, 0.103, 0.806, 0.386), "Schéma de la régulation de la glycémie")
+_F(_T, "II.", 84, (0.09, 0.064, 0.879, 0.31), "Régulation hormonale de la glycémie par les cellules α et β")
+_F(_T, "IV.", 84, (0.413, 0.476, 0.908, 0.680), "Glycémie et insulinémie après injection de glucose chez deux sujets")
+_T = "soi, non-soi"
+_F(_T, "III.", 110, (0.536, 0.110, 0.895, 0.525), "Structure d’un anticorps")
+_F(_T, "III.", 110, (0.606, 0.750, 0.908, 0.929), "Antigène, épitopes et anticorps")
+_T = "Organes et cellules"
+_F(_T, "I.", 111, (0.242, 0.260, 0.748, 0.646), "Organes lymphoïdes primaires et secondaires")
+_F(_T, "II.", 113, (0.170, 0.477, 0.833, 0.856), "Origine des cellules immunitaires")
+_T = "non spécifiques"
+_F(_T, "II.", 120, (0.092, 0.309, 0.503, 0.506), "Réaction inflammatoire : vasodilatation et médiateurs chimiques")
+_F(_T, "II.", 120, (0.546, 0.308, 0.860, 0.503), "La réaction inflammatoire")
+_F(_T, "III.", 123, (0.112, 0.545, 0.875, 0.671), "Étapes de la phagocytose")
+_T = "Éléments chimiques, eau"
+_F(_T, "I.", 141, (0.129, 0.446, 0.877, 0.850), "Combustion, carbonisation et incinération de la matière vivante")
+_F(_T, "I.", 142, (0.09, 0.069, 0.871, 0.485), "Mise en évidence du carbone : test à l’eau de chaux")
+_F(_T, "II.", 144, (0.56, 0.28, 0.91, 0.46), "Mise en évidence de l’eau dans la matière vivante")
+_F(_T, "III.", 146, (0.27, 0.165, 0.72, 0.40), "Mise en évidence des ions chlorure : test au nitrate d’argent")
+_F(_T, "III.", 146, (0.72, 0.435, 0.905, 0.62), "Mise en évidence des sels de calcium (oxalate d’ammonium) et des sulfates (chlorure de baryum)")
+_T = "Les glucides"
+_F(_T, "I.", 150, (0.688, 0.113, 0.908, 0.307), "Test à la liqueur de Fehling : précipité rouge brique")
+_F(_T, "I.", 151, (0.10, 0.42, 0.90, 0.54), "Formules de quelques oses")
+_F(_T, "II.", 152, (0.527, 0.064, 0.908, 0.272), "Hydrolyse du saccharose")
+_F(_T, "II.", 153, (0.09, 0.429, 0.902, 0.525), "Formules de quelques diholosides : saccharose, maltose, lactose")
+_F(_T, "III.", 154, (0.654, 0.100, 0.909, 0.288), "Action de l’eau iodée sur l’amidon")
+_T = "Les lipides"
+_F(_T, "I.", 158, (0.092, 0.730, 0.477, 0.929), "Lipides et eau : émulsion")
+_F(_T, "I.", 158, (0.527, 0.731, 0.908, 0.925), "Recherche des lipides : rouge Soudan")
+_F(_T, "II.", 162, (0.097, 0.069, 0.903, 0.257), "Saponification d’un triglycéride")
+_T = "Les protides"
+_F(_T, "I.", 164, (0.587, 0.519, 0.907, 0.693), "Réaction du biuret")
+_F(_T, "I.", 164, (0.53, 0.81, 0.90, 0.94), "Réaction xanthoprotéique")
+_F(_T, "II.", 167, (0.09, 0.06, 0.91, 0.22), "Formation d’une liaison peptidique")
+_T = "Ultrastructure"
+_F(_T, "I.", 185, (0.209, 0.402, 0.791, 0.879), "Fibre musculaire squelettique et fibre cardiaque au microscope électronique")
+_F(_T, "II.", 187, (0.423, 0.397, 0.908, 0.626), "Le sarcomère")
+_F(_T, "II.", 186, (0.604, 0.650, 0.910, 0.936), "Coupe transversale d’une myofibrille : filaments fins et épais")
+_F(_T, "III.", 187, (0.404, 0.094, 0.909, 0.286), "Myofibrilles, réticulum sarcoplasmique et tubules T")
+_T = "Glycolyse et respiration"
+_F(_T, "I.", 190, (0.55, 0.06, 0.91, 0.19), "Bilan de la glycolyse")
+_F(_T, "II.", 195, (0.527, 0.425, 0.908, 0.640), "Structure de la mitochondrie")
+_F(_T, "II.", 191, (0.489, 0.419, 0.909, 0.614), "Évolution de O₂ et CO₂ dans une suspension de mitochondries")
+_F(_T, "II.", 194, (0.36, 0.59, 0.92, 0.72), "Cycle de Krebs : bilan")
+_F(_T, "II.", 195, (0.49, 0.13, 0.91, 0.23), "Chaîne respiratoire : bilan")
+_T = "Les fermentations"
+_F(_T, "II.", 197, (0.473, 0.091, 0.904, 0.308), "Mise en évidence de la fermentation alcoolique")
+_F(_T, "II.", 194, (0.117, 0.063, 0.904, 0.177), "Fermentation lactique")
+_F(_T, "III.", 200, (0.535, 0.368, 0.909, 0.655), "Bilan de la fermentation")
+_T = "Utilisation de l’ATP"
+_F(_T, "III.", 206, (0.484, 0.309, 0.908, 0.552), "Sarcomère au repos et sarcomère contracté")
+_F(_T, "III.", 206, (0.418, 0.607, 0.908, 0.861), "Cycle de fonctionnement des têtes de myosine")
+_F("Phénomènes thermiques", "I.", 208, (0.092, 0.064, 0.871, 0.250), "Chaleur initiale et chaleur retardée")

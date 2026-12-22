@@ -178,6 +178,30 @@
      "a": "1) E = 2√3 − 9√3 + 10√3 = 3√3.\n2) (√3 − 1)² = 3 − 2√3 + 1 = 4 − 2√3. Comme √3 − 1 > 0 : √(4 − 2√3) = |√3 − 1| = √3 − 1."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Écrire sous la forme a√2 : A = √18 + √32 − 2√50.",
+     "a": "√18 = 3√2 ; √32 = 4√2 ; √50 = 5√2. A = 3√2 + 4√2 − 10√2 = −3√2."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "1) Écrire 2/(√3 + 1) sans radical au dénominateur.\n2) Calculer (√5 + 2)(√5 − 2) et en déduire l’inverse de √5 + 2.",
+     "a": "1) 2(√3 − 1)/((√3)² − 1) = 2(√3 − 1)/2 = √3 − 1.\n2) (√5 + 2)(√5 − 2) = 5 − 4 = 1, donc 1/(√5 + 2) = √5 − 2."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre dans ℝ : a) |3x + 1| = 2 ; b) |x − 4| ≤ 1 ; c) |2x| > 6.",
+     "a": "a) 3x + 1 = 2 ou 3x + 1 = −2 ⇔ x = 1/3 ou x = −1.\nb) 3 ≤ x ≤ 5 : S = [3 ; 5].\nc) |x| > 3 : S = ]−∞ ; −3[ ∪ ]3 ; +∞[."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "1) Calculer 2/3 + 5/4 − 7/6 sous forme irréductible.\n2) Développer (1 + √2)³.",
+     "a": "1) Dénominateur commun 12 : 8/12 + 15/12 − 14/12 = 9/12 = 3/4.\n2) (1 + √2)² = 3 + 2√2 ; (1 + √2)³ = (3 + 2√2)(1 + √2) = 3 + 3√2 + 2√2 + 4 = 7 + 5√2."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Un carreleur pose des carreaux carrés d’aire 50 cm² chacun.\n1) Donner la valeur exacte simplifiée du côté d’un carreau. Est-ce un nombre rationnel ?\n2) Calculer la diagonale d’un carreau.\n3) Sachant que 1,414 < √2 < 1,415, encadrer le périmètre d’un carreau.\n4) Combien de carreaux faut-il pour couvrir une salle de 4 m² ?",
@@ -348,6 +372,30 @@
      "src": "",
      "q": "Soit P(x) = x³ − 7x + 6.\n1) Vérifier que 1 est racine de P et factoriser P(x) en produit de trois facteurs du premier degré.\n2) Résoudre P(x) ≥ 0.",
      "a": "1) P(1) = 1 − 7 + 6 = 0. P(x) = (x − 1)(x² + x − 6) = (x − 1)(x − 2)(x + 3).\n2) Racines −3, 1, 2 : P < 0 sur ]−∞ ; −3[, P > 0 sur ]−3 ; 1[, P < 0 sur ]1 ; 2[, P > 0 sur ]2 ; +∞[. S = [−3 ; 1] ∪ [2 ; +∞[."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "P(x) = x³ − 3x² − 4x + 12.\n1) Calculer P(2).\n2) Factoriser P(x).\n3) Résoudre P(x) = 0.",
+     "a": "1) P(2) = 8 − 12 − 8 + 12 = 0.\n2) P(x) = x²(x − 3) − 4(x − 3) = (x − 3)(x² − 4) = (x − 3)(x − 2)(x + 2).\n3) S = {−2 ; 2 ; 3}."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Effectuer la division de A(x) = 3x³ − 2x² + x − 5 par x − 1 (Hörner) et vérifier le reste en calculant A(1).",
+     "a": "Coefficients 3 ; −2 ; 1 ; −5 avec 1 : 3 ; 1 ; 2 ; −3. Q(x) = 3x² + x + 2, R = −3. A(1) = 3 − 2 + 1 − 5 = −3 ✓."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Déterminer a et b pour que P(x) = x³ + ax + b soit divisible par x − 1 et par x + 2. Factoriser alors P(x).",
+     "a": "P(1) = 1 + a + b = 0 et P(−2) = −8 − 2a + b = 0. Par soustraction : 9 + 3a = 0 ⇒ a = −3, b = 2.\nP(x) = x³ − 3x + 2 = (x − 1)²(x + 2)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Écrire x² − 6x + 13 sous forme canonique et en déduire que ce trinôme n’a pas de racine réelle.",
+     "a": "x² − 6x + 13 = (x − 3)² − 9 + 13 = (x − 3)² + 4 ≥ 4 > 0 : il ne s’annule jamais."
     },
     {
      "k": "int",
@@ -539,6 +587,30 @@
      "a": "I milieu de [BC] : AI⃗ = (AB⃗ + AC⃗)/2, donc AD⃗ = AB⃗ + AC⃗. Or AD⃗ = AB⃗ + BD⃗, d’où BD⃗ = AC⃗ : ABDC est un parallélogramme."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "u⃗(3 ; −2), v⃗(−6 ; 4), w⃗(1 ; 5). Calculer det(u⃗ ; v⃗) et det(u⃗ ; w⃗). Conclure.",
+     "a": "det(u⃗ ; v⃗) = 3 × 4 − (−2)(−6) = 0 : u⃗ et v⃗ colinéaires (v⃗ = −2u⃗).\ndet(u⃗ ; w⃗) = 3 × 5 − (−2) × 1 = 17 ≠ 0 : u⃗ et w⃗ ne sont pas colinéaires (ils forment une base)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Avec u⃗(3 ; −2) et w⃗(1 ; 5), calculer les coordonnées de 2u⃗ − 3w⃗.",
+     "a": "2u⃗ = (6 ; −4) ; 3w⃗ = (3 ; 15) ; 2u⃗ − 3w⃗ = (3 ; −19)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Déterminer le réel m pour que les vecteurs a⃗(m ; 3) et b⃗(m + 1 ; 2) soient colinéaires.",
+     "a": "det(a⃗ ; b⃗) = 2m − 3(m + 1) = −m − 3 = 0 ⇔ m = −3."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "ABC est un triangle. M est le point tel que AM⃗ = AB⃗ + AC⃗. Montrer que ABMC est un parallélogramme et que M est le symétrique de A par rapport au milieu I de [BC].",
+     "a": "AM⃗ = AB⃗ + AC⃗ ⇔ AM⃗ − AB⃗ = AC⃗ ⇔ BM⃗ = AC⃗ : ABMC est un parallélogramme. Ses diagonales [AM] et [BC] ont le même milieu I : M est le symétrique de A par rapport à I (AM⃗ = 2AI⃗)."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Deux remorqueurs tirent un bateau. Dans une base orthonormée (unité : 1 kN), leurs forces sont représentées par u⃗(3 ; 4) et v⃗(5 ; −1).\n1) Calculer les coordonnées de la force résultante w⃗ = u⃗ + v⃗ et son intensité.\n2) Le bateau doit suivre la direction du vecteur d⃗(16 ; 6). Est-ce le cas ?\n3) Quelle force un troisième remorqueur doit-il exercer pour immobiliser le bateau ?",
@@ -727,6 +799,30 @@
      "a": "Milieu I(1 ; 4) ; AB⃗(4 ; 4) est normal à la médiatrice : 4(x − 1) + 4(y − 4) = 0 ⇔ x + y − 5 = 0."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Déterminer le point d’intersection des droites D : x − 2y + 3 = 0 et D′ : 3x + y − 5 = 0.",
+     "a": "De D : x = 2y − 3 ; dans D′ : 6y − 9 + y − 5 = 0 ⇔ y = 2, x = 1. Point I(1 ; 2)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Donner une équation de la droite Δ passant par A(1 ; 1) et perpendiculaire à D : x − 2y + 3 = 0 (repère orthonormé).",
+     "a": "n⃗(1 ; −2) normal à D est directeur de Δ ; un vecteur normal à Δ est (2 ; 1) : 2x + y + c = 0, A : c = −3. Δ : 2x + y − 3 = 0."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "A(−1 ; 4) et B(5 ; −4). Calculer les coordonnées du milieu I de [AB] et la distance AB.",
+     "a": "I(2 ; 0). AB = √(6² + (−8)²) = √100 = 10."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Donner l’équation réduite de la droite de coefficient directeur 2 passant par A(3 ; 1), puis vérifier si B(−1 ; −7) lui appartient.",
+     "a": "y = 2x + p avec 1 = 6 + p ⇒ p = −5 : y = 2x − 5. Pour x = −1 : y = −7 : B appartient à la droite."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Sur le plan d’un village (repère orthonormé, unité 100 m), une route rectiligne a pour équation 2x − y + 3 = 0 et un puits est au point P(6 ; 0). On veut relier le puits à la route par la conduite la plus courte.\n1) Donner une équation de la droite passant par P et perpendiculaire à la route.\n2) Calculer les coordonnées du point H où la conduite rejoint la route.\n3) Quelle est la longueur de la conduite en mètres ?",
@@ -904,6 +1000,30 @@
      "a": "Conditions : x ≠ −5/2 et x ≠ 2/3. (3x − 2)² = (2x + 5)² ⇔ 3x − 2 = 2x + 5 ou 3x − 2 = −(2x + 5) ⇔ x = 7 ou x = −3/5. S = {−3/5 ; 7}."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre dans ℝ : x⁴ − 5x² + 4 = 0.",
+     "a": "X = x² : X² − 5X + 4 = 0 ⇔ X = 1 ou X = 4 ⇔ x = ±1 ou x = ±2. S = {−2 ; −1 ; 1 ; 2}."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre dans ℝ² : 4x + 3y = 18 ; 2x − y = 4.",
+     "a": "De la seconde : y = 2x − 4. 4x + 6x − 12 = 18 ⇔ x = 3 ; y = 2. S = {(3 ; 2)}."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Trouver deux nombres dont la somme est 9 et le produit 20.",
+     "a": "Ils sont solutions de X² − 9X + 20 = 0 : Δ = 81 − 80 = 1, X = 4 ou X = 5. Les nombres sont 4 et 5."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre dans ℝ : √(x + 7) = x + 1.",
+     "a": "Il faut x + 1 ≥ 0. x + 7 = x² + 2x + 1 ⇔ x² + x − 6 = 0 ⇔ x = 2 ou x = −3. x = −3 ne vérifie pas x ≥ −1. S = {2}."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Une coopérative scolaire achète des stylos et des cahiers. 3 stylos et 2 cahiers coûtent 260 UM ; 5 stylos et 4 cahiers coûtent 480 UM.\n1) Mettre le problème en équations et trouver le prix d’un stylo et celui d’un cahier.\n2) Avec 1000 UM, on veut acheter autant de stylos que de cahiers. Combien au maximum ?",
@@ -1062,6 +1182,30 @@
      "src": "",
      "q": "Résoudre le système d’inéquations : 2x − 1 > 3 et x² − 9 < 0.",
      "a": "2x − 1 > 3 ⇔ x > 2 ; x² − 9 < 0 ⇔ −3 < x < 3. S = ]2 ; 3[."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre dans ℝ : 2x² − 5x − 3 ≤ 0.",
+     "a": "Δ = 25 + 24 = 49, racines (5 ± 7)/4 : 3 et −1/2. a = 2 > 0 : le trinôme est négatif ou nul entre les racines. S = [−1/2 ; 3]."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre dans ℝ : (x − 2)/(x + 4) < 0.",
+     "a": "Le quotient est négatif quand numérateur et dénominateur sont de signes contraires : −4 < x < 2. S = ]−4 ; 2[."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Montrer que pour tout réel x, x² + 2x + 5 > 0.",
+     "a": "Δ = 4 − 20 = −16 < 0 et a = 1 > 0 : le trinôme est toujours positif. (Ou : x² + 2x + 5 = (x + 1)² + 4 ≥ 4.)"
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Pour quelles valeurs de m l’équation x² − (m − 1)x + 1 = 0 admet-elle une solution double ? Préciser cette solution.",
+     "a": "Δ = (m − 1)² − 4 = 0 ⇔ m − 1 = ±2 ⇔ m = 3 ou m = −1.\nm = 3 : x² − 2x + 1 = 0, x = 1. m = −1 : x² + 2x + 1 = 0, x = −1."
     },
     {
      "k": "int",
@@ -1229,6 +1373,30 @@
      "src": "",
      "q": "ABC est un triangle. Construire G = bar{(A ; 1), (B ; 1), (C ; 2)} en utilisant le milieu I de [AB].",
      "a": "I = bar{(A ; 1), (B ; 1)} donc G = bar{(I ; 2), (C ; 2)} : G est le milieu de [IC]."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "A(2 ; 0) et B(6 ; 4). Calculer les coordonnées de G = bar{(A ; 1), (B ; 3)}.",
+     "a": "x_G = (2 + 18)/4 = 5 ; y_G = (0 + 12)/4 = 3. G(5 ; 3)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "A(0 ; 3) et B(4 ; 5). Calculer G = bar{(A ; 2), (B ; −1)} et exprimer AG⃗ en fonction de AB⃗.",
+     "a": "Somme des coefficients 1 : G = 2A − B = (−4 ; 1). AG⃗ = (−1/1)AB⃗ = −AB⃗ : (−4 ; −2) ✓."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "A(1 ; 1), B(5 ; 1), C(3 ; 5). Déterminer G = bar{(A ; 3), (B ; 1), (C ; 2)} en utilisant d’abord le barycentre partiel H de {(A ; 3), (B ; 1)}.",
+     "a": "H = bar{(A ; 3), (B ; 1)} : x_H = (3 + 5)/4 = 2, y_H = (3 + 1)/4 = 1 ; H(2 ; 1) avec le poids 4.\nG = bar{(H ; 4), (C ; 2)} : x_G = (8 + 6)/6 = 7/3, y_G = (4 + 10)/6 = 7/3. G(7/3 ; 7/3)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Deux enfants de 30 kg et 45 kg sont assis aux extrémités A et B d’une balançoire de 3 m. Où placer le point d’appui G pour l’équilibre (G = bar{(A ; 30), (B ; 45)}) ?",
+     "a": "AG⃗ = (45/75)AB⃗ = (3/5)AB⃗ : AG = 1,8 m (et GB = 1,2 m), plus près de l’enfant le plus lourd."
     },
     {
      "k": "int",
@@ -1457,6 +1625,30 @@
      "a": "(−u⃗ ; v⃗) = π + (u⃗ ; v⃗) = 6π/7.\n(v⃗ ; w⃗) = (v⃗ ; u⃗) + (u⃗ ; w⃗) = π/7 − π/4 = −3π/28.\n(−w⃗ ; v⃗) = π + (w⃗ ; v⃗) = π + 3π/28 = 31π/28 ≡ −25π/28 (mesure principale)."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "1) Donner la mesure principale de −31π/4.\n2) Calculer cos(2π/3), sin(−5π/6) et tan(3π/4).",
+     "a": "1) −31π/4 = −8π + π/4 : π/4.\n2) cos(2π/3) = −1/2 ; sin(−5π/6) = −1/2 ; tan(3π/4) = −1."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "x ∈ [−π/2 ; 0] et cos x = 3/5. Calculer sin x et tan x.",
+     "a": "sin²x = 1 − 9/25 = 16/25 ; x ∈ [−π/2 ; 0] donc sin x ≤ 0 : sin x = −4/5 ; tan x = −4/3."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre dans [0 ; 2π[ : a) sin x = −1/2 ; b) cos 2x = 0.",
+     "a": "a) sin x = sin(−π/6) : x = 7π/6 ou x = 11π/6.\nb) 2x = π/2 + kπ ⇔ x = π/4 + kπ/2 : S = {π/4 ; 3π/4 ; 5π/4 ; 7π/4}."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Montrer que pour tout réel x : (sin x + cos x)² = 1 + 2sin x cos x. En déduire (sin x + cos x)² lorsque sin x cos x = 1/4.",
+     "a": "(sin x + cos x)² = sin²x + 2sin x cos x + cos²x = 1 + 2sin x cos x.\nSi sin x cos x = 1/4 : (sin x + cos x)² = 3/2."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Une grande roue a un rayon de 10 m et son centre est à 12 m du sol. Quand le rayon d’une cabine fait l’angle θ avec l’horizontale, la hauteur de la cabine est h = 12 + 10 sin θ (θ ∈ [0 ; 2π[).\n1) Quelle est la hauteur pour θ = π/6 ? pour θ = 3π/2 ?\n2) Pour quelles valeurs de θ la cabine est-elle à 17 m ?\n3) Pour quelles valeurs de θ la cabine est-elle à 12 − 5√3 m ?",
@@ -1639,6 +1831,30 @@
      "src": "",
      "q": "f(x) = √(2x − 6). Déterminer son ensemble de définition et montrer que f est croissante.",
      "a": "2x − 6 ≥ 0 ⇔ x ≥ 3 : D = [3 ; +∞[. Si 3 ≤ a < b alors 0 ≤ 2a − 6 < 2b − 6, et la racine carrée est croissante : f(a) < f(b)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Déterminer l’ensemble de définition de : a) f(x) = (x + 2)/(2x − 1) ; b) g(x) = √(6 − 2x) ; c) h(x) = 1/(x² + 1).",
+     "a": "a) 2x − 1 ≠ 0 : D = ℝ ∖ {1/2}.\nb) 6 − 2x ≥ 0 ⇔ x ≤ 3 : D = ]−∞ ; 3].\nc) x² + 1 > 0 pour tout x : D = ℝ."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Étudier la parité de : a) f(x) = x⁴ − 3x² ; b) g(x) = x/(x² + 1) ; c) h(x) = √x.",
+     "a": "a) f(−x) = f(x) : paire.\nb) g(−x) = −x/(x² + 1) = −g(x) : impaire.\nc) D = [0 ; +∞[ n’est pas symétrique par rapport à 0 : ni paire ni impaire."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = 2x − 3 et g(x) = x + 1. Calculer (f∘g)(x) et (g∘f)(x).",
+     "a": "(f∘g)(x) = 2(x + 1) − 3 = 2x − 1 ; (g∘f)(x) = 2x − 3 + 1 = 2x − 2."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = (x + 2)/(2x − 1). Montrer que f(x) = 1/2 + (5/2)/(2x − 1) et en déduire le sens de variation de f sur ]1/2 ; +∞[.",
+     "a": "1/2 + (5/2)/(2x − 1) = (2x − 1 + 5)/(2(2x − 1)) = (2x + 4)/(2(2x − 1)) = (x + 2)/(2x − 1).\nSur ]1/2 ; +∞[, 2x − 1 croît et reste positif, donc 1/(2x − 1) décroît : f est décroissante."
     },
     {
      "k": "int",
@@ -1869,6 +2085,30 @@
      "a": "a) Sur ℝ₋ la fonction carré est décroissante : −2,3 < −2,1 ⇒ (−2,3)² > (−2,1)².\nb) √5 < √7 et la fonction inverse est décroissante sur ]0 ; +∞[ : 1/√7 < 1/√5.\nc) La fonction cube est croissante : (0,7)³ < (0,8)³."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = x² + 6x + 5. Écrire f sous forme canonique, donner son tableau de variations et son minimum.",
+     "a": "f(x) = (x + 3)² − 4. f décroissante sur ]−∞ ; −3], croissante sur [−3 ; +∞[ ; minimum f(−3) = −4."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = −2x² + 8x − 3. Forme canonique, sommet de la parabole et sens de variation.",
+     "a": "f(x) = −2(x² − 4x) − 3 = −2(x − 2)² + 8 − 3 = −2(x − 2)² + 5. Sommet S(2 ; 5) ; f croissante sur ]−∞ ; 2], décroissante sur [2 ; +∞[ (maximum 5)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = (3x − 7)/(x − 2). Montrer que f(x) = 3 − 1/(x − 2) et en déduire que sa courbe s’obtient à partir de celle de x ↦ 1/x.",
+     "a": "3 − 1/(x − 2) = (3x − 6 − 1)/(x − 2) = (3x − 7)/(x − 2).\nLa courbe de f est l’image de celle de x ↦ −1/x par la translation de vecteur 2i⃗ + 3j⃗ (hyperbole de centre (2 ; 3), asymptotes x = 2 et y = 3)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Comparer sans calculatrice : a) (−3,1)² et (−2,9)² ; b) √0,8 et 0,8 ; c) 1/(−2) et 1/(−3).",
+     "a": "a) x ↦ x² décroît sur ]−∞ ; 0] : −3,1 < −2,9 ⇒ (−3,1)² > (−2,9)².\nb) Pour 0 < a < 1, √a > a : √0,8 > 0,8.\nc) x ↦ 1/x décroît sur ]−∞ ; 0[ : −3 < −2 ⇒ 1/(−3) > 1/(−2), soit −1/3 > −1/2."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Deux forfaits téléphoniques : A coûte 1500 UM par mois plus 10 UM la minute ; B coûte 25 UM la minute sans abonnement. x est la durée mensuelle en minutes.\n1) Exprimer les coûts f(x) et g(x).\n2) Pour quelle durée les deux forfaits coûtent-ils autant ?\n3) Quel forfait conseiller à quelqu’un qui téléphone 3 heures par mois ?",
@@ -2046,6 +2286,30 @@
      "src": "p. 84, ex. 14",
      "q": "‖u⃗‖ = 1, ‖v⃗‖ = 3 et u⃗ · v⃗ = −2. Calculer (2u⃗ + 3v⃗) · (u⃗ − v⃗), puis le réel x tel que 2u⃗ + xv⃗ soit orthogonal à u⃗ − v⃗.",
      "a": "(2u⃗ + 3v⃗) · (u⃗ − v⃗) = 2‖u⃗‖² + u⃗ · v⃗ − 3‖v⃗‖² = 2 − 2 − 27 = −27.\n(2u⃗ + xv⃗) · (u⃗ − v⃗) = 2 − 2(−2) + x(−2) − 9x = 6 − 11x = 0 ⇔ x = 6/11."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "ABC est un triangle avec AB = 5, AC = 7, BC = 8. Calculer cos Â, puis AB⃗ · AC⃗.",
+     "a": "cos Â = (AB² + AC² − BC²)/(2AB × AC) = (25 + 49 − 64)/70 = 10/70 = 1/7. AB⃗ · AC⃗ = 5 × 7 × 1/7 = 5."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "ABC est un triangle avec AB = 4, AC = 6 et Â = 60°. Calculer BC.",
+     "a": "BC² = 16 + 36 − 2 × 4 × 6 × cos 60° = 52 − 24 = 28 ; BC = 2√7 ≈ 5,29."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Calculer la distance du point A(2 ; 1) à la droite D : 3x + 4y − 5 = 0.",
+     "a": "d = |6 + 4 − 5|/√(9 + 16) = 5/5 = 1."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "A(1 ; 2) et B(5 ; −4). Déterminer une équation du cercle de diamètre [AB] en utilisant MA⃗ · MB⃗ = 0.",
+     "a": "MA⃗ · MB⃗ = (1 − x)(5 − x) + (2 − y)(−4 − y) = 0 ⇔ x² − 6x + 5 + y² + 2y − 8 = 0 ⇔ x² + y² − 6x + 2y − 3 = 0 (centre (3 ; −1), rayon √13)."
     },
     {
      "k": "int",
@@ -2246,6 +2510,30 @@
      "a": "a) f∘g(x) = x si x est pair, 0 si x est impair ; g∘f(x) = g(2x) = x pour tout x.\nb) f est injective mais pas surjective (les impairs ne sont pas atteints). g est surjective (g(2n) = n) mais pas injective (g(0) = g(1) = 0)."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = 2x + 1 et g(x) = x − 3. Calculer f∘g et g∘f.",
+     "a": "(f∘g)(x) = 2(x − 3) + 1 = 2x − 5 ; (g∘f)(x) = 2x + 1 − 3 = 2x − 2. f∘g ≠ g∘f."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f : ℝ → ℝ, f(x) = 5 − 2x. Montrer que f est bijective et déterminer f⁻¹.",
+     "a": "Pour tout y réel : 5 − 2x = y ⇔ x = (5 − y)/2, solution unique : f est bijective, f⁻¹(y) = (5 − y)/2."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "h : ℕ → ℕ, h(n) = 2n + 1. h est-elle injective ? surjective ?",
+     "a": "2n + 1 = 2m + 1 ⇒ n = m : injective. 0 (ou tout nombre pair) n’a pas d’antécédent : non surjective."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Écrire h(x) = (3x + 2)² comme composée de deux fonctions u et v (h = v∘u), puis k(x) = 1/(x² + 4).",
+     "a": "h = v∘u avec u(x) = 3x + 2 et v(x) = x².\nk = v∘u avec u(x) = x² + 4 et v(x) = 1/x."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Un surveillant attribue à chacun des 30 élèves d’une classe un casier numéroté.\n1) S’il y a 30 casiers et que deux élèves n’ont jamais le même casier, quelle est la nature de l’application « élève ↦ casier » ?\n2) Même question s’il y a 35 casiers.\n3) S’il n’y a que 25 casiers, l’application peut-elle être injective ?",
@@ -2407,6 +2695,30 @@
      "src": "",
      "q": "Combien d’anagrammes (mots ayant un sens ou non) peut-on former avec les lettres du mot LIVRE ? et du mot ÉCOLE en considérant É et E comme différentes ?",
      "a": "LIVRE a 5 lettres distinctes : 5! = 120. ÉCOLE : 5 lettres distinctes aussi : 120."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On forme des « mots » de 3 lettres avec les 26 lettres de l’alphabet. Combien de mots possibles ? Combien avec 3 lettres distinctes ?",
+     "a": "26³ = 17 576 mots ; lettres distinctes : A₂₆³ = 26 × 25 × 24 = 15 600."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un sac contient 5 jetons blancs et 7 noirs. On tire simultanément 3 jetons. Nombre de tirages possibles ; nombre de tirages avec exactement 1 blanc.",
+     "a": "C₁₂³ = 220 ; un blanc et deux noirs : C₅¹ × C₇² = 5 × 21 = 105."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "De combien de façons 5 personnes peuvent-elles s’asseoir sur un banc de 5 places ? Et si deux d’entre elles veulent rester côte à côte ?",
+     "a": "5! = 120. Côte à côte : on les regroupe en un bloc (4 éléments à placer : 4! = 24) et le bloc a 2 ordres : 48."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un QCM a 5 questions avec 3 réponses possibles chacune. Combien de grilles de réponses ? Combien de façons de choisir les 2 questions auxquelles on répond juste (sans tenir compte du reste) ?",
+     "a": "3⁵ = 243 grilles. Choix de 2 questions parmi 5 : C₅² = 10."
     },
     {
      "k": "int",
@@ -2575,6 +2887,30 @@
      "src": "p. 103, ex. 10",
      "q": "On lance deux dés 60 fois et on note la somme : points 2 à 12, effectifs 2 ; 3 ; 3 ; 5 ; 8 ; 11 ; 9 ; 8 ; 5 ; 3 ; 3.\nCalculer la moyenne, la médiane, l’écart moyen et l’écart type.",
      "a": "Σnᵢxᵢ = 438 : x̄ = 7,3.\nMédiane : 30e et 31e valeurs ; cumulés 2, 5, 8, 13, 21, 32 ⇒ Me = 7.\nÉcart moyen : Σnᵢ|xᵢ − 7,3| = 117,2 ⇒ 117,2/60 ≈ 1,95.\nΣnᵢxᵢ² = 3554 ; V = 3554/60 − 7,3² ≈ 59,23 − 53,29 = 5,94 ; σ ≈ 2,44."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Série : 5 ; 7 ; 8 ; 8 ; 10 ; 11 ; 12 ; 15. Calculer la moyenne, la médiane, la variance et l’écart type.",
+     "a": "Moyenne : 76/8 = 9,5. Médiane (8 valeurs) : moyenne des 4e et 5e : (8 + 10)/2 = 9.\nMoyenne des carrés : (25 + 49 + 64 + 64 + 100 + 121 + 144 + 225)/8 = 792/8 = 99. Variance : 99 − 9,5² = 99 − 90,25 = 8,75 ; écart type √8,75 ≈ 2,96."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Nombre de frères et sœurs de 20 élèves : 1 (6 élèves) ; 2 (9) ; 3 (3) ; 4 (2). Calculer la moyenne et le mode.",
+     "a": "Moyenne : (1 × 6 + 2 × 9 + 3 × 3 + 4 × 2)/20 = 41/20 = 2,05. Mode : 2 (effectif 9)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Après 14 devoirs, la moyenne d’un élève est 11. Il obtient 16 au 15e devoir. Quelle est sa nouvelle moyenne ?",
+     "a": "Total : 14 × 11 + 16 = 170 ; nouvelle moyenne 170/15 ≈ 11,33."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une série a pour moyenne 12 et écart type 2. On retire 1 point à chaque valeur. Que deviennent la moyenne et l’écart type ?",
+     "a": "Moyenne : 11 ; écart type inchangé : 2 (une translation des valeurs ne modifie pas la dispersion)."
     },
     {
      "k": "int",

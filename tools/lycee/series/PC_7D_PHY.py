@@ -46,7 +46,7 @@ SERIES = {'Physique – Chapitre I : Relation fondamentale de la dynamique': [{'
                                                                          '2) Une personne de 60 kg est sur une balance : que lit-elle pendant chaque phase ?',
                                                                     'a': '1) T = m(g + a) = 8800 N ; T = mg = 8000 N ; T = m(g − a) = 7200 N.\n'
                                                                          '2) Elle lit l’équivalent de 66 kg, 60 kg puis 54 kg (réaction R = m(g ± a)).'}],
- 'Physique – Chapitre II : Particule chargée dans un champ magnétique — force de Lorentz': [{'k': 'book',
+ 'Physique – Chapitre II : Particule chargée dans un champ magnétique — force de Lorentz': [{"fig": {"page": 74, "rect": [0.52, 0.13, 0.86, 0.29], "caption": "Plan incliné AB puis saut de B à C"}, 'k': 'book',
                                                                                              'src': 'p. 74',
                                                                                              'q': 'Un solide de 400 g est lancé à 4 m/s vers le haut d’un plan incliné de 30° (AB = 0,7 m ; g = 10 '
                                                                                                   'm/s²). 1) Sans frottement : accélération, vitesse en B, durée. 2) En réalité vB = 2 m/s : '
@@ -132,7 +132,7 @@ SERIES = {'Physique – Chapitre I : Relation fondamentale de la dynamique': [{'
                                                                                  'a': '1) T = 2π√(m/k) ≈ 0,63 s.\n'
                                                                                       '2) Quand la durée entre deux bosses vaut T : v = 5/0,63 ≈ 8 m/s (29 km/h) ; les amortisseurs dissipent '
                                                                                       'l’énergie et évitent la résonance.'}],
- 'Physique – Chapitre IV : Force de Laplace': [{'k': 'book',
+ 'Physique – Chapitre IV : Force de Laplace': [{"fig": {"page": 111, "rect": [0.65, 0.15, 0.86, 0.29], "caption": "Tige MN suspendue à deux ressorts, en partie dans le champ B"}, 'k': 'book',
                                                 'src': 'p. 111',
                                                 'q': 'Une tige de cuivre de 20 g est suspendue à deux ressorts (k = 5 N/m chacun, l₀ = 15 cm) ; un courant de 5 A la traverse ; le champ B = 0,6 T '
                                                      'agit sur 8 cm (g = 10 m/s²). 1) Longueur des ressorts sans courant. 2) Force de Laplace et longueur si B est parallèle à la tige, '
@@ -141,7 +141,7 @@ SERIES = {'Physique – Chapitre I : Relation fondamentale de la dynamique': [{'
                                                      '2) F = IℓB = 0,24 N. B parallèle à la tige : F = 0, 17 cm. Force vers le bas : (0,2 + 0,24)/10 = 4,4 cm ⇒ 19,4 cm ; vers le haut : −0,4 cm ⇒ '
                                                      '14,6 cm.\n'
                                                      '3) IℓB = mg ⇒ B = 0,5 T ; ressorts à leur longueur à vide, 15 cm.'},
-                                               {'k': 'book',
+                                               {"fig": {"page": 111, "rect": [0.66, 0.66, 0.88, 0.77], "caption": "Tige MN sur les rails AB et CD dans un champ B vertical"}, 'k': 'book',
                                                 'src': 'p. 111',
                                                 'q': 'Une tige de 10 cm et 10 g roule sans frottement sur deux rails horizontaux ; I = 0,5 A ; B = 0,8 T vertical. 1) Force. 2) Nature et équation du '
                                                      'mouvement. 3) Angle d’inclinaison des rails pour l’équilibre.',
@@ -164,7 +164,7 @@ SERIES = {'Physique – Chapitre I : Relation fondamentale de la dynamique': [{'
                                                      '1) Force et accélération.\n'
                                                      '2) Vitesse de sortie (sans frottement).',
                                                 'a': '1) F = 50 × 0,2 × 1 = 10 N ; a = 200 m/s².\n2) v = √(2ad) = 20 m/s.'}],
- 'Physique – Chapitre V : Induction électromagnétique': [{'k': 'book',
+ 'Physique – Chapitre V : Induction électromagnétique': [{"fig": {"page": 126, "rect": [0.715, 0.36, 0.87, 0.47], "caption": "Circuit inducteur (générateur, rhéostat, bobine) et bobine induite reliée au galvanomètre"}, 'k': 'book',
                                                           'src': 'p. 126',
                                                           'q': 'Bobine inductrice : E = 6 V, rhéostat 1 Ω, bobine de 20 cm, r = 2 Ω, 100 spires. Bobine induite (à l’intérieur) : 1000 spires de '
                                                                'section 2 cm², R = 3 Ω. 1) Courant inducteur. 2) Champ dans l’inductrice. 3) Flux dans la bobine induite. 4) f.é.m. moyenne et courant '
@@ -369,3 +369,10 @@ SERIES = {'Physique – Chapitre I : Relation fondamentale de la dynamique': [{'
                                                          '1) Quel est l’âge du bois ?\n'
                                                          '2) Pourquoi ne peut-on pas dater ainsi un objet de 500 000 ans ?',
                                                     'a': '1) 25 % = (1/2)² : âge ≈ 2 × 5730 = 11 460 ans.\n2) Après près de 90 demi-vies, il ne reste pratiquement plus de carbone 14 mesurable.'}]}
+
+
+# Exercices supplémentaires communs avec le manuel 7C (définis dans series/PC_7C_PHY.py, appliqués par thème).
+import importlib.util as _u, os as _os
+_s = _u.spec_from_file_location("_series_7c", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "PC_7C_PHY.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m)
+_m._apply_extra(SERIES, _m.EXTRA)

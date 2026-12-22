@@ -54,7 +54,17 @@
       "Voies génitales : épididymes (canal pelotonné de 6 m, maturation des spermatozoïdes), canaux déférents, urètre (commun au sperme et à l’urine).",
       "Glandes annexes : vésicules séminales, prostate, glandes de Cowper : liquide séminal (fructose, ions, pH favorable).",
       "Pénis : deux corps caverneux et un corps spongieux (érection)."
-     ]
+     ],
+     "fig": {
+      "page": 11,
+      "rect": [
+       0.118,
+       0.157,
+       0.879,
+       0.412
+      ],
+      "caption": "Appareil génital de l’homme"
+     }
     },
     {
      "h": "Appareil génital de l’homme",
@@ -93,7 +103,17 @@
       "Tubes séminifères (lieu de la spermatogenèse) entourés de tissu conjonctif.",
       "Entre les tubes : cellules de Leydig (sécrètent la testostérone) et capillaires.",
       "Dans la paroi des tubes : cellules de Sertoli (nourrissent et protègent les cellules germinales)."
-     ]
+     ],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.329,
+       0.52,
+       0.663,
+       0.799
+      ],
+      "caption": "Coupe longitudinale du testicule"
+     }
     },
     {
      "h": "Étapes de la spermatogenèse",
@@ -127,6 +147,20 @@
      ]
     },
     {
+     "h": "Document : Coupe de tubes séminifères",
+     "lines": [],
+     "fig": {
+      "page": 13,
+      "rect": [
+       0.282,
+       0.561,
+       0.709,
+       0.855
+      ],
+      "caption": "Coupe de tubes séminifères"
+     }
+    },
+    {
      "h": "III. La spermatogenèse",
      "lines": [
       "Se déroule de la périphérie vers la lumière du tube, de la puberté à la fin de la vie ; dure environ 74 jours.",
@@ -135,7 +169,45 @@
       "Maturation (méiose) : spermatocytes I → spermatocytes II (n) → spermatides (n).",
       "Différenciation (spermiogenèse) : spermatide → spermatozoïde (tête avec noyau et acrosome, pièce intermédiaire riche en mitochondries, flagelle).",
       "Un spermatocyte I donne 4 spermatozoïdes."
-     ]
+     ],
+     "fig": {
+      "page": 15,
+      "rect": [
+       0.112,
+       0.16,
+       0.874,
+       0.422
+      ],
+      "caption": "Étapes et durée de la spermatogenèse (74 jours)"
+     }
+    },
+    {
+     "h": "Document : Spermatogenèse et spermiogenèse",
+     "lines": [],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.106,
+       0.071,
+       0.873,
+       0.507
+      ],
+      "caption": "Spermatogenèse et spermiogenèse"
+     }
+    },
+    {
+     "h": "Document : Schéma d’un spermatozoïde",
+     "lines": [],
+     "fig": {
+      "page": 16,
+      "rect": [
+       0.371,
+       0.366,
+       0.874,
+       0.748
+      ],
+      "caption": "Schéma d’un spermatozoïde"
+     }
     },
     {
      "h": "À retenir",
@@ -253,7 +325,17 @@
       "LH stimule les cellules de Leydig (testostérone).",
       "FSH stimule les cellules de Sertoli et la spermatogenèse.",
       "Ablation de l’hypophyse : atrophie des testicules."
-     ]
+     ],
+     "fig": {
+      "page": 21,
+      "rect": [
+       0.121,
+       0.102,
+       0.872,
+       0.765
+      ],
+      "caption": "Schéma fonctionnel de la régulation du testicule"
+     }
     },
     {
      "h": "III. Rétrocontrôle négatif",
@@ -368,7 +450,17 @@
      "lines": [
       "Deux ovaires (gonades) ; deux trompes de Fallope commençant par les pavillons (lieu de la fécondation) ; l’utérus (gestation) ; le vagin ; la vulve.",
       "Glandes annexes : glandes de Bartholin, glandes cervicales (glaire), glandes mammaires."
-     ]
+     ],
+     "fig": {
+      "page": 22,
+      "rect": [
+       0.11,
+       0.17,
+       0.88,
+       0.47
+      ],
+      "caption": "Appareil génital de la femme"
+     }
     },
     {
      "h": "II. L’ovaire et la folliculogenèse",
@@ -376,7 +468,45 @@
       "Zone corticale (follicules) et zone médullaire (vaisseaux).",
       "Follicule primordial (ovocyte I + cellules aplaties) → primaire → secondaire (granulosa pluristratifiée, zone pellucide, thèques) → cavitaire (antrum) → follicule mûr de De Graaf.",
       "Après l’ovulation, le follicule devient corps jaune."
-     ]
+     ],
+     "fig": {
+      "page": 23,
+      "rect": [
+       0.178,
+       0.505,
+       0.814,
+       0.711
+      ],
+      "caption": "Coupe d’ovaire : follicules et corps jaunes"
+     }
+    },
+    {
+     "h": "Document : Les étapes de la folliculogenèse",
+     "lines": [],
+     "fig": {
+      "page": 24,
+      "rect": [
+       0.501,
+       0.39,
+       0.842,
+       0.884
+      ],
+      "caption": "Les étapes de la folliculogenèse"
+     }
+    },
+    {
+     "h": "Document : Diamètres de l’ovocyte et du follicule, nombre de cellules folliculaires",
+     "lines": [],
+     "fig": {
+      "page": 26,
+      "rect": [
+       0.416,
+       0.096,
+       0.846,
+       0.435
+      ],
+      "caption": "Diamètres de l’ovocyte et du follicule, nombre de cellules folliculaires"
+     }
     },
     {
      "h": "III. L’ovogenèse",
@@ -386,7 +516,17 @@
       "Avant l’ovulation : fin de la division I → ovocyte II + 1er globule polaire ; blocage en métaphase II.",
       "La division II ne s’achève qu’en cas de fécondation (ovule + 2e globule polaire).",
       "Un ovocyte I donne un seul gamète."
-     ]
+     ],
+     "fig": {
+      "page": 24,
+      "rect": [
+       0.123,
+       0.409,
+       0.478,
+       0.742
+      ],
+      "caption": "Nombre d’ovogonies et d’ovocytes dans les deux ovaires"
+     }
     },
     {
      "h": "Comparaison",
@@ -418,6 +558,34 @@
        "absente"
       ]
      ]
+    },
+    {
+     "h": "Document : Les étapes de l’ovogenèse",
+     "lines": [],
+     "fig": {
+      "page": 25,
+      "rect": [
+       0.116,
+       0.088,
+       0.864,
+       0.521
+      ],
+      "caption": "Les étapes de l’ovogenèse"
+     }
+    },
+    {
+     "h": "Document : Ovocyte II émis à l’ovulation",
+     "lines": [],
+     "fig": {
+      "page": 27,
+      "rect": [
+       0.279,
+       0.399,
+       0.879,
+       0.542
+      ],
+      "caption": "Ovocyte II émis à l’ovulation"
+     }
     },
     {
      "h": "À retenir",
@@ -500,7 +668,17 @@
       "Phase folliculaire (J1 à J14) : croissance des follicules ; un seul devient mûr, les autres dégénèrent.",
       "Ovulation (vers J14) : le follicule mûr éclate et libère l’ovocyte II ; elle a lieu 14 jours avant la fin du cycle.",
       "Phase lutéinique (J14 à J28) : le follicule rompu devient corps jaune (maximum vers J21) puis régresse en l’absence de fécondation."
-     ]
+     ],
+     "fig": {
+      "page": 30,
+      "rect": [
+       0.142,
+       0.575,
+       0.849,
+       0.743
+      ],
+      "caption": "Évolution des follicules au cours du cycle ovarien"
+     }
     },
     {
      "h": "Les cycles",
@@ -539,12 +717,36 @@
      ]
     },
     {
+     "h": "Document : Follicule mûr, ovulation et corps jaune",
+     "lines": [],
+     "fig": {
+      "page": 32,
+      "rect": [
+       0.114,
+       0.09,
+       0.878,
+       0.403
+      ],
+      "caption": "Follicule mûr, ovulation et corps jaune"
+     }
+    },
+    {
      "h": "II. Les hormones ovariennes",
      "lines": [
       "Œstrogènes (follicule) : faibles au début, pic juste avant l’ovulation, second sommet en phase lutéinique.",
       "Progestérone (corps jaune) : seulement en phase lutéinique, maximum vers J21.",
       "En fin de cycle, chute des deux hormones → règles."
-     ]
+     ],
+     "fig": {
+      "page": 33,
+      "rect": [
+       0.109,
+       0.135,
+       0.892,
+       0.312
+      ],
+      "caption": "Variations des hormones ovariennes au cours du cycle"
+     }
     },
     {
      "h": "III. Le cycle utérin et autres modifications",
@@ -554,7 +756,45 @@
       "Phase sécrétoire : glandes en tube de dentelle, dentelle utérine prête pour la nidation (progestérone).",
       "Glaire cervicale : fluide et perméable à l’ovulation, épaisse ensuite.",
       "Température : augmente de 0,3 à 0,5 °C après l’ovulation (progestérone)."
-     ]
+     ],
+     "fig": {
+      "page": 34,
+      "rect": [
+       0.123,
+       0.367,
+       0.875,
+       0.58
+      ],
+      "caption": "Évolution de l’endomètre au cours du cycle"
+     }
+    },
+    {
+     "h": "Document : Variations de la glaire cervicale",
+     "lines": [],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.199,
+       0.458,
+       0.799,
+       0.842
+      ],
+      "caption": "Variations de la glaire cervicale"
+     }
+    },
+    {
+     "h": "Document : Courbe de température au cours du cycle",
+     "lines": [],
+     "fig": {
+      "page": 39,
+      "rect": [
+       0.11,
+       0.16,
+       0.86,
+       0.28
+      ],
+      "caption": "Courbe de température au cours du cycle"
+     }
     },
     {
      "h": "À retenir",
@@ -638,7 +878,17 @@
       "Antéhypophyse : FSH et LH ; posthypophyse : ocytocine et ADH.",
       "Hypophysectomie d’une ratte : atrophie des ovaires et de l’utérus ; greffe d’hypophyse : restauration.",
       "L’hypophyse agit sur l’utérus par l’intermédiaire des ovaires."
-     ]
+     ],
+     "fig": {
+      "page": 39,
+      "rect": [
+       0.166,
+       0.499,
+       0.827,
+       0.835
+      ],
+      "caption": "Le complexe hypothalamo-hypophysaire"
+     }
     },
     {
      "h": "II. Action des gonadostimulines",
@@ -646,7 +896,17 @@
       "FSH : croissance des follicules et sécrétion d’œstrogènes.",
       "Pic de LH (avec hausse de FSH) : déclenche l’ovulation (environ 36 h après).",
       "LH : formation et entretien du corps jaune."
-     ]
+     ],
+     "fig": {
+      "page": 41,
+      "rect": [
+       0.53,
+       0.65,
+       0.89,
+       0.78
+      ],
+      "caption": "Variations de la FSH et de la LH au cours du cycle"
+     }
     },
     {
      "h": "III. Rétrocontrôles",
@@ -654,7 +914,17 @@
       "Œstrogènes à faible dose et progestérone : rétrocontrôle négatif sur l’hypothalamus et l’hypophyse.",
       "Œstrogènes à forte dose (pic préovulatoire) : rétrocontrôle positif → pic de LH → ovulation.",
       "En phase lutéinique, le rétrocontrôle négatif bloque le développement de nouveaux follicules."
-     ]
+     ],
+     "fig": {
+      "page": 44,
+      "rect": [
+       0.117,
+       0.101,
+       0.876,
+       0.842
+      ],
+      "caption": "Relations hypothalamus – hypophyse – ovaire – utérus"
+     }
     },
     {
      "h": "Synthèse des expériences",
@@ -784,7 +1054,45 @@
       "Réaction corticale : exocytose des granules corticaux → durcissement de la zone pellucide : blocage de la polyspermie.",
       "Activation de l’ovocyte II : fin de la méiose (2e globule polaire).",
       "Formation des pronucléi mâle et femelle, réplication, puis caryogamie : zygote 2n."
-     ]
+     ],
+     "fig": {
+      "page": 45,
+      "rect": [
+       0.319,
+       0.153,
+       0.895,
+       0.395
+      ],
+      "caption": "Pénétration du spermatozoïde et réaction corticale"
+     }
+    },
+    {
+     "h": "Document : Étapes de la fécondation",
+     "lines": [],
+     "fig": {
+      "page": 47,
+      "rect": [
+       0.121,
+       0.069,
+       0.869,
+       0.484
+      ],
+      "caption": "Étapes de la fécondation"
+     }
+    },
+    {
+     "h": "Document : Quantité d’ADN au cours de la fécondation",
+     "lines": [],
+     "fig": {
+      "page": 49,
+      "rect": [
+       0.154,
+       0.484,
+       0.836,
+       0.686
+      ],
+      "caption": "Quantité d’ADN au cours de la fécondation"
+     }
     },
     {
      "h": "Quantité d’ADN",
@@ -892,7 +1200,31 @@
      "lines": [
       "Segmentation du zygote dans la trompe ; morula vers J4 ; blastocyste (trophoblaste, bouton embryonnaire).",
       "Nidation : implantation dans l’endomètre vers J7."
-     ]
+     ],
+     "fig": {
+      "page": 51,
+      "rect": [
+       0.216,
+       0.124,
+       0.777,
+       0.702
+      ],
+      "caption": "Du lieu de la fécondation à la nidation"
+     }
+    },
+    {
+     "h": "Document : Le blastocyste",
+     "lines": [],
+     "fig": {
+      "page": 52,
+      "rect": [
+       0.61,
+       0.17,
+       0.88,
+       0.3
+      ],
+      "caption": "Le blastocyste"
+     }
     },
     {
      "h": "II. Maintien de la gestation",
@@ -901,14 +1233,90 @@
       "Le placenta prend le relais vers la 11e semaine.",
       "Ces hormones bloquent les cycles (rétrocontrôle négatif).",
       "Placenta : échanges entre sang maternel et fœtal (O₂, nutriments, déchets) sans mélange ; barrière partielle (laisse passer alcool, drogues, certains virus)."
-     ]
+     ],
+     "fig": {
+      "page": 53,
+      "rect": [
+       0.487,
+       0.198,
+       0.879,
+       0.466
+      ],
+      "caption": "Le placenta : échanges entre sang maternel et sang fœtal"
+     }
+    },
+    {
+     "h": "Document : Hormones du corps jaune et du placenta pendant la grossesse",
+     "lines": [],
+     "fig": {
+      "page": 53,
+      "rect": [
+       0.49,
+       0.593,
+       0.877,
+       0.862
+      ],
+      "caption": "Hormones du corps jaune et du placenta pendant la grossesse"
+     }
+    },
+    {
+     "h": "Document : Rôle de l’HCG et de la progestérone dans le maintien de la grossesse",
+     "lines": [],
+     "fig": {
+      "page": 54,
+      "rect": [
+       0.568,
+       0.642,
+       0.883,
+       0.899
+      ],
+      "caption": "Rôle de l’HCG et de la progestérone dans le maintien de la grossesse"
+     }
     },
     {
      "h": "III. Parturition et lactation",
      "lines": [
       "Accouchement : chute de la progestérone, contractions de l’utérus stimulées par l’ocytocine (réflexe neuro-hormonal) ; dilatation, expulsion, délivrance.",
       "Lactation : prolactine (production du lait) et ocytocine (éjection) stimulées par la tétée."
-     ]
+     ],
+     "fig": {
+      "page": 55,
+      "rect": [
+       0.1,
+       0.1,
+       0.89,
+       0.42
+      ],
+      "caption": "Déclenchement de la parturition"
+     }
+    },
+    {
+     "h": "Document : Anatomie du sein",
+     "lines": [],
+     "fig": {
+      "page": 57,
+      "rect": [
+       0.106,
+       0.572,
+       0.879,
+       0.815
+      ],
+      "caption": "Anatomie du sein"
+     }
+    },
+    {
+     "h": "Document : Contrôle neuro-hormonal de la lactation",
+     "lines": [],
+     "fig": {
+      "page": 59,
+      "rect": [
+       0.248,
+       0.509,
+       0.738,
+       0.902
+      ],
+      "caption": "Contrôle neuro-hormonal de la lactation"
+     }
     },
     {
      "h": "De l’œuf à l’embryon",
@@ -1024,7 +1432,17 @@
       "Diaphragme + spermicide.",
       "Pilule combinée (œstrogène + progestatif) : rétrocontrôle négatif permanent → FSH et LH basses, pas de pic de LH, pas d’ovulation ; glaire épaisse, endomètre peu favorable.",
       "Dispositif intra-utérin (stérilet) : empêche la nidation."
-     ]
+     ],
+     "fig": {
+      "page": 60,
+      "rect": [
+       0.629,
+       0.546,
+       0.878,
+       0.875
+      ],
+      "caption": "Mode d’action de la pilule combinée"
+     }
     },
     {
      "h": "Méthodes",
@@ -1064,7 +1482,45 @@
      "lines": [
       "Causes d’infertilité : trompes bouchées, absence d’ovulation, spermatozoïdes peu nombreux ou peu mobiles.",
       "Stimulation ovarienne, insémination artificielle, fécondation in vitro avec transfert d’embryon (FIVETE), ICSI."
-     ]
+     ],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.179,
+       0.353,
+       0.812,
+       0.681
+      ],
+      "caption": "Causes de stérilité masculine et féminine"
+     }
+    },
+    {
+     "h": "Document : Fécondation in vitro et transfert d’embryon (FIVETE)",
+     "lines": [],
+     "fig": {
+      "page": 62,
+      "rect": [
+       0.112,
+       0.576,
+       0.879,
+       0.89
+      ],
+      "caption": "Fécondation in vitro et transfert d’embryon (FIVETE)"
+     }
+    },
+    {
+     "h": "Document : Insémination artificielle",
+     "lines": [],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.243,
+       0.09,
+       0.748,
+       0.333
+      ],
+      "caption": "Insémination artificielle"
+     }
     },
     {
      "h": "À retenir",
@@ -1119,7 +1575,17 @@
      "k": "book",
      "src": "p. 75-76, ex. 13",
      "q": "1) La castration d’un rat fait régresser ses vésicules séminales ; en parabiose avec un rat intact (sangs mélangés), il n’y a pas de régression. Comment est contrôlé le développement des vésicules séminales ?\n2) L’hypophysectomie provoque la dégénérescence des testicules et l’arrêt de la spermatogenèse. En parabiose avec un rat castré, les testicules du rat hypophysectomisé restent normaux. Quel rôle joue l’hypophyse ?\n3) La castration augmente la sécrétion de FSH et LH ; l’injection de testostérone la ralentit ; la lésion de certaines zones de l’hypothalamus a les mêmes effets que l’hypophysectomie. Par quel mécanisme est réglé le fonctionnement des organes reproducteurs mâles ?",
-     "a": "1) Par voie sanguine : le testicule sécrète une hormone (la testostérone) qui maintient les vésicules séminales.\n2) L’hypophyse commande le testicule par des hormones sanguines (FSH et LH, les gonadostimulines). Le rat castré, privé de rétrocontrôle, en produit beaucoup ; elles passent dans le sang du rat hypophysectomisé et maintiennent ses testicules.\n3) L’hypothalamus sécrète la GnRH → l’hypophyse sécrète FSH et LH → le testicule produit la testostérone (LH, cellules de Leydig) et les spermatozoïdes (FSH + testostérone, cellules de Sertoli). La testostérone exerce un rétrocontrôle négatif sur l’hypothalamus et l’hypophyse (l’inhibine freine la FSH) : c’est une régulation par rétrocontrôle négatif qui maintient un taux d’hormones stable."
+     "a": "1) Par voie sanguine : le testicule sécrète une hormone (la testostérone) qui maintient les vésicules séminales.\n2) L’hypophyse commande le testicule par des hormones sanguines (FSH et LH, les gonadostimulines). Le rat castré, privé de rétrocontrôle, en produit beaucoup ; elles passent dans le sang du rat hypophysectomisé et maintiennent ses testicules.\n3) L’hypothalamus sécrète la GnRH → l’hypophyse sécrète FSH et LH → le testicule produit la testostérone (LH, cellules de Leydig) et les spermatozoïdes (FSH + testostérone, cellules de Sertoli). La testostérone exerce un rétrocontrôle négatif sur l’hypothalamus et l’hypophyse (l’inhibine freine la FSH) : c’est une régulation par rétrocontrôle négatif qui maintient un taux d’hormones stable.",
+     "fig": {
+      "page": 76,
+      "rect": [
+       0.15,
+       0.35,
+       0.84,
+       0.64
+      ],
+      "caption": "Parabioses : (a) rat normal + rat castré ; (b) rat castré + rat hypophysectomisé"
+     }
     },
     {
      "k": "extra",
@@ -1132,6 +1598,30 @@
      "src": "",
      "q": "Un test de grossesse détecte la HCG dans l’urine. Pourquoi cette hormone est-elle un bon indicateur ? Quel est son rôle ?",
      "a": "La HCG n’est produite que par le trophoblaste de l’embryon, dès la nidation : sa présence prouve la grossesse. Elle maintient le corps jaune (corps jaune gestatif), qui continue à sécréter la progestérone et les œstrogènes : l’endomètre est conservé, il n’y a pas de règles, jusqu’à ce que le placenta prenne le relais."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On mesure la quantité d’ADN (en pg) par noyau de différentes cellules d’un testicule humain : spermatogonie avant réplication : 6,6 ; spermatocyte I : 13,2 ; spermatocyte II : 6,6 ; spermatide : 3,3 ; spermatozoïde : 3,3.\n1) Placer ces cellules dans l’ordre de la spermatogenèse et nommer les phases.\n2) Expliquer le passage de 6,6 à 13,2 pg, puis de 13,2 à 6,6 pg et de 6,6 à 3,3 pg.\n3) Combien de spermatozoïdes donne un spermatocyte I ? Quelle est leur formule chromosomique ?",
+     "a": "1) Spermatogonie (phase de multiplication) → spermatocyte I (phase d’accroissement) → spermatocytes II puis spermatides (phase de maturation = méiose) → spermatozoïdes (spermiogenèse, sans division).\n2) 6,6 → 13,2 pg : réplication de l’ADN (phase S) pendant l’accroissement. 13,2 → 6,6 pg : division réductionnelle (séparation des chromosomes homologues). 6,6 → 3,3 pg : division équationnelle (séparation des chromatides). La spermiogenèse ne change pas la quantité d’ADN (3,3 pg).\n3) Un spermatocyte I donne 4 spermatides, donc 4 spermatozoïdes haploïdes : 2 de formule (22 + X) et 2 de formule (22 + Y)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une femme a des cycles réguliers de 32 jours. Ses dernières règles ont commencé le 1er mars. La phase lutéale dure toujours 14 jours ; les spermatozoïdes restent fécondants 3 jours dans les voies génitales et l’ovocyte II environ 24 heures.\n1) À quelle date a lieu l’ovulation ?\n2) Déterminer la période pendant laquelle un rapport peut être fécondant.\n3) Comment la courbe de température permet-elle de repérer l’ovulation ? Expliquer.",
+     "a": "1) Phase folliculaire = 32 − 14 = 18 jours : l’ovulation a lieu le 18e jour du cycle, soit le 18 mars.\n2) Un rapport est fécondant s’il a lieu au plus 3 jours avant l’ovulation (survie des spermatozoïdes) et jusqu’à 1 jour après (survie de l’ovocyte) : du 15 au 19 mars environ.\n3) Après l’ovulation, la température s’élève de 0,3 à 0,5 °C et reste haute pendant toute la phase lutéale : la progestérone sécrétée par le corps jaune a un effet hyperthermisant. L’ovulation se situe juste avant cette montée (le point le plus bas de la courbe)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Chez une ratte adulte : (a) l’ablation des deux ovaires provoque l’atrophie de l’utérus et une forte hausse de la FSH et de la LH ; (b) l’injection d’une faible dose d’œstradiol à la ratte opérée fait baisser la FSH et la LH ; (c) l’injection d’une forte dose d’œstradiol provoque au contraire une décharge brutale de LH.\nInterpréter chaque résultat et préciser à quel moment du cycle chaque situation se rencontre naturellement.",
+     "a": "(a) Les ovaires sécrètent des hormones (œstrogènes, progestérone) nécessaires au développement de l’utérus ; ils freinent normalement l’hypophyse : sans ovaires, ce frein disparaît et FSH et LH augmentent.\n(b) À faible concentration, l’œstradiol exerce un rétrocontrôle négatif sur le complexe hypothalamo-hypophysaire : c’est le cas pendant la première partie de la phase folliculaire (et, avec la progestérone, pendant la phase lutéale).\n(c) À forte concentration, l’œstradiol exerce un rétrocontrôle positif : c’est le pic d’œstradiol de la fin de la phase folliculaire (follicule mûr) qui déclenche le pic de LH, puis l’ovulation environ 36 heures après."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Lors d’une fécondation in vitro (FIVETE), on administre d’abord à la femme une hormone qui bloque son hypophyse, puis des injections de FSH, puis une injection de LH (ou d’HCG) environ 36 heures avant le prélèvement des ovocytes.\n1) Pourquoi bloque-t-on l’hypophyse ?\n2) Quel est le rôle des injections de FSH ?\n3) Pourquoi injecte-t-on de la LH à la fin ?",
+     "a": "1) Pour supprimer le cycle naturel de la femme (pas de pic de LH spontané ni d’ovulation imprévue) et contrôler totalement la stimulation.\n2) La FSH stimule la croissance de plusieurs follicules à la fois (au lieu d’un seul), donc permet d’obtenir plusieurs ovocytes.\n3) Elle imite le pic de LH qui déclenche la maturation finale des follicules et de l’ovocyte : on prélève les ovocytes juste avant l’ovulation, environ 36 heures après."
     },
     {
      "k": "int",
@@ -1201,7 +1691,17 @@
       "Croisement de deux lignées pures : F1 uniforme (1re loi : uniformité des hybrides).",
       "F1 × F1 → F2 : 3/4 dominant, 1/4 récessif (2e loi : pureté des gamètes, chaque gamète reçoit un seul allèle).",
       "Échiquier de croisement pour prévoir les résultats."
-     ]
+     ],
+     "fig": {
+      "page": 79,
+      "rect": [
+       0.135,
+       0.158,
+       0.472,
+       0.508
+      ],
+      "caption": "Croisement de pois jaunes × pois verts : F1 et F2"
+     }
     },
     {
      "h": "Croisement F1 × F1 (souris)",
@@ -1330,7 +1830,17 @@
       "Muflier : rouge × blanc → F1 100 % rose (phénotype intermédiaire).",
       "F2 : 1/4 rouge, 1/2 rose, 1/4 blanc : chaque génotype a son propre phénotype.",
       "Les deux allèles s’expriment (R = B)."
-     ]
+     ],
+     "fig": {
+      "page": 85,
+      "rect": [
+       0.32,
+       0.55,
+       0.66,
+       0.71
+      ],
+      "caption": "Fleurs blanches × fleurs rouges → F1 100 % roses"
+     }
     },
     {
      "h": "Muflier : codominance",
@@ -1471,7 +1981,17 @@
      "lines": [
       "Mammifères et drosophile : femelle XX (homogamétique), mâle XY (hétérogamétique).",
       "Oiseaux et papillons : mâle ZZ, femelle ZW (hétérogamétique)."
-     ]
+     ],
+     "fig": {
+      "page": 88,
+      "rect": [
+       0.554,
+       0.204,
+       0.872,
+       0.386
+      ],
+      "caption": "Segments spécifiques et homologues des chromosomes X et Y"
+     }
     },
     {
      "h": "II. Gène porté par X",
@@ -1480,7 +2000,17 @@
       "Croisement réciproque : femelle blanche X^b X^b × mâle rouge X^R Y → femelles rouges (X^R X^b), mâles blancs (X^b Y).",
       "Résultats différents des croisements réciproques ⇒ gène lié au sexe, porté par le segment propre de X.",
       "Le mâle n’a qu’un allèle : il exprime toujours celui de son X, reçu de sa mère."
-     ]
+     ],
+     "fig": {
+      "page": 87,
+      "rect": [
+       0.5,
+       0.46,
+       0.86,
+       0.59
+      ],
+      "caption": "Croisement de drosophiles : femelles aux yeux rouges × mâles aux yeux blancs"
+     }
     },
     {
      "h": "Drosophile (gène porté par X)",
@@ -1501,10 +2031,48 @@
      ]
     },
     {
+     "h": "Document : Croisement réciproque : femelles aux yeux blancs × mâles aux yeux rouges",
+     "lines": [],
+     "fig": {
+      "page": 87,
+      "rect": [
+       0.498,
+       0.614,
+       0.852,
+       0.729
+      ],
+      "caption": "Croisement réciproque : femelles aux yeux blancs × mâles aux yeux rouges"
+     }
+    },
+    {
+     "h": "Document : Échiquiers des croisements réciproques (gène porté par X)",
+     "lines": [],
+     "fig": {
+      "page": 91,
+      "rect": [
+       0.155,
+       0.448,
+       0.815,
+       0.643
+      ],
+      "caption": "Échiquiers des croisements réciproques (gène porté par X)"
+     }
+    },
+    {
      "h": "III. Gène porté par Z",
      "lines": [
       "Chez les oiseaux, c’est la femelle ZW qui n’a qu’un allèle et exprime toujours celui de son Z (reçu du père)."
-     ]
+     ],
+     "fig": {
+      "page": 110,
+      "rect": [
+       0.55,
+       0.34,
+       0.88,
+       0.51
+      ],
+      "caption": "Gène porté par Z : échiquier de croisement"
+     }
     },
     {
      "h": "À retenir",
@@ -1596,13 +2164,33 @@
       "Les deux gènes sont portés par deux paires de chromosomes différentes : ils sont indépendants.",
       "En anaphase I, les chromosomes se répartissent au hasard : l’hybride F1 donne 4 types de gamètes équiprobables (1/4 chacun) : LJ, Lv, rJ, rv.",
       "Apparition de phénotypes recombinés (lisse-vert, ridé-jaune) : brassage interchromosomique."
-     ]
+     ],
+     "fig": {
+      "page": 98,
+      "rect": [
+       0.251,
+       0.087,
+       0.723,
+       0.35
+      ],
+      "caption": "Échiquier de F2 : 9/16, 3/16, 3/16, 1/16"
+     }
     },
     {
      "h": "III. Test-cross",
      "lines": [
       "F1 × double récessif → 4 phénotypes en proportions égales (1/4 chacun) ⇒ gènes indépendants."
-     ]
+     ],
+     "fig": {
+      "page": 98,
+      "rect": [
+       0.163,
+       0.535,
+       0.814,
+       0.658
+      ],
+      "caption": "Échiquier du test-cross : 4 phénotypes à 1/4"
+     }
     },
     {
      "h": "Résultats",
@@ -1707,7 +2295,17 @@
       "Gris-longues × noir-vestigiales (lignées pures) → F1 gris-longues.",
       "Test-cross mâle F1 × femelle double récessive : seulement 2 phénotypes parentaux (50 % / 50 %).",
       "Les gènes sont sur le même chromosome ; chez le mâle drosophile il n’y a pas de crossing-over."
-     ]
+     ],
+     "fig": {
+      "page": 101,
+      "rect": [
+       0.112,
+       0.496,
+       0.607,
+       0.693
+      ],
+      "caption": "Liaison absolue : la F1 ne produit que 2 types de gamètes"
+     }
     },
     {
      "h": "Comparer les test-cross",
@@ -1740,7 +2338,31 @@
      "lines": [
       "Test-cross femelle F1 × mâle double récessif : 41,5 % + 41,5 % parentaux ; 8,5 % + 8,5 % recombinés.",
       "Phénotypes parentaux majoritaires ⇒ gènes liés ; recombinés dus au crossing-over en prophase I (brassage intrachromosomique)."
-     ]
+     ],
+     "fig": {
+      "page": 102,
+      "rect": [
+       0.578,
+       0.095,
+       0.868,
+       0.45
+      ],
+      "caption": "Schéma d’un crossing-over"
+     }
+    },
+    {
+     "h": "Document : Liaison partielle : échiquier du test-cross",
+     "lines": [],
+     "fig": {
+      "page": 103,
+      "rect": [
+       0.24,
+       0.122,
+       0.746,
+       0.408
+      ],
+      "caption": "Liaison partielle : échiquier du test-cross"
+     }
     },
     {
      "h": "III. Carte factorielle",
@@ -1749,7 +2371,17 @@
       "Distance entre deux gènes : 1 % de recombinés = 1 centimorgan (cM).",
       "Plus les gènes sont éloignés, plus le crossing-over est fréquent.",
       "Avec trois gènes, on les place sur une ligne (les distances s’additionnent)."
-     ]
+     ],
+     "fig": {
+      "page": 106,
+      "rect": [
+       0.25,
+       0.155,
+       0.73,
+       0.23
+      ],
+      "caption": "Distance entre deux gènes sur le chromosome (15 cM)"
+     }
     },
     {
      "h": "À retenir",
@@ -1831,7 +2463,17 @@
      "lines": [
       "Difficultés : 2n = 46, pas de croisements dirigés, génération longue, peu de descendants.",
       "Outils : arbre généalogique (pedigree), statistiques familiales, caryotype, électrophorèse, analyse de l’ADN."
-     ]
+     ],
+     "fig": {
+      "page": 111,
+      "rect": [
+       0.218,
+       0.426,
+       0.767,
+       0.599
+      ],
+      "caption": "Symboles utilisés dans les arbres généalogiques"
+     }
     },
     {
      "h": "Lire un pedigree",
@@ -1864,13 +2506,37 @@
      ]
     },
     {
+     "h": "Document : Analyse de l’ADN par électrophorèse",
+     "lines": [],
+     "fig": {
+      "page": 112,
+      "rect": [
+       0.313,
+       0.64,
+       0.87,
+       0.856
+      ],
+      "caption": "Analyse de l’ADN par électrophorèse"
+     }
+    },
+    {
      "h": "II. Analyse d’un arbre généalogique",
      "lines": [
       "Maladie récessive : deux parents sains ont un enfant atteint (saut de génération) ; parents hétérozygotes.",
       "Maladie dominante : tout enfant atteint a au moins un parent atteint ; pas de saut de génération.",
       "Autosomique ou liée à X : si une fille atteinte (récessif) a un père sain, le gène n’est pas lié à X ; un gène récessif lié à X touche surtout les garçons (fils atteint d’une mère conductrice).",
       "Gène porté par Y : transmis de père en fils uniquement."
-     ]
+     ],
+     "fig": {
+      "page": 115,
+      "rect": [
+       0.57,
+       0.64,
+       0.86,
+       0.75
+      ],
+      "caption": "Exemple d’arbre généalogique"
+     }
     },
     {
      "h": "III. Exemples",
@@ -1879,7 +2545,17 @@
       "Liées à X récessives : hémophilie, daltonisme, myopathie de Duchenne.",
       "Autosomique dominante : polydactylie, chorée de Huntington.",
       "Conseil génétique et diagnostic prénatal."
-     ]
+     ],
+     "fig": {
+      "page": 117,
+      "rect": [
+       0.61,
+       0.32,
+       0.88,
+       0.48
+      ],
+      "caption": "Groupes sanguins : donneur et receveur universels"
+     }
     },
     {
      "h": "Groupes sanguins ABO",
@@ -1995,7 +2671,17 @@
       "Trisomies 13 et 18 : mort rapide de l’enfant.",
       "Syndrome de Turner (45, X0) : femme de petite taille, stérile.",
       "Syndrome de Klinefelter (47, XXY) : homme stérile, grand."
-     ]
+     ],
+     "fig": {
+      "page": 120,
+      "rect": [
+       0.104,
+       0.329,
+       0.863,
+       0.583
+      ],
+      "caption": "Caryotype d’un sujet atteint de trisomie 21"
+     }
     },
     {
      "h": "Anomalies de nombre",
@@ -2024,12 +2710,50 @@
      ]
     },
     {
+     "h": "Document : Syndrome de Turner et syndrome de Klinefelter",
+     "lines": [],
+     "fig": {
+      "page": 121,
+      "rect": [
+       0.205,
+       0.213,
+       0.768,
+       0.457
+      ],
+      "caption": "Syndrome de Turner et syndrome de Klinefelter"
+     }
+    },
+    {
      "h": "II. Origine : la non-disjonction",
      "lines": [
       "Lors de la méiose (anaphase I ou II), deux chromosomes homologues ou deux chromatides ne se séparent pas.",
       "Gamète à n + 1 (24) et gamète à n − 1 (22).",
       "Gamète n + 1 + gamète normal n → zygote 2n + 1 (trisomie)."
-     ]
+     ],
+     "fig": {
+      "page": 120,
+      "rect": [
+       0.099,
+       0.602,
+       0.868,
+       0.903
+      ],
+      "caption": "Non-disjonction en méiose I et en méiose II"
+     }
+    },
+    {
+     "h": "Document : Origine des anomalies des chromosomes sexuels",
+     "lines": [],
+     "fig": {
+      "page": 121,
+      "rect": [
+       0.233,
+       0.481,
+       0.738,
+       0.804
+      ],
+      "caption": "Origine des anomalies des chromosomes sexuels"
+     }
     },
     {
      "h": "III. Anomalies de structure et dépistage",
@@ -2118,6 +2842,30 @@
      "a": "1) b. 2) b. 3) d. 4) b. 6) c. 9) a. 10) b. 12) b et d (c : 50 % seulement). 13) d (les fils reçoivent le X de la mère ; les filles sont conductrices mais saines). 15) c. 16) d."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Chez le cobaye, le pelage noir est dominant sur le pelage blanc. Un éleveur possède un mâle noir et veut savoir s’il est de race pure.\n1) Quel croisement doit-il faire ? Pourquoi ?\n2) Donner les résultats attendus dans chaque hypothèse (échiquiers).\n3) Il obtient 7 petits noirs et 6 blancs. Conclure.",
+     "a": "1) Un test-cross : croiser le mâle noir avec une femelle blanche (homozygote récessive b//b), qui ne donne que des gamètes b ; les phénotypes des descendants révèlent alors directement les gamètes du mâle.\n2) Si le mâle est N//N : gamètes N → descendants tous N//b [noir]. S’il est N//b : gamètes 1/2 N, 1/2 b → 1/2 N//b [noir] et 1/2 b//b [blanc].\n3) 7 noirs et 6 blancs ≈ 1/2 – 1/2 : le mâle est hétérozygote N//b, il n’est pas de race pure."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Chez la tomate, la tige pourpre (A) domine la tige verte (a) et la feuille découpée (C) domine la feuille entière (c). On croise deux races pures : tige pourpre-feuille découpée × tige verte-feuille entière. La F1 est autofécondée ; la F2 compte 912 pourpres-découpées, 297 pourpres-entières, 289 vertes-découpées et 102 vertes-entières.\n1) Phénotype et génotype de la F1 ?\n2) Calculer les effectifs théoriques attendus si les gènes sont indépendants. Conclure.\n3) Quel test-cross permettrait de confirmer ? Résultats attendus ?",
+     "a": "1) F1 : tige pourpre, feuille découpée ; génotype A//a C//c (dihybride).\n2) Total = 912 + 297 + 289 + 102 = 1 600. Gènes indépendants → proportions 9/16, 3/16, 3/16, 1/16, soit 900, 300, 300 et 100. Les effectifs observés en sont très proches : les deux gènes sont indépendants (sur deux paires de chromosomes différentes) ; la F1 a produit 4 types de gamètes équiprobables (AC, Ac, aC, ac).\n3) F1 × double récessif (a//a c//c) : on attend 4 phénotypes en proportions égales (1/4 chacun) : pourpre-découpée, pourpre-entière, verte-découpée, verte-entière."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Chez la drosophile, le corps gris (b⁺) domine le corps noir (b) et les ailes longues (vg⁺) dominent les ailes vestigiales (vg). Une femelle F1 hétérozygote, issue de parents de race pure gris-longs × noirs-vestigiaux, est croisée avec un mâle noir-vestigial. On obtient : 965 gris-longs, 944 noirs-vestigiaux, 206 gris-vestigiaux, 185 noirs-longs.\n1) Les gènes sont-ils indépendants ? Justifier.\n2) Expliquer l’apparition des phénotypes minoritaires.\n3) Calculer le pourcentage de recombinaison et en déduire la distance entre les deux gènes.",
+     "a": "1) Non : un test-cross avec des gènes indépendants donnerait 4 phénotypes à 25 % chacun ; ici les deux phénotypes parentaux sont très majoritaires : les gènes sont liés (sur le même chromosome) ; génotype de la F1 : b⁺ vg⁺ // b vg.\n2) Les phénotypes recombinés (gris-vestigiaux et noirs-longs) viennent de gamètes recombinés b⁺ vg et b vg⁺ formés par crossing-over entre les deux gènes pendant la prophase I de la méiose chez la femelle.\n3) Total = 2 300 ; recombinés = 206 + 185 = 391 ; 391 ÷ 2 300 × 100 = 17 %. Distance = 17 cM (centimorgans)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Le daltonisme est dû à un allèle récessif d porté par le chromosome X. Une femme de vision normale, dont le père était daltonien, épouse un homme de vision normale.\n1) Donner les génotypes de la femme et de son mari.\n2) Quelle est la probabilité pour ce couple d’avoir : a) une fille daltonienne ; b) un garçon daltonien ; c) un enfant daltonien ?",
+     "a": "1) La femme a reçu de son père un X portant d : elle est conductrice X^N X^d (vision normale car N domine). Le mari : X^N Y.\n2) Gamètes de la femme : 1/2 X^N, 1/2 X^d ; du mari : 1/2 X^N, 1/2 Y. Enfants : 1/4 X^N X^N, 1/4 X^N X^d (filles normales), 1/4 X^N Y (garçon normal), 1/4 X^d Y (garçon daltonien).\na) 0 (toute fille reçoit le X^N du père). b) Parmi les garçons : 1/2. c) Parmi tous les enfants : 1/4."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Une femme saine a un frère hémophile ; ses parents sont sains. Elle épouse un homme sain.\n1) L’hémophilie est-elle dominante ou récessive ? Justifier.\n2) Quel est le risque pour elle d’être conductrice ?\n3) Quel est le risque que leur premier garçon soit hémophile ? Et que leur premier enfant (sexe inconnu) le soit ?",
@@ -2176,7 +2924,17 @@
       "Système autonome (végétatif) : sympathique et parasympathique, involontaire (cœur, digestion…).",
       "Système nerveux central : encéphale (cerveau, cervelet, tronc cérébral) et moelle épinière, protégés par os, méninges (dure-mère, arachnoïde, pie-mère) et liquide céphalo-rachidien.",
       "Système nerveux périphérique : nerfs crâniens et rachidiens, ganglions."
-     ]
+     ],
+     "fig": {
+      "page": 141,
+      "rect": [
+       0.119,
+       0.153,
+       0.877,
+       0.516
+      ],
+      "caption": "Organisation du système nerveux"
+     }
     },
     {
      "h": "Organisation",
@@ -2209,7 +2967,31 @@
      "lines": [
       "Substance grise centrale en papillon (cornes dorsales sensitives, ventrales motrices) ; substance blanche périphérique (fibres).",
       "31 paires de nerfs rachidiens, chacun formé d’une racine dorsale (avec ganglion spinal) et d’une racine ventrale."
-     ]
+     ],
+     "fig": {
+      "page": 142,
+      "rect": [
+       0.119,
+       0.479,
+       0.875,
+       0.758
+      ],
+      "caption": "Structure de la moelle épinière"
+     }
+    },
+    {
+     "h": "Document : Sections des racines : dégénérescence",
+     "lines": [],
+     "fig": {
+      "page": 145,
+      "rect": [
+       0.122,
+       0.408,
+       0.447,
+       0.766
+      ],
+      "caption": "Sections des racines : dégénérescence"
+     }
     },
     {
      "h": "III. Le neurone et le nerf",
@@ -2217,7 +2999,17 @@
       "Neurone : corps cellulaire (noyau), dendrites (reçoivent), axone (conduit) terminé par des arborisations ; gaine de myéline (cellules de Schwann, nœuds de Ranvier).",
       "Le neurone ne se divise pas.",
       "Nerf : faisceaux de fibres nerveuses (axones) entourés de tissu conjonctif ; nerf mixte (fibres sensitives et motrices)."
-     ]
+     ],
+     "fig": {
+      "page": 147,
+      "rect": [
+       0.403,
+       0.091,
+       0.876,
+       0.277
+      ],
+      "caption": "Corps cellulaire d’un neurone"
+     }
     },
     {
      "h": "Expériences de section",
@@ -2244,6 +3036,48 @@
        "corne antérieure (moteurs)"
       ]
      ]
+    },
+    {
+     "h": "Document : Différents types de neurones",
+     "lines": [],
+     "fig": {
+      "page": 147,
+      "rect": [
+       0.346,
+       0.382,
+       0.853,
+       0.595
+      ],
+      "caption": "Différents types de neurones"
+     }
+    },
+    {
+     "h": "Document : Schéma d’un neurone",
+     "lines": [],
+     "fig": {
+      "page": 146,
+      "rect": [
+       0.11,
+       0.652,
+       0.88,
+       0.894
+      ],
+      "caption": "Schéma d’un neurone"
+     }
+    },
+    {
+     "h": "Document : Coupe d’un nerf ; fibres myélinisées et amyéliniques",
+     "lines": [],
+     "fig": {
+      "page": 144,
+      "rect": [
+       0.182,
+       0.454,
+       0.813,
+       0.662
+      ],
+      "caption": "Coupe d’un nerf ; fibres myélinisées et amyéliniques"
+     }
     },
     {
      "h": "À retenir",
@@ -2327,7 +3161,31 @@
       "Excitant efficace : intensité supérieure au seuil, durée suffisante, établissement brusque.",
       "Rhéobase : intensité minimale efficace pour un temps long.",
       "Chronaxie : temps utile correspondant à une intensité égale à 2 fois la rhéobase ; mesure l’excitabilité (plus elle est courte, plus le tissu est excitable)."
-     ]
+     ],
+     "fig": {
+      "page": 148,
+      "rect": [
+       0.395,
+       0.438,
+       0.906,
+       0.664
+      ],
+      "caption": "Expérience de Helmholtz : excitabilité et conductibilité"
+     }
+    },
+    {
+     "h": "Document : Courbe intensité-durée : rhéobase et chronaxie",
+     "lines": [],
+     "fig": {
+      "page": 149,
+      "rect": [
+       0.466,
+       0.569,
+       0.867,
+       0.844
+      ],
+      "caption": "Courbe intensité-durée : rhéobase et chronaxie"
+     }
     },
     {
      "h": "II. Conductibilité",
@@ -2335,7 +3193,17 @@
       "L’influx se propage le long du nerf.",
       "Vitesse = distance entre deux points d’excitation / différence des temps de latence.",
       "Plus rapide dans les fibres myélinisées (conduction saltatoire de nœud en nœud) et de gros diamètre."
-     ]
+     ],
+     "fig": {
+      "page": 151,
+      "rect": [
+       0.22,
+       0.42,
+       0.767,
+       0.904
+      ],
+      "caption": "Mesure de la vitesse de propagation de l’influx"
+     }
     },
     {
      "h": "Facteurs de la vitesse",
@@ -2440,7 +3308,17 @@
       "Une microélectrode dans l’axone mesure une différence de potentiel constante d’environ −70 mV : intérieur négatif.",
       "Inégalité des ions : K⁺ plus concentré à l’intérieur, Na⁺ à l’extérieur.",
       "Dû aux canaux de fuite (très perméables au K⁺) et à la pompe Na⁺/K⁺ (3 Na⁺ sortent, 2 K⁺ entrent, consomme de l’ATP)."
-     ]
+     ],
+     "fig": {
+      "page": 156,
+      "rect": [
+       0.203,
+       0.141,
+       0.865,
+       0.491
+      ],
+      "caption": "Enregistrement du potentiel de repos"
+     }
     },
     {
      "h": "Phases du PA et ions",
@@ -2474,6 +3352,20 @@
      ]
     },
     {
+     "h": "Document : Canaux de fuite et pompe Na⁺/K⁺",
+     "lines": [],
+     "fig": {
+      "page": 157,
+      "rect": [
+       0.158,
+       0.663,
+       0.821,
+       0.883
+      ],
+      "caption": "Canaux de fuite et pompe Na⁺/K⁺"
+     }
+    },
+    {
      "h": "II. Potentiel d’action",
      "lines": [
       "Naît si la stimulation atteint le seuil ; réponse en « tout ou rien », d’amplitude constante (≈ +30 mV au sommet).",
@@ -2481,7 +3373,17 @@
       "Repolarisation : fermeture des canaux Na⁺, ouverture des canaux K⁺, sortie de K⁺.",
       "Hyperpolarisation brève, puis retour au repos.",
       "Période réfractaire : la fibre est momentanément inexcitable."
-     ]
+     ],
+     "fig": {
+      "page": 162,
+      "rect": [
+       0.232,
+       0.22,
+       0.771,
+       0.458
+      ],
+      "caption": "Phases du potentiel d’action"
+     }
     },
     {
      "h": "Fibre et nerf",
@@ -2505,12 +3407,64 @@
      ]
     },
     {
+     "h": "Document : Mouvements d’ions au cours du potentiel d’action",
+     "lines": [],
+     "fig": {
+      "page": 163,
+      "rect": [
+       0.112,
+       0.201,
+       0.87,
+       0.733
+      ],
+      "caption": "Mouvements d’ions au cours du potentiel d’action"
+     }
+    },
+    {
      "h": "III. Codage et propagation",
      "lines": [
       "Le message nerveux est codé en fréquence de potentiels d’action (plus la stimulation est forte, plus la fréquence est élevée).",
       "Un nerf (plusieurs fibres) répond de façon graduée (recrutement des fibres).",
       "Le PA se propage de proche en proche par des courants locaux."
-     ]
+     ],
+     "fig": {
+      "page": 169,
+      "rect": [
+       0.11,
+       0.502,
+       0.857,
+       0.734
+      ],
+      "caption": "Codage du message nerveux en fréquence (corpuscule de Pacini)"
+     }
+    },
+    {
+     "h": "Document : Propagation du potentiel d’action : fibre amyélinique et myélinisée",
+     "lines": [],
+     "fig": {
+      "page": 166,
+      "rect": [
+       0.115,
+       0.603,
+       0.877,
+       0.848
+      ],
+      "caption": "Propagation du potentiel d’action : fibre amyélinique et myélinisée"
+     }
+    },
+    {
+     "h": "Document : Potentiel d’action composé d’un nerf",
+     "lines": [],
+     "fig": {
+      "page": 168,
+      "rect": [
+       0.433,
+       0.137,
+       0.882,
+       0.357
+      ],
+      "caption": "Potentiel d’action composé d’un nerf"
+     }
     },
     {
      "h": "À retenir",
@@ -2592,7 +3546,31 @@
      "lines": [
       "Élément présynaptique (bouton terminal avec vésicules de neurotransmetteur), fente synaptique (≈ 20 nm), élément postsynaptique (récepteurs).",
       "Synapse asymétrique : transmission dans un seul sens, avec un retard synaptique (≈ 0,5 ms)."
-     ]
+     ],
+     "fig": {
+      "page": 171,
+      "rect": [
+       0.423,
+       0.31,
+       0.88,
+       0.578
+      ],
+      "caption": "Structure d’une synapse chimique"
+     }
+    },
+    {
+     "h": "Document : Types de synapses",
+     "lines": [],
+     "fig": {
+      "page": 172,
+      "rect": [
+       0.547,
+       0.144,
+       0.883,
+       0.353
+      ],
+      "caption": "Types de synapses"
+     }
     },
     {
      "h": "II. Fonctionnement",
@@ -2603,7 +3581,17 @@
       "Synapse inhibitrice (GABA) : entrée de Cl⁻ → PPSI (hyperpolarisation).",
       "Le neurotransmetteur est ensuite dégradé (acétylcholinestérase) ou recapté.",
       "Message codé en concentration de neurotransmetteur."
-     ]
+     ],
+     "fig": {
+      "page": 173,
+      "rect": [
+       0.245,
+       0.492,
+       0.749,
+       0.876
+      ],
+      "caption": "Fonctionnement d’une synapse chimique"
+     }
     },
     {
      "h": "Synapses excitatrice et inhibitrice",
@@ -2632,11 +3620,49 @@
      ]
     },
     {
+     "h": "Document : Transmission neuromusculaire",
+     "lines": [],
+     "fig": {
+      "page": 177,
+      "rect": [
+       0.194,
+       0.523,
+       0.798,
+       0.859
+      ],
+      "caption": "Transmission neuromusculaire"
+     }
+    },
+    {
      "h": "III. Intégration",
      "lines": [
       "Le neurone postsynaptique additionne les PPSE et PPSI : sommation spatiale (plusieurs synapses en même temps) et temporelle (stimulations rapprochées d’une même synapse).",
       "Si le seuil est atteint au cône axonique, un PA naît."
-     ]
+     ],
+     "fig": {
+      "page": 175,
+      "rect": [
+       0.121,
+       0.15,
+       0.876,
+       0.469
+      ],
+      "caption": "Synapses excitatrices (PPSE) et inhibitrices (PPSI)"
+     }
+    },
+    {
+     "h": "Document : Sommation temporelle et spatiale des PPS",
+     "lines": [],
+     "fig": {
+      "page": 176,
+      "rect": [
+       0.131,
+       0.154,
+       0.867,
+       0.293
+      ],
+      "caption": "Sommation temporelle et spatiale des PPS"
+     }
     },
     {
      "h": "À retenir",
@@ -2720,7 +3746,17 @@
       "Cocaïne : bloque la recapture de la dopamine (et noradrénaline, sérotonine) : le neurotransmetteur reste actif plus longtemps, le système de récompense est suractivé (euphorie).",
       "Héroïne, morphine : imitent les endorphines.",
       "Cannabis (THC), alcool, tabac (nicotine imite l’acétylcholine)."
-     ]
+     ],
+     "fig": {
+      "page": 179,
+      "rect": [
+       0.106,
+       0.228,
+       0.869,
+       0.469
+      ],
+      "caption": "Action de la cocaïne sur une synapse à dopamine"
+     }
     },
     {
      "h": "II. Effets",
@@ -2833,6 +3869,30 @@
      "a": "Elle se fixe sur les récepteurs des endorphines (récepteurs opioïdes) : elle imite un neurotransmetteur naturel et augmente la libération de dopamine dans le circuit de la récompense (plaisir). À force, les neurones produisent moins d’endorphines et deviennent moins sensibles : il faut des doses plus fortes (tolérance), et l’arrêt provoque un manque (douleurs, angoisse) : c’est la dépendance."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "On excite un nerf et on enregistre le potentiel d’action avec deux électrodes réceptrices R1 et R2 placées à 3 cm et à 9 cm de l’électrode excitatrice. Le potentiel apparaît en R1 1,5 ms et en R2 3,5 ms après l’excitation.\n1) Calculer la vitesse de l’influx nerveux.\n2) Pourquoi utilise-t-on deux électrodes réceptrices plutôt qu’une seule ?\n3) Une autre fibre de même diamètre conduit à 100 m/s. Quelle différence de structure peut l’expliquer ?",
+     "a": "1) v = d ÷ t = (9 − 3) cm ÷ (3,5 − 1,5) ms = 0,06 m ÷ 0,002 s = 30 m/s.\n2) Le temps mesuré avec une seule électrode comprend un temps de latence (excitation, déclenchement du potentiel d’action) ; en faisant la différence entre deux électrodes, ce temps s’élimine et on ne garde que le temps de propagation sur 6 cm.\n3) La fibre rapide est myélinisée : l’influx saute d’un nœud de Ranvier à l’autre (conduction saltatoire), ce qui est beaucoup plus rapide que la propagation de proche en proche d’une fibre sans myéline."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On cherche, pour différentes durées d’excitation, l’intensité minimale (en V) qui provoque une réponse d’un nerf : 0,1 ms : 9,0 ; 0,2 ms : 5,0 ; 0,4 ms : 3,0 ; 0,8 ms : 2,0 ; 1,6 ms : 1,5 ; 3,2 ms : 1,25 ; 10 ms : 1,08 ; 20 ms : 1,04.\n1) Tracer la courbe intensité-durée.\n2) Déterminer la rhéobase et la chronaxie de ce nerf.\n3) Un autre nerf a une rhéobase de 1,0 V et une chronaxie de 0,3 ms. Lequel est le plus excitable ? Justifier.",
+     "a": "1) La courbe est une branche d’hyperbole décroissante qui tend vers une asymptote horizontale.\n2) Rhéobase = intensité minimale avec une durée longue = valeur de l’asymptote ≈ 1,0 V. Chronaxie = durée nécessaire avec une intensité égale à 2 fois la rhéobase (2,0 V) = 0,8 ms.\n3) Avec la même rhéobase, le second nerf a une chronaxie plus petite (0,3 ms < 0,8 ms) : il réagit à des excitations plus brèves, il est plus excitable."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Au niveau de la jonction neuromusculaire, le neurotransmetteur est l’acétylcholine (ACh), détruite dans la fente par une enzyme, l’acétylcholinestérase. Le curare se fixe sur les récepteurs à ACh sans les activer ; l’ésérine bloque l’acétylcholinestérase.\nPrévoir et expliquer la réponse du muscle à une excitation de son nerf moteur : 1) en présence de curare ; 2) en présence d’ésérine.",
+     "a": "1) Curare : l’ACh est bien libérée mais ne peut plus se fixer sur ses récepteurs (ils sont occupés) : les canaux ne s’ouvrent pas, pas de dépolarisation de la fibre musculaire, le muscle ne se contracte pas (paralysie) bien que le nerf conduise l’influx.\n2) Ésérine : l’ACh libérée n’est plus détruite ; elle reste fixée sur les récepteurs et continue à dépolariser la membrane : la contraction est prolongée et renforcée (contractures, spasmes). Cela montre que l’arrêt du message synaptique dépend de la destruction du neurotransmetteur."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Dans un axone géant de calmar : [Na⁺] = 50 mmol/L à l’intérieur et 440 mmol/L à l’extérieur ; [K⁺] = 400 mmol/L à l’intérieur et 20 mmol/L à l’extérieur. Le potentiel de repos est −70 mV.\n1) Comparer les concentrations de part et d’autre de la membrane.\n2) Quel mécanisme maintient ces différences ? Quelle énergie utilise-t-il ?\n3) Prévoir l’effet du cyanure (qui bloque la production d’ATP) sur le potentiel de repos, et celui de la tétrodotoxine (qui bloque les canaux Na⁺ voltage-dépendants) sur le potentiel d’action.",
+     "a": "1) Le Na⁺ est environ 9 fois plus concentré dehors ; le K⁺ est 20 fois plus concentré dedans.\n2) Les ions diffusent passivement par les canaux de fuite (Na⁺ entre, K⁺ sort) ; la pompe Na⁺/K⁺ les ramène en permanence contre leur gradient (3 Na⁺ sortis pour 2 K⁺ entrés) : c’est un transport actif qui consomme de l’ATP.\n3) Cyanure : plus d’ATP, la pompe s’arrête ; les fuites ne sont plus compensées, les gradients s’effacent peu à peu et le potentiel de repos diminue progressivement jusqu’à disparaître. Tétrodotoxine : le Na⁺ ne peut plus entrer massivement, pas de dépolarisation : plus de potentiel d’action, mais le potentiel de repos est conservé."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Un conducteur a bu de l’alcool. Son temps de réaction passe de 0,8 s à 1,6 s. Il roule à 90 km/h.\n1) Calculer la distance parcourue pendant le temps de réaction dans les deux cas.\n2) Expliquer l’effet de l’alcool sur la transmission synaptique.\n3) Quel conseil donner ?",
@@ -2889,7 +3949,17 @@
      "lines": [
       "Géologie : science qui étudie la Terre, ses roches et leur histoire.",
       "Pétrographie (description des roches), pétrologie (formation), minéralogie, stratigraphie (couches), paléontologie (fossiles), tectonique (déformations), géologie appliquée (mines, pétrole, eau)."
-     ]
+     ],
+     "fig": {
+      "page": 191,
+      "rect": [
+       0.142,
+       0.161,
+       0.836,
+       0.525
+      ],
+      "caption": "Les branches de la géologie"
+     }
     },
     {
      "h": "II. Minéraux, roches, minerais",
@@ -2908,7 +3978,17 @@
       "Fossiles stratigraphiques : datent les couches qui les contiennent.",
       "Datation absolue : radioactivité.",
       "Ères : Précambrien, Primaire (Paléozoïque), Secondaire (Mésozoïque), Tertiaire et Quaternaire (Cénozoïque)."
-     ]
+     ],
+     "fig": {
+      "page": 194,
+      "rect": [
+       0.203,
+       0.216,
+       0.79,
+       0.778
+      ],
+      "caption": "Les ères géologiques"
+     }
     },
     {
      "h": "Les ères géologiques",
@@ -2940,6 +4020,20 @@
        "mammifères, Himalaya et Alpes, l’Homme"
       ]
      ]
+    },
+    {
+     "h": "Document : Ères et périodes géologiques",
+     "lines": [],
+     "fig": {
+      "page": 195,
+      "rect": [
+       0.182,
+       0.51,
+       0.794,
+       0.654
+      ],
+      "caption": "Ères et périodes géologiques"
+     }
     },
     {
      "h": "À retenir",
@@ -3024,7 +4118,17 @@
       "Bassin de Taoudéni (est) : plus grand bassin sédimentaire d’Afrique de l’Ouest, couches peu déformées : potentiel pétrolier et gazier.",
       "Bassin côtier atlantique (ouest) : sédiments récents ; pétrole et gaz en mer, phosphates, eau.",
       "Formations du Quaternaire : dunes et dépôts récents."
-     ]
+     ],
+     "fig": {
+      "page": 196,
+      "rect": [
+       0.13,
+       0.179,
+       0.86,
+       0.719
+      ],
+      "caption": "Les grands ensembles géologiques de la Mauritanie"
+     }
     },
     {
      "h": "Les cinq ensembles",
@@ -3067,7 +4171,17 @@
      "lines": [
       "Le socle ancien est riche en minerais métalliques.",
       "Les bassins sédimentaires renferment hydrocarbures, phosphates et nappes d’eau."
-     ]
+     ],
+     "fig": {
+      "page": 199,
+      "rect": [
+       0.487,
+       0.576,
+       0.881,
+       0.915
+      ],
+      "caption": "Ressources minières de la Mauritanie"
+     }
     },
     {
      "h": "À retenir",
@@ -3150,27 +4264,79 @@
       "Kédia d’Idjil : minerai d’hématite (Fe₂O₃) très riche (65 à 68 % de fer).",
       "Guelbs (Guelb El Rhein…) : quartzites à magnétite (Fe₃O₄), plus pauvres (≈ 37 %), enrichis par traitement.",
       "Exploitation à ciel ouvert : abattage à l’explosif, concassage, tri, transport par train vers Nouadhibou."
-     ]
+     ],
+     "fig": {
+      "page": 200,
+      "rect": [
+       0.453,
+       0.428,
+       0.881,
+       0.629
+      ],
+      "caption": "La magnétite"
+     }
+    },
+    {
+     "h": "Document : Train minéralier transportant le fer de Zouérate",
+     "lines": [],
+     "fig": {
+      "page": 200,
+      "rect": [
+       0.401,
+       0.657,
+       0.88,
+       0.881
+      ],
+      "caption": "Train minéralier transportant le fer de Zouérate"
+     }
     },
     {
      "h": "II. Cuivre et or",
      "lines": [
       "Akjoujt (Guelb Moghrein, Mauritanides) : cuivre (chalcopyrite en profondeur, malachite en surface) et or.",
       "Tasiast (Inchiri) : or, exploité à ciel ouvert depuis 2007."
-     ]
+     ],
+     "fig": {
+      "page": 202,
+      "rect": [
+       0.59,
+       0.12,
+       0.86,
+       0.3
+      ],
+      "caption": "Pépite d’or"
+     }
     },
     {
      "h": "III. Autres ressources",
      "lines": [
       "Phosphates de Bofal et Loubboira (vallée du Sénégal ; apatite).",
       "Gypse, sel (Sebkhet d’Idjil), quartz."
-     ]
+     ],
+     "fig": {
+      "page": 203,
+      "rect": [
+       0.412,
+       0.123,
+       0.857,
+       0.335
+      ],
+      "caption": "Salines de N’Térert (Trarza)"
+     }
     },
     {
-     "h": "IV. Impacts",
-     "lines": [
-      "Ressources non renouvelables ; poussières, déchets, pollution de l’eau : nécessité de protéger l’environnement et de réhabiliter les sites."
-     ]
+     "h": "Document : Gisements et indices miniers de la Mauritanie",
+     "lines": [],
+     "fig": {
+      "page": 204,
+      "rect": [
+       0.221,
+       0.149,
+       0.771,
+       0.561
+      ],
+      "caption": "Gisements et indices miniers de la Mauritanie"
+     }
     },
     {
      "h": "Principaux gisements",
@@ -3212,6 +4378,12 @@
        "bassin côtier, Rgueïbat",
        "NaCl ; gypse"
       ]
+     ]
+    },
+    {
+     "h": "IV. Impacts",
+     "lines": [
+      "Ressources non renouvelables ; poussières, déchets, pollution de l’eau : nécessité de protéger l’environnement et de réhabiliter les sites."
      ]
     },
     {
@@ -3295,7 +4467,17 @@
       "Restes de plancton et de végétaux déposés au fond d’eaux pauvres en oxygène avec des sédiments fins.",
       "Enfouissement : la matière organique devient kérogène dans une roche-mère argileuse.",
       "Vers 2 000 m (≈ 65 °C), craquage du kérogène en pétrole ; plus profond (4 000–5 000 m), surtout du gaz."
-     ]
+     ],
+     "fig": {
+      "page": 205,
+      "rect": [
+       0.188,
+       0.492,
+       0.805,
+       0.669
+      ],
+      "caption": "Formation du pétrole"
+     }
     },
     {
      "h": "Les roches du système pétrolier",
@@ -3329,14 +4511,62 @@
       "Moins denses que l’eau, les hydrocarbures migrent vers le haut.",
       "Ils s’accumulent dans une roche-réservoir poreuse et perméable (grès, calcaire fissuré) sous une roche de couverture imperméable (argile, sel).",
       "Piège : souvent un anticlinal (aussi faille, dôme de sel) ; de haut en bas : gaz, pétrole, eau."
-     ]
+     ],
+     "fig": {
+      "page": 208,
+      "rect": [
+       0.61,
+       0.31,
+       0.89,
+       0.43
+      ],
+      "caption": "Roche mère, roche réservoir, roche couverture et migration"
+     }
+    },
+    {
+     "h": "Document : Différents pièges à pétrole",
+     "lines": [],
+     "fig": {
+      "page": 207,
+      "rect": [
+       0.312,
+       0.525,
+       0.66,
+       0.823
+      ],
+      "caption": "Différents pièges à pétrole"
+     }
     },
     {
      "h": "III. Prospection et exploitation",
      "lines": [
       "Prospection sismique (ondes réfléchies), forages d’exploration.",
       "Mauritanie : champ pétrolier de Chinguetti (2006) ; gaz de Grand Tortue Ahmeyim (avec le Sénégal) ; potentiel du bassin de Taoudéni."
-     ]
+     ],
+     "fig": {
+      "page": 209,
+      "rect": [
+       0.167,
+       0.192,
+       0.824,
+       0.508
+      ],
+      "caption": "Prospection sismique à terre"
+     }
+    },
+    {
+     "h": "Document : Distillation fractionnée du pétrole brut",
+     "lines": [],
+     "fig": {
+      "page": 214,
+      "rect": [
+       0.462,
+       0.406,
+       0.879,
+       0.76
+      ],
+      "caption": "Distillation fractionnée du pétrole brut"
+     }
     },
     {
      "h": "Raffinage",
@@ -3445,7 +4675,17 @@
       "L’eau de pluie s’infiltre dans les roches perméables (aquifères) et s’arrête sur une couche imperméable (mur).",
       "Nappe phréatique : peu profonde (1 à 20 m), libre, réalimentée par les pluies ; vulnérable à la pollution.",
       "Nappe captive : entre deux couches imperméables, sous pression, se renouvelle très lentement (eau souvent fossile)."
-     ]
+     ],
+     "fig": {
+      "page": 216,
+      "rect": [
+       0.19,
+       0.689,
+       0.803,
+       0.901
+      ],
+      "caption": "Coupe géologique montrant une nappe libre et une nappe captive"
+     }
     },
     {
      "h": "Types de nappes",
@@ -3495,12 +4735,50 @@
      ]
     },
     {
+     "h": "Document : Alimentation d’une nappe et sens d’écoulement de l’eau",
+     "lines": [],
+     "fig": {
+      "page": 217,
+      "rect": [
+       0.114,
+       0.099,
+       0.858,
+       0.293
+      ],
+      "caption": "Alimentation d’une nappe et sens d’écoulement de l’eau"
+     }
+    },
+    {
      "h": "II. Ressources en Mauritanie",
      "lines": [
       "Eaux de surface : fleuve Sénégal et affluents (Karakoro, Gorgol) ; barrages de Manantali et Diama ; retenues temporaires.",
       "Eaux souterraines : surtout « fossiles » (infiltrées pendant les périodes humides du Quaternaire).",
       "Grands aquifères : bassin côtier (nappe du Trarza, Idini qui alimente Nouakchott), bassin de Taoudéni, aquifères fissurés du socle."
-     ]
+     ],
+     "fig": {
+      "page": 220,
+      "rect": [
+       0.384,
+       0.324,
+       0.881,
+       0.799
+      ],
+      "caption": "Types d’aquifères de la Mauritanie"
+     }
+    },
+    {
+     "h": "Document : Cours d’eau pérennes et non pérennes de la Mauritanie",
+     "lines": [],
+     "fig": {
+      "page": 219,
+      "rect": [
+       0.437,
+       0.102,
+       0.846,
+       0.419
+      ],
+      "caption": "Cours d’eau pérennes et non pérennes de la Mauritanie"
+     }
     },
     {
      "h": "III. Gestion",
@@ -3574,6 +4852,30 @@
      "src": "",
      "q": "Dans un piège anticlinal, on trouve de l’eau, du gaz et du pétrole. Dans quel ordre se superposent-ils ? Pourquoi faut-il une roche couverture ?",
      "a": "Du haut vers le bas : gaz, pétrole, eau, rangés selon leur densité (le gaz est le plus léger, l’eau la plus lourde). La roche couverture, imperméable (argile, sel), empêche les hydrocarbures, plus légers que l’eau, de remonter jusqu’à la surface et de se perdre."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un forage traverse : 0-20 m : sable ; 20-60 m : grès saturé d’eau ; 60-80 m : argile ; 80-150 m : calcaire fissuré saturé d’eau ; au-delà : granite.\n1) Repérer les aquifères et dire s’ils sont libres ou captifs.\n2) Quelle est l’épaisseur de chaque aquifère ?\n3) Pourquoi le granite ne contient-il pas de nappe importante ?",
+     "a": "1) Le grès (20-60 m), sous le sable perméable, contient une nappe libre ; le calcaire fissuré (80-150 m), sous l’argile imperméable, contient une nappe captive.\n2) Nappe libre : 60 − 20 = 40 m ; nappe captive : 150 − 80 = 70 m.\n3) Le granite est une roche du socle, compacte, peu poreuse : l’eau ne peut y circuler que dans quelques fractures (aquifère faible)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Le pétrole se forme à partir de matière organique accumulée au fond des mers.\n1) Classer dans l’ordre les étapes : migration ; dépôt de matière organique ; transformation sous l’effet de la chaleur et de la pression ; piégeage sous une roche imperméable ; enfouissement.\n2) Définir roche mère, roche réservoir et roche couverture.\n3) Pourquoi le pétrole est-il une ressource non renouvelable ?",
+     "a": "1) Dépôt de matière organique → enfouissement → transformation (chaleur, pression, absence d’oxygène) → migration → piégeage.\n2) Roche mère : roche où s’est formé le pétrole (riche en matière organique). Roche réservoir : roche poreuse et perméable où il s’accumule (grès, calcaire). Roche couverture : roche imperméable qui l’empêche de remonter (argile, sel).\n3) Sa formation demande des millions d’années : on le consomme beaucoup plus vite qu’il ne se forme."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Dans la prospection sismique, un camion émet des vibrations ; l’onde réfléchie par une couche revient à la surface au bout de 0,8 s. La vitesse moyenne des ondes dans les roches est de 2 500 m/s.\n1) Calculer la profondeur de la couche réfléchissante.\n2) Pourquoi cette méthode est-elle utile avant de forer ?",
+     "a": "1) L’onde fait l’aller-retour : distance parcourue = 2 500 × 0,8 = 2 000 m ; profondeur = 2 000 ÷ 2 = 1 000 m.\n2) Elle permet de connaître la forme et la profondeur des couches (anticlinaux, failles, dômes de sel) et de repérer les pièges possibles sans forer : on choisit ensuite l’emplacement du forage, qui coûte très cher."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Le minerai de fer de la Kédia d’Idjil est surtout de l’hématite (Fe₂O₃).\n1) Calculer le pourcentage massique de fer dans l’hématite pure (Fe = 56 ; O = 16).\n2) Un minerai contient 65 % de fer. Est-ce de l’hématite pure ? Expliquer.\n3) Dans quel ensemble géologique se trouve ce gisement ? De quel âge sont ses roches ?",
+     "a": "1) M(Fe₂O₃) = 2×56 + 3×16 = 160 g/mol ; % Fe = 112 ÷ 160 × 100 = 70 %.\n2) Non : 65 % < 70 % ; le minerai contient aussi des impuretés (surtout du quartz), qui diminuent la teneur en fer.\n3) Dans la dorsale Rgueïbat (socle du craton ouest-africain), formée de roches très anciennes du Précambrien."
     },
     {
      "k": "int",

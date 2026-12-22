@@ -336,3 +336,336 @@ SERIES["Chapitre 15 : Statistiques"] = [
  {"k": "int", "src": "", "q": "Une coopérative relève la production de lait (en litres) de ses 50 vaches : classes [5 ; 10[, [10 ; 15[, [15 ; 20[, [20 ; 25[ avec les effectifs 8, 17, 20, 5.\n1) Calculer la production moyenne par vache (avec les centres de classes).\n2) Quelle est la classe modale ?\n3) Quel pourcentage de vaches produit au moins 15 L ?",
   "a": "1) Centres 7,5 ; 12,5 ; 17,5 ; 22,5 : Σ = 60 + 212,5 + 350 + 112,5 = 735 ; moyenne 735/50 = 14,7 L.\n2) [15 ; 20[.\n3) (20 + 5)/50 = 50 %."},
 ]
+
+
+# extras-mats-v2 : 4 exercices supplémentaires par série (mêmes thèmes, solutions vérifiées par calcul)
+def _add(t, items):
+    L = SERIES[t]
+    i = max(k for k, e in enumerate(L) if e['k'] != 'int') + 1
+    L[i:i] = [{'k': 'extra', 'src': '', 'q': e['q'], 'a': e['a']} for e in items]
+
+
+_add('Chapitre 1 : Calcul dans ℝ', [
+ {
+  "q": "1) Décomposer 360 et 756 en produits de facteurs premiers.\n2) En déduire leur PGCD et leur PPCM.\n3) Simplifier la fraction 360/756.",
+  "a": "1) 360 = 2³ × 3² × 5 ; 756 = 2² × 3³ × 7.\n2) PGCD = 2² × 3² = 36 ; PPCM = 2³ × 3³ × 5 × 7 = 7560.\n3) 360/756 = (36 × 10)/(36 × 21) = 10/21."
+ },
+ {
+  "q": "Écrire plus simplement : a) A = √50 + 3√8 − √98 ; b) B = 3/(√5 − √2) (sans radical au dénominateur).",
+  "a": "a) √50 = 5√2, √8 = 2√2, √98 = 7√2 : A = 5√2 + 6√2 − 7√2 = 4√2.\nb) B = 3(√5 + √2)/((√5)² − (√2)²) = 3(√5 + √2)/3 = √5 + √2."
+ },
+ {
+  "q": "1) Développer (2 − √3)².\n2) En déduire une écriture simplifiée de √(7 − 4√3).",
+  "a": "1) (2 − √3)² = 4 − 4√3 + 3 = 7 − 4√3.\n2) Comme 2 − √3 > 0 : √(7 − 4√3) = |2 − √3| = 2 − √3."
+ },
+ {
+  "q": "Résoudre dans ℝ : a) |2x − 3| = 5 ; b) |x − 1| < 4 ; c) |x + 2| ≥ 3.",
+  "a": "a) 2x − 3 = 5 ou 2x − 3 = −5 ⇔ x = 4 ou x = −1.\nb) −4 < x − 1 < 4 ⇔ −3 < x < 5 : S = ]−3 ; 5[.\nc) x + 2 ≥ 3 ou x + 2 ≤ −3 ⇔ x ≥ 1 ou x ≤ −5 : S = ]−∞ ; −5] ∪ [1 ; +∞[."
+ }
+])
+_add('Chapitre 2 : Polynômes', [
+ {
+  "q": "P(x) = x³ − 4x² + x + 6.\n1) Calculer P(−1).\n2) Factoriser P(x) en produit de facteurs du premier degré.\n3) Résoudre P(x) = 0.",
+  "a": "1) P(−1) = −1 − 4 − 1 + 6 = 0.\n2) Hörner avec −1 : P(x) = (x + 1)(x² − 5x + 6) = (x + 1)(x − 2)(x − 3).\n3) S = {−1 ; 2 ; 3}."
+ },
+ {
+  "q": "Effectuer la division euclidienne de A(x) = 2x³ + x² − 5x + 3 par x + 2 (tableau de Hörner).",
+  "a": "Coefficients 2 ; 1 ; −5 ; 3, avec −2 : 2 ; 1 − 4 = −3 ; −5 + 6 = 1 ; 3 − 2 = 1.\nQ(x) = 2x² − 3x + 1 et R = 1 (= A(−2))."
+ },
+ {
+  "q": "Déterminer le polynôme P(x) = ax² + bx + c tel que P(0) = 1, P(−1) = 2 et P(2) = 5.",
+  "a": "P(0) = c = 1 ; P(−1) = a − b + 1 = 2 ⇒ a − b = 1 ; P(2) = 4a + 2b + 1 = 5 ⇒ 2a + b = 2. Par addition : 3a = 3, a = 1, b = 0. P(x) = x² + 1."
+ },
+ {
+  "q": "Montrer que x⁴ + x² + 1 = (x² + x + 1)(x² − x + 1) et en déduire que x⁴ + x² + 1 > 0 pour tout réel x.",
+  "a": "(x² + 1 + x)(x² + 1 − x) = (x² + 1)² − x² = x⁴ + 2x² + 1 − x² = x⁴ + x² + 1.\nLes deux trinômes ont Δ = 1 − 4 = −3 < 0 et a = 1 > 0 : ils sont strictement positifs, donc leur produit aussi."
+ }
+])
+_add('Chapitre 2 (suite) : Courbes algébriques du second degré', [
+ {
+  "q": "Identifier la courbe d’équation x² + y² − 4x + 2y − 4 = 0.",
+  "a": "(x − 2)² − 4 + (y + 1)² − 1 − 4 = 0 ⇔ (x − 2)² + (y + 1)² = 9 : cercle de centre Ω(2 ; −1) et de rayon 3."
+ },
+ {
+  "q": "Identifier la courbe d’équation 4x² + 9y² − 8x − 36y + 4 = 0 et donner ses sommets.",
+  "a": "4(x − 1)² − 4 + 9(y − 2)² − 36 + 4 = 0 ⇔ 4(x − 1)² + 9(y − 2)² = 36 ⇔ (x − 1)²/9 + (y − 2)²/4 = 1.\nEllipse de centre Ω(1 ; 2), a = 3, b = 2. Sommets : (4 ; 2), (−2 ; 2), (1 ; 4), (1 ; 0)."
+ },
+ {
+  "q": "Identifier la courbe d’équation y² − 2y − 4x − 7 = 0.",
+  "a": "(y − 1)² − 1 − 4x − 7 = 0 ⇔ (y − 1)² = 4(x + 2). Parabole de sommet S(−2 ; 1), d’axe la droite y = 1, tournée vers les x positifs (paramètre p = 2)."
+ },
+ {
+  "q": "Identifier la courbe d’équation x² − y² + 2x + 4y − 4 = 0.",
+  "a": "(x + 1)² − 1 − [(y − 2)² − 4] − 4 = 0 ⇔ (x + 1)² − (y − 2)² = 1. Hyperbole de centre Ω(−1 ; 2), a = b = 1 (équilatère), asymptotes y − 2 = ±(x + 1)."
+ }
+])
+_add('Chapitre 3 : Calcul vectoriel', [
+ {
+  "q": "Dans une base (i⃗ ; j⃗), u⃗(2 ; −3) et v⃗(−4 ; 6). Calculer det(u⃗ ; v⃗). Les vecteurs sont-ils colinéaires ?",
+  "a": "det(u⃗ ; v⃗) = 2 × 6 − (−3)(−4) = 12 − 12 = 0 : u⃗ et v⃗ sont colinéaires (v⃗ = −2u⃗)."
+ },
+ {
+  "q": "a⃗(1 ; 2) et b⃗(−1 ; 3). Calculer les coordonnées de w⃗ = 3a⃗ − 2b⃗ et sa norme dans une base orthonormée.",
+  "a": "w⃗ = (3 + 2 ; 6 − 6) = (5 ; 0) ; ‖w⃗‖ = 5."
+ },
+ {
+  "q": "ABC est un triangle, I le milieu de [AB] et J le milieu de [AC]. Démontrer, à l’aide de la relation de Chasles, que IJ⃗ = (1/2)BC⃗.",
+  "a": "IJ⃗ = IA⃗ + AJ⃗ = (1/2)BA⃗ + (1/2)AC⃗ = (1/2)(BA⃗ + AC⃗) = (1/2)BC⃗. (La droite des milieux est parallèle à (BC) et IJ = BC/2.)"
+ },
+ {
+  "q": "ABCD est un parallélogramme. E est le milieu de [BC] et F le milieu de [DC]. Exprimer AE⃗ et AF⃗ en fonction de AB⃗ et AD⃗, puis montrer que AE⃗ + AF⃗ = (3/2)AC⃗.",
+  "a": "AE⃗ = AB⃗ + BE⃗ = AB⃗ + (1/2)BC⃗ = AB⃗ + (1/2)AD⃗ (car BC⃗ = AD⃗) ; AF⃗ = AD⃗ + DF⃗ = AD⃗ + (1/2)DC⃗ = AD⃗ + (1/2)AB⃗ (car DC⃗ = AB⃗).\nAE⃗ + AF⃗ = (3/2)AB⃗ + (3/2)AD⃗ = (3/2)(AB⃗ + AD⃗) = (3/2)AC⃗."
+ }
+])
+_add('Chapitre 4 : Géométrie analytique', [
+ {
+  "q": "Déterminer le point d’intersection des droites D₁ : 2x − y − 1 = 0 et D₂ : x + y − 5 = 0.",
+  "a": "Par addition : 3x − 6 = 0 ⇒ x = 2 ; y = 5 − 2 = 3. Les droites se coupent en I(2 ; 3)."
+ },
+ {
+  "q": "Donner une équation cartésienne de la droite passant par A(1 ; −2) et parallèle à D : 3x + y − 4 = 0, puis une représentation paramétrique.",
+  "a": "La droite cherchée a une équation 3x + y + c = 0 ; A : 3 − 2 + c = 0 ⇒ c = −1 : 3x + y − 1 = 0.\nVecteur directeur u⃗(1 ; −3) : x = 1 + t, y = −2 − 3t (t ∈ ℝ)."
+ },
+ {
+  "q": "Donner une équation de la médiatrice du segment [AB] avec A(2 ; 1) et B(4 ; 5) (repère orthonormé).",
+  "a": "Milieu I(3 ; 3) ; AB⃗(2 ; 4) est normal à la médiatrice : 2x + 4y + c = 0 avec I : 6 + 12 + c = 0 ⇒ c = −18. Médiatrice : x + 2y − 9 = 0."
+ },
+ {
+  "q": "A(1 ; 3), B(2 ; 5), C(−1 ; −1). Montrer que A, B, C sont alignés et donner une équation de la droite qui les contient.",
+  "a": "AB⃗(1 ; 2), AC⃗(−2 ; −4) : det = 1 × (−4) − 2 × (−2) = 0, donc alignés.\nM(x ; y) ∈ (AB) ⇔ det(AM⃗ ; AB⃗) = 0 ⇔ 2(x − 1) − (y − 3) = 0 ⇔ 2x − y + 1 = 0."
+ }
+])
+_add('Chapitre 5 : Équations et systèmes', [
+ {
+  "q": "Résoudre dans ℝ : x⁴ − 10x² + 9 = 0.",
+  "a": "X = x² ≥ 0 : X² − 10X + 9 = 0 ⇔ X = 1 ou X = 9 ⇔ x = ±1 ou x = ±3. S = {−3 ; −1 ; 1 ; 3}."
+ },
+ {
+  "q": "Résoudre dans ℝ² par la méthode des déterminants : 2x + 3y = 7 ; 5x − 2y = 8.",
+  "a": "D = 2 × (−2) − 3 × 5 = −19 ≠ 0. Dx = 7 × (−2) − 3 × 8 = −38 ; Dy = 2 × 8 − 7 × 5 = −19. x = 2, y = 1. S = {(2 ; 1)}."
+ },
+ {
+  "q": "Résoudre dans ℝ³ : x + y + z = 6 ; x − y + 2z = 5 ; 2x + y − z = 1.",
+  "a": "L₂ − L₁ : −2y + z = −1 ; L₃ − 2L₁ : −y − 3z = −11. De la première : z = 2y − 1 ; puis −y − 6y + 3 = −11 ⇔ y = 2, z = 3, x = 1. S = {(1 ; 2 ; 3)}."
+ },
+ {
+  "q": "Sans résoudre l’équation 3x² − 7x + 2 = 0, calculer la somme S, le produit P de ses racines, puis 1/x₁ + 1/x₂.",
+  "a": "Δ = 49 − 24 = 25 > 0 : deux racines. S = 7/3 ; P = 2/3. 1/x₁ + 1/x₂ = S/P = (7/3)/(2/3) = 7/2. (Les racines sont 2 et 1/3 : 1/2 + 3 = 7/2 ✓.)"
+ }
+])
+_add('Chapitre 5 (suite) : Inéquations', [
+ {
+  "q": "Résoudre dans ℝ : a) x² − x − 6 < 0 ; b) −x² + 4x − 5 < 0.",
+  "a": "a) Racines −2 et 3, a = 1 > 0 : négatif entre les racines. S = ]−2 ; 3[.\nb) Δ = 16 − 20 = −4 < 0 : le trinôme a toujours le signe de a = −1 < 0. S = ℝ."
+ },
+ {
+  "q": "Résoudre dans ℝ : (x + 2)/(x − 1) ≥ 0.",
+  "a": "Tableau de signes : x + 2 s’annule en −2, x − 1 en 1 (valeur interdite). Le quotient est positif ou nul pour x ≤ −2 ou x > 1. S = ]−∞ ; −2] ∪ ]1 ; +∞[."
+ },
+ {
+  "q": "P(x) = x³ − 2x² − 5x + 6.\n1) Vérifier que 1 est racine et factoriser P(x).\n2) Étudier le signe de P(x).",
+  "a": "1) P(1) = 1 − 2 − 5 + 6 = 0 ; P(x) = (x − 1)(x² − x − 6) = (x − 1)(x − 3)(x + 2).\n2) P(x) < 0 sur ]−∞ ; −2[ ∪ ]1 ; 3[ ; P(x) > 0 sur ]−2 ; 1[ ∪ ]3 ; +∞[ ; nul en −2, 1, 3."
+ },
+ {
+  "q": "Déterminer m pour que l’équation x² − 2x + m = 0 admette deux solutions distinctes, puis pour qu’elle admette une solution double.",
+  "a": "Δ = 4 − 4m. Deux solutions distinctes ⇔ Δ > 0 ⇔ m < 1. Solution double ⇔ m = 1 (x = 1)."
+ }
+])
+_add('Chapitre 6 : Barycentre', [
+ {
+  "q": "A(1 ; 3) et B(4 ; 0). Calculer les coordonnées du barycentre G de {(A ; 2), (B ; 1)}.",
+  "a": "x_G = (2 × 1 + 1 × 4)/3 = 2 ; y_G = (6 + 0)/3 = 2. G(2 ; 2)."
+ },
+ {
+  "q": "A(0 ; 0), B(6 ; 0), C(0 ; 9). Déterminer le centre de gravité G du triangle ABC et vérifier que AG⃗ = (2/3)AI⃗ où I est le milieu de [BC].",
+  "a": "G = bar{(A ; 1), (B ; 1), (C ; 1)} : G(2 ; 3). I(3 ; 4,5) ; (2/3)AI⃗ = (2/3)(3 ; 4,5) = (2 ; 3) = AG⃗ ✓."
+ },
+ {
+  "q": "A(2 ; 1), B(5 ; 4). Déterminer G = bar{(A ; 3), (B ; −1)}. Exprimer AG⃗ en fonction de AB⃗.",
+  "a": "Somme des coefficients 2 : x_G = (6 − 5)/2 = 1/2 ; y_G = (3 − 4)/2 = −1/2. G(1/2 ; −1/2).\nAG⃗ = (−1/2)AB⃗ (car AG⃗ = (b/(a + b))AB⃗ = (−1/2)AB⃗) : (−3/2 ; −3/2) ✓."
+ },
+ {
+  "q": "ABC est un triangle. G = bar{(A ; 1), (B ; 2), (C ; 1)}. Soit I le milieu de [AC]. Montrer que G est le milieu de [BI].",
+  "a": "Associativité : bar{(A ; 1), (C ; 1)} = I avec le poids 2. Donc G = bar{(I ; 2), (B ; 2)} : G est le milieu de [BI]."
+ }
+])
+_add('Chapitre 7 : Angles orientés — Trigonométrie', [
+ {
+  "q": "1) Donner la mesure principale de 47π/6.\n2) Calculer cos(5π/6), sin(7π/4) et tan(2π/3).",
+  "a": "1) 47π/6 = 8π − π/6 : mesure principale −π/6.\n2) cos(5π/6) = −cos(π/6) = −√3/2 ; sin(7π/4) = −sin(π/4) = −√2/2 ; tan(2π/3) = −tan(π/3) = −√3."
+ },
+ {
+  "q": "x ∈ [π/2 ; π] et sin x = 12/13. Calculer cos x et tan x.",
+  "a": "cos²x = 1 − 144/169 = 25/169 ; x ∈ [π/2 ; π] donc cos x ≤ 0 : cos x = −5/13 ; tan x = (12/13)/(−5/13) = −12/5."
+ },
+ {
+  "q": "Résoudre dans ℝ, puis dans [0 ; 2π[ : 2cos x − √2 = 0.",
+  "a": "cos x = √2/2 = cos(π/4) ⇔ x = π/4 + 2kπ ou x = −π/4 + 2kπ (k ∈ ℤ). Dans [0 ; 2π[ : S = {π/4 ; 7π/4}."
+ },
+ {
+  "q": "Montrer que pour tout réel x : cos⁴x − sin⁴x = 2cos²x − 1.",
+  "a": "cos⁴x − sin⁴x = (cos²x − sin²x)(cos²x + sin²x) = cos²x − sin²x = cos²x − (1 − cos²x) = 2cos²x − 1."
+ }
+])
+_add('Chapitre 8 : Généralités sur les fonctions', [
+ {
+  "q": "Déterminer l’ensemble de définition de : a) f(x) = (2x − 1)/(x² − 4) ; b) g(x) = √(4 − x²) ; c) h(x) = 1/√(x − 3).",
+  "a": "a) x² − 4 ≠ 0 : D = ℝ ∖ {−2 ; 2}.\nb) 4 − x² ≥ 0 ⇔ −2 ≤ x ≤ 2 : D = [−2 ; 2].\nc) x − 3 > 0 : D = ]3 ; +∞[."
+ },
+ {
+  "q": "Étudier la parité de : a) f(x) = x³ − 2x ; b) g(x) = x² + |x| ; c) h(x) = x² + x.",
+  "a": "Les trois sont définies sur ℝ (symétrique par rapport à 0).\na) f(−x) = −x³ + 2x = −f(x) : impaire.\nb) g(−x) = x² + |x| = g(x) : paire.\nc) h(−1) = 0 et h(1) = 2 : ni paire ni impaire."
+ },
+ {
+  "q": "f(x) = 2x + 1 et g(x) = x². Calculer (g∘f)(x) et (f∘g)(x). A-t-on g∘f = f∘g ?",
+  "a": "(g∘f)(x) = (2x + 1)² = 4x² + 4x + 1 ; (f∘g)(x) = 2x² + 1. Pour x = 1 : 9 ≠ 3 : g∘f ≠ f∘g."
+ },
+ {
+  "q": "f(x) = (2x − 1)/(x + 3) pour x ≠ −3.\n1) Montrer que f(x) = 2 − 7/(x + 3).\n2) En déduire le sens de variation de f sur ]−3 ; +∞[.",
+  "a": "1) 2 − 7/(x + 3) = (2x + 6 − 7)/(x + 3) = (2x − 1)/(x + 3).\n2) Si −3 < a < b : 0 < a + 3 < b + 3 ⇒ 1/(a + 3) > 1/(b + 3) ⇒ −7/(a + 3) < −7/(b + 3) ⇒ f(a) < f(b) : f est croissante sur ]−3 ; +∞[."
+ }
+])
+_add('Chapitre 8 (suite) : Fonctions de référence', [
+ {
+  "q": "f(x) = −x² + 4x − 1.\n1) Mettre f sous forme canonique.\n2) En déduire le tableau de variations et le maximum de f.",
+  "a": "1) f(x) = −(x² − 4x) − 1 = −[(x − 2)² − 4] − 1 = −(x − 2)² + 3.\n2) f croissante sur ]−∞ ; 2], décroissante sur [2 ; +∞[ ; maximum f(2) = 3."
+ },
+ {
+  "q": "f(x) = 2x² − 12x + 10.\n1) Forme canonique et sommet de la parabole.\n2) Points d’intersection avec l’axe des abscisses.",
+  "a": "1) f(x) = 2(x² − 6x) + 10 = 2(x − 3)² − 18 + 10 = 2(x − 3)² − 8. Sommet S(3 ; −8).\n2) f(x) = 0 ⇔ (x − 3)² = 4 ⇔ x = 1 ou x = 5 : points (1 ; 0) et (5 ; 0)."
+ },
+ {
+  "q": "f(x) = |x − 1| + |x + 1|. Exprimer f(x) sans valeur absolue sur chaque intervalle et décrire sa courbe.",
+  "a": "x ≤ −1 : f(x) = −(x − 1) − (x + 1) = −2x.\n−1 ≤ x ≤ 1 : f(x) = −(x − 1) + (x + 1) = 2.\nx ≥ 1 : f(x) = 2x.\nLa courbe est une ligne brisée : demi-droite de pente −2, segment horizontal y = 2 sur [−1 ; 1], demi-droite de pente 2 ; f est paire."
+ },
+ {
+  "q": "Résoudre graphiquement puis algébriquement x² > 2x + 3 (comparer la parabole y = x² et la droite y = 2x + 3).",
+  "a": "x² − 2x − 3 > 0 ⇔ (x + 1)(x − 3) > 0 ⇔ x < −1 ou x > 3. La parabole est au-dessus de la droite à l’extérieur des points d’intersection (−1 ; 1) et (3 ; 9). S = ]−∞ ; −1[ ∪ ]3 ; +∞[."
+ }
+])
+_add('Chapitre 9 : Produit scalaire', [
+ {
+  "q": "ABC est un triangle avec AB = 4, AC = 6, BC = 5. Calculer AB⃗ · AC⃗ et cos Â.",
+  "a": "AB⃗ · AC⃗ = (AB² + AC² − BC²)/2 = (16 + 36 − 25)/2 = 27/2. cos Â = (27/2)/(4 × 6) = 27/48 = 9/16."
+ },
+ {
+  "q": "Dans un repère orthonormé, u⃗(2 ; 1) et v⃗(−1 ; 3). Calculer u⃗ · v⃗. Les vecteurs sont-ils orthogonaux ? Trouver a tel que w⃗(a ; 4) soit orthogonal à u⃗.",
+  "a": "u⃗ · v⃗ = −2 + 3 = 1 ≠ 0 : non orthogonaux.\nu⃗ · w⃗ = 2a + 4 = 0 ⇔ a = −2."
+ },
+ {
+  "q": "Calculer la distance du point A(2 ; −1) à la droite D : 4x − 3y + 4 = 0.",
+  "a": "d = |4 × 2 − 3 × (−1) + 4|/√(16 + 9) = 15/5 = 3."
+ },
+ {
+  "q": "C est le cercle de centre Ω(1 ; 2) et de rayon 5.\n1) Écrire une équation de C.\n2) Vérifier que A(4 ; 6) ∈ C et donner une équation de la tangente à C en A.",
+  "a": "1) (x − 1)² + (y − 2)² = 25 ⇔ x² + y² − 2x − 4y − 20 = 0.\n2) 9 + 16 = 25 ✓. La tangente est perpendiculaire à ΩA⃗(3 ; 4) en A : 3(x − 4) + 4(y − 6) = 0 ⇔ 3x + 4y − 36 = 0."
+ }
+])
+_add('Chapitre 10 : Transformations géométriques', [
+ {
+  "q": "t est la translation de vecteur u⃗(3 ; −2).\n1) Image de A(1 ; 4).\n2) Équation de l’image de la droite D : 2x − y + 1 = 0.",
+  "a": "1) A′(4 ; 2).\n2) M′(x ; y) ∈ D′ ⇔ M(x − 3 ; y + 2) ∈ D ⇔ 2(x − 3) − (y + 2) + 1 = 0 ⇔ 2x − y − 7 = 0 (droite parallèle à D)."
+ },
+ {
+  "q": "h est l’homothétie de centre Ω(1 ; 1) et de rapport 3. Déterminer l’image A′ de A(2 ; 3), puis l’image du segment [ΩA] et sa longueur.",
+  "a": "ΩA′⃗ = 3ΩA⃗ = 3(1 ; 2) = (3 ; 6) : A′(4 ; 7). L’image de [ΩA] est [ΩA′], de longueur 3ΩA = 3√5."
+ },
+ {
+  "q": "s est la symétrie de centre I(2 ; −1). Déterminer l’image de A(5 ; 1) et l’image de la droite (IA).",
+  "a": "I est le milieu de [AA′] : A′(2 × 2 − 5 ; 2 × (−1) − 1) = (−1 ; −3). La droite (IA) passe par le centre : elle est globalement invariante."
+ },
+ {
+  "q": "Quelle est la nature de la composée de deux symétries centrales de centres A et B ? Application : A(0 ; 0), B(2 ; 1), image de M(1 ; 3) par s_B ∘ s_A.",
+  "a": "s_B ∘ s_A est la translation de vecteur 2AB⃗.\nApplication : 2AB⃗ = (4 ; 2) : l’image de M est (5 ; 5). (Vérification : s_A(M) = (−1 ; −3), puis s_B(−1 ; −3) = (5 ; 5).)"
+ }
+])
+_add('Chapitre 11 : Arithmétique dans ℕ', [
+ {
+  "q": "1) Donner la liste des diviseurs de 72 et leur nombre.\n2) Vérifier ce nombre avec la décomposition 72 = 2³ × 3².",
+  "a": "1) 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 : 12 diviseurs.\n2) (3 + 1)(2 + 1) = 12 ✓."
+ },
+ {
+  "q": "Un nombre n compris entre 100 et 200 donne un reste 3 dans la division par 4, par 5 et par 6. Déterminer n.",
+  "a": "n − 3 est divisible par 4, 5 et 6, donc par PPCM(4 ; 5 ; 6) = 60 : n = 60k + 3. Entre 100 et 200 : n = 123 ou n = 183."
+ },
+ {
+  "q": "1) Effectuer la division euclidienne de 2026 par 17.\n2) 221 est-il premier ? Et 227 ?",
+  "a": "1) 2026 = 17 × 119 + 3 (17 × 119 = 2023).\n2) 221 = 13 × 17 : non premier. 227 : non divisible par 2, 3, 5, 7, 11, 13 (et 17² = 289 > 227) : 227 est premier."
+ },
+ {
+  "q": "Montrer que pour tout entier naturel n, n³ − n est divisible par 6.",
+  "a": "n³ − n = (n − 1)n(n + 1) : produit de trois entiers consécutifs. Parmi eux il y a un multiple de 2 et un multiple de 3 ; 2 et 3 étant premiers entre eux, le produit est divisible par 6."
+ }
+])
+_add('Chapitre 12 : Géométrie dans l’espace', [
+ {
+  "q": "A(1 ; 2 ; −1) et B(3 ; 0 ; 1). Calculer les coordonnées du milieu I de [AB] et la longueur AB.",
+  "a": "I(2 ; 1 ; 0). AB⃗(2 ; −2 ; 2) : AB = √(4 + 4 + 4) = 2√3."
+ },
+ {
+  "q": "Déterminer l’intersection de la droite D : x = 1 + t, y = 2 − t, z = 3t et du plan P : 2x − y + 3z − 12 = 0.",
+  "a": "On remplace : 2(1 + t) − (2 − t) + 3 × 3t − 12 = 0 ⇔ 12t − 12 = 0 ⇔ t = 1. La droite coupe le plan au point I(2 ; 1 ; 3) (vérification : 4 − 1 + 9 − 12 = 0)."
+ },
+ {
+  "q": "Une sphère a un rayon de 3 cm. Calculer son aire et son volume. Que remarque-t-on ?",
+  "a": "Aire : 4πR² = 36π cm² ; volume : (4/3)πR³ = 36π cm³. Les deux nombres sont égaux (pour R = 3 uniquement, avec ces unités)."
+ },
+ {
+  "q": "ABCDEFGH est un cube. Les droites (AB) et (GH) sont-elles parallèles ? Les droites (AB) et (CG) sont-elles coplanaires ? Justifier.",
+  "a": "GH⃗ = −AB⃗ (car HG⃗ = DC⃗ = AB⃗) : (AB) et (GH) sont parallèles.\n(CG) est perpendiculaire au plan (ABCD) en C et C ∉ (AB) : (AB) et (CG) ne sont ni parallèles ni sécantes ; elles ne sont pas coplanaires."
+ }
+])
+_add('Chapitre 13 : Applications', [
+ {
+  "q": "f : ℝ → ℝ, f(x) = 3x − 2.\n1) Montrer que f est bijective.\n2) Déterminer sa bijection réciproque.",
+  "a": "1) Pour tout y réel, l’équation 3x − 2 = y a une unique solution x = (y + 2)/3 : f est bijective.\n2) f⁻¹ : ℝ → ℝ, f⁻¹(y) = (y + 2)/3."
+ },
+ {
+  "q": "g : ℝ → ℝ, g(x) = x². g est-elle injective ? surjective ? Et g : [0 ; +∞[ → [0 ; +∞[ ?",
+  "a": "g(−1) = g(1) : non injective ; −1 n’a pas d’antécédent : non surjective.\nSur [0 ; +∞[ → [0 ; +∞[ : y ≥ 0 a un unique antécédent √y : g est bijective."
+ },
+ {
+  "q": "E = {1 ; 2 ; 3} et F = {a ; b}. Combien y a-t-il d’applications de E dans F ? Combien sont surjectives ? Peut-il en exister une injective ?",
+  "a": "Applications : 2³ = 8. Non surjectives : les 2 applications constantes ; surjectives : 8 − 2 = 6.\nInjective impossible : card E = 3 > card F = 2."
+ },
+ {
+  "q": "f(x) = 2x + 1 et g(x) = (x − 1)/2. Calculer f∘g et g∘f. Conclure.",
+  "a": "(f∘g)(x) = 2 × (x − 1)/2 + 1 = x ; (g∘f)(x) = (2x + 1 − 1)/2 = x. f et g sont des bijections réciproques l’une de l’autre."
+ }
+])
+_add('Chapitre 14 : Dénombrement', [
+ {
+  "q": "Un club de 10 membres élit un président, un trésorier et un secrétaire (trois personnes distinctes).\n1) Combien de bureaux possibles ?\n2) Combien de façons de choisir 3 membres pour un comité (sans fonctions) ?",
+  "a": "1) A₁₀³ = 10 × 9 × 8 = 720.\n2) C₁₀³ = 720/3! = 120."
+ },
+ {
+  "q": "Un code est formé de 3 symboles choisis parmi 4 couleurs (répétitions autorisées). Combien de codes ? Combien ont trois couleurs différentes ?",
+  "a": "3-listes : 4³ = 64. Couleurs différentes : A₄³ = 4 × 3 × 2 = 24."
+ },
+ {
+  "q": "Une urne contient 7 boules rouges et 5 vertes. On tire simultanément 5 boules. Combien de tirages contiennent exactement 3 rouges ?",
+  "a": "C₇³ × C₅² = 35 × 10 = 350."
+ },
+ {
+  "q": "Combien d’anagrammes du mot « BALADE » ? (6 lettres dont deux A)",
+  "a": "Si toutes les lettres étaient distinctes : 6! = 720. Les deux A sont identiques : 720/2! = 360 anagrammes."
+ }
+])
+_add('Chapitre 15 : Statistiques', [
+ {
+  "q": "Notes de 10 élèves : 8 ; 10 ; 10 ; 12 ; 12 ; 12 ; 14 ; 15 ; 15 ; 17.\n1) Calculer la moyenne et la médiane.\n2) Calculer la variance et l’écart type.",
+  "a": "1) Somme 125 : moyenne 12,5. Médiane : moyenne des 5e et 6e valeurs : (12 + 12)/2 = 12.\n2) Moyenne des carrés : (64 + 100 + 100 + 144 × 3 + 196 + 225 × 2 + 289)/10 = 1631/10 = 163,1. V = 163,1 − 156,25 = 6,85 ; σ = √6,85 ≈ 2,62."
+ },
+ {
+  "q": "Nombre d’enfants par famille dans un quartier (20 familles) : 0 (3 familles) ; 1 (7) ; 2 (5) ; 3 (4) ; 4 (1). Calculer la moyenne et le mode.",
+  "a": "Moyenne : (0 + 7 + 10 + 12 + 4)/20 = 33/20 = 1,65 enfant. Mode : 1 (effectif 7)."
+ },
+ {
+  "q": "Une moyenne trimestrielle est calculée avec les coefficients : devoir 1 (coef 2) : 12 ; devoir 2 (coef 3) : 14 ; composition (coef 5) : 9. Calculer la moyenne pondérée.",
+  "a": "(2 × 12 + 3 × 14 + 5 × 9)/10 = (24 + 42 + 45)/10 = 111/10 = 11,1."
+ },
+ {
+  "q": "On multiplie toutes les valeurs d’une série de moyenne 8 et d’écart type 1,5 par 2, puis on ajoute 1. Quelles sont la nouvelle moyenne et le nouvel écart type ?",
+  "a": "Moyenne : 2 × 8 + 1 = 17. Écart type : |2| × 1,5 = 3 (l’ajout de 1 ne change pas la dispersion)."
+ }
+])

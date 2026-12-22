@@ -53,7 +53,17 @@
       "Une force travaille si son point d’application se déplace.",
       "Force constante, déplacement rectiligne AB : W = F × AB × cos α (α : angle entre la force et le déplacement).",
       "Unité : le joule (J)."
-     ]
+     ],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.09,
+       0.55,
+       0.9,
+       0.77
+      ],
+      "caption": "Force constante F⃗ faisant l’angle α avec le déplacement AB⃗"
+     }
     },
     {
      "h": "II. Nature du travail",
@@ -61,7 +71,17 @@
       "0 ≤ α < 90° : W > 0 : travail moteur.",
       "α = 90° : W = 0 : travail nul.",
       "90° < α ≤ 180° : W < 0 : travail résistant."
-     ]
+     ],
+     "fig": {
+      "page": 13,
+      "rect": [
+       0.1,
+       0.095,
+       0.9,
+       0.25
+      ],
+      "caption": "Travail moteur (α < 90°), nul (α = 90°) ou résistant (α > 90°)"
+     }
     },
     {
      "h": "Nature du travail",
@@ -90,7 +110,17 @@
      "lines": [
       "Poids : W(P) = m g (z_A − z_B) : ne dépend que de la différence d’altitude.",
       "Force de frottement opposée au mouvement : W(f) = −f × AB."
-     ]
+     ],
+     "fig": {
+      "page": 13,
+      "rect": [
+       0.64,
+       0.36,
+       0.9,
+       0.53
+      ],
+      "caption": "Travail du poids entre A et B : il ne dépend que de z_A − z_B"
+     }
     },
     {
      "h": "À retenir",
@@ -510,7 +540,17 @@
       "L’énergie ne se crée pas et ne disparaît pas : elle se transforme.",
       "Chaîne d’énergie : réservoir → convertisseur → récepteur ; une partie est perdue sous forme de chaleur.",
       "Rendement = énergie utile / énergie reçue (< 1)."
-     ]
+     ],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.11,
+       0.44,
+       0.88,
+       0.71
+      ],
+      "caption": "Chaînes d’énergie d’une lampe solaire (charge le jour, décharge la nuit)"
+     }
     },
     {
      "h": "À retenir",
@@ -735,7 +775,17 @@
      "h": "III. Isomérie",
      "lines": [
       "Isomères : même formule brute, formules développées différentes (butane et 2-méthylpropane)."
-     ]
+     ],
+     "fig": {
+      "page": 50,
+      "rect": [
+       0.09,
+       0.47,
+       0.9,
+       0.83
+      ],
+      "caption": "Les deux isomères de C₄H₁₀ : butane et isobutane (2-méthylpropane)"
+     }
     },
     {
      "h": "À retenir",
@@ -866,7 +916,17 @@
       "Benzène C₆H₆ : cycle plan de 6 carbones, électrons délocalisés, liaisons égales.",
       "Aromatique : contient un noyau benzénique (toluène…).",
       "Le benzène est toxique (cancérigène : leucémie)."
-     ]
+     ],
+     "fig": {
+      "page": 54,
+      "rect": [
+       0.21,
+       0.16,
+       0.8,
+       0.28
+      ],
+      "caption": "Structure du benzène C₆H₆ et noyau benzénique"
+     }
     },
     {
      "h": "À retenir",
@@ -954,7 +1014,17 @@
      "lines": [
       "Un atome H d’un alcane est remplacé par un autre atome (Cl).",
       "Chloration du méthane (réaction photochimique, à la lumière) : CH₄ + Cl₂ → CH₃Cl + HCl, puis CH₂Cl₂, CHCl₃, CCl₄."
-     ]
+     ],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.09,
+       0.8,
+       0.9,
+       0.94
+      ],
+      "caption": "Chloration du méthane : rien dans l’obscurité, réaction à la lumière"
+     }
     },
     {
      "h": "À retenir",
@@ -1037,7 +1107,17 @@
       "Hydrogénation : CH₂=CH₂ + H₂ → CH₃–CH₃.",
       "Halogénation : CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br (décoloration de l’eau de brome : test des alcènes).",
       "Avec HCl : CH₂=CH₂ + HCl → CH₃–CH₂Cl ; hydratation : + H₂O → éthanol."
-     ]
+     ],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.18,
+       0.27,
+       0.76,
+       0.36
+      ],
+      "caption": "L’éthylène décolore l’eau de brome (réaction d’addition)"
+     }
     },
     {
      "h": "Réactions d’addition",
