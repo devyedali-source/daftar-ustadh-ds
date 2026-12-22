@@ -361,3 +361,71 @@ _B("Unité II : Mendel et les lois de l’hérédité (documents)",
  [("Pourquoi Mendel utilisait-il de grands nombres de graines ?", "pour que les proportions observées soient proches des proportions théoriques."),
   ("Graines jaunes (J) × vertes (v), lignées pures. F1 et F2 ?", "F1 100 % jaunes ; F2 3/4 jaunes, 1/4 vertes."),
   ("Un pois jaune croisé avec un vert donne 100 % jaunes. Génotype du jaune ?", "homozygote J//J.")])
+
+
+def _F(t, h, page, rect, caption):
+    """يضع رسم الكتاب في القسم الذي يشرحه (القسم الذي يبدأ عنوانه بـ h)؛ رسم ثانٍ للقسم نفسه يوضع في قسم «Document» بعده."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    secs = BOARDS[ks[0]]
+    i = [j for j, s in enumerate(secs) if s["h"].startswith(h)][0]
+    f = {"page": page, "rect": list(rect), "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and secs[j]["h"].startswith(("Document", "وثيقة")):
+        j += 1
+    ar = any("؀" <= c <= "ۿ" for c in ks[0])
+    secs.insert(j, {"h": ("وثيقة : " if ar else "Document : ") + caption, "lines": [], "fig": f})
+
+
+def _R(t, old, new):
+    """تصحيح نص في سطور درس (بالرجوع إلى صفحة الكتاب)."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    n = 0
+    for s in BOARDS[ks[0]]:
+        for i, l in enumerate(s.get("lines", [])):
+            if old in l:
+                s["lines"][i] = l.replace(old, new)
+                n += 1
+    assert n, (t, old)
+
+_F("appareils reproducteurs", "II.", 11, (0.107, 0.442, 0.881, 0.676), "Appareil génital de l’homme (coupe et vue de face)")
+_F("appareils reproducteurs", "III.", 12, (0.124, 0.420, 0.864, 0.620), "Appareil génital de la femme (vue de face et de profil)")
+_T = "La spermatogenèse"
+_F(_T, "II.", 13, (0.198, 0.440, 0.802, 0.615), "Testicule et coupe d’un tube séminifère")
+_F(_T, "III.", 15, (0.091, 0.063, 0.630, 0.252), "Étapes de la spermatogenèse : multiplication, accroissement, maturation, différenciation")
+_F(_T, "III.", 15, (0.09, 0.35, 0.84, 0.48), "Le spermatozoïde")
+_F("Fonction endocrine du testicule", "II.", 20, (0.093, 0.126, 0.907, 0.536), "Régulation de la fonction testiculaire par le complexe hypothalamo-hypophysaire")
+_T = "L’ovaire — folliculogenèse"
+_F(_T, "II.", 22, (0.121, 0.240, 0.879, 0.474), "Évolution des follicules dans l’ovaire au cours d’un cycle")
+_F(_T, "III.", 23, (0.091, 0.122, 0.876, 0.364), "Étapes de l’ovogenèse, de la vie fœtale à la ménopause")
+_T = "Hormones ovariennes et cycles"
+_F(_T, "I.", 28, (0.111, 0.733, 0.750, 0.925), "Le cycle ovarien")
+_F(_T, "II.", 32, (0.130, 0.459, 0.870, 0.658), "Taux sanguins des hormones ovariennes au cours du cycle")
+_F(_T, "III.", 30, (0.091, 0.124, 0.443, 0.296), "Le cycle utérin")
+_F(_T, "III.", 31, (0.091, 0.127, 0.534, 0.265), "Variations de la glaire cervicale")
+_F(_T, "III.", 31, (0.115, 0.767, 0.886, 0.868), "Courbe de température au cours du cycle")
+_T = "Régulation hormonale chez la femme"
+_F(_T, "I.", 36, (0.450, 0.312, 0.885, 0.515), "Le complexe hypothalamo-hypophysaire")
+_F(_T, "II.", 32, (0.126, 0.688, 0.832, 0.903), "Variations des taux sanguins des gonadostimulines au cours du cycle")
+_F(_T, "III.", 27, (0.091, 0.345, 0.893, 0.916), "Relations entre hypothalamus, hypophyse, ovaire et utérus au cours du cycle")
+_T = "Fécondation, nidation"
+_F(_T, "I.", 38, (0.165, 0.490, 0.835, 0.794), "Étapes de la fécondation")
+_F(_T, "II.", 40, (0.244, 0.139, 0.756, 0.491), "De l’ovulation à la nidation : segmentation, morula, blastocyste")
+_F(_T, "II.", 40, (0.098, 0.522, 0.902, 0.893), "Développement de l’embryon et du fœtus humain")
+_F(_T, "III.", 42, (0.503, 0.587, 0.891, 0.845), "Le placenta : échanges entre sang maternel et sang fœtal")
+_F(_T, "III.", 42, (0.106, 0.589, 0.493, 0.853), "Taux des hormones pendant la grossesse")
+_F("Accouchement, lactation", "II.", 43, (0.102, 0.693, 0.898, 0.924), "Glande mammaire")
+_F("Accouchement, lactation", "III.", 44, (0.09, 0.67, 0.35, 0.82), "Échographie d’un fœtus")
+_F("Maîtrise de la procréation", "I.", 46, (0.138, 0.161, 0.862, 0.509), "Quelques méthodes contraceptives")
+_T = "Notions de base de génétique"
+_F(_T, "I.", 70, (0.092, 0.538, 0.770, 0.854), "Chromosomes homologues, locus et allèles ; du chromosome à l’ADN")
+_F(_T, "II.", 71, (0.093, 0.065, 0.875, 0.280), "Caryotypes de la femme et de l’homme ; caryotypes d’un ovule et d’un spermatozoïde")
+_F(_T, "II.", 72, (0.265, 0.331, 0.735, 0.536), "Chromosome simple et chromosome double")
+_F("Monohybridisme avec dominance", "II.", 74, (0.277, 0.449, 0.723, 0.852), "Protocole expérimental de Mendel : pois lisses × pois ridés")
+_T = "Codominance"
+_F(_T, "I.", 77, (0.092, 0.351, 0.381, 0.560), "Cas de codominance chez les bovins : RR × BB → F1 RB")
+_F(_T, "II.", 78, (0.123, 0.214, 0.877, 0.512), "Échiquier du croisement de mufliers rouges × blancs : F1 et F2")
