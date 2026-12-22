@@ -297,3 +297,22 @@ _fig('Chapitre 4 : Droites dans un repère', 'I. Équations', 76, [0.16, 0.23, 0
 _fig('Chapitre 5 : Proportionnalité et pourcentages', 'I. Proportionnalité', 85, [0.07, 0.195, 0.93, 0.44], 'Situation de proportionnalité : droite passant par l’origine')
 _fig('Chapitre 6 : Statistiques — mode, moyenne, médiane, dispersion, diagrammes', 'III. Diagrammes', 101, [0.15, 0.51, 0.61, 0.735], 'Diagramme à bandes')
 _fig('Chapitre 6 : Statistiques — mode, moyenne, médiane, dispersion, diagrammes', 'III. Diagrammes', 102, [0.3, 0.5, 0.67, 0.725], 'Diagramme circulaire')
+
+
+# ── أسطر ناقصة مقارنة بخلاصة الكتاب (مراجعة مختص الرياضيات) ──
+def _addl(t, h, lines):
+    s = next(s for s in BOARDS[t] if s["h"].startswith(h) and s.get("lines"))
+    s["lines"] = s["lines"] + lines
+
+
+_addl("Chapitre 1 : Priorités de calcul et fractions", "III. Fractions", ["L’inverse de a/b (a, b ≠ 0) est b/a."])
+_addl("Chapitre 1 : Puissances", "I. Définition", ["0⁰ n’a pas de sens.", "Pièges : −2⁶ ≠ (−2)⁶ (−64 et 64) ; 5 + 3² ≠ (5 + 3)² (14 et 64)."])
+_addl("Chapitre 1 : Racines carrées", "II. Règles", ["Équation x² = a : si a < 0, pas de solution ; si a = 0, une solution 0 ; si a > 0, deux solutions √a et −√a."])
+_addl("Chapitre 1 : Ordre, valeur absolue et intervalles", "I. Ordre", ["On peut ajouter membre à membre deux inégalités de même sens ; pour des réels positifs, on peut aussi les multiplier membre à membre."])
+_addl("Chapitre 1 : Ordre, valeur absolue et intervalles", "III. Valeur absolue", ["|x| est le plus grand des nombres x et −x ; |ab| = |a| × |b| ; |a + b| ≤ |a| + |b|.", "|a| = m ⇔ a = m ou a = −m (m ≥ 0) ; x ∈ [a ; b] ⇔ |x − (a + b)/2| ≤ (b − a)/2."])
+_addl("Chapitre 1 : Calcul littéral — identités remarquables", "II. Identités", ["Attention : (a + b)² ≠ a² + b²."])
+_addl("Chapitre 2 : Systèmes de deux équations à deux inconnues", "II. Nombre", ["Δx = cb′ − c′b ; Δy = ac′ − a′c. Si Δ = 0 : pas de solution si Δx ≠ 0 ou Δy ≠ 0 ; une infinité si Δx = Δy = 0."])
+_addl("Chapitre 3 : Fonctions numériques — généralités", "II. Parité", ["f est périodique de période T si f(x + T) = f(x) pour tout x de Df.", "Centre de symétrie (a ; b) : f(2a − x) + f(x) = 2b."])
+_addl("Chapitre 4 : Droites dans un repère", "I. Équations", ["Droite parallèle à (Ox) : y = p ; parallèle à (Oy) : x = k."])
+_addl("Chapitre 5 : Proportionnalité et pourcentages", "I. Proportionnalité", ["La fonction linéaire vérifie f(x + x′) = f(x) + f(x′) et f(kx) = kf(x)."])
+_addl("Chapitre 6 : Statistiques — mode, moyenne, médiane, dispersion, diagrammes", "I. Paramètres", ["Médiane : si N est impair, la valeur centrale ; si N est pair, la demi-somme des deux valeurs centrales ; pour des classes, on la lit sur le polygone des effectifs cumulés.", "Classe modale : classe de plus grand effectif."])

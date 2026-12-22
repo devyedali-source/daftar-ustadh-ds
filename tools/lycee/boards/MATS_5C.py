@@ -553,3 +553,35 @@ _fig('Chapitre 7 : Angles orientés — Trigonométrie', 'III. Cosinus', 73, [0.
 _fig('Chapitre 7 : Angles orientés — Trigonométrie', 'III. Cosinus', 73, [0.645, 0.33, 0.885, 0.535], 'Angles associés')
 _fig('Chapitre 14 : Dénombrement', 'I. Cardinal', 155, [0.646, 0.773, 0.905, 0.898], 'Diagramme de Venn')
 _fig('Chapitre 14 : Dénombrement', 'III. Combinaisons', 162, [0.08, 0.075, 0.7, 0.155], 'Type de tirage et nombre de tirages')
+
+# تثبيت «Interprétation graphique» بعد قسم الأنظمة (مكانه في الكتاب ص 50)
+_t = 'Chapitre 5 : Équations et systèmes'
+_i = next(k for k, s in enumerate(BOARDS[_t]) if s["h"].startswith('III. Systèmes'))
+BOARDS[_t].insert(_i + 1, {"h": "Interprétation graphique", "lines": [
+    "Chaque équation est celle d’une droite : droites sécantes → solution unique (le point commun) ; strictement parallèles → aucune solution ; confondues → infinité de solutions."],
+    "fig": {"page": 50, "rect": [0.095, 0.6, 0.872, 0.86], "caption": "Solutions d’un système et position de deux droites"}})
+
+
+# ── أقسام وأسطر ناقصة مقارنة بالكتاب (مراجعة مختص الرياضيات) ──
+def _after(t, h, sec):
+    """يوضع القسم بعد القسم h وبعد رسومه، أي قبل «À retenir»."""
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    j = next(k for k, s in enumerate(secs) if k > i and s["h"].startswith("À retenir"))
+    secs.insert(j, sec)
+
+
+def _addl2(t, h, lines):
+    s = next(s for s in BOARDS[t] if s["h"].startswith(h) and s.get("lines"))
+    s["lines"] = s["lines"] + lines
+
+
+_after('Chapitre 7 : Angles orientés — Trigonométrie', "III. Cosinus", {"h": "Équations trigonométriques", "lines": [
+    "sin x = a : si a < −1 ou a > 1, pas de solution ; si −1 ≤ a ≤ 1, on cherche α tel que sin α = a et sin x = sin α ⇔ x = α + 2kπ ou x = π − α + 2kπ (k ∈ ℤ).",
+    "cos x = a : si −1 ≤ a ≤ 1, on cherche α tel que cos α = a et cos x = cos α ⇔ x = α + 2kπ ou x = −α + 2kπ (k ∈ ℤ).",
+    "tan x = tan α ⇔ x = α + kπ (k ∈ ℤ).",
+    "Exemple : √3 sin x = 3/2 ⇔ sin x = √3/2 = sin(π/3) ⇔ x = π/3 + 2kπ ou x = 2π/3 + 2kπ ; sin x = π/3 n’a pas de solution car π/3 > 1."]})
+_addl2('Chapitre 7 : Angles orientés — Trigonométrie', "I. Radian", ["Grades : z (gr) = 10x/9 si x est en degrés (π rad = 180° = 200 gr)."])
+_addl2("Chapitre 3 : Calcul vectoriel", "II. Colinéarité", ["‖ku→‖ = |k| ‖u→‖ ; ‖u→ + v→‖ ≤ ‖u→‖ + ‖v→‖.", "Thalès : si OA′→ = x OA→ et OB′→ = x OB→, alors (AB) // (A′B′) (et réciproquement)."])
+_addl2("Chapitre 9 : Produit scalaire", "III. Applications", ["Pour I milieu de [AB] : MA² − MB² = 2MI→ · BA→ ; MA→ · MB→ = MI² − AB²/4."])
+_addl2("Chapitre 15 : Statistiques", "II. Paramètres", ["Avec les fréquences : x̄ = f₁x₁ + f₂x₂ + … + fₚxₚ."])

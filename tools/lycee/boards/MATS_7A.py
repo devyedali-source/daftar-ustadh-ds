@@ -19,7 +19,8 @@ B("Chapitre 1 : Équations du second degré",
    "Deux nombres de somme S et de produit P sont solutions de X² − SX + P = 0."]),
   ("III. Racines évidentes", [
    "a + b + c = 0 ⇒ racines 1 et c/a.",
-   "a − b + c = 0 ⇒ racines −1 et −c/a."])],
+   "a − b + c = 0 ⇒ racines −1 et −c/a.",
+   "Si b = 0 ou c = 0 : on factorise directement (ex. 2x² − 8 = 2(x − 2)(x + 2) ; x² − 5x = x(x − 5))."])],
  ["Δ = b² − 4ac ; x = (−b ± √Δ)/2a.",
   "S = −b/a ; P = c/a.",
   "a + b + c = 0 ⇒ 1 et c/a."],
@@ -84,7 +85,8 @@ B("Chapitre 3 : Fonction logarithme népérien",
    "ln 1 = 0 ; ln e = 1 (e ≈ 2,718).",
    "ln est strictement croissante : ln x < ln y ⇔ x < y ; ln x > 0 ⇔ x > 1."]),
   ("II. Propriétés algébriques", [
-   "ln(xy) = ln x + ln y ; ln(x/y) = ln x − ln y ; ln(1/x) = −ln x ; ln(xʳ) = r ln x."]),
+   "ln(xy) = ln x + ln y ; ln(x/y) = ln x − ln y ; ln(1/x) = −ln x ; ln(xʳ) = r ln x ; ln √x = ½ ln x.",
+   "ln x = y ⇔ x = eʸ ; ln x = ln y ⇔ x = y (x, y > 0)."]),
   ("III. Limites et dérivée", [
    "lim (x→0⁺) ln x = −∞ ; lim (x→+∞) ln x = +∞.",
    "lim ln x / x = 0 en +∞ ; lim x ln x = 0 en 0⁺.",
@@ -103,11 +105,11 @@ B("Chapitre 4 : Fonction exponentielle",
    "e⁰ = 1 ; e¹ = e ; eˣ > 0 pour tout x."]),
   ("II. Propriétés", [
    "e^(x + y) = eˣ × eʸ ; e^(x − y) = eˣ/eʸ ; e⁻ˣ = 1/eˣ ; (eˣ)ⁿ = e^(nx).",
-   "ln(eˣ) = x ; e^(ln x) = x (x > 0).",
+   "ln(eˣ) = x ; e^(ln x) = x (x > 0) ; eˣ = eʸ ⇔ x = y ; eˣ < eʸ ⇔ x < y.",
    "eˣ = a ⇔ x = ln a (a > 0)."]),
   ("III. Étude", [
    "(eˣ)’ = eˣ ; (eᵘ)’ = u’eᵘ : strictement croissante.",
-   "lim (x→−∞) eˣ = 0 ; lim (x→+∞) eˣ = +∞ ; eˣ/x → +∞ en +∞."])],
+   "lim (x→−∞) eˣ = 0 (asymptote horizontale y = 0) ; lim (x→+∞) eˣ = +∞ ; eˣ/x → +∞ en +∞ (branche parabolique de direction (Oy))."])],
  ["e^(x + y) = eˣeʸ ; eˣ > 0.",
   "eˣ = a ⇔ x = ln a.",
   "(eᵘ)’ = u’eᵘ."],
@@ -134,10 +136,11 @@ B("Chapitre 5 : Suites numériques — définition, monotonie, bornes",
 B("Chapitre 5 : Suites arithmétiques et géométriques",
  "Un ouvrier gagne 25 000 MRU la 1ʳᵉ année. On lui propose +1 000 MRU par an ou +4 % par an. Quelle offre est meilleure sur 10 ans ?",
  [("I. Suite arithmétique", [
-   "Uₙ₊₁ = Uₙ + r ; Uₙ = U₀ + nr.",
+   "Uₙ₊₁ = Uₙ + r ; Uₙ = U₀ + nr = Uₚ + (n − p)r ; r = (Uₙ − Uₚ)/(n − p).",
+   "Trois termes consécutifs : 2Uₙ = Uₙ₋₁ + Uₙ₊₁.",
    "Somme : S = (nombre de termes) × (premier + dernier)/2."]),
   ("II. Suite géométrique", [
-   "Uₙ₊₁ = qUₙ ; Uₙ = U₀qⁿ.",
+   "Uₙ₊₁ = qUₙ ; Uₙ = U₀qⁿ = Uₚqⁿ⁻ᵖ.",
    "Somme : U₀ + … + Uₙ = U₀(1 − qⁿ⁺¹)/(1 − q) (q ≠ 1).",
    "Augmentation de t % : q = 1 + t/100 ; baisse : q = 1 − t/100.",
    "Limite : |q| < 1 ⇒ qⁿ → 0 ; q > 1 ⇒ qⁿ → +∞."])],
@@ -150,10 +153,12 @@ B("Chapitre 5 : Suites arithmétiques et géométriques",
 B("Chapitre 6 : Dénombrement",
  "Combien de plaques d’immatriculation peut-on former avec 2 lettres puis 3 chiffres ?",
  [("I. Principe multiplicatif", [
+   "Cardinal d’un ensemble fini : nombre de ses éléments ; card(∅) = 0.",
+   "card(A ∪ B) = card A + card B − card(A ∩ B).",
    "card(A × B) = card A × card B ; arbre de choix."]),
   ("II. Listes, arrangements, permutations", [
    "p-listes (ordre, répétition) : nᵖ.",
-   "Arrangements (ordre, sans répétition) : Aₙᵖ = n!/(n − p)!.",
+   "Arrangements (ordre, sans répétition) : Aₙᵖ = n(n − 1)…(n − p + 1) = n!/(n − p)!.",
    "Permutations : n! (0! = 1)."]),
   ("III. Combinaisons", [
    "Sans ordre, sans répétition : Cₙᵖ = Aₙᵖ/p! = n!/(p!(n − p)!).",
@@ -171,8 +176,8 @@ B("Chapitre 6 : Probabilités",
    "A ∩ B, A ∪ B, Ā ; incompatibles : A ∩ B = ∅."]),
   ("II. Calcul", [
    "Équiprobabilité : p(A) = card A / card Ω.",
-   "p(Ā) = 1 − p(A).",
-   "p(A ∪ B) = p(A) + p(B) − p(A ∩ B)."])],
+   "0 ≤ p(A) ≤ 1 ; p(Ā) = 1 − p(A).",
+   "p(A ∪ B) = p(A) + p(B) − p(A ∩ B) ; si A et B sont incompatibles : p(A ∪ B) = p(A) + p(B)."])],
  ["p(A) = card A / card Ω.",
   "p(Ā) = 1 − p(A)."],
  [("Résoudre la situation de départ.", "C₄² / C₃₂² = 6/496 = 3/248."),
@@ -212,3 +217,10 @@ _fig('Chapitre 6 : Dénombrement', 'I. Principe', 82, [0.586, 0.527, 0.932, 0.70
 _fig('Chapitre 6 : Dénombrement', 'II. Listes', 83, [0.093, 0.373, 0.754, 0.588], 'Arbre des permutations de A, B, C')
 _fig('Chapitre 6 : Probabilités', 'II. Calcul', 89, [0.1, 0.065, 0.431, 0.227], 'Arbre pondéré : tirage d’une boule (V, R, J)')
 _fig('Chapitre 6 : Probabilités', 'II. Calcul', 89, [0.099, 0.515, 0.471, 0.693], 'Arbre des issues : trois lancers d’une pièce')
+
+# جدول التطعيم (جدول بمدخلين) مكانه مع الرئيسي في الكتاب، لا بعد التوفيقات
+_t = 'Chapitre 6 : Dénombrement'
+_i = next(k for k, s in enumerate(BOARDS[_t]) if s["h"].startswith('I. Principe'))
+BOARDS[_t].insert(_i + 1, {"h": "Tableau à double entrée (vaccination)", "lines": [
+    "Dans un tableau à double entrée, chaque case donne le cardinal d’une intersection et les marges donnent les totaux : ici 150 personnes sont malades et vaccinées, sur 700 vaccinées et 250 malades."],
+    "table": [["", "Vacciné", "Non vacciné", "Total"], ["Malade", "150", "100", "250"], ["Non malade", "550", "200", "750"], ["Total", "700", "300", "1 000"]]})

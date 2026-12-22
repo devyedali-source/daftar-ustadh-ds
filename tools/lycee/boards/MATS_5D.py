@@ -329,3 +329,59 @@ _fig('Chapitre 10 : Applications', 'III. Composition', 88, [0.513, 0.458, 0.933,
 _fig('Chapitre 11 : Dénombrement', 'I. Cardinal', 89, [0.542, 0.583, 0.882, 0.743], 'Diagramme de Venn')
 _fig('Chapitre 12 : Statistiques', 'I. Vocabulaire', 98, [0.65, 0.751, 0.94, 0.948], 'Histogramme et polygone des effectifs')
 _fig('Chapitre 12 : Statistiques', 'II. Paramètres de position', 96, [0.065, 0.649, 0.624, 0.819], 'Médiane : effectif total impair ou pair')
+
+
+# ── أقسام من دروس الكتاب كانت ناقصة (مطابقة لصفحات كتاب 5D: ص 9-11، 19، 21-22، 31-32، 40، 44، 54، 64، 70-72، 80) ──
+_ADDED = {}
+
+
+def _sec(t, after, sec):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"] == after)
+    j = i + 1
+    while j < len(secs) and (id(secs[j]) in _EXTRA or id(secs[j]) in _ADDED.get(t, set())):
+        j += 1
+    secs.insert(j, sec)
+    _ADDED.setdefault(t, set()).add(id(sec))
+
+
+_sec('Chapitre 1 : Calcul dans ℝ', 'I. Ensembles de nombres', {"h": "I. Les ensembles de nombres", "lines": ["ℕ = {0 ; 1 ; 2 ; …} : entiers naturels ; ℤ = {… ; −2 ; −1 ; 0 ; 1 ; 2 ; …} : entiers relatifs.", "𝔻 = {a × 10ⁿ ; a ∈ ℤ et n ∈ ℤ} : décimaux ; ℚ = {a/p ; a ∈ ℤ et p ∈ ℤ*} : rationnels.", "Les réels qui n’appartiennent pas à ℚ sont irrationnels : leur développement décimal est illimité et non périodique (√2 ; π).", "ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ ; ℝ = ℝ₊ ∪ ℝ₋ et ℝ₊ ∩ ℝ₋ = {0} ; ℝ* = ℝ ∖ {0}.", "ℝ est l’ensemble des abscisses des points d’une droite graduée."]})
+_sec('Chapitre 1 : Calcul dans ℝ', 'III. Intervalles et ordre', {"h": "III. Intervalles et encadrements", "lines": ["Un intervalle est un sous-ensemble de ℝ défini par des inégalités : a ≤ x ≤ b ⇔ x ∈ [a ; b] ; a < x ≤ b ⇔ x ∈ ]a ; b] ; x ≥ a ⇔ x ∈ [a ; +∞[ ; x < a ⇔ x ∈ ]−∞ ; a[.", "Centre et rayon : |x − a| ≤ r ⇔ a − r ≤ x ≤ a + r ⇔ x ∈ [a − r ; a + r].", "a ≤ x ≤ b ⇔ |x − (a + b)/2| ≤ (b − a)/2 : centre (a + b)/2, rayon (b − a)/2.", "Distance : d(a ; b) = AB = |a − b| ; d(x ; 0) = |x| = OM."]})
+_sec('Chapitre 2 : Polynômes', 'II. Racines et factorisation', {"h": "V. Racine d’un polynôme — Factorisation", "lines": ["α est une racine (un zéro) de P si P(α) = 0.", "Si α est une racine de P de degré n ≥ 1, alors P(x) = (x − α) × R(x) avec R de degré n − 1.", "Si α₁ ; α₂ ; … ; αₙ sont n racines de P(x) = aₙxⁿ + … + a₀, alors P(x) = aₙ(x − α₁)(x − α₂)…(x − αₙ).", "Pour trouver R : division euclidienne, identification des coefficients ou méthode de Hörner."]})
+_sec('Chapitre 3 : Calcul vectoriel', 'I. Vecteurs', {"h": "Somme de vecteurs — Relation de Chasles", "lines": ["Pour tous points A, B, C du plan : AB→ + BC→ = AC→.", "Pour tout point O : AC→ = OC→ − OA→."]})
+_sec('Chapitre 3 : Calcul vectoriel', 'I. Vecteurs', {"h": "Parallélogramme", "lines": ["ABCD est un parallélogramme de centre O ⇔ AB→ = DC→ et AD→ = BC→.", "⇔ AC→ = AB→ + AD→ ⇔ AO→ = OC→ et DO→ = OB→."]})
+_sec('Chapitre 3 : Calcul vectoriel', 'II. Colinéarité', {"h": "Milieu et centre de gravité", "lines": ["I milieu de [AB] : AI→ = IB→ = ½AB→ ; IA→ + IB→ = 0→ ; pour tout M, MA→ + MB→ = 2MI→.", "Dans un triangle ABC, si I et J sont les milieux de [AB] et [AC] : IJ→ = ½BC→.", "G centre de gravité de ABC, A′ milieu de [BC] : GA→ + GB→ + GC→ = 0→ ; GA→ = −2GA′→ ; AG→ = (2/3)AA′→.", "Pour tout point M : MA→ + MB→ + MC→ = 3MG→."]})
+_sec('Chapitre 4 : Géométrie analytique', 'II. Équations de droites', {"h": "Représentation paramétrique — Vecteur normal", "lines": ["(D) passant par A(x₀ ; y₀) de vecteur directeur u→(a ; b) : x = x₀ + at ; y = y₀ + bt (t ∈ ℝ).", "Un vecteur normal à (D) est un vecteur non nul orthogonal à sa direction ; (D) : ax + by + c = 0 a pour vecteur normal n→(a ; b).", "(D) // (D′) ⇔ n→ et n′→ colinéaires ; (D) ⊥ (D′) ⇔ n→ et n′→ orthogonaux."]})
+_sec('Chapitre 4 : Géométrie analytique', 'III. Positions relatives', {"h": "V. Le cercle", "lines": ["Le cercle 𝒞 de centre Ω(x₀ ; y₀) et de rayon R a pour équation (x − x₀)² + (y − y₀)² = R².", "x² + y² = R² : cercle de centre O et de rayon R.", "Exemple : x² + y² − 2x − 3 = 0 ⇔ (x − 1)² + y² = 2² : cercle de centre Ω(1 ; 0) et de rayon 2."]})
+_sec('Chapitre 5 : Équations et systèmes', 'III. Systèmes de deux équations', {"h": "Interprétation graphique", "lines": ["Chaque équation est celle d’une droite : droites sécantes → solution unique (le point commun) ; strictement parallèles → aucune solution ; confondues → infinité de solutions."], "fig": {"page": 40, "rect": [0.18, 0.505, 0.81, 0.855], "caption": "Solutions d’un système et position de deux droites"}})
+_sec('Chapitre 5 (suite) : Inéquations', 'II. Inéquations du second degré', {"h": "II. Inéquations du second degré : signe de ax² + bx + c", "lines": ["Δ > 0 : signe de a à l’extérieur de [x₁ ; x₂], signe de −a entre x₁ et x₂.", "Δ = 0 : signe de a, nul en x₀ = −b/2a.", "Δ < 0 : toujours du signe de a.", "On résout d’abord l’équation associée, puis on lit le tableau de signes."]})
+_sec('Chapitre 5 (suite) : Inéquations', 'III. Inéquations à deux inconnues', {"h": "IV. Inéquations à deux inconnues", "lines": ["La droite ax + by + c = 0 partage le plan en deux demi-plans ; l’un est l’ensemble des solutions de ax + by + c ≤ 0.", "On teste un point : 5x − 3y + 15 ≤ 0 ; avec O(0 ; 0) : 15 ≤ 0 est faux, donc la solution est le demi-plan fermé de frontière (AB) ne contenant pas O.", "Un système d’inéquations a pour solution l’intersection des demi-plans."]})
+_sec('Chapitre 7 : Angles orientés — Trigonométrie', 'I. Radian et cercle trigonométrique', {"h": "Angles orientés", "lines": ["À tout réel x correspond un seul point M de (Γ) : x est une mesure en radian de l’angle (OA→ ; OM→).", "Les mesures de cet angle sont les réels x + 2kπ (k ∈ ℤ) : (OA→ ; OB→) = x [2π].", "Mesure principale : l’unique mesure α telle que −π < α ≤ π.", "Relation de Chasles : (u→ ; v→) + (v→ ; w→) = (u→ ; w→) [2π].", "Exemple : −31π/5 = −6π − π/5 : mesure principale −π/5."]})
+_sec('Chapitre 8 : Généralités sur les fonctions', 'III. Parité et symétries', {"h": "III. Éléments de symétrie", "lines": ["Cf est symétrique par rapport au point A(a ; b) ⇔ pour tout x ∈ Df : 2a − x ∈ Df et f(2a − x) + f(x) = 2b.", "Cf est symétrique par rapport à la droite Δ : x = a ⇔ pour tout x ∈ Df : 2a − x ∈ Df et f(2a − x) = f(x).", "f est paire ⇔ pour tout x ∈ Df : −x ∈ Df et f(−x) = f(x) : Cf est symétrique par rapport à (Oy).", "f est impaire ⇔ pour tout x ∈ Df : −x ∈ Df et f(−x) = −f(x) : Cf est symétrique par rapport à O."]})
+_sec('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', {"h": "Fonction carré : f(x) = x²", "lines": ["Df = ℝ ; f est paire : on l’étudie sur [0 ; +∞[.", "Pour 0 ≤ x₁ < x₂ : x₂² − x₁² = (x₂ − x₁)(x₂ + x₁) > 0 : f est croissante sur [0 ; +∞[ et décroissante sur ]−∞ ; 0].", "Sa courbe est une parabole de sommet O et d’axe (Oy) ; f(x) = ax² est croissante sur [0 ; +∞[ si a > 0 et décroissante si a < 0."]})
+_sec('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', {"h": "Fonction cube : f(x) = x³", "lines": ["Df = ℝ ; f est impaire ; f est strictement croissante sur ℝ.", "Sa courbe est symétrique par rapport à l’origine O."]})
+_sec('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', {"h": "Fonction racine carrée : f(x) = √x", "lines": ["Df = [0 ; +∞[ ; f est strictement croissante sur [0 ; +∞[.", "Pour 0 ≤ x₁ < x₂ : √x₂ − √x₁ = (x₂ − x₁)/(√x₂ + √x₁) > 0."]})
+_sec('Chapitre 8 (suite) : Fonctions de référence', 'II. Fonctions de référence', {"h": "Fonction inverse : f(x) = 1/x", "lines": ["Df = ℝ* = ]−∞ ; 0[ ∪ ]0 ; +∞[ ; f est impaire.", "f est strictement décroissante sur ]−∞ ; 0[ et sur ]0 ; +∞[.", "Sa courbe est une hyperbole de centre O ; ses asymptotes sont les axes du repère."]})
+_sec('Chapitre 9 : Produit scalaire', 'I. Définitions', {"h": "Produit scalaire et projection", "lines": ["Si C′ est le projeté orthogonal de C sur (AB) : AB→·AC→ = AB→·AC′→.", "AB→·AC→ = AB × AC′ si AB→ et AC′→ sont de même sens ; = −AB × AC′ s’ils sont de sens contraires ; = 0 si C′ = A."]})
+
+
+# ── أقسام وأسطر ناقصة مقارنة بالكتاب (مراجعة مختص الرياضيات) ──
+def _after(t, h, sec):
+    """يوضع القسم بعد القسم h وبعد رسومه، أي قبل «À retenir»."""
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    j = next(k for k, s in enumerate(secs) if k > i and s["h"].startswith("À retenir"))
+    secs.insert(j, sec)
+
+
+def _addl2(t, h, lines):
+    s = next(s for s in BOARDS[t] if s["h"].startswith(h) and s.get("lines"))
+    s["lines"] = s["lines"] + lines
+
+
+_after('Chapitre 7 : Angles orientés — Trigonométrie', "III. Cosinus", {"h": "Équations trigonométriques", "lines": [
+    "sin x = a : si a < −1 ou a > 1, pas de solution ; si −1 ≤ a ≤ 1, on cherche α tel que sin α = a et sin x = sin α ⇔ x = α + 2kπ ou x = π − α + 2kπ (k ∈ ℤ).",
+    "cos x = a : si −1 ≤ a ≤ 1, on cherche α tel que cos α = a et cos x = cos α ⇔ x = α + 2kπ ou x = −α + 2kπ (k ∈ ℤ).",
+    "tan x = tan α ⇔ x = α + kπ (k ∈ ℤ).",
+    "Exemple : √3 sin x = 3/2 ⇔ sin x = √3/2 = sin(π/3) ⇔ x = π/3 + 2kπ ou x = 2π/3 + 2kπ ; sin x = π/3 n’a pas de solution car π/3 > 1."]})
+_addl2('Chapitre 7 : Angles orientés — Trigonométrie', "I. Radian", ["Grades : z (gr) = 10x/9 si x est en degrés (π rad = 180° = 200 gr)."])

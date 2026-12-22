@@ -97,7 +97,8 @@
      "h": "III. Racines évidentes",
      "lines": [
       "a + b + c = 0 ⇒ racines 1 et c/a.",
-      "a − b + c = 0 ⇒ racines −1 et −c/a."
+      "a − b + c = 0 ⇒ racines −1 et −c/a.",
+      "Si b = 0 ou c = 0 : on factorise directement (ex. 2x² − 8 = 2(x − 2)(x + 2) ; x² − 5x = x(x − 5))."
      ]
     },
     {
@@ -609,7 +610,8 @@
     {
      "h": "II. Propriétés algébriques",
      "lines": [
-      "ln(xy) = ln x + ln y ; ln(x/y) = ln x − ln y ; ln(1/x) = −ln x ; ln(xʳ) = r ln x."
+      "ln(xy) = ln x + ln y ; ln(x/y) = ln x − ln y ; ln(1/x) = −ln x ; ln(xʳ) = r ln x ; ln √x = ½ ln x.",
+      "ln x = y ⇔ x = eʸ ; ln x = ln y ⇔ x = y (x, y > 0)."
      ]
     },
     {
@@ -742,7 +744,7 @@
      "h": "II. Propriétés",
      "lines": [
       "e^(x + y) = eˣ × eʸ ; e^(x − y) = eˣ/eʸ ; e⁻ˣ = 1/eˣ ; (eˣ)ⁿ = e^(nx).",
-      "ln(eˣ) = x ; e^(ln x) = x (x > 0).",
+      "ln(eˣ) = x ; e^(ln x) = x (x > 0) ; eˣ = eʸ ⇔ x = y ; eˣ < eʸ ⇔ x < y.",
       "eˣ = a ⇔ x = ln a (a > 0)."
      ]
     },
@@ -750,7 +752,7 @@
      "h": "III. Étude",
      "lines": [
       "(eˣ)’ = eˣ ; (eᵘ)’ = u’eᵘ : strictement croissante.",
-      "lim (x→−∞) eˣ = 0 ; lim (x→+∞) eˣ = +∞ ; eˣ/x → +∞ en +∞."
+      "lim (x→−∞) eˣ = 0 (asymptote horizontale y = 0) ; lim (x→+∞) eˣ = +∞ ; eˣ/x → +∞ en +∞ (branche parabolique de direction (Oy))."
      ],
      "fig": {
       "page": 56,
@@ -947,7 +949,8 @@
     {
      "h": "I. Suite arithmétique",
      "lines": [
-      "Uₙ₊₁ = Uₙ + r ; Uₙ = U₀ + nr.",
+      "Uₙ₊₁ = Uₙ + r ; Uₙ = U₀ + nr = Uₚ + (n − p)r ; r = (Uₙ − Uₚ)/(n − p).",
+      "Trois termes consécutifs : 2Uₙ = Uₙ₋₁ + Uₙ₊₁.",
       "Somme : S = (nombre de termes) × (premier + dernier)/2."
      ]
     },
@@ -980,7 +983,7 @@
     {
      "h": "II. Suite géométrique",
      "lines": [
-      "Uₙ₊₁ = qUₙ ; Uₙ = U₀qⁿ.",
+      "Uₙ₊₁ = qUₙ ; Uₙ = U₀qⁿ = Uₚqⁿ⁻ᵖ.",
       "Somme : U₀ + … + Uₙ = U₀(1 − qⁿ⁺¹)/(1 − q) (q ≠ 1).",
       "Augmentation de t % : q = 1 + t/100 ; baisse : q = 1 − t/100.",
       "Limite : |q| < 1 ⇒ qⁿ → 0 ; q > 1 ⇒ qⁿ → +∞."
@@ -1062,6 +1065,8 @@
     {
      "h": "I. Principe multiplicatif",
      "lines": [
+      "Cardinal d’un ensemble fini : nombre de ses éléments ; card(∅) = 0.",
+      "card(A ∪ B) = card A + card B − card(A ∩ B).",
       "card(A × B) = card A × card B ; arbre de choix."
      ],
      "fig": {
@@ -1076,33 +1081,10 @@
      }
     },
     {
-     "h": "II. Listes, arrangements, permutations",
-     "lines": [
-      "p-listes (ordre, répétition) : nᵖ.",
-      "Arrangements (ordre, sans répétition) : Aₙᵖ = n!/(n − p)!.",
-      "Permutations : n! (0! = 1)."
-     ],
-     "fig": {
-      "page": 83,
-      "rect": [
-       0.093,
-       0.373,
-       0.754,
-       0.588
-      ],
-      "caption": "Arbre des permutations de A, B, C"
-     }
-    },
-    {
-     "h": "III. Combinaisons",
-     "lines": [
-      "Sans ordre, sans répétition : Cₙᵖ = Aₙᵖ/p! = n!/(p!(n − p)!).",
-      "Cₙᵖ = Cₙⁿ⁻ᵖ ; Cₙ⁰ = Cₙⁿ = 1."
-     ]
-    },
-    {
      "h": "Tableau à double entrée (vaccination)",
-     "lines": [],
+     "lines": [
+      "Dans un tableau à double entrée, chaque case donne le cardinal d’une intersection et les marges donnent les totaux : ici 150 personnes sont malades et vaccinées, sur 700 vaccinées et 250 malades."
+     ],
      "table": [
       [
        "",
@@ -1128,6 +1110,31 @@
        "300",
        "1 000"
       ]
+     ]
+    },
+    {
+     "h": "II. Listes, arrangements, permutations",
+     "lines": [
+      "p-listes (ordre, répétition) : nᵖ.",
+      "Arrangements (ordre, sans répétition) : Aₙᵖ = n(n − 1)…(n − p + 1) = n!/(n − p)!.",
+      "Permutations : n! (0! = 1)."
+     ],
+     "fig": {
+      "page": 83,
+      "rect": [
+       0.093,
+       0.373,
+       0.754,
+       0.588
+      ],
+      "caption": "Arbre des permutations de A, B, C"
+     }
+    },
+    {
+     "h": "III. Combinaisons",
+     "lines": [
+      "Sans ordre, sans répétition : Cₙᵖ = Aₙᵖ/p! = n!/(p!(n − p)!).",
+      "Cₙᵖ = Cₙⁿ⁻ᵖ ; Cₙ⁰ = Cₙⁿ = 1."
      ]
     },
     {
@@ -1241,8 +1248,8 @@
      "h": "II. Calcul",
      "lines": [
       "Équiprobabilité : p(A) = card A / card Ω.",
-      "p(Ā) = 1 − p(A).",
-      "p(A ∪ B) = p(A) + p(B) − p(A ∩ B)."
+      "0 ≤ p(A) ≤ 1 ; p(Ā) = 1 − p(A).",
+      "p(A ∪ B) = p(A) + p(B) − p(A ∩ B) ; si A et B sont incompatibles : p(A ∪ B) = p(A) + p(B)."
      ],
      "fig": {
       "page": 89,

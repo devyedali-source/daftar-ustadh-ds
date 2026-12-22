@@ -298,3 +298,17 @@ _fig('Chapitre 2 : Branches infinies', 'II. Branches', 34, [0.141, 0.43, 0.881, 
 _fig('Chapitre 2 : Fonction homographique', 'II. Forme réduite', 38, [0.05, 0.14, 0.88, 0.43], 'Courbes de la fonction homographique : B < 0 et B > 0')
 _fig('Chapitre 2 : Fonction homographique', 'III. Variations', 37, [0.123, 0.786, 0.894, 0.892], 'Tableaux de variation suivant le signe de B')
 _fig('Chapitre 2 : Fonction homographique', 'III. Variations', 41, [0.134, 0.243, 0.883, 0.653], 'Exemple : courbe de f(x) = (2x − 3)/(x + 1) et ses asymptotes')
+
+
+# ── أسطر ناقصة مقارنة بخلاصة الكتاب (مراجعة مختص الرياضيات) ──
+def _addl(t, h, lines):
+    s = next(s for s in BOARDS[t] if s["h"].startswith(h) and s.get("lines"))
+    s["lines"] = s["lines"] + lines
+
+
+_addl("Chapitre 1 : Équations du premier et du second degré", "II. Second degré", ["Somme des racines S = −b/a ; produit P = c/a ; deux nombres de somme S et de produit P sont solutions de X² − SX + P = 0."])
+_addl("Chapitre 2 : Fonction homographique", "II. Forme réduite", ["B = (bc − ad)/c² (B ≠ 0)."])
+_addl("Chapitre 3 : Suites arithmétiques", "II. Somme", ["U₀ + U₁ + … + Uₙ = (n + 1)(U₀ + Uₙ)/2.", "Somme des n premiers nombres impairs : 1 + 3 + … + (2n − 1) = n² (ex. 1 + 3 + … + 99 = 2500)."])
+_addl("Chapitre 3 : Suites géométriques", "I. Définition", ["Pour U₀ < 0, c’est l’inverse : q > 1 décroissante, 0 < q < 1 croissante."])
+_addl("Chapitre 3 : Suites géométriques", "II. Somme", ["1 + q + … + qⁿ = (1 − qⁿ⁺¹)/(1 − q) ; U₀ + … + Uₙ = U₀(1 − qⁿ⁺¹)/(1 − q)."])
+_addl("Chapitre 3 : Généralités sur les suites", "II. Sens", ["Constante : Uₙ₊₁ = Uₙ pour tout n."])

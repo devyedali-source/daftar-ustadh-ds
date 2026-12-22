@@ -64,7 +64,8 @@
      "lines": [
       "a/b + c/d = (ad + bc)/(bd) ; on peut prendre le plus petit dénominateur commun.",
       "a/b × c/d = (ac)/(bd) ; a/b ÷ c/d = a/b × d/c.",
-      "Simplifier : diviser numérateur et dénominateur par un même nombre non nul."
+      "Simplifier : diviser numérateur et dénominateur par un même nombre non nul.",
+      "L’inverse de a/b (a, b ≠ 0) est b/a."
      ]
     },
     {
@@ -144,7 +145,9 @@
      "h": "I. Définition",
      "lines": [
       "aⁿ = a × a × … × a (n facteurs) ; a⁰ = 1 (a ≠ 0) ; a⁻ⁿ = 1/aⁿ.",
-      "(−a)ⁿ = aⁿ si n est pair ; −aⁿ si n est impair."
+      "(−a)ⁿ = aⁿ si n est pair ; −aⁿ si n est impair.",
+      "0⁰ n’a pas de sens.",
+      "Pièges : −2⁶ ≠ (−2)⁶ (−64 et 64) ; 5 + 3² ≠ (5 + 3)² (14 et 64)."
      ]
     },
     {
@@ -273,7 +276,8 @@
      "lines": [
       "√(ab) = √a × √b (a, b ≥ 0) ; √(a/b) = √a/√b (b > 0).",
       "Attention : √(a + b) ≠ √a + √b en général (√9 + √16 = 7 mais √25 = 5).",
-      "Simplifier : faire sortir les carrés parfaits : √45 = √(9 × 5) = 3√5."
+      "Simplifier : faire sortir les carrés parfaits : √45 = √(9 × 5) = 3√5.",
+      "Équation x² = a : si a < 0, pas de solution ; si a = 0, une solution 0 ; si a > 0, deux solutions √a et −√a."
      ]
     },
     {
@@ -363,7 +367,8 @@
      "lines": [
       "a ≤ b ⇔ a + c ≤ b + c.",
       "a ≤ b et k > 0 ⇒ ka ≤ kb ; k < 0 ⇒ ka ≥ kb (on change le sens).",
-      "0 < a ≤ b ⇒ 1/b ≤ 1/a."
+      "0 < a ≤ b ⇒ 1/b ≤ 1/a.",
+      "On peut ajouter membre à membre deux inégalités de même sens ; pour des réels positifs, on peut aussi les multiplier membre à membre."
      ]
     },
     {
@@ -404,7 +409,9 @@
      "lines": [
       "|x| = x si x ≥ 0 ; |x| = −x si x < 0 ; |x − a| = distance entre x et a.",
       "|x| ≤ r ⇔ −r ≤ x ≤ r.",
-      "|x − a| ≤ r ⇔ x ∈ [a − r ; a + r]."
+      "|x − a| ≤ r ⇔ x ∈ [a − r ; a + r].",
+      "|x| est le plus grand des nombres x et −x ; |ab| = |a| × |b| ; |a + b| ≤ |a| + |b|.",
+      "|a| = m ⇔ a = m ou a = −m (m ≥ 0) ; x ∈ [a ; b] ⇔ |x − (a + b)/2| ≤ (b − a)/2."
      ]
     },
     {
@@ -492,7 +499,8 @@
       "(a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b².",
       "(a + b)(a − b) = a² − b².",
       "(a + b)³ = a³ + 3a²b + 3ab² + b³ ; (a − b)³ = a³ − 3a²b + 3ab² − b³.",
-      "a³ − b³ = (a − b)(a² + ab + b²) ; a³ + b³ = (a + b)(a² − ab + b²)."
+      "a³ − b³ = (a − b)(a² + ab + b²) ; a³ + b³ = (a + b)(a² − ab + b²).",
+      "Attention : (a + b)² ≠ a² + b²."
      ]
     },
     {
@@ -683,7 +691,8 @@
      "h": "II. Nombre de solutions et interprétation",
      "lines": [
       "Δ ≠ 0 : une solution unique ; Δ = 0 : aucune solution ou une infinité.",
-      "Graphiquement : chaque équation est une droite ; la solution est le point d’intersection."
+      "Graphiquement : chaque équation est une droite ; la solution est le point d’intersection.",
+      "Δx = cb′ − c′b ; Δy = ac′ − a′c. Si Δ = 0 : pas de solution si Δx ≠ 0 ou Δy ≠ 0 ; une infinité si Δx = Δy = 0."
      ],
      "fig": {
       "page": 43,
@@ -808,7 +817,9 @@
      "lines": [
       "f paire : f(−x) = f(x) : courbe symétrique par rapport à (Oy).",
       "f impaire : f(−x) = −f(x) : symétrique par rapport à O.",
-      "Axe x = a : f(2a − x) = f(x)."
+      "Axe x = a : f(2a − x) = f(x).",
+      "f est périodique de période T si f(x + T) = f(x) pour tout x de Df.",
+      "Centre de symétrie (a ; b) : f(2a − x) + f(x) = 2b."
      ]
     },
     {
@@ -1144,7 +1155,8 @@
       "Équation réduite : y = mx + p (m : coefficient directeur ; p : ordonnée à l’origine), ou x = k (droite verticale).",
       "m = (y_B − y_A)/(x_B − x_A).",
       "Équation cartésienne : ax + by + c = 0 ; vecteur directeur (−b ; a) ; vecteur normal (a ; b).",
-      "M ∈ (AB) ⇔ AM→ et AB→ colinéaires."
+      "M ∈ (AB) ⇔ AM→ et AB→ colinéaires.",
+      "Droite parallèle à (Ox) : y = p ; parallèle à (Oy) : x = k."
      ],
      "fig": {
       "page": 76,
@@ -1243,7 +1255,8 @@
      "lines": [
       "Deux grandeurs sont proportionnelles si on passe de l’une à l’autre en multipliant par un même nombre (coefficient de proportionnalité).",
       "Produit en croix : a/b = c/d ⇔ a × d = b × c.",
-      "Fonction linéaire f(x) = px : représentée par une droite passant par l’origine."
+      "Fonction linéaire f(x) = px : représentée par une droite passant par l’origine.",
+      "La fonction linéaire vérifie f(x + x′) = f(x) + f(x′) et f(kx) = kf(x)."
      ],
      "fig": {
       "page": 85,
@@ -1494,7 +1507,9 @@
      "lines": [
       "Mode : modalité (ou classe) de plus grand effectif.",
       "Moyenne : x̄ = Σ nᵢxᵢ / N (pour des classes, xᵢ = centre).",
-      "Médiane : valeur qui partage la série ordonnée en deux moitiés de même effectif."
+      "Médiane : valeur qui partage la série ordonnée en deux moitiés de même effectif.",
+      "Médiane : si N est impair, la valeur centrale ; si N est pair, la demi-somme des deux valeurs centrales ; pour des classes, on la lit sur le polygone des effectifs cumulés.",
+      "Classe modale : classe de plus grand effectif."
      ]
     },
     {

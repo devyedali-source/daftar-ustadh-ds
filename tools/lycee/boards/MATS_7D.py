@@ -280,7 +280,7 @@ BOARDS = {'Chapitre 1 : Nombres complexes — forme algébrique, module, argumen
                                                      'x ↦ ∫ₐˣ f(t) dt est la primitive de f qui s’annule en a.']},
                                           {'h': 'IV. Propriétés',
                                            'lines': ['Linéarité : ∫(αf + βg) = α∫f + β∫g.',
-                                                     'Chasles : ∫ₐᶜ f = ∫ₐᵇ f + ∫ᵦᶜ f ; ∫ᵦᵃ f = −∫ₐᵇ f.',
+                                                     'Chasles : ∫ₐᶜ f = ∫ₐᵇ f + ∫_b^c f ; ∫_b^a f = −∫ₐᵇ f.',
                                                      'Positivité : f ≥ 0 sur [a ; b] (a ≤ b) ⇒ ∫ₐᵇ f ≥ 0 ; f ≤ g ⇒ ∫f ≤ ∫g ; |∫f| ≤ ∫|f|.',
                                                      'Inégalité de la moyenne : m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a) ; valeur moyenne μ = (1/(b − a)) ∫ₐᵇ f.',
                                                      'f paire : ∫₋ₐᵃ f = 2∫₀ᵃ f ; f impaire : ∫₋ₐᵃ f = 0 ; f de période T : ∫ₐ^(a+T) f = ∫₀ᵀ f.']},
@@ -464,3 +464,16 @@ _fig('Chapitre 6 : Primitives et intégrale', 'IV. Propriétés', 82, [0.631, 0.
 _fig('Chapitre 6 : Techniques d’intégration et calcul d’aires', 'III. Calcul', 83, [0.647, 0.774, 0.869, 0.93], 'Aire entre deux courbes')
 _fig('Chapitre 7 : Équations différentielles', 'III. Équation y’’', 93, [0.514, 0.68, 0.9, 0.837], 'Oscillateur ressort–solide : x’’ + ω²x = 0')
 _fig('Chapitre 8 : Dénombrement, probabilités et loi binomiale', 'IV. Variable', 102, [0.593, 0.582, 0.791, 0.755], 'Variable aléatoire X : nombre de « Pile » en trois lancers')
+
+
+# ── أسطر ناقصة مقارنة بخلاصة الكتاب (مراجعة مختص الرياضيات) ──
+def _addl2(t, h, lines):
+    s = next(s for s in BOARDS[t] if s["h"].startswith(h) and s.get("lines"))
+    s["lines"] = s["lines"] + lines
+
+
+_addl2('Chapitre 4 : Fonctions logarithme népérien et exponentielle', "III. Puissances", ["(aˣ)’ = (ln a) aˣ ; aᵇ = e^(b ln a) (a > 0)."])
+_addl2('Chapitre 6 : Primitives et intégrale', "III. Intégrale", ["Si u et v sont dérivables : F(x) = ∫_u(x)^v(x) f(t) dt a pour dérivée F’(x) = v’(x) f(v(x)) − u’(x) f(u(x))."])
+_addl2('Chapitre 7 : Équations différentielles', "IV. Équation", ["Il existe une unique solution vérifiant y(x₀) = y₀ et y’(x₀) = y’₀."])
+_addl2('Chapitre 8 : Dénombrement, probabilités et loi binomiale', "IV. Variable", ["Fonction de répartition : F(x) = P(X ≤ x) ; formule de König : V(X) = E(X²) − E(X)²."])
+_addl2("Chapitre 5 : Suites numériques — limites, convergence, suites adjacentes", "I. Suite convergente", ["La réciproque est fausse : uₙ = sin(πn) = 0 converge vers 0 alors que x ↦ sin(πx) n’a pas de limite en +∞."])

@@ -1794,7 +1794,8 @@
      "lines": [
       "Pour a > 0 : aˣ = e^(x ln a) ; logarithme de base a : log_a x = ln x/ln a (log décimal : base 10).",
       "x^α = e^(α ln x) pour x > 0.",
-      "En +∞ : l’exponentielle l’emporte sur les puissances, qui l’emportent sur le logarithme : lim eˣ/xⁿ = +∞ ; lim (ln x)/xⁿ = 0."
+      "En +∞ : l’exponentielle l’emporte sur les puissances, qui l’emportent sur le logarithme : lim eˣ/xⁿ = +∞ ; lim (ln x)/xⁿ = 0.",
+      "(aˣ)’ = (ln a) aˣ ; aᵇ = e^(b ln a) (a > 0)."
      ],
      "fig": {
       "page": 81,
@@ -2025,7 +2026,8 @@
      "lines": [
       "Si F est une primitive de f continue sur [a ; b] : ∫ₐᵇ f(x) dx = F(b) − F(a) = [F(x)]ₐᵇ.",
       "Pour f ≥ 0 : ∫ₐᵇ f(x) dx est l’aire (en unités d’aire) du domaine entre la courbe, l’axe des abscisses et les droites x = a, x = b.",
-      "x ↦ ∫ₐˣ f(t) dt est la primitive de f qui s’annule en a."
+      "x ↦ ∫ₐˣ f(t) dt est la primitive de f qui s’annule en a.",
+      "Si u et v sont dérivables : F(x) = ∫_u(x)^v(x) f(t) dt a pour dérivée F’(x) = v’(x) f(v(x)) − u’(x) f(u(x))."
      ],
      "fig": {
       "page": 89,
@@ -2042,7 +2044,7 @@
      "h": "IV. Propriétés",
      "lines": [
       "Linéarité : ∫(αf + βg) = α∫f + β∫g.",
-      "Chasles : ∫ₐᶜ f = ∫ₐᵇ f + ∫ᵦᶜ f ; ∫ᵦᵃ f = −∫ₐᵇ f.",
+      "Chasles : ∫ₐᶜ f = ∫ₐᵇ f + ∫_b^c f ; ∫_b^a f = −∫ₐᵇ f.",
       "Positivité : f ≥ 0 sur [a ; b] (a ≤ b) ⇒ ∫ₐᵇ f ≥ 0 ; f ≤ g ⇒ ∫f ≤ ∫g ; |∫f| ≤ ∫|f|.",
       "Inégalité de la moyenne : m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a) ; valeur moyenne μ = (1/(b − a)) ∫ₐᵇ f.",
       "f paire : ∫₋ₐᵃ f = 2∫₀ᵃ f ; f impaire : ∫₋ₐᵃ f = 0 ; f de période T : ∫ₐ^(a+T) f = ∫₀ᵀ f."
@@ -2371,7 +2373,8 @@
       "Équation caractéristique : ar² + br + c = 0 ; Δ = b² − 4ac.",
       "Δ > 0 (racines r₁, r₂) : y = A e^(r₁x) + B e^(r₂x).",
       "Δ = 0 (racine double r) : y = (Ax + B) e^(rx).",
-      "Δ < 0 (racines α ± iβ) : y = e^(αx)(A cos βx + B sin βx)."
+      "Δ < 0 (racines α ± iβ) : y = e^(αx)(A cos βx + B sin βx).",
+      "Il existe une unique solution vérifiant y(x₀) = y₀ et y’(x₀) = y’₀."
      ],
      "fig": {
       "page": 110,
@@ -2551,7 +2554,7 @@
       "Angle inscrit : si M est sur le cercle de centre O passant par A et B : 2(MA⃗, MB⃗) = (OA⃗, OB⃗) [2π].",
       "Angle tangente-corde : si (Ax) est tangente en A : 2(Ax⃗, AB⃗) = (OA⃗, OB⃗) [2π].",
       "Quatre points A, B, C, D distincts non alignés sont cocycliques ⇔ (CA⃗, CB⃗) = (DA⃗, DB⃗) [π].",
-      "Ensemble des points M tels que (MA⃗, MB⃗) = θ [π] : un cercle passant par A et B (privé de A et B)."
+      "Ensemble des points M tels que (MA⃗, MB⃗) = θ [π] (θ ≠ 0 [π]) : un cercle passant par A et B (privé de A et B)."
      ],
      "fig": {
       "page": 116,
@@ -3098,7 +3101,8 @@
      "h": "V. Rotation",
      "lines": [
       "r(Ω, θ) : ΩM’ = ΩM et (ΩM⃗, ΩM’⃗) = θ [2π] ; z’ − ω = e^(iθ)(z − ω).",
-      "Elle conserve les distances et les angles orientés ; r(Ω, θ) ∘ r(Ω, θ’) = r(Ω, θ + θ’)."
+      "Elle conserve les distances et les angles orientés ; r(Ω, θ) ∘ r(Ω, θ’) = r(Ω, θ + θ’).",
+      "Composée de deux rotations d’angles θ₁ et θ₂ : rotation d’angle θ₁ + θ₂, ou translation si θ₁ + θ₂ = 0 [2π] ; (t_u⃗)⁻¹ = t_(−u⃗)."
      ],
      "fig": {
       "page": 139,
@@ -3991,7 +3995,8 @@
       "Loi d’une variable X : les valeurs xᵢ et les probabilités pᵢ ; E(X) = Σ xᵢpᵢ ; V(X) = Σ pᵢ(xᵢ − E)² ; σ = √V.",
       "Épreuve de Bernoulli : succès (probabilité p) ou échec.",
       "n épreuves identiques et indépendantes : X = nombre de succès suit B(n ; p) : P(X = k) = Cₙᵏ pᵏ (1 − p)ⁿ⁻ᵏ.",
-      "E(X) = np ; V(X) = np(1 − p)."
+      "E(X) = np ; V(X) = np(1 − p).",
+      "Fonction de répartition : F(x) = P(X ≤ x) ; formule de König : V(X) = E(X²) − E(X)²."
      ],
      "fig": {
       "page": 185,

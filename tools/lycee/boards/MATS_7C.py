@@ -348,7 +348,7 @@ BOARDS["Chapitre 7 : Primitives et intégrale"] = [
   "x ↦ ∫ₐˣ f(t) dt est la primitive de f qui s’annule en a."]},
  {"h": "IV. Propriétés", "lines": [
   "Linéarité : ∫(αf + βg) = α∫f + β∫g.",
-  "Chasles : ∫ₐᶜ f = ∫ₐᵇ f + ∫ᵦᶜ f ; ∫ᵦᵃ f = −∫ₐᵇ f.",
+  "Chasles : ∫ₐᶜ f = ∫ₐᵇ f + ∫_b^c f ; ∫_b^a f = −∫ₐᵇ f.",
   "Positivité : f ≥ 0 sur [a ; b] (a ≤ b) ⇒ ∫ₐᵇ f ≥ 0 ; f ≤ g ⇒ ∫f ≤ ∫g ; |∫f| ≤ ∫|f|.",
   "Inégalité de la moyenne : m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a) ; valeur moyenne μ = (1/(b − a)) ∫ₐᵇ f.",
   "f paire : ∫₋ₐᵃ f = 2∫₀ᵃ f ; f impaire : ∫₋ₐᵃ f = 0 ; f de période T : ∫ₐ^(a+T) f = ∫₀ᵀ f."]},
@@ -440,7 +440,7 @@ BOARDS["Chapitre 9 : Angles orientés, cocyclicité, barycentre, déterminant"] 
   "Angle inscrit : si M est sur le cercle de centre O passant par A et B : 2(MA⃗, MB⃗) = (OA⃗, OB⃗) [2π].",
   "Angle tangente-corde : si (Ax) est tangente en A : 2(Ax⃗, AB⃗) = (OA⃗, OB⃗) [2π].",
   "Quatre points A, B, C, D distincts non alignés sont cocycliques ⇔ (CA⃗, CB⃗) = (DA⃗, DB⃗) [π].",
-  "Ensemble des points M tels que (MA⃗, MB⃗) = θ [π] : un cercle passant par A et B (privé de A et B)."]},
+  "Ensemble des points M tels que (MA⃗, MB⃗) = θ [π] (θ ≠ 0 [π]) : un cercle passant par A et B (privé de A et B)."]},
  {"h": "III. Barycentre", "lines": [
   "G barycentre de (A, α), (B, β) (α + β ≠ 0) : αGA⃗ + βGB⃗ = 0⃗ ⇔ AG⃗ = (β/(α + β)) AB⃗.",
   "Pour tout point M : αMA⃗ + βMB⃗ + γMC⃗ = (α + β + γ) MG⃗.",
@@ -778,3 +778,16 @@ _fig('Chapitre 14 : Les coniques', 'III. Ellipse', 173, [0.544, 0.128, 0.853, 0.
 _fig('Chapitre 14 : Les coniques', 'IV. Hyperbole', 173, [0.456, 0.608, 0.898, 0.821], 'Construction de l’hyperbole à l’aide du cercle directeur')
 _fig('Chapitre 15 : Dénombrement, probabilités et loi binomiale', 'IV. Variable aléatoire', 185, [0.721, 0.109, 0.897, 0.241], 'Variable aléatoire X : nombre de « pile »')
 _fig('Chapitre 15 : Dénombrement, probabilités et loi binomiale', 'IV. Variable aléatoire', 186, [0.1, 0.272, 0.442, 0.426], 'Représentation graphique de la fonction de répartition F')
+
+
+# ── أسطر ناقصة مقارنة بخلاصة الكتاب (مراجعة مختص الرياضيات) ──
+def _addl2(t, h, lines):
+    s = next(s for s in BOARDS[t] if s["h"].startswith(h) and s.get("lines"))
+    s["lines"] = s["lines"] + lines
+
+
+_addl2('Chapitre 6 : Fonctions logarithme népérien et exponentielle', "III. Puissances", ["(aˣ)’ = (ln a) aˣ ; aᵇ = e^(b ln a) (a > 0)."])
+_addl2('Chapitre 7 : Primitives et intégrale', "III. Intégrale", ["Si u et v sont dérivables : F(x) = ∫_u(x)^v(x) f(t) dt a pour dérivée F’(x) = v’(x) f(v(x)) − u’(x) f(u(x))."])
+_addl2('Chapitre 8 : Équations différentielles', "IV. Équation", ["Il existe une unique solution vérifiant y(x₀) = y₀ et y’(x₀) = y’₀."])
+_addl2('Chapitre 15 : Dénombrement, probabilités et loi binomiale', "IV. Variable", ["Fonction de répartition : F(x) = P(X ≤ x) ; formule de König : V(X) = E(X²) − E(X)²."])
+_addl2("Chapitre 11 : Transformations du plan — translations, homothéties, réflexions, rotations", "V. Rotation", ["Composée de deux rotations d’angles θ₁ et θ₂ : rotation d’angle θ₁ + θ₂, ou translation si θ₁ + θ₂ = 0 [2π] ; (t_u⃗)⁻¹ = t_(−u⃗)."])
