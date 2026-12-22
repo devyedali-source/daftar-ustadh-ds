@@ -609,12 +609,12 @@ BOARDS["Chapitre 14 : Les coniques"] = [
   "Excentricité e = c/a < 1 ; directrices x = ±a²/c ; sommets (±a ; 0) et (0 ; ±b).",
   "Définition bifocale : MF + MF’ = 2a.",
   "Paramétrage : x = a cos t, y = b sin t."],
-  "fig": {"page": 171, "rect": [0.03, 0.44, 0.45, 0.64], "caption": "Ellipse : sommets, foyers et axes"}},
+  "fig": {"page": 171, "rect": [0.09, 0.455, 0.475, 0.625], "caption": "Ellipse : sommets, foyers et axes"}},
  {"h": "IV. Hyperbole", "lines": [
   "Équation réduite : x²/a² − y²/b² = 1 ; c² = a² + b² ; foyers (±c ; 0) ; e = c/a > 1.",
   "Asymptotes : y = ±(b/a)x ; définition bifocale : |MF − MF’| = 2a.",
   "Hyperbole équilatère (a = b) : asymptotes perpendiculaires."],
-  "fig": {"page": 172, "rect": [0.05, 0.24, 0.98, 0.42], "caption": "Hyperboles et leurs asymptotes"}},
+  "fig": {"page": 172, "rect": [0.08, 0.265, 0.92, 0.405], "caption": "Hyperboles et leurs asymptotes"}},
  {"h": "À retenir", "lines": [
   "MF = e·d(M, D) : parabole e = 1, ellipse e < 1, hyperbole e > 1.",
   "Ellipse c² = a² − b² ; hyperbole c² = a² + b² ; e = c/a."]},
@@ -701,3 +701,80 @@ BOARDS["Chapitre 15 : Lois continues, fluctuation et estimation"] = [
   "Sur 400 personnes interrogées, 220 préfèrent un produit. Donner un intervalle de confiance à 95 % de la proportion p.",
   "Solution : f = 0,55 ; 1/√400 = 0,05 ⇒ p ∈ [0,50 ; 0,60]."]},
 ]
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre 1 : Systèmes linéaires et méthode de Gauss', 'II. Opérations élémentaires', 7, [0.07, 0.79, 0.785, 0.88], 'Opérations élémentaires sur les lignes et leur codage')
+_fig('Chapitre 2 : Divisibilité, division euclidienne, nombres premiers, PGCD', 'III. Nombres premiers', 27, [0.07, 0.265, 0.52, 0.53], 'Crible d’Ératosthène : nombres premiers inférieurs à 100')
+_fig('Chapitre 2 : Divisibilité, division euclidienne, nombres premiers, PGCD', 'IV. PGCD', 28, [0.33, 0.425, 0.83, 0.478], 'Algorithme d’Euclide : PGCD(324 ; 385) = 1')
+_fig('Chapitre 3 : Nombres complexes — forme algébrique, module, argument, équations', 'II. Représentation géométrique', 37, [0.727, 0.495, 0.939, 0.65], 'Point image M(z), module |z| et argument')
+_fig('Chapitre 3 : Nombres complexes — forme algébrique, module, argument, équations', 'III. Conjugué', 37, [0.676, 0.646, 0.928, 0.824], 'Points images de z et de z̄ : symétriques par rapport à l’axe des abscisses')
+_fig('Chapitre 3 : Nombres complexes — forme algébrique, module, argument, équations', 'IV. Module et argument', 38, [0.575, 0.626, 0.905, 0.833], 'Forme trigonométrique : z = r(cos θ + i sin θ)')
+_fig('Chapitre 4 : Nombres complexes — forme exponentielle, géométrie, racines n-ièmes', 'II. Interprétation géométrique', 46, [0.662, 0.31, 0.922, 0.487], 'arg((c − a)/(b − a)) = (AB→ ; AC→)')
+_fig('Chapitre 4 : Nombres complexes — forme exponentielle, géométrie, racines n-ièmes', 'II. Interprétation géométrique', 47, [0.648, 0.71, 0.89, 0.866], 'Ensemble des points M tels que (MA→ ; MB→) = π/2 [π] : cercle de diamètre [AB]')
+_fig('Chapitre 4 : Nombres complexes — forme exponentielle, géométrie, racines n-ièmes', 'III. Écritures complexes', 48, [0.573, 0.065, 0.928, 0.247], 'Translation de vecteur w→ : z′ = z + a')
+_fig('Chapitre 4 : Nombres complexes — forme exponentielle, géométrie, racines n-ièmes', 'III. Écritures complexes', 48, [0.584, 0.255, 0.939, 0.481], 'Rotation de centre O et d’angle α : z′ = e^(iα) z')
+_fig('Chapitre 4 : Nombres complexes — forme exponentielle, géométrie, racines n-ièmes', 'IV. Racines n-ièmes', 48, [0.71, 0.788, 0.939, 0.947], 'Racines cubiques de l’unité : 1, j, j²')
+_fig('Chapitre 4 : Nombres complexes — forme exponentielle, géométrie, racines n-ièmes', 'IV. Racines n-ièmes', 49, [0.65, 0.419, 0.935, 0.616], 'Racines n-ièmes de l’unité : sommets d’un polygone régulier')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'I. Domaine, parité', 63, [0.09, 0.407, 0.486, 0.58], 'Fonction paire : courbe symétrique par rapport à (Oy)')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'I. Domaine, parité', 63, [0.516, 0.407, 0.872, 0.601], 'Fonction impaire : courbe symétrique par rapport à O')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'I. Domaine, parité', 63, [0.51, 0.711, 0.898, 0.82], 'Fonction périodique de période T')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'II. Éléments de symétrie', 64, [0.682, 0.058, 0.909, 0.164], 'Axe de symétrie x = a')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'II. Éléments de symétrie', 64, [0.583, 0.476, 0.846, 0.602], 'Centre de symétrie Ω(a ; b)')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'IV. Asymptotes', 66, [0.602, 0.091, 0.916, 0.25], 'Asymptote verticale x = x₀')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'IV. Asymptotes', 66, [0.526, 0.266, 0.909, 0.396], 'Asymptote horizontale y = y₀')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'IV. Asymptotes', 66, [0.583, 0.415, 0.915, 0.579], 'Asymptote oblique y = ax + b')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'IV. Asymptotes', 66, [0.591, 0.602, 0.819, 0.749], 'Branche parabolique de direction (Oy)')
+_fig('Chapitre 5 : Généralités sur les fonctions — parité, symétries, limites, asymptotes', 'IV. Asymptotes', 66, [0.59, 0.757, 0.91, 0.897], 'Branche parabolique de direction (Ox)')
+_fig('Chapitre 5 : Continuité, dérivabilité, point d’inflexion, bijection réciproque', 'V. Bijection', 70, [0.665, 0.52, 0.885, 0.625], 'Courbes de f et f⁻¹ symétriques par rapport à y = x')
+_fig('Chapitre 6 : Fonctions logarithme népérien et exponentielle', 'I. Logarithme', 79, [0.425, 0.657, 0.65, 0.761], 'Courbe de la fonction ln')
+_fig('Chapitre 6 : Fonctions logarithme népérien et exponentielle', 'III. Puissances', 81, [0.34, 0.43, 0.67, 0.6], 'Fonctions x ↦ aˣ : a > 1 et 0 < a < 1')
+_fig('Chapitre 7 : Primitives et intégrale', 'III. Intégrale', 89, [0.556, 0.299, 0.871, 0.603], 'Aire sous la courbe : ∫ₐᵇ f(t) dt')
+_fig('Chapitre 7 : Primitives et intégrale', 'IV. Propriétés', 90, [0.452, 0.5, 0.909, 0.86], 'Intégrales des fonctions paires, impaires et périodiques')
+_fig('Chapitre 7 : Techniques d’intégration, aires et volumes', 'III. Calcul d’aires', 92, [0.649, 0.607, 0.907, 0.793], 'Aire entre deux courbes : f(x) = x² − 2x + 2 et g(x) = −x² + 6')
+_fig('Chapitre 8 : Équations différentielles', 'IV. Équation ay’’', 110, [0.504, 0.681, 0.892, 0.822], 'Oscillateur mécanique amorti (ressort)')
+_fig('Chapitre 9 : Angles orientés, cocyclicité, barycentre, déterminant', 'I. Angles orientés', 117, [0.685, 0.211, 0.908, 0.303], 'Angle orienté de deux droites (d₁ ; d₂)')
+_fig('Chapitre 9 : Angles orientés, cocyclicité, barycentre, déterminant', 'II. Angle inscrit', 116, [0.584, 0.663, 0.911, 0.873], 'Théorème de l’angle inscrit et de la tangente')
+_fig('Chapitre 9 : Angles orientés, cocyclicité, barycentre, déterminant', 'IV. Déterminant', 119, [0.585, 0.606, 0.78, 0.721], 'Aire d’un triangle : S = (1/2)|det(AB→ ; AC→)|')
+_fig('Chapitre 10 : Produit scalaire, géométrie de l’espace, produit vectoriel', 'I. Produit scalaire', 124, [0.503, 0.353, 0.869, 0.509], 'Produit scalaire et projection orthogonale')
+_fig('Chapitre 10 : Produit scalaire, géométrie de l’espace, produit vectoriel', 'II. Droites et plans', 127, [0.09, 0.355, 0.93, 0.65], 'Positions relatives de deux droites de l’espace')
+_fig('Chapitre 10 : Produit scalaire, géométrie de l’espace, produit vectoriel', 'II. Droites et plans', 127, [0.09, 0.665, 0.93, 0.875], 'Positions relatives de deux plans de l’espace')
+_fig('Chapitre 10 : Produit scalaire, géométrie de l’espace, produit vectoriel', 'II. Droites et plans', 128, [0.09, 0.065, 0.93, 0.31], 'Positions relatives d’une droite et d’un plan')
+_fig('Chapitre 10 : Produit scalaire, géométrie de l’espace, produit vectoriel', 'II. Droites et plans', 128, [0.09, 0.315, 0.93, 0.535], 'Positions relatives d’une sphère et d’un plan')
+_fig('Chapitre 10 : Produit scalaire, géométrie de l’espace, produit vectoriel', 'III. Produit vectoriel', 128, [0.224, 0.605, 0.44, 0.764], 'Orientation de l’espace : repère direct')
+_fig('Chapitre 10 : Produit scalaire, géométrie de l’espace, produit vectoriel', 'III. Produit vectoriel', 130, [0.549, 0.073, 0.718, 0.189], 'Aire d’un triangle : (1/2)‖AB→ ∧ AC→‖')
+_fig('Chapitre 11 : Transformations du plan — translations, homothéties, réflexions, rotations', 'III. Homothétie', 137, [0.089, 0.756, 0.29, 0.876], 'Homothéties transformant un trapèze')
+_fig('Chapitre 11 : Transformations du plan — translations, homothéties, réflexions, rotations', 'III. Homothétie', 139, [0.219, 0.663, 0.782, 0.776], 'Homothéties transformant un cercle en un autre')
+_fig('Chapitre 11 : Transformations du plan — translations, homothéties, réflexions, rotations', 'IV. Réflexion', 138, [0.1, 0.251, 0.327, 0.353], 'Réflexions d’un losange ABCD')
+_fig('Chapitre 11 : Transformations du plan — translations, homothéties, réflexions, rotations', 'V. Rotation', 139, [0.098, 0.117, 0.375, 0.248], 'Rotation : triangle isocèle rectangle')
+_fig('Chapitre 11 : Transformations du plan — translations, homothéties, réflexions, rotations', 'V. Rotation', 139, [0.11, 0.312, 0.312, 0.459], 'Rotations : triangle équilatéral de centre O')
+_fig('Chapitre 12 : Isométries, déplacements et similitudes', 'I. Isométries', 147, [0.5, 0.64, 0.97, 0.855], 'Symétrie glissante d’axe Δ et de vecteur u→')
+_fig('Chapitre 12 : Isométries, déplacements et similitudes', 'II. Similitudes', 150, [0.54, 0.69, 0.68, 0.9], 'Similitudes : triangle isocèle rectangle et triangle équilatéral')
+_fig('Chapitre 13 : Courbes paramétrées', 'I. Notion', 161, [0.12, 0.345, 0.88, 0.71], 'Tableau de variation conjoint de x = cos t et y = sin 2t')
+_fig('Chapitre 13 : Courbes paramétrées', 'IV. Construction', 162, [0.56, 0.093, 0.91, 0.256], 'Construction de la courbe sur [0 ; π/2]')
+_fig('Chapitre 13 : Courbes paramétrées', 'IV. Construction', 162, [0.56, 0.346, 0.909, 0.594], 'Courbe complète : courbe de Lissajous')
+_fig('Chapitre 14 : Les coniques', 'I. Définition', 169, [0.62, 0.592, 0.885, 0.871], 'Sommets d’une conique selon sa nature')
+_fig('Chapitre 14 : Les coniques', 'II. Parabole', 170, [0.62, 0.051, 0.874, 0.371], 'Construction point par point d’une parabole')
+_fig('Chapitre 14 : Les coniques', 'II. Parabole', 170, [0.05, 0.485, 0.89, 0.865], 'Parabole y² = 2px et x² = 2py selon le signe de p')
+_fig('Chapitre 14 : Les coniques', 'III. Ellipse', 172, [0.625, 0.653, 0.873, 0.773], 'Ellipse de foyers F et F′ : MF + MF′ = 2a')
+_fig('Chapitre 14 : Les coniques', 'III. Ellipse', 173, [0.544, 0.128, 0.853, 0.285], 'Construction de l’ellipse à l’aide du cercle directeur')
+_fig('Chapitre 14 : Les coniques', 'IV. Hyperbole', 173, [0.456, 0.608, 0.898, 0.821], 'Construction de l’hyperbole à l’aide du cercle directeur')
+_fig('Chapitre 15 : Dénombrement, probabilités et loi binomiale', 'IV. Variable aléatoire', 185, [0.721, 0.109, 0.897, 0.241], 'Variable aléatoire X : nombre de « pile »')
+_fig('Chapitre 15 : Dénombrement, probabilités et loi binomiale', 'IV. Variable aléatoire', 186, [0.1, 0.272, 0.442, 0.426], 'Représentation graphique de la fonction de répartition F')

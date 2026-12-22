@@ -62,7 +62,17 @@
       "Multiplier une ligne par un réel non nul : Lᵢ ← λLᵢ (λ ≠ 0).",
       "Ajouter à une ligne un multiple d’une autre : Lᵢ ← Lᵢ + λLⱼ.",
       "Théorème : ces opérations (et l’échange de deux inconnues) transforment un système en un système équivalent."
-     ]
+     ],
+     "fig": {
+      "page": 7,
+      "rect": [
+       0.07,
+       0.79,
+       0.785,
+       0.88
+      ],
+      "caption": "Opérations élémentaires sur les lignes et leur codage"
+     }
     },
     {
      "h": "Codage des opérations",
@@ -367,7 +377,17 @@
       "Il existe une infinité de nombres premiers.",
       "Test : n ≥ 2 est premier s’il n’est divisible par aucun nombre premier p tel que p² ≤ n.",
       "Décomposition : tout entier n ≥ 2 s’écrit de façon unique comme produit de facteurs premiers."
-     ]
+     ],
+     "fig": {
+      "page": 27,
+      "rect": [
+       0.07,
+       0.265,
+       0.52,
+       0.53
+      ],
+      "caption": "Crible d’Ératosthène : nombres premiers inférieurs à 100"
+     }
     },
     {
      "h": "IV. PGCD et PPCM",
@@ -376,7 +396,17 @@
       "Algorithme d’Euclide : PGCD(a ; b) = PGCD(b ; r) ; le dernier reste non nul est le PGCD.",
       "PGCD(a ; b) × PPCM(a ; b) = |ab|.",
       "a et b sont premiers entre eux si PGCD(a ; b) = 1."
-     ]
+     ],
+     "fig": {
+      "page": 28,
+      "rect": [
+       0.33,
+       0.425,
+       0.83,
+       0.478
+      ],
+      "caption": "Algorithme d’Euclide : PGCD(324 ; 385) = 1"
+     }
     },
     {
      "h": "Algorithme d’Euclide : PGCD(385 ; 324)",
@@ -673,7 +703,17 @@
      "lines": [
       "Dans un repère orthonormé (O ; u⃗, v⃗), z = a + ib est l’affixe du point M(a ; b) et du vecteur OM⃗.",
       "Affixe de AB⃗ : z_B − z_A ; milieu de [AB] : (z_A + z_B)/2."
-     ]
+     ],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.727,
+       0.495,
+       0.939,
+       0.65
+      ],
+      "caption": "Point image M(z), module |z| et argument"
+     }
     },
     {
      "h": "III. Conjugué",
@@ -683,7 +723,17 @@
       "Conjugué d’une somme, d’un produit, d’un quotient = somme, produit, quotient des conjugués.",
       "z réel ⇔ z̄ = z ; z imaginaire pur ⇔ z̄ = −z.",
       "Pour écrire un quotient sous forme algébrique, on multiplie par le conjugué du dénominateur."
-     ]
+     ],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.676,
+       0.646,
+       0.928,
+       0.824
+      ],
+      "caption": "Points images de z et de z̄ : symétriques par rapport à l’axe des abscisses"
+     }
     },
     {
      "h": "IV. Module et argument",
@@ -693,7 +743,17 @@
       "Argument (z ≠ 0) : θ = (u⃗, OM⃗) [2π] avec cos θ = a/|z| et sin θ = b/|z|.",
       "arg(zz’) = arg z + arg z’ ; arg(z/z’) = arg z − arg z’ ; arg(zⁿ) = n arg z [2π].",
       "Forme trigonométrique : z = r(cos θ + i sin θ), r = |z|."
-     ]
+     ],
+     "fig": {
+      "page": 38,
+      "rect": [
+       0.575,
+       0.626,
+       0.905,
+       0.833
+      ],
+      "caption": "Forme trigonométrique : z = r(cos θ + i sin θ)"
+     }
     },
     {
      "h": "Propriétés du module et de l’argument",
@@ -868,6 +928,52 @@
       "Pour A, B, C distincts : |(z_C − z_A)/(z_B − z_A)| = AC/AB et arg((z_C − z_A)/(z_B − z_A)) = (AB⃗, AC⃗) [2π].",
       "A, B, C alignés ⇔ (z_C − z_A)/(z_B − z_A) réel ; (AB) ⊥ (AC) ⇔ ce quotient est imaginaire pur.",
       "|z − z_A| = R : cercle de centre A de rayon R ; |z − z_A| = |z − z_B| : médiatrice de [AB]."
+     ],
+     "fig": {
+      "page": 46,
+      "rect": [
+       0.662,
+       0.31,
+       0.922,
+       0.487
+      ],
+      "caption": "arg((c − a)/(b − a)) = (AB→ ; AC→)"
+     }
+    },
+    {
+     "h": "Ensemble des points M tels que (MA→ ; MB→) = π/2 [π] : cercle de diamètre [AB]",
+     "lines": [],
+     "fig": {
+      "page": 47,
+      "rect": [
+       0.648,
+       0.71,
+       0.89,
+       0.866
+      ],
+      "caption": "Ensemble des points M tels que (MA→ ; MB→) = π/2 [π] : cercle de diamètre [AB]"
+     }
+    },
+    {
+     "h": "Ensembles de points (Z = (z − b)/(z − a))",
+     "lines": [],
+     "table": [
+      [
+       "Condition",
+       "Ensemble"
+      ],
+      [
+       "|Z| = 1",
+       "médiatrice de [AB]"
+      ],
+      [
+       "arg Z = 0 [π]",
+       "droite (AB) privée de A et B"
+      ],
+      [
+       "arg Z = π/2 [π]",
+       "cercle de diamètre [AB] privé de A et B"
+      ]
      ]
     },
     {
@@ -876,7 +982,17 @@
       "Translation de vecteur d’affixe b : z’ = z + b.",
       "Homothétie de centre Ω(ω), de rapport k : z’ − ω = k(z − ω).",
       "Rotation de centre Ω, d’angle θ : z’ − ω = e^(iθ)(z − ω)."
-     ]
+     ],
+     "fig": {
+      "page": 48,
+      "rect": [
+       0.573,
+       0.065,
+       0.928,
+       0.247
+      ],
+      "caption": "Translation de vecteur w→ : z′ = z + a"
+     }
     },
     {
      "h": "Transformations",
@@ -905,34 +1021,50 @@
      ]
     },
     {
+     "h": "Rotation de centre O et d’angle α : z′ = e^(iα) z",
+     "lines": [],
+     "fig": {
+      "page": 48,
+      "rect": [
+       0.584,
+       0.255,
+       0.939,
+       0.481
+      ],
+      "caption": "Rotation de centre O et d’angle α : z′ = e^(iα) z"
+     }
+    },
+    {
      "h": "IV. Racines n-ièmes",
      "lines": [
       "Racines n-ièmes de l’unité : zₖ = e^(2ikπ/n), k = 0, 1, …, n − 1 ; elles forment un polygone régulier inscrit dans le cercle unité ; leur somme est nulle.",
       "Racines n-ièmes de a = r e^(iθ) : zₖ = r^(1/n) e^(i(θ + 2kπ)/n), k = 0, …, n − 1.",
       "Racines cubiques de l’unité : 1, j = e^(2iπ/3), j² ; 1 + j + j² = 0."
-     ]
+     ],
+     "fig": {
+      "page": 48,
+      "rect": [
+       0.71,
+       0.788,
+       0.939,
+       0.947
+      ],
+      "caption": "Racines cubiques de l’unité : 1, j, j²"
+     }
     },
     {
-     "h": "Ensembles de points (Z = (z − b)/(z − a))",
+     "h": "Racines n-ièmes de l’unité : sommets d’un polygone régulier",
      "lines": [],
-     "table": [
-      [
-       "Condition",
-       "Ensemble"
+     "fig": {
+      "page": 49,
+      "rect": [
+       0.65,
+       0.419,
+       0.935,
+       0.616
       ],
-      [
-       "|Z| = 1",
-       "médiatrice de [AB]"
-      ],
-      [
-       "arg Z = 0 [π]",
-       "droite (AB) privée de A et B"
-      ],
-      [
-       "arg Z = π/2 [π]",
-       "cercle de diamètre [AB] privé de A et B"
-      ]
-     ]
+      "caption": "Racines n-ièmes de l’unité : sommets d’un polygone régulier"
+     }
     },
     {
      "h": "À retenir",
@@ -1060,14 +1192,76 @@
       "f paire : D_f symétrique et f(−x) = f(x) : courbe symétrique par rapport à (Oy).",
       "f impaire : f(−x) = −f(x) : courbe symétrique par rapport à O.",
       "f périodique de période T : f(x + T) = f(x) ; on l’étudie sur un intervalle de longueur T."
-     ]
+     ],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.09,
+       0.407,
+       0.486,
+       0.58
+      ],
+      "caption": "Fonction paire : courbe symétrique par rapport à (Oy)"
+     }
+    },
+    {
+     "h": "Fonction impaire : courbe symétrique par rapport à O",
+     "lines": [],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.516,
+       0.407,
+       0.872,
+       0.601
+      ],
+      "caption": "Fonction impaire : courbe symétrique par rapport à O"
+     }
+    },
+    {
+     "h": "Fonction périodique de période T",
+     "lines": [],
+     "fig": {
+      "page": 63,
+      "rect": [
+       0.51,
+       0.711,
+       0.898,
+       0.82
+      ],
+      "caption": "Fonction périodique de période T"
+     }
     },
     {
      "h": "II. Éléments de symétrie",
      "lines": [
       "La droite x = a est axe de symétrie ⇔ f(2a − x) = f(x) pour tout x de D_f (D_f symétrique par rapport à a).",
       "Le point Ω(a ; b) est centre de symétrie ⇔ f(2a − x) + f(x) = 2b."
-     ]
+     ],
+     "fig": {
+      "page": 64,
+      "rect": [
+       0.682,
+       0.058,
+       0.909,
+       0.164
+      ],
+      "caption": "Axe de symétrie x = a"
+     }
+    },
+    {
+     "h": "Centre de symétrie Ω(a ; b)",
+     "lines": [],
+     "fig": {
+      "page": 64,
+      "rect": [
+       0.583,
+       0.476,
+       0.846,
+       0.602
+      ],
+      "caption": "Centre de symétrie Ω(a ; b)"
+     }
     },
     {
      "h": "III. Limites : théorèmes usuels",
@@ -1112,7 +1306,73 @@
       "lim_{x→±∞} [f(x) − (ax + b)] = 0 : droite y = ax + b asymptote oblique ; a = lim f(x)/x et b = lim [f(x) − ax].",
       "Position relative : signe de f(x) − (ax + b).",
       "Branches paraboliques : lim f(x)/x = ±∞ (direction (Oy)) ou 0 (direction (Ox))."
-     ]
+     ],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.602,
+       0.091,
+       0.916,
+       0.25
+      ],
+      "caption": "Asymptote verticale x = x₀"
+     }
+    },
+    {
+     "h": "Asymptote horizontale y = y₀",
+     "lines": [],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.526,
+       0.266,
+       0.909,
+       0.396
+      ],
+      "caption": "Asymptote horizontale y = y₀"
+     }
+    },
+    {
+     "h": "Asymptote oblique y = ax + b",
+     "lines": [],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.583,
+       0.415,
+       0.915,
+       0.579
+      ],
+      "caption": "Asymptote oblique y = ax + b"
+     }
+    },
+    {
+     "h": "Branche parabolique de direction (Oy)",
+     "lines": [],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.591,
+       0.602,
+       0.819,
+       0.749
+      ],
+      "caption": "Branche parabolique de direction (Oy)"
+     }
+    },
+    {
+     "h": "Branche parabolique de direction (Ox)",
+     "lines": [],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.59,
+       0.757,
+       0.91,
+       0.897
+      ],
+      "caption": "Branche parabolique de direction (Ox)"
+     }
     },
     {
      "h": "À retenir",
@@ -1253,7 +1513,17 @@
       "Si f est continue et strictement monotone sur I, elle réalise une bijection de I sur J = f(I) ; f⁻¹ : J → I.",
       "f⁻¹ est continue, de même sens de variation que f ; les courbes de f et f⁻¹ sont symétriques par rapport à la droite y = x.",
       "Si f’(x₀) ≠ 0 avec y₀ = f(x₀) : (f⁻¹)’(y₀) = 1/f’(x₀)."
-     ]
+     ],
+     "fig": {
+      "page": 70,
+      "rect": [
+       0.665,
+       0.52,
+       0.885,
+       0.625
+      ],
+      "caption": "Courbes de f et f⁻¹ symétriques par rapport à y = x"
+     }
     },
     {
      "h": "À retenir",
@@ -1377,7 +1647,17 @@
       "Le nombre e vérifie ln e = 1 (e ≈ 2,718).",
       "Limites : lim_{x→0⁺} ln x = −∞ ; lim_{x→+∞} ln x = +∞ ; lim ln x / x = 0 (x→+∞) ; lim x ln x = 0 (x→0⁺) ; lim_{x→0} ln(1 + x)/x = 1.",
       "(ln u)’ = u’/u (u > 0) ; une primitive de u’/u est ln|u|."
-     ]
+     ],
+     "fig": {
+      "page": 79,
+      "rect": [
+       0.425,
+       0.657,
+       0.65,
+       0.761
+      ],
+      "caption": "Courbe de la fonction ln"
+     }
     },
     {
      "h": "II. Exponentielle",
@@ -1395,7 +1675,17 @@
       "Pour a > 0 : aˣ = e^(x ln a) ; logarithme de base a : log_a x = ln x/ln a (log décimal : base 10).",
       "x^α = e^(α ln x) pour x > 0.",
       "En +∞ : l’exponentielle l’emporte sur les puissances, qui l’emportent sur le logarithme : lim eˣ/xⁿ = +∞ ; lim (ln x)/xⁿ = 0."
-     ]
+     ],
+     "fig": {
+      "page": 81,
+      "rect": [
+       0.34,
+       0.43,
+       0.67,
+       0.6
+      ],
+      "caption": "Fonctions x ↦ aˣ : a > 1 et 0 < a < 1"
+     }
     },
     {
      "h": "Tableau de variations de ln",
@@ -1592,7 +1882,17 @@
       "Si F est une primitive de f continue sur [a ; b] : ∫ₐᵇ f(x) dx = F(b) − F(a) = [F(x)]ₐᵇ.",
       "Pour f ≥ 0 : ∫ₐᵇ f(x) dx est l’aire (en unités d’aire) du domaine entre la courbe, l’axe des abscisses et les droites x = a, x = b.",
       "x ↦ ∫ₐˣ f(t) dt est la primitive de f qui s’annule en a."
-     ]
+     ],
+     "fig": {
+      "page": 89,
+      "rect": [
+       0.556,
+       0.299,
+       0.871,
+       0.603
+      ],
+      "caption": "Aire sous la courbe : ∫ₐᵇ f(t) dt"
+     }
     },
     {
      "h": "IV. Propriétés",
@@ -1602,7 +1902,17 @@
       "Positivité : f ≥ 0 sur [a ; b] (a ≤ b) ⇒ ∫ₐᵇ f ≥ 0 ; f ≤ g ⇒ ∫f ≤ ∫g ; |∫f| ≤ ∫|f|.",
       "Inégalité de la moyenne : m ≤ f ≤ M ⇒ m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a) ; valeur moyenne μ = (1/(b − a)) ∫ₐᵇ f.",
       "f paire : ∫₋ₐᵃ f = 2∫₀ᵃ f ; f impaire : ∫₋ₐᵃ f = 0 ; f de période T : ∫ₐ^(a+T) f = ∫₀ᵀ f."
-     ]
+     ],
+     "fig": {
+      "page": 90,
+      "rect": [
+       0.452,
+       0.5,
+       0.909,
+       0.86
+      ],
+      "caption": "Intégrales des fonctions paires, impaires et périodiques"
+     }
     },
     {
      "h": "À retenir",
@@ -1698,7 +2008,17 @@
       "Aire entre la courbe de f, l’axe (Ox) et x = a, x = b : A = ∫ₐᵇ |f(x)| dx.",
       "Aire entre deux courbes (f ≥ g sur [a ; b]) : A = ∫ₐᵇ (f(x) − g(x)) dx.",
       "Unité d’aire : u.a = ‖i⃗‖ × ‖j⃗‖ (en cm²)."
-     ]
+     ],
+     "fig": {
+      "page": 92,
+      "rect": [
+       0.649,
+       0.607,
+       0.907,
+       0.793
+      ],
+      "caption": "Aire entre deux courbes : f(x) = x² − 2x + 2 et g(x) = −x² + 6"
+     }
     },
     {
      "h": "IV. Calcul de volumes",
@@ -1884,7 +2204,17 @@
       "Δ > 0 (racines r₁, r₂) : y = A e^(r₁x) + B e^(r₂x).",
       "Δ = 0 (racine double r) : y = (Ax + B) e^(rx).",
       "Δ < 0 (racines α ± iβ) : y = e^(αx)(A cos βx + B sin βx)."
-     ]
+     ],
+     "fig": {
+      "page": 110,
+      "rect": [
+       0.504,
+       0.681,
+       0.892,
+       0.822
+      ],
+      "caption": "Oscillateur mécanique amorti (ressort)"
+     }
     },
     {
      "h": "À retenir",
@@ -2011,7 +2341,17 @@
       "(u⃗, v⃗) est défini à 2kπ près ; mesure principale dans ]−π ; π].",
       "Chasles : (u⃗, v⃗) + (v⃗, w⃗) = (u⃗, w⃗) [2π] ; (v⃗, u⃗) = −(u⃗, v⃗) ; (−u⃗, v⃗) = (u⃗, v⃗) + π.",
       "Colinéaires ⇔ (u⃗, v⃗) = 0 [π] ; orthogonaux ⇔ (u⃗, v⃗) = π/2 [π]."
-     ]
+     ],
+     "fig": {
+      "page": 117,
+      "rect": [
+       0.685,
+       0.211,
+       0.908,
+       0.303
+      ],
+      "caption": "Angle orienté de deux droites (d₁ ; d₂)"
+     }
     },
     {
      "h": "II. Angle inscrit et cocyclicité",
@@ -2020,7 +2360,17 @@
       "Angle tangente-corde : si (Ax) est tangente en A : 2(Ax⃗, AB⃗) = (OA⃗, OB⃗) [2π].",
       "Quatre points A, B, C, D distincts non alignés sont cocycliques ⇔ (CA⃗, CB⃗) = (DA⃗, DB⃗) [π].",
       "Ensemble des points M tels que (MA⃗, MB⃗) = θ [π] : un cercle passant par A et B (privé de A et B)."
-     ]
+     ],
+     "fig": {
+      "page": 116,
+      "rect": [
+       0.584,
+       0.663,
+       0.911,
+       0.873
+      ],
+      "caption": "Théorème de l’angle inscrit et de la tangente"
+     }
     },
     {
      "h": "III. Barycentre",
@@ -2039,7 +2389,17 @@
       "u⃗ et v⃗ colinéaires ⇔ det(u⃗, v⃗) = 0.",
       "|det(AB⃗, AC⃗)| est l’aire du parallélogramme construit sur AB⃗, AC⃗ ; aire du triangle ABC = ½ |det(AB⃗, AC⃗)|.",
       "det(u⃗, v⃗) = ‖u⃗‖‖v⃗‖ sin(u⃗, v⃗)."
-     ]
+     ],
+     "fig": {
+      "page": 119,
+      "rect": [
+       0.585,
+       0.606,
+       0.78,
+       0.721
+      ],
+      "caption": "Aire d’un triangle : S = (1/2)|det(AB→ ; AC→)|"
+     }
     },
     {
      "h": "À retenir",
@@ -2160,7 +2520,17 @@
       "u⃗·v⃗ = ‖u⃗‖‖v⃗‖ cos(u⃗, v⃗) ; en repère orthonormé : u⃗·v⃗ = xx’ + yy’ + zz’.",
       "‖u⃗‖ = √(x² + y² + z²) ; u⃗ ⊥ v⃗ ⇔ u⃗·v⃗ = 0.",
       "u⃗·v⃗ = ½(‖u⃗ + v⃗‖² − ‖u⃗‖² − ‖v⃗‖²) ; projection : AB⃗·AC⃗ = AB⃗·AH⃗ (H projeté de C sur (AB))."
-     ]
+     ],
+     "fig": {
+      "page": 124,
+      "rect": [
+       0.503,
+       0.353,
+       0.869,
+       0.509
+      ],
+      "caption": "Produit scalaire et projection orthogonale"
+     }
     },
     {
      "h": "II. Droites et plans de l’espace",
@@ -2170,7 +2540,17 @@
       "Plan de vecteur normal n⃗(a ; b ; c) : ax + by + cz + d = 0.",
       "Distance de M₀ au plan P : d = |ax₀ + by₀ + cz₀ + d|/√(a² + b² + c²).",
       "Sphère de centre Ω, de rayon R : (x − x_Ω)² + (y − y_Ω)² + (z − z_Ω)² = R²."
-     ]
+     ],
+     "fig": {
+      "page": 127,
+      "rect": [
+       0.09,
+       0.355,
+       0.93,
+       0.65
+      ],
+      "caption": "Positions relatives de deux droites de l’espace"
+     }
     },
     {
      "h": "Sphère S(Ω ; R) et plan P (H projeté de Ω)",
@@ -2195,6 +2575,48 @@
      ]
     },
     {
+     "h": "Positions relatives de deux plans de l’espace",
+     "lines": [],
+     "fig": {
+      "page": 127,
+      "rect": [
+       0.09,
+       0.665,
+       0.93,
+       0.875
+      ],
+      "caption": "Positions relatives de deux plans de l’espace"
+     }
+    },
+    {
+     "h": "Positions relatives d’une droite et d’un plan",
+     "lines": [],
+     "fig": {
+      "page": 128,
+      "rect": [
+       0.09,
+       0.065,
+       0.93,
+       0.31
+      ],
+      "caption": "Positions relatives d’une droite et d’un plan"
+     }
+    },
+    {
+     "h": "Positions relatives d’une sphère et d’un plan",
+     "lines": [],
+     "fig": {
+      "page": 128,
+      "rect": [
+       0.09,
+       0.315,
+       0.93,
+       0.535
+      ],
+      "caption": "Positions relatives d’une sphère et d’un plan"
+     }
+    },
+    {
      "h": "III. Produit vectoriel",
      "lines": [
       "u⃗ ∧ v⃗ est orthogonal à u⃗ et à v⃗ ; (u⃗, v⃗, u⃗ ∧ v⃗) est direct ; ‖u⃗ ∧ v⃗‖ = ‖u⃗‖‖v⃗‖ |sin(u⃗, v⃗)|.",
@@ -2202,7 +2624,31 @@
       "u⃗ ∧ v⃗ = 0⃗ ⇔ u⃗ et v⃗ colinéaires ; v⃗ ∧ u⃗ = −u⃗ ∧ v⃗.",
       "Aire du triangle ABC = ½ ‖AB⃗ ∧ AC⃗‖ ; un vecteur normal au plan (ABC) est AB⃗ ∧ AC⃗.",
       "Distance de M à la droite (A, u⃗) : d = ‖AM⃗ ∧ u⃗‖/‖u⃗‖."
-     ]
+     ],
+     "fig": {
+      "page": 128,
+      "rect": [
+       0.224,
+       0.605,
+       0.44,
+       0.764
+      ],
+      "caption": "Orientation de l’espace : repère direct"
+     }
+    },
+    {
+     "h": "Aire d’un triangle : (1/2)‖AB→ ∧ AC→‖",
+     "lines": [],
+     "fig": {
+      "page": 130,
+      "rect": [
+       0.549,
+       0.073,
+       0.718,
+       0.189
+      ],
+      "caption": "Aire d’un triangle : (1/2)‖AB→ ∧ AC→‖"
+     }
     },
     {
      "h": "À retenir",
@@ -2364,7 +2810,31 @@
      "lines": [
       "h(Ω, k), k ≠ 0 : ΩM’⃗ = k ΩM⃗ ; z’ − ω = k(z − ω).",
       "M’N’⃗ = k MN⃗ : elle multiplie les distances par |k| et les aires par k² ; elle conserve les angles et le parallélisme."
-     ]
+     ],
+     "fig": {
+      "page": 137,
+      "rect": [
+       0.089,
+       0.756,
+       0.29,
+       0.876
+      ],
+      "caption": "Homothéties transformant un trapèze"
+     }
+    },
+    {
+     "h": "Homothéties transformant un cercle en un autre",
+     "lines": [],
+     "fig": {
+      "page": 139,
+      "rect": [
+       0.219,
+       0.663,
+       0.782,
+       0.776
+      ],
+      "caption": "Homothéties transformant un cercle en un autre"
+     }
     },
     {
      "h": "IV. Réflexion",
@@ -2372,14 +2842,48 @@
       "Symétrie orthogonale d’axe Δ : Δ est la médiatrice de [MM’] (M ∉ Δ).",
       "Elle conserve les distances et change l’orientation des angles ; s ∘ s = Id.",
       "Composée de deux réflexions d’axes parallèles : translation ; d’axes sécants en O : rotation de centre O."
-     ]
+     ],
+     "fig": {
+      "page": 138,
+      "rect": [
+       0.1,
+       0.251,
+       0.327,
+       0.353
+      ],
+      "caption": "Réflexions d’un losange ABCD"
+     }
     },
     {
      "h": "V. Rotation",
      "lines": [
       "r(Ω, θ) : ΩM’ = ΩM et (ΩM⃗, ΩM’⃗) = θ [2π] ; z’ − ω = e^(iθ)(z − ω).",
       "Elle conserve les distances et les angles orientés ; r(Ω, θ) ∘ r(Ω, θ’) = r(Ω, θ + θ’)."
-     ]
+     ],
+     "fig": {
+      "page": 139,
+      "rect": [
+       0.098,
+       0.117,
+       0.375,
+       0.248
+      ],
+      "caption": "Rotation : triangle isocèle rectangle"
+     }
+    },
+    {
+     "h": "Rotations : triangle équilatéral de centre O",
+     "lines": [],
+     "fig": {
+      "page": 139,
+      "rect": [
+       0.11,
+       0.312,
+       0.312,
+       0.459
+      ],
+      "caption": "Rotations : triangle équilatéral de centre O"
+     }
     },
     {
      "h": "À retenir",
@@ -2495,7 +2999,17 @@
       "Déplacements (conservent les angles orientés) : translations et rotations.",
       "Antidéplacements (changent les angles orientés en leurs opposés) : réflexions et symétries glissées.",
       "Une isométrie ayant trois points fixes non alignés est l’identité ; deux points fixes A et B : identité ou réflexion d’axe (AB)."
-     ]
+     ],
+     "fig": {
+      "page": 147,
+      "rect": [
+       0.5,
+       0.64,
+       0.97,
+       0.855
+      ],
+      "caption": "Symétrie glissante d’axe Δ et de vecteur u→"
+     }
     },
     {
      "h": "II. Similitudes directes",
@@ -2505,7 +3019,17 @@
       "Si a = 1 : translation. Si a ≠ 1 : un seul point fixe, le centre Ω d’affixe ω = b/(1 − a) ; z’ − ω = a(z − ω).",
       "Forme réduite : s = h(Ω, k) ∘ r(Ω, θ) = r(Ω, θ) ∘ h(Ω, k).",
       "Pour A ≠ B et A’ ≠ B’ il existe une unique similitude directe qui transforme A en A’ et B en B’."
-     ]
+     ],
+     "fig": {
+      "page": 150,
+      "rect": [
+       0.54,
+       0.69,
+       0.68,
+       0.9
+      ],
+      "caption": "Similitudes : triangle isocèle rectangle et triangle équilatéral"
+     }
     },
     {
      "h": "III. Propriétés",
@@ -2663,7 +3187,17 @@
      "lines": [
       "Courbe paramétrée : ensemble des points M(t) de coordonnées x = f(t), y = g(t), t ∈ I.",
       "Exemples : cercle x = R cos t, y = R sin t ; ellipse x = a cos t, y = b sin t."
-     ]
+     ],
+     "fig": {
+      "page": 161,
+      "rect": [
+       0.12,
+       0.345,
+       0.88,
+       0.71
+      ],
+      "caption": "Tableau de variation conjoint de x = cos t et y = sin 2t"
+     }
     },
     {
      "h": "II. Tangente",
@@ -2686,7 +3220,31 @@
       "Étudier les variations de f et de g et les réunir dans un même tableau.",
       "Placer les points remarquables et leurs tangentes, étudier les branches infinies, puis tracer et compléter par symétrie.",
       "Si f(−t) = f(t) et g(−t) = −g(t) : symétrie par rapport à (Ox) ; f(−t) = −f(t) et g(−t) = g(t) : symétrie par rapport à (Oy)."
-     ]
+     ],
+     "fig": {
+      "page": 162,
+      "rect": [
+       0.56,
+       0.093,
+       0.91,
+       0.256
+      ],
+      "caption": "Construction de la courbe sur [0 ; π/2]"
+     }
+    },
+    {
+     "h": "Courbe complète : courbe de Lissajous",
+     "lines": [],
+     "fig": {
+      "page": 162,
+      "rect": [
+       0.56,
+       0.346,
+       0.909,
+       0.594
+      ],
+      "caption": "Courbe complète : courbe de Lissajous"
+     }
     },
     {
      "h": "À retenir",
@@ -2800,7 +3358,17 @@
       "Soit F un point, D une droite (F ∉ D) et e > 0. La conique de foyer F, de directrice D et d’excentricité e est l’ensemble des points M tels que MF = e × d(M, D).",
       "e = 1 : parabole ; e < 1 : ellipse ; e > 1 : hyperbole.",
       "L’axe focal est la perpendiculaire à D passant par F ; c’est un axe de symétrie."
-     ]
+     ],
+     "fig": {
+      "page": 169,
+      "rect": [
+       0.62,
+       0.592,
+       0.885,
+       0.871
+      ],
+      "caption": "Sommets d’une conique selon sa nature"
+     }
     },
     {
      "h": "Équations réduites",
@@ -2837,7 +3405,31 @@
      "lines": [
       "Équation réduite : y² = 2px (p > 0) ; foyer F(p/2 ; 0) ; directrice x = −p/2 ; sommet O.",
       "Tangente en M₀(x₀ ; y₀) : y₀y = p(x + x₀)."
-     ]
+     ],
+     "fig": {
+      "page": 170,
+      "rect": [
+       0.62,
+       0.051,
+       0.874,
+       0.371
+      ],
+      "caption": "Construction point par point d’une parabole"
+     }
+    },
+    {
+     "h": "Parabole y² = 2px et x² = 2py selon le signe de p",
+     "lines": [],
+     "fig": {
+      "page": 170,
+      "rect": [
+       0.05,
+       0.485,
+       0.89,
+       0.865
+      ],
+      "caption": "Parabole y² = 2px et x² = 2py selon le signe de p"
+     }
     },
     {
      "h": "III. Ellipse",
@@ -2850,12 +3442,40 @@
      "fig": {
       "page": 171,
       "rect": [
-       0.03,
-       0.44,
-       0.45,
-       0.64
+       0.09,
+       0.455,
+       0.475,
+       0.625
       ],
       "caption": "Ellipse : sommets, foyers et axes"
+     }
+    },
+    {
+     "h": "Ellipse de foyers F et F′ : MF + MF′ = 2a",
+     "lines": [],
+     "fig": {
+      "page": 172,
+      "rect": [
+       0.625,
+       0.653,
+       0.873,
+       0.773
+      ],
+      "caption": "Ellipse de foyers F et F′ : MF + MF′ = 2a"
+     }
+    },
+    {
+     "h": "Construction de l’ellipse à l’aide du cercle directeur",
+     "lines": [],
+     "fig": {
+      "page": 173,
+      "rect": [
+       0.544,
+       0.128,
+       0.853,
+       0.285
+      ],
+      "caption": "Construction de l’ellipse à l’aide du cercle directeur"
      }
     },
     {
@@ -2868,12 +3488,26 @@
      "fig": {
       "page": 172,
       "rect": [
-       0.05,
-       0.24,
-       0.98,
-       0.42
+       0.08,
+       0.265,
+       0.92,
+       0.405
       ],
       "caption": "Hyperboles et leurs asymptotes"
+     }
+    },
+    {
+     "h": "Construction de l’hyperbole à l’aide du cercle directeur",
+     "lines": [],
+     "fig": {
+      "page": 173,
+      "rect": [
+       0.456,
+       0.608,
+       0.898,
+       0.821
+      ],
+      "caption": "Construction de l’hyperbole à l’aide du cercle directeur"
      }
     },
     {
@@ -3022,7 +3656,17 @@
       "Épreuve de Bernoulli : succès (probabilité p) ou échec.",
       "n épreuves identiques et indépendantes : X = nombre de succès suit B(n ; p) : P(X = k) = Cₙᵏ pᵏ (1 − p)ⁿ⁻ᵏ.",
       "E(X) = np ; V(X) = np(1 − p)."
-     ]
+     ],
+     "fig": {
+      "page": 185,
+      "rect": [
+       0.721,
+       0.109,
+       0.897,
+       0.241
+      ],
+      "caption": "Variable aléatoire X : nombre de « pile »"
+     }
     },
     {
      "h": "Exemple : trois pièces, X = nombre de « pile »",
@@ -3043,6 +3687,20 @@
        "1/8"
       ]
      ]
+    },
+    {
+     "h": "Représentation graphique de la fonction de répartition F",
+     "lines": [],
+     "fig": {
+      "page": 186,
+      "rect": [
+       0.1,
+       0.272,
+       0.442,
+       0.426
+      ],
+      "caption": "Représentation graphique de la fonction de répartition F"
+     }
     },
     {
      "h": "À retenir",

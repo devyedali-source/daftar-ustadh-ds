@@ -178,3 +178,72 @@ BOARDS = {'Unité I : Les échanges cellulaires — les échanges d’eau': [{'h
                                       {'h': 'Application 3',
                                        'lines': ['Pourquoi le Japon connaît-il à la fois des séismes fréquents et des volcans explosifs ?',
                                                  'Solution : il est situé sur une zone de subduction (convergence de plaques).']}]}
+
+
+def _F(t, h, page, rect, caption):
+    """يضع رسم الكتاب في القسم الذي يشرحه (القسم الذي يبدأ عنوانه بـ h)؛ رسم ثانٍ للقسم نفسه يوضع في قسم «Document» بعده."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    secs = BOARDS[ks[0]]
+    i = [j for j, s in enumerate(secs) if s["h"].startswith(h)][0]
+    f = {"page": page, "rect": list(rect), "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and secs[j]["h"].startswith(("Document", "وثيقة")):
+        j += 1
+    ar = any("؀" <= c <= "ۿ" for c in ks[0])
+    secs.insert(j, {"h": ("وثيقة : " if ar else "Document : ") + caption, "lines": [], "fig": f})
+
+
+def _R(t, old, new):
+    """تصحيح نص في سطور درس (بالرجوع إلى صفحة الكتاب)."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    n = 0
+    for s in BOARDS[ks[0]]:
+        for i, l in enumerate(s.get("lines", [])):
+            if old in l:
+                s["lines"][i] = l.replace(old, new)
+                n += 1
+    assert n, (t, old)
+
+_R("les échanges d’eau", "NaCl à 9 g/L (isotonique)", "NaCl à 8 g/L (isotonique)")
+_T = "les échanges d’eau"
+_F(_T, "I.", 9, (0.41, 0.23, 0.90, 0.36), "Longueur des cylindres de pomme de terre selon la concentration de saccharose")
+_F(_T, "I.", 10, (0.11, 0.06, 0.90, 0.31), "Cellule végétale en milieu hypotonique (1), isotonique (2) et hypertonique (3)")
+_F(_T, "II.", 11, (0.60, 0.14, 0.91, 0.35), "Sang dans l’eau distillée, la solution isotonique et la solution hypertonique")
+_F(_T, "II.", 12, (0.48, 0.06, 0.91, 0.24), "Globules rouges en milieu hypotonique, isotonique et hypertonique")
+_T = "Substances dissoutes, pression osmotique"
+_F(_T, "I.", 13, (0.46, 0.44, 0.91, 0.59), "Diffusion du sulfate de cuivre à travers une membrane (début et fin de l’expérience)")
+_F(_T, "III.", 15, (0.49, 0.35, 0.91, 0.50), "Flux du glucose et du mannitol en fonction de la concentration extracellulaire")
+_F(_T, "IV.", 17, (0.54, 0.47, 0.91, 0.66), "Phagocytose, digestion intracellulaire et exocytose")
+_T = "L’alimentation de l’homme"
+_F(_T, "I.", 25, (0.50, 0.75, 0.91, 0.89), "Mise en évidence des protides : réaction du biuret")
+_F(_T, "I.", 26, (0.63, 0.06, 0.91, 0.23), "Réaction xanthoprotéique")
+_F(_T, "I.", 27, (0.53, 0.06, 0.91, 0.24), "Test à la liqueur de Fehling sur le petit lait")
+_F(_T, "I.", 29, (0.18, 0.08, 0.82, 0.34), "Séparation des constituants du lait")
+_F(_T, "II.", 34, (0.14, 0.06, 0.86, 0.52), "Les vitamines : carences, rôles, besoins et sources")
+_F(_T, "III.", 36, (0.20, 0.73, 0.49, 0.94), "Dépense énergétique selon l’activité (homme de 30 ans, 66 kg)")
+_F(_T, "III.", 31, (0.15, 0.24, 0.85, 0.62), "Recommandations pour une alimentation équilibrée")
+_F(_T, "III.", 30, (0.11, 0.14, 0.89, 0.42), "Groupes d’aliments et pyramide alimentaire")
+_F(_T, "IV.", 49, (0.11, 0.08, 0.89, 0.54), "Maladies de carence : causes, manifestations et solutions")
+_T = "La digestion et le devenir"
+_F(_T, "I.", 42, (0.09, 0.49, 0.92, 0.94), "L’appareil digestif et les étapes de la digestion")
+_F(_T, "II.", 38, (0.17, 0.29, 0.82, 0.66), "Action de la salive sur un morceau de pain (rôle de la mastication)")
+_F(_T, "II.", 43, (0.09, 0.11, 0.92, 0.49), "Transformation des aliments le long du tube digestif")
+_F(_T, "III.", 41, (0.49, 0.14, 0.91, 0.37), "Action de la salive sur l’amidon : salive bouillie, à 37 °C et à 0 °C")
+_F(_T, "III.", 39, (0.14, 0.42, 0.86, 0.73), "Spécificité de la pepsine : lipides et glucides non digérés")
+_F(_T, "IV.", 45, (0.14, 0.48, 0.86, 0.79), "Absorption intestinale : replis, villosités et capillaires")
+_F(_T, "IV.", 47, (0.13, 0.14, 0.86, 0.52), "Devenir des nutriments : sang, lymphe et foie")
+_T = "Séisme et volcanisme"
+_F(_T, "I.", 63, (0.16, 0.22, 0.84, 0.55), "Foyer, épicentre, faille et ondes sismiques")
+_F(_T, "I.", 66, (0.52, 0.26, 0.91, 0.45), "Ondes P, S et de surface sur un sismogramme")
+_F(_T, "I.", 65, (0.09, 0.42, 0.90, 0.82), "Sismographes et vitesse des ondes sismiques selon la profondeur")
+_F(_T, "II.", 70, (0.09, 0.11, 0.91, 0.52), "Structure d’un volcan")
+_F(_T, "II.", 73, (0.14, 0.14, 0.86, 0.51), "Éruption explosive et éruption effusive")
+_F(_T, "II.", 74, (0.17, 0.35, 0.83, 0.61), "Types de volcans : vulcanien, strombolien, hawaïen, péléen")
+_F(_T, "III.", 75, (0.09, 0.40, 0.92, 0.78), "Répartition mondiale des séismes")
+_F(_T, "III.", 76, (0.09, 0.06, 0.92, 0.62), "Répartition mondiale des volcans")
+_F(_T, "III.", 78, (0.20, 0.47, 0.80, 0.94), "Structure interne du globe : croûte, manteau, noyau")
