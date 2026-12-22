@@ -246,3 +246,282 @@ SERIES["Chapitre 15 : Lois continues, fluctuation et estimation"] = [
  {"k": "int", "src": "", "q": "1) Un bus passe toutes les 20 minutes ; l’attente X d’un usager suit la loi uniforme sur [0 ; 20]. Probabilité d’attendre moins de 5 min ? Attente moyenne ?\n2) Un sondage auprès de 625 usagers : 350 souhaitent un bus plus fréquent. Donner un intervalle de confiance au niveau 0,95. Une majorité le souhaite-t-elle ?",
   "a": "1) P(X ≤ 5) = 5/20 = 1/4 ; E(X) = 10 min.\n2) f = 0,56 ; [0,56 − 1/25 ; 0,56 + 1/25] = [0,52 ; 0,60] : toutes les valeurs dépassent 0,5, une majorité le souhaite très probablement."},
 ]
+
+
+# extras-mats-v2 : 4 exercices supplémentaires par série (mêmes thèmes, solutions vérifiées par calcul)
+def _add(t, items):
+    L = SERIES[t]
+    i = max(k for k, e in enumerate(L) if e['k'] != 'int') + 1
+    L[i:i] = [{'k': 'extra', 'src': '', 'q': e['q'], 'a': e['a']} for e in items]
+
+
+_add('Chapitre 1 : Matrices, déterminants et inverse', [
+ {
+  "q": "A = (1 2 −1 ; 0 1 1 ; 1 0 2).\n1) Calculer det A.\n2) Calculer la matrice adjointe (transposée de la comatrice) de A et en déduire A⁻¹.\n3) Résoudre le système x + 2y − z = 6 ; y + z = 1 ; x + 2z = −1.",
+  "a": "1) Règle de Sarrus : det A = 1 × 1 × 2 + 2 × 1 × 1 + (−1) × 0 × 0 − (−1) × 1 × 1 − 1 × 1 × 0 − 2 × 0 × 2 = 2 + 2 + 1 = 5 ≠ 0 : A est inversible.\n2) Cofacteurs : on obtient adj A = (2 −4 3 ; 1 3 −1 ; −1 2 1), donc A⁻¹ = (1/5)(2 −4 3 ; 1 3 −1 ; −1 2 1).\n3) X = A⁻¹B avec B = (6 ; 1 ; −1) : x = (12 − 4 − 3)/5 = 1 ; y = (6 + 3 + 1)/5 = 2 ; z = (−6 + 2 − 1)/5 = −1. S = {(1 ; 2 ; −1)} (vérification : 1 + 4 + 1 = 6 ; 2 − 1 = 1 ; 1 − 2 = −1)."
+ },
+ {
+  "q": "B = (1 1 ; 0 1).\n1) Calculer B², B³.\n2) Conjecturer Bⁿ puis le démontrer par récurrence.",
+  "a": "1) B² = (1 2 ; 0 1), B³ = (1 3 ; 0 1).\n2) Conjecture : Bⁿ = (1 n ; 0 1). Vrai pour n = 1. Si Bⁿ = (1 n ; 0 1), alors Bⁿ⁺¹ = Bⁿ × B = (1 × 1 + n × 0   1 × 1 + n × 1 ; 0   1) = (1 n + 1 ; 0 1). Donc Bⁿ = (1 n ; 0 1) pour tout n ≥ 1 (par exemple B⁵ = (1 5 ; 0 1))."
+ },
+ {
+  "q": "C = (0 1 1 ; 1 0 1 ; 1 1 0) et I la matrice unité d’ordre 3.\n1) Vérifier que C² = C + 2I.\n2) En déduire que C est inversible et exprimer C⁻¹ en fonction de C et I.",
+  "a": "1) C² = (2 1 1 ; 1 2 1 ; 1 1 2) = C + 2I.\n2) C² − C = 2I ⇔ C × (1/2)(C − I) = I. Donc C est inversible et C⁻¹ = (1/2)(C − I) = (1/2)(−1 1 1 ; 1 −1 1 ; 1 1 −1)."
+ },
+ {
+  "q": "Pour quelle valeur du réel m la matrice D = (1 1 1 ; 1 2 3 ; 1 4 m) n’est-elle pas inversible ?",
+  "a": "det D = 1(2m − 12) − 1(m − 3) + 1(4 − 2) = 2m − 12 − m + 3 + 2 = m − 7.\nD n’est pas inversible ⇔ det D = 0 ⇔ m = 7."
+ }
+])
+_add('Chapitre 2 : Bézout, Gauss, congruences, Fermat et équations diophantiennes', [
+ {
+  "q": "1) Calculer PGCD(462 ; 1071) par l’algorithme d’Euclide.\n2) En déduire PPCM(462 ; 1071).",
+  "a": "1) 1071 = 2 × 462 + 147 ; 462 = 3 × 147 + 21 ; 147 = 7 × 21 + 0. PGCD = 21.\n2) PPCM = 462 × 1071/21 = 22 × 1071 = 23 562."
+ },
+ {
+  "q": "1) Trouver une solution particulière de 17x + 5y = 3.\n2) Résoudre dans ℤ² l’équation 17x + 5y = 3.",
+  "a": "1) 17 × (−1) + 5 × 4 = 3 : (x₀ ; y₀) = (−1 ; 4).\n2) 17(x + 1) = 5(4 − y). Comme PGCD(17 ; 5) = 1, d’après Gauss 5 divise x + 1 : x = −1 + 5k, puis y = 4 − 17k. Réciproquement ces couples conviennent. S = {(−1 + 5k ; 4 − 17k), k ∈ ℤ}."
+ },
+ {
+  "q": "1) Déterminer le reste de 5⁶ dans la division par 9, puis celui de 5²⁰²⁶.\n2) Montrer que pour tout entier naturel n, 4ⁿ + 2 est divisible par 3.",
+  "a": "1) 5² = 25 ≡ 7, 5³ ≡ 35 ≡ 8 ≡ −1 [9], donc 5⁶ ≡ 1 [9]. 2026 = 6 × 337 + 4 : 5²⁰²⁶ ≡ 5⁴ = 625 = 69 × 9 + 4 ≡ 4 [9]. Reste 4.\n2) 4 ≡ 1 [3] donc 4ⁿ ≡ 1 et 4ⁿ + 2 ≡ 3 ≡ 0 [3]."
+ },
+ {
+  "q": "1) À l’aide du petit théorème de Fermat, trouver le reste de 2²⁰²⁵ dans la division par 11.\n2) Écrire 109 en base 2, en base 8, et 2026 en base 16.",
+  "a": "1) 11 est premier et ne divise pas 2 : 2¹⁰ ≡ 1 [11]. 2025 = 10 × 202 + 5 : 2²⁰²⁵ ≡ 2⁵ = 32 ≡ 10 [11]. Reste 10.\n2) 109 = 64 + 32 + 8 + 4 + 1 = (1101101)₂ ; 109 = 1 × 64 + 5 × 8 + 5 = (155)₈ ; 2026 = 7 × 256 + 14 × 16 + 10 = (7EA)₁₆."
+ }
+])
+_add('Chapitre 3 : Nombres complexes — forme algébrique, module, argument, équations', [
+ {
+  "q": "Écrire sous forme algébrique : a) (2 + 3i)(1 − i) ; b) (1 + 2i)/(3 − i) ; c) (1 + i)⁴.",
+  "a": "a) 2 − 2i + 3i − 3i² = 2 + i + 3 = 5 + i.\nb) (1 + 2i)(3 + i)/(9 + 1) = (3 + i + 6i + 2i²)/10 = (1 + 7i)/10 = 1/10 + (7/10)i.\nc) (1 + i)² = 2i, donc (1 + i)⁴ = (2i)² = −4."
+ },
+ {
+  "q": "Résoudre dans ℂ : a) z² + 2z + 10 = 0 ; b) z² − 4iz − 5 = 0.",
+  "a": "a) Δ = 4 − 40 = −36 = (6i)² : z = (−2 ± 6i)/2 = −1 ± 3i.\nb) Δ = (−4i)² + 20 = −16 + 20 = 4 : z = (4i ± 2)/2 = 2i ± 1. S = {1 + 2i ; −1 + 2i}."
+ },
+ {
+  "q": "P(z) = z³ − 3z² + 4z − 2.\n1) Vérifier que 1 est racine de P.\n2) Factoriser P(z) et résoudre P(z) = 0 dans ℂ.",
+  "a": "1) P(1) = 1 − 3 + 4 − 2 = 0.\n2) P(z) = (z − 1)(z² − 2z + 2). Δ = 4 − 8 = −4 = (2i)² : z = 1 ± i. S = {1 ; 1 + i ; 1 − i}."
+ },
+ {
+  "q": "Déterminer l’ensemble des points M d’affixe z tels que Z = (z − 1)/(z + i) soit : a) réel ; b) imaginaire pur.\n(On utilisera A(1) et B(−i) et l’interprétation de arg Z.)",
+  "a": "Pour z ≠ −i, arg Z = (MB→ ; MA→) [2π].\na) Z réel ⇔ Z = 0 ou arg Z = 0 [π] ⇔ M ∈ (AB) privée de B.\nb) Z imaginaire pur ⇔ Z = 0 ou arg Z = π/2 [π] ⇔ (MA) ⊥ (MB) ⇔ M est sur le cercle de diamètre [AB] privé de B (A inclus, car alors Z = 0)."
+ }
+])
+_add('Chapitre 4 : Nombres complexes — forme exponentielle, géométrie, racines n-ièmes', [
+ {
+  "q": "w = √3 + i.\n1) Écrire w sous forme exponentielle.\n2) En déduire w⁶ et les entiers n tels que wⁿ soit réel.",
+  "a": "1) |w| = 2 ; cos θ = √3/2, sin θ = 1/2 : w = 2e^(iπ/6).\n2) w⁶ = 64e^(iπ) = −64. wⁿ = 2ⁿe^(inπ/6) est réel ⇔ nπ/6 = kπ ⇔ n multiple de 6."
+ },
+ {
+  "q": "Résoudre dans ℂ l’équation z⁴ = −16 et représenter les solutions.",
+  "a": "−16 = 16e^(iπ). z = re^(iθ) : r⁴ = 16 ⇒ r = 2 ; 4θ = π + 2kπ ⇒ θ = π/4 + kπ/2 (k = 0, 1, 2, 3).\nSolutions : 2e^(iπ/4) = √2 + i√2 ; 2e^(i3π/4) = −√2 + i√2 ; 2e^(i5π/4) = −√2 − i√2 ; 2e^(i7π/4) = √2 − i√2. Ce sont les sommets d’un carré inscrit dans le cercle de centre O et de rayon 2."
+ },
+ {
+  "q": "1) Écrire 1 + i sous forme exponentielle et calculer (1 + i)¹⁰.\n2) Montrer que la somme des racines cinquièmes de l’unité est nulle.",
+  "a": "1) 1 + i = √2e^(iπ/4) ; (1 + i)¹⁰ = (√2)¹⁰e^(i10π/4) = 32e^(i5π/2) = 32e^(iπ/2) = 32i.\n2) Les racines sont ωᵏ avec ω = e^(2iπ/5), k = 0…4. Somme géométrique : 1 + ω + … + ω⁴ = (1 − ω⁵)/(1 − ω) = 0 car ω⁵ = 1 et ω ≠ 1."
+ },
+ {
+  "q": "Dans le plan complexe, A(1) et B(3 + 2i). On cherche le point C tel que ABC soit équilatéral direct.\n1) Écrire la relation entre c − a et b − a.\n2) Calculer l’affixe c.",
+  "a": "1) ABC équilatéral direct ⇔ C est l’image de B par la rotation de centre A et d’angle π/3 : c − a = e^(iπ/3)(b − a).\n2) b − a = 2 + 2i ; e^(iπ/3) = 1/2 + i√3/2. (1/2 + i√3/2)(2 + 2i) = 1 + i + i√3 − √3 = (1 − √3) + i(1 + √3).\nc = 1 + (1 − √3) + i(1 + √3) = 2 − √3 + i(1 + √3)."
+ }
+])
+_add('Chapitre 5 : Continuité, dérivabilité, point d’inflexion, bijection réciproque', [
+ {
+  "q": "Montrer que l’équation x³ + 3x − 1 = 0 admet une unique solution α dans ℝ, et que 0,3 < α < 0,4.",
+  "a": "f(x) = x³ + 3x − 1 : f′(x) = 3x² + 3 > 0 ; f continue, strictement croissante, lim (−∞) f = −∞, lim (+∞) f = +∞ : bijection de ℝ sur ℝ, solution unique α.\nf(0,3) = 0,027 + 0,9 − 1 = −0,073 < 0 et f(0,4) = 0,064 + 1,2 − 1 = 0,264 > 0 : 0,3 < α < 0,4."
+ },
+ {
+  "q": "Étudier la dérivabilité en 0 de f(x) = x|x| et en 1 de g(x) = √(x − 1). Interpréter graphiquement.",
+  "a": "f : (f(x) − f(0))/x = |x| → 0 : f dérivable en 0, f′(0) = 0 (tangente horizontale).\ng : (g(x) − g(1))/(x − 1) = 1/√(x − 1) → +∞ quand x → 1⁺ : g n’est pas dérivable en 1 ; la courbe a une demi-tangente verticale au point (1 ; 0)."
+ },
+ {
+  "q": "f(x) = x⁴ − 6x².\n1) Calculer f″(x).\n2) Déterminer les points d’inflexion de la courbe.",
+  "a": "1) f′(x) = 4x³ − 12x ; f″(x) = 12x² − 12 = 12(x − 1)(x + 1).\n2) f″ s’annule en changeant de signe en −1 et en 1 : points d’inflexion (−1 ; −5) et (1 ; −5)."
+ },
+ {
+  "q": "f(x) = x² + 2x sur [−1 ; +∞[.\n1) Montrer que f est une bijection de [−1 ; +∞[ sur un intervalle J.\n2) Calculer (f⁻¹)′(3) sans expliciter f⁻¹, puis expliciter f⁻¹.",
+  "a": "1) f′(x) = 2x + 2 > 0 sur ]−1 ; +∞[ : f continue et strictement croissante ; f(−1) = −1, lim (+∞) f = +∞ : J = [−1 ; +∞[.\n2) f(1) = 3 et f′(1) = 4 ≠ 0 : (f⁻¹)′(3) = 1/f′(1) = 1/4.\ny = x² + 2x ⇔ (x + 1)² = y + 1 ⇔ x = −1 + √(y + 1) (car x ≥ −1). f⁻¹(y) = −1 + √(y + 1) ; vérification : (f⁻¹)′(y) = 1/(2√(y + 1)) donne 1/4 en y = 3."
+ }
+])
+_add('Chapitre 6 : Fonctions logarithme népérien et exponentielle', [
+ {
+  "q": "Résoudre : a) (ln x)² − 3ln x + 2 = 0 ; b) 2ˣ = 10 (donner une valeur approchée) ; c) ln(x + 2) ≤ ln(2x − 1).",
+  "a": "a) X = ln x : X² − 3X + 2 = 0 ⇔ X = 1 ou X = 2 ⇔ x = e ou x = e².\nb) x ln 2 = ln 10 ⇔ x = ln 10/ln 2 ≈ 3,32.\nc) Conditions : x > −2 et x > 1/2. x + 2 ≤ 2x − 1 ⇔ x ≥ 3. S = [3 ; +∞[."
+ },
+ {
+  "q": "f(x) = (x − 1)eˣ.\n1) Limites en −∞ et +∞.\n2) Variations de f.\n3) Équation de la tangente au point d’abscisse 1.",
+  "a": "1) En −∞ : xeˣ → 0 et eˣ → 0, donc f → 0 (asymptote y = 0). En +∞ : f → +∞.\n2) f′(x) = eˣ + (x − 1)eˣ = xeˣ : décroissante sur ]−∞ ; 0], croissante sur [0 ; +∞[, minimum f(0) = −1.\n3) f(1) = 0, f′(1) = e : y = e(x − 1)."
+ },
+ {
+  "q": "f(x) = x − ln x sur ]0 ; +∞[.\n1) Étudier les variations de f.\n2) En déduire que pour tout x > 0, ln x ≤ x − 1.",
+  "a": "1) f′(x) = 1 − 1/x = (x − 1)/x : décroissante sur ]0 ; 1], croissante sur [1 ; +∞[ ; minimum f(1) = 1. Limites : +∞ en 0⁺ et en +∞.\n2) f(x) ≥ 1 ⇔ x − ln x ≥ 1 ⇔ ln x ≤ x − 1."
+ },
+ {
+  "q": "Calculer : a) lim (x → +∞) x²e^(−x) ; b) lim (x → 0⁺) x(ln x)² ; c) la dérivée de f(x) = ln(x² + 1) et de g(x) = e^(x²).",
+  "a": "a) x²/eˣ → 0 (croissances comparées).\nb) On pose x = X² (X → 0⁺) : X² × 4(ln X)² = 4(X ln X)² → 0.\nc) f′(x) = 2x/(x² + 1) ; g′(x) = 2x e^(x²)."
+ }
+])
+_add('Chapitre 7 : Techniques d’intégration, aires et volumes', [
+ {
+  "q": "Calculer par deux intégrations par parties I = ∫₀¹ x²eˣ dx.",
+  "a": "u = x², v′ = eˣ : I = [x²eˣ]₀¹ − 2∫₀¹ x eˣ dx = e − 2J.\nJ = ∫₀¹ x eˣ dx = [x eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1.\nI = e − 2."
+ },
+ {
+  "q": "Calculer : a) ∫₀¹ x/(x² + 1) dx ; b) ∫₀^π sin³x dx (écrire sin³x = sin x − sin x cos²x).",
+  "a": "a) Forme u′/(2u) : [(1/2)ln(x² + 1)]₀¹ = (ln 2)/2.\nb) ∫₀^π (sin x − sin x cos²x) dx = [−cos x + cos³x/3]₀^π = (1 − 1/3) − (−1 + 1/3) = 4/3."
+ },
+ {
+  "q": "Calculer le volume du solide engendré par la rotation autour de (Ox) de l’arc y = √x, 0 ≤ x ≤ 4.",
+  "a": "V = ∫₀⁴ π(√x)² dx = π∫₀⁴ x dx = π[x²/2]₀⁴ = 8π unités de volume."
+ },
+ {
+  "q": "Calculer l’aire du domaine compris entre la courbe de y = eˣ, la droite y = x + 1 et les droites x = 0 et x = 1 (on admettra eˣ ≥ x + 1).",
+  "a": "A = ∫₀¹ (eˣ − x − 1) dx = [eˣ − x²/2 − x]₀¹ = (e − 1/2 − 1) − 1 = e − 5/2 ≈ 0,218 u.a."
+ }
+])
+_add('Chapitre 8 : Équations différentielles', [
+ {
+  "q": "Résoudre y′ + 3y = 6 et déterminer la solution telle que y(0) = 0. Quelle est sa limite en +∞ ?",
+  "a": "Solution constante y = 2 ; solutions : y(x) = Ce^(−3x) + 2. y(0) = C + 2 = 0 ⇒ C = −2 : y(x) = 2 − 2e^(−3x), qui tend vers 2 en +∞."
+ },
+ {
+  "q": "Résoudre y″ − 5y′ + 6y = 0 et trouver la solution telle que y(0) = 0 et y′(0) = 1.",
+  "a": "r² − 5r + 6 = 0 ⇔ r = 2 ou r = 3 : y = Ae^(2x) + Be^(3x). y(0) = A + B = 0 ; y′(0) = 2A + 3B = 1 ⇒ B = 1, A = −1. y(x) = e^(3x) − e^(2x)."
+ },
+ {
+  "q": "Résoudre : a) y″ + 4y′ + 13y = 0 ; b) y″ + 4y = 0 avec y(0) = 2 et y′(0) = 0.",
+  "a": "a) r² + 4r + 13 = 0 : Δ = −36, r = −2 ± 3i : y(x) = e^(−2x)(A cos 3x + B sin 3x).\nb) y = A cos 2x + B sin 2x ; y(0) = A = 2 ; y′(0) = 2B = 0 : y(x) = 2cos 2x."
+ },
+ {
+  "q": "(E) : y″ − 3y′ + 2y = 2x.\n1) Trouver une solution particulière de la forme g(x) = ax + b.\n2) Résoudre (E).",
+  "a": "1) g″ − 3g′ + 2g = −3a + 2ax + 2b = 2x ⇔ 2a = 2 et 2b − 3a = 0 ⇔ a = 1, b = 3/2 : g(x) = x + 3/2.\n2) Équation homogène : r² − 3r + 2 = 0, r = 1 ou 2. Solutions de (E) : y(x) = Aeˣ + Be^(2x) + x + 3/2."
+ }
+])
+_add('Chapitre 9 : Angles orientés, cocyclicité, barycentre, déterminant', [
+ {
+  "q": "A(1 + i), B(3 + 2i), C(3i). Calculer (c − a)/(b − a) et en déduire la nature de ABC.",
+  "a": "c − a = −1 + 2i ; b − a = 2 + i. (−1 + 2i)/(2 + i) = (−1 + 2i)(2 − i)/5 = (−2 + i + 4i + 2)/5 = i.\nAC = AB et (AB→ ; AC→) = π/2 : ABC est rectangle isocèle en A."
+ },
+ {
+  "q": "Montrer que les points A(2), B(2i), C(−2) et D(1 + i√3) sont cocycliques et préciser le cercle.",
+  "a": "|2| = |2i| = |−2| = |1 + i√3| = √(1 + 3) = 2 : les quatre points sont sur le cercle de centre O et de rayon 2."
+ },
+ {
+  "q": "A(1 ; 2), B(4 ; 1), C(2 ; 5) dans un repère orthonormé.\n1) Calculer det(AB→ ; AC→).\n2) En déduire l’aire du triangle ABC.",
+  "a": "1) AB→(3 ; −1), AC→(1 ; 3) : det = 3 × 3 − (−1) × 1 = 10.\n2) Aire = (1/2)|det| = 5 unités d’aire. (Les points ne sont pas alignés car det ≠ 0.)"
+ },
+ {
+  "q": "A(0 ; 0), B(4 ; 0), C(0 ; 6). Déterminer les coordonnées du barycentre G de {(A ; 2), (B ; −1), (C ; 1)}.",
+  "a": "Somme des coefficients : 2 − 1 + 1 = 2 ≠ 0. x_G = (2 × 0 − 1 × 4 + 1 × 0)/2 = −2 ; y_G = (0 − 0 + 6)/2 = 3. G(−2 ; 3)."
+ }
+])
+_add('Chapitre 10 : Produit scalaire, géométrie de l’espace, produit vectoriel', [
+ {
+  "q": "u⃗(2 ; −1 ; 1) et v⃗(1 ; 1 ; −2).\n1) Calculer u⃗ · v⃗ et u⃗ ∧ v⃗.\n2) En déduire l’aire du parallélogramme construit sur u⃗ et v⃗.",
+  "a": "1) u⃗ · v⃗ = 2 − 1 − 2 = −1. u⃗ ∧ v⃗ = ((−1)(−2) − 1 × 1 ; 1 × 1 − 2 × (−2) ; 2 × 1 − (−1) × 1) = (1 ; 5 ; 3).\n2) Aire = ‖u⃗ ∧ v⃗‖ = √(1 + 25 + 9) = √35."
+ },
+ {
+  "q": "Calculer la distance du point M(3 ; 1 ; 0) au plan P : x + 2y − 2z − 2 = 0.",
+  "a": "d = |3 + 2 − 0 − 2|/√(1 + 4 + 4) = 3/3 = 1."
+ },
+ {
+  "q": "A(1 ; 0 ; 0), B(0 ; 2 ; 0), C(0 ; 0 ; 3).\n1) Calculer AB→ ∧ AC→.\n2) En déduire une équation du plan (ABC) et l’aire du triangle ABC.",
+  "a": "1) AB→(−1 ; 2 ; 0), AC→(−1 ; 0 ; 3) : AB→ ∧ AC→ = (6 ; 3 ; 2).\n2) (ABC) : 6x + 3y + 2z + d = 0 avec A : d = −6 ⇒ 6x + 3y + 2z − 6 = 0. Aire = (1/2)√(36 + 9 + 4) = 7/2."
+ },
+ {
+  "q": "S : x² + y² + z² − 2x + 4y − 4 = 0 et le plan P : z = 2.\n1) Déterminer le centre et le rayon de S.\n2) Étudier l’intersection de S et P.",
+  "a": "1) (x − 1)² + (y + 2)² + z² = 4 + 1 + 4 = 9 : centre Ω(1 ; −2 ; 0), rayon 3.\n2) d(Ω ; P) = 2 < 3 : l’intersection est un cercle de centre H(1 ; −2 ; 2) (projeté de Ω) et de rayon √(9 − 4) = √5."
+ }
+])
+_add('Chapitre 11 : Transformations du plan — translations, homothéties, réflexions, rotations', [
+ {
+  "q": "Caractériser la transformation f : z ↦ z′ = 3z − 2 + 4i.",
+  "a": "C’est une homothétie de rapport 3 (a = 3 réel ≠ 1). Centre : ω = 3ω − 2 + 4i ⇔ 2ω = 2 − 4i ⇔ ω = 1 − 2i. f = h(Ω(1 − 2i) ; 3)."
+ },
+ {
+  "q": "Caractériser f : z ↦ z′ = iz + 1 + i.",
+  "a": "|i| = 1 et arg i = π/2 : rotation d’angle π/2. Centre : ω = iω + 1 + i ⇔ ω(1 − i) = 1 + i ⇔ ω = (1 + i)/(1 − i) = i. f = R(Ω(i) ; π/2)."
+ },
+ {
+  "q": "Caractériser f : z ↦ z′ = −z + 4 − 2i, puis donner l’image du point A(1 + i).",
+  "a": "a = −1 : symétrie centrale (rotation d’angle π, ou homothétie de rapport −1). Centre : ω = −ω + 4 − 2i ⇔ ω = 2 − i. f(A) : −(1 + i) + 4 − 2i = 3 − 3i (milieu de A et A′ : 2 − i ✓)."
+ },
+ {
+  "q": "R₁ = R(O ; π/3) et R₂ = R(O ; π/6). Écrire R₂ ∘ R₁ et la caractériser.",
+  "a": "R₁ : z ↦ e^(iπ/3)z ; R₂ : z ↦ e^(iπ/6)z. R₂ ∘ R₁ : z ↦ e^(iπ/6)e^(iπ/3)z = e^(iπ/2)z = iz : rotation de centre O et d’angle π/2."
+ }
+])
+_add('Chapitre 12 : Isométries, déplacements et similitudes', [
+ {
+  "q": "Caractériser la similitude directe s : z ↦ z′ = (1 − i)z + 2i.",
+  "a": "a = 1 − i : rapport |a| = √2, angle arg a = −π/4. Centre : ω = (1 − i)ω + 2i ⇔ iω = 2i ⇔ ω = 2. s est la similitude de centre Ω(2), de rapport √2 et d’angle −π/4."
+ },
+ {
+  "q": "Déterminer l’écriture complexe de la similitude directe s qui transforme A(1) en A′(1) et B(1 + i) en B′(1 + 2i). Préciser ses éléments caractéristiques.",
+  "a": "s : z ↦ az + b avec a × 1 + b = 1 et a(1 + i) + b = 1 + 2i. Par soustraction : ai = 2i ⇒ a = 2, puis b = −1.\ns : z ↦ 2z − 1. a = 2 est réel : s est l’homothétie de centre A(1) (point invariant : 2ω − 1 = ω ⇔ ω = 1) et de rapport 2 (similitude de rapport 2 et d’angle 0)."
+ },
+ {
+  "q": "Montrer que f : z ↦ z′ = i z̄ + 1 est un antidéplacement et déterminer l’ensemble de ses points invariants.",
+  "a": "|z′₁ − z′₂| = |i(z̄₁ − z̄₂)| = |z₁ − z₂| : f est une isométrie ; l’écriture fait intervenir z̄ : c’est un antidéplacement.\nPoints invariants : z = x + iy ; i(x − iy) + 1 = y + 1 + ix = x + iy ⇔ x = y + 1 et y = x ⇒ 0 = 1 : impossible. Aucun point invariant : f est une symétrie glissante."
+ },
+ {
+  "q": "ABC est un triangle équilatéral direct de centre O. Quelle est la nature de la rotation R(O ; 2π/3) appliquée aux sommets ? Quelle est la composée R(O ; 2π/3) ∘ R(O ; 2π/3) ∘ R(O ; 2π/3) ?",
+  "a": "R(O ; 2π/3) transforme A en B, B en C et C en A (le triangle est globalement invariant). La composée des trois rotations est la rotation de centre O d’angle 3 × 2π/3 = 2π, c’est-à-dire l’identité."
+ }
+])
+_add('Chapitre 13 : Courbes paramétrées', [
+ {
+  "q": "Courbe C : x(t) = t² − 2t, y(t) = t³ − 3t.\nDéterminer les points où la tangente est horizontale, puis ceux où elle est verticale.",
+  "a": "x′(t) = 2t − 2 ; y′(t) = 3t² − 3 = 3(t − 1)(t + 1).\nTangente horizontale : y′ = 0 et x′ ≠ 0 ⇒ t = −1 : point (3 ; 2).\nTangente verticale : x′ = 0 et y′ ≠ 0 ⇒ t = 1… mais y′(1) = 0 aussi : en t = 1 (point (−1 ; −2)) le vecteur dérivé est nul (point singulier). Il n’y a pas de point à tangente verticale."
+ },
+ {
+  "q": "Reconnaître la courbe : x(t) = 2 + 3cos t, y(t) = −1 + 3sin t, t ∈ [0 ; 2π].",
+  "a": "(x − 2)² + (y + 1)² = 9cos²t + 9sin²t = 9 : c’est le cercle de centre (2 ; −1) et de rayon 3 (parcouru une fois)."
+ },
+ {
+  "q": "Montrer que la courbe x(t) = eᵗ, y(t) = e^(−t) (t ∈ ℝ) est une partie d’une hyperbole que l’on précisera.",
+  "a": "x × y = eᵗe^(−t) = 1 avec x > 0 : la courbe est la branche d’hyperbole y = 1/x, x > 0 (entièrement décrite, car eᵗ prend toutes les valeurs de ]0 ; +∞[)."
+ },
+ {
+  "q": "Un point mobile a pour coordonnées x(t) = 3t, y(t) = 4t − t² (t en secondes, longueurs en m).\n1) Calculer les vecteurs vitesse et accélération.\n2) À quel instant la vitesse est-elle horizontale ? Quelle est alors sa norme ?",
+  "a": "1) V⃗(t) = (3 ; 4 − 2t) ; a⃗(t) = (0 ; −2).\n2) Horizontale ⇔ 4 − 2t = 0 ⇔ t = 2 s ; V⃗(2) = (3 ; 0), norme 3 m/s (point le plus haut (6 ; 4))."
+ }
+])
+_add('Chapitre 14 : Les coniques', [
+ {
+  "q": "Déterminer la nature et les éléments de la conique 9x² + 25y² = 225.",
+  "a": "x²/25 + y²/9 = 1 : ellipse, a = 5, b = 3, c = √(25 − 9) = 4, e = 4/5. Sommets (±5 ; 0), (0 ; ±3) ; foyers (±4 ; 0) ; directrices x = ±a²/c = ±25/4."
+ },
+ {
+  "q": "Donner le foyer, la directrice et l’axe de la parabole y² = 8x, puis l’équation de la tangente au point A(2 ; 4).",
+  "a": "y² = 2px avec p = 4 : foyer F(2 ; 0), directrice x = −2, axe (Ox), sommet O.\nTangente en (x₀ ; y₀) : yy₀ = p(x + x₀) : 4y = 4(x + 2) ⇔ y = x + 2."
+ },
+ {
+  "q": "Hyperbole H : x²/16 − y²/9 = 1. Donner ses sommets, foyers, excentricité et asymptotes.",
+  "a": "a = 4, b = 3, c = √(16 + 9) = 5. Sommets (±4 ; 0) ; foyers (±5 ; 0) ; e = 5/4 ; asymptotes y = ±(3/4)x ; directrices x = ±16/5."
+ },
+ {
+  "q": "Réduire l’équation x² + 4y² − 2x + 16y + 13 = 0 et reconnaître la courbe.",
+  "a": "(x − 1)² − 1 + 4(y + 2)² − 16 + 13 = 0 ⇔ (x − 1)² + 4(y + 2)² = 4 ⇔ (x − 1)²/4 + (y + 2)²/1 = 1.\nEllipse de centre Ω(1 ; −2), a = 2, b = 1, c = √3 ; foyers (1 ± √3 ; −2)."
+ }
+])
+_add('Chapitre 15 : Lois continues, fluctuation et estimation', [
+ {
+  "q": "On lance 5 fois un dé équilibré ; X est le nombre de fois où l’on obtient un multiple de 3.\n1) Quelle est la loi de X ?\n2) Calculer P(X = 2) et P(X ≥ 1).\n3) Donner E(X) et V(X).",
+  "a": "1) Épreuves indépendantes, succès « 3 ou 6 » de probabilité 1/3 : X suit la loi binomiale B(5 ; 1/3).\n2) P(X = 2) = C₅² (1/3)²(2/3)³ = 10 × 8/243 = 80/243 ≈ 0,329. P(X ≥ 1) = 1 − (2/3)⁵ = 211/243 ≈ 0,868.\n3) E(X) = 5/3 ; V(X) = 5 × (1/3)(2/3) = 10/9."
+ },
+ {
+  "q": "Le temps d’attente T (en minutes) à un guichet suit la loi exponentielle de paramètre λ = 1/2.\n1) Calculer P(T ≤ 2).\n2) Calculer le temps d’attente moyen.\n3) Déterminer t tel que P(T ≤ t) = 1/2.",
+  "a": "1) P(T ≤ 2) = 1 − e^(−2/2) = 1 − e^(−1) ≈ 0,632.\n2) E(T) = 1/λ = 2 minutes.\n3) 1 − e^(−t/2) = 1/2 ⇔ e^(−t/2) = 1/2 ⇔ t = 2 ln 2 ≈ 1,39 min."
+ },
+ {
+  "q": "f(x) = (3/4)(1 − x²) sur [−1 ; 1], 0 ailleurs.\n1) Vérifier que f est une densité.\n2) X a pour densité f : calculer P(0 ≤ X ≤ 1/2) et E(X).",
+  "a": "1) f ≥ 0 sur [−1 ; 1] et ∫₋₁¹ (3/4)(1 − x²) dx = (3/4)[x − x³/3]₋₁¹ = (3/4)(4/3) = 1.\n2) P(0 ≤ X ≤ 1/2) = (3/4)(1/2 − 1/24) = (3/4)(11/24) = 11/32. E(X) = ∫₋₁¹ x f(x) dx = 0 (fonction impaire)."
+ },
+ {
+  "q": "Dans un échantillon de 150 personnes, 60 utilisent les transports en commun.\n1) Donner un intervalle de confiance au niveau 95 % de la proportion p (formule f ± 1,96√(f(1 − f)/n)).\n2) Quelle taille d’échantillon permettrait d’obtenir avec la formule f ± 1/√n une précision de ±0,033 ?",
+  "a": "1) f = 0,4 ; 1,96√(0,4 × 0,6/150) = 1,96 × 0,04 = 0,0784. I ≈ [0,322 ; 0,478].\n2) 1/√n ≤ 1/30 ⇔ n ≥ 900 personnes."
+ }
+])

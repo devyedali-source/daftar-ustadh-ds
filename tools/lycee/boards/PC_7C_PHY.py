@@ -14,12 +14,12 @@ BOARDS["Physique – Chapitre I : Cinématique du point — vitesse et accélér
   "Position du mobile M à la date t : OM⃗ = x i⃗ + y j⃗ + z k⃗.",
   "x = f(t), y = g(t), z = h(t) sont les équations horaires (équations paramétriques) du mouvement.",
   "Trajectoire : ensemble des positions successives occupées par M ; son équation s’obtient en éliminant t entre x(t) et y(t)."],
-  "fig": {"page": 8, "rect": [0.58, 0.62, 0.99, 0.95], "caption": "Repère d’espace (O, i⃗, j⃗, k⃗) et coordonnées de M"}},
+  "fig": {"page": 8, "rect": [0.54, 0.57, 0.855, 0.765], "caption": "Repère d’espace (O, i⃗, j⃗, k⃗) et coordonnées de M"}},
  {"h": "III. Vitesse", "lines": [
   "Vitesse moyenne entre t₁ et t₂ : V⃗m = (OM⃗₂ − OM⃗₁)/(t₂ − t₁) = ΔOM⃗/Δt.",
   "Vitesse instantanée : V⃗ = dOM⃗/dt ; Vx = dx/dt, Vy = dy/dt, Vz = dz/dt ; V = √(Vx² + Vy² + Vz²).",
   "Caractéristiques de V⃗ : origine M, direction tangente à la trajectoire, sens du mouvement, valeur V en m·s⁻¹."],
-  "fig": {"page": 9, "rect": [0.52, 0.40, 0.92, 0.63], "caption": "Vitesse moyenne entre M(t₁) et M(t₂)"}},
+  "fig": {"page": 9, "rect": [0.52, 0.41, 0.86, 0.565], "caption": "Vitesse moyenne entre M(t₁) et M(t₂)"}},
  {"h": "IV. Accélération", "lines": [
   "Accélération moyenne : a⃗m = ΔV⃗/Δt ; accélération instantanée : a⃗ = dV⃗/dt = d²OM⃗/dt².",
   "ax = dVx/dt = d²x/dt², ay = dVy/dt, az = dVz/dt ; unité : m·s⁻².",
@@ -227,7 +227,7 @@ BOARDS["Physique – Chapitre II : Particule chargée dans un champ électrique 
   "La tangente en S coupe l’axe Ox au milieu des plaques (x = l/2) ⇒ tan α = 2 y_S / l.",
   "Après S : plus de force ⇒ mouvement rectiligne uniforme suivant la tangente en S.",
   "Déflexion sur un écran placé à la distance D des plaques : O’I = (D + l/2) tan α."],
-  "fig": {"page": 44, "rect": [0.30, 0.13, 0.86, 0.36], "caption": "Déviation angulaire α et déflexion O’I sur l’écran"}},
+  "fig": {"page": 44, "rect": [0.405, 0.135, 0.89, 0.36], "caption": "Déviation angulaire α et déflexion O’I sur l’écran"}},
  {"h": "À retenir", "lines": [
   "E = U/d ; F⃗ = q E⃗ ; a = q U/(m d).",
   "Accélérateur : V = √(2 q U₀/m).",
@@ -257,7 +257,7 @@ BOARDS["Physique – Chapitre II : Satellites et gravitation"] = [
   "G = 6,67·10⁻¹¹ S.I (constante de gravitation universelle).",
   "Satellite de masse m sur une orbite de rayon r = R + h autour de la Terre (masse M, rayon R), étudié dans le référentiel géocentrique.",
   "Seule force : F⃗ = G m M / r² · n⃗ (n⃗ : vecteur unitaire centripète)."],
-  "fig": {"page": 55, "rect": [0.51, 0.10, 0.88, 0.35], "caption": "Satellite sur une orbite circulaire de rayon r = R + h"}},
+  "fig": {"page": 55, "rect": [0.53, 0.11, 0.88, 0.32], "caption": "Satellite sur une orbite circulaire de rayon r = R + h"}},
  {"h": "III. Pesanteur à l’altitude h", "lines": [
   "Le poids est la force de gravitation : m g = G m M / r² ⇒ g = G M / (R + h)².",
   "Au sol : g₀ = G M / R² ⇒ G M = g₀ R².",
@@ -313,7 +313,7 @@ BOARDS["Physique – Chapitre II : Particule chargée dans un champ magnétique 
   "Si q < 0, qV⃗ est de sens contraire à V⃗.",
   "Intensité : F = |q| V B |sin(V⃗, B⃗)| ; si V⃗ // B⃗ alors F = 0.",
   "Conventions : ⊗ vecteur entrant dans le plan de la figure ; ⊙ vecteur sortant."],
-  "fig": {"page": 64, "rect": [0.69, 0.42, 0.82, 0.54], "caption": "Règle de la main droite pour le sens de F⃗"}},
+  "fig": {"page": 64, "rect": [0.71, 0.41, 0.86, 0.535], "caption": "Règle de la main droite pour le sens de F⃗"}},
  {"h": "III. Mouvement dans un champ uniforme (V⃗₀ ⊥ B⃗)", "lines": [
   "En O, à t = 0 : V⃗₀ // Ox, B⃗ // Oz ; poids négligeable devant F⃗.",
   "R.F.D : a⃗ = (q/m) V⃗ ∧ B⃗.",
@@ -337,7 +337,7 @@ BOARDS["Physique – Chapitre II : Particule chargée dans un champ magnétique 
   "Déviation : demi-cercle de rayon r = m V₀/(q B) = (1/B) √(2 m U / q).",
   "Les ions lourds décrivent un plus grand cercle : ils arrivent en des points différents A₁, A₂.",
   "Distance entre les impacts : A₁A₂ = 2(r₁ − r₂) = √(8U/(q B²)) (√m₁ − √m₂)."],
-  "fig": {"page": 67, "rect": [0.42, 0.31, 0.88, 0.60], "caption": "Spectrographe de masse : séparation des ions de masses m₁ et m₂"}},
+  "fig": {"page": 67, "rect": [0.46, 0.32, 0.885, 0.60], "caption": "Spectrographe de masse : séparation des ions de masses m₁ et m₂"}},
  {"h": "À retenir", "lines": [
   "F⃗ = q V⃗ ∧ B⃗ ; F = |q| V B sin α ; F⃗ ne travaille pas.",
   "V⃗₀ ⊥ B⃗ : mouvement circulaire uniforme de rayon r = m V₀/(|q| B) ; T = 2π m/(|q| B).",
@@ -367,7 +367,7 @@ BOARDS["Physique – Chapitre III : Pendule élastique (oscillateur harmonique l
   "Période : T = 2π/ω (s) ; fréquence : N = 1/T (Hz).",
   "R.I.T : v² = ω² (X_m² − x²).",
   "Aux extrémités (x = ±X_m) : v = 0 ; au centre (x = 0) : v = ±ω X_m = ±V_max."],
-  "fig": {"page": 97, "rect": [0.43, 0.67, 0.88, 0.87], "caption": "Variations de x(t) et v(t) pour x = X_m cos ωt"}},
+  "fig": {"page": 97, "rect": [0.44, 0.69, 0.885, 0.87], "caption": "Variations de x(t) et v(t) pour x = X_m cos ωt"}},
  {"h": "II. Pendule élastique vertical", "lines": [
   "Solide de masse m accroché à un ressort de raideur k, de longueur à vide l₀ ; axe x’x vertical, origine à l’équilibre.",
   "Équilibre : P⃗ + T⃗₀ = 0⃗ ⇒ m g = k Δl (condition d’équilibre).",
@@ -566,9 +566,9 @@ BOARDS["Physique – Chapitre VII : Condensateur et circuit RC"] = [
   "Équation différentielle : du_C/dt + (1/τ) u_C = E/τ avec τ = R C.",
   "Solution : u_C = E (1 − e^(−t/τ)).",
   "u_R = E e^(−t/τ) ; q = C E (1 − e^(−t/τ)) ; i = (E/R) e^(−t/τ)."],
-  "fig": {"page": 171, "rect": [0.52, 0.62, 0.89, 0.78], "caption": "Circuit RC série : l’oscilloscope visualise u_C"}},
+  "fig": {"page": 171, "rect": [0.555, 0.63, 0.89, 0.78], "caption": "Circuit RC série : l’oscilloscope visualise u_C"}},
  {"h": "Courbe de charge", "lines": ["À t = τ, u_C = 0,63 E ; à t = 5τ, le condensateur est pratiquement chargé."],
-  "fig": {"page": 172, "rect": [0.47, 0.44, 0.87, 0.61], "caption": "u_C(t) pendant la charge : régime transitoire puis permanent"}},
+  "fig": {"page": 172, "rect": [0.475, 0.45, 0.87, 0.61], "caption": "u_C(t) pendant la charge : régime transitoire puis permanent"}},
  {"h": "V. Décharge du condensateur", "lines": [
   "Condensateur chargé (u_C = E) relié au résistor seul à t = 0.",
   "u_C + u_R = 0 ⇒ du_C/dt + (1/τ) u_C = 0.",
@@ -607,7 +607,7 @@ BOARDS["Physique – Chapitre VIII : Oscillations électriques libres (LC et RLC
   "Période propre : T₀ = 2π √(L C) ; fréquence propre N₀ = 1/T₀.",
   "u_C = q/C = U_Cm cos(ω₀ t + φ_q) avec U_Cm = Q_m/C.",
   "i = dq/dt = I_m cos(ω₀ t + φ_q + π/2) avec I_m = ω₀ Q_m : i est en quadrature avance sur q."],
-  "fig": {"page": 186, "rect": [0.25, 0.25, 0.79, 0.45], "caption": "Variations de q(t) et i(t) dans le circuit LC"}},
+  "fig": {"page": 186, "rect": [0.26, 0.26, 0.78, 0.44], "caption": "Variations de q(t) et i(t) dans le circuit LC"}},
  {"h": "2. Énergie de l’oscillateur LC", "lines": [
   "E = E_C + E_L = q²/(2C) + ½ L i².",
   "En remplaçant : E = (Q_m²/2C)[cos²(ω₀t + φ) + sin²(ω₀t + φ)] = Q_m²/(2C) = constante.",
@@ -620,10 +620,11 @@ BOARDS["Physique – Chapitre VIII : Oscillations électriques libres (LC et RLC
   "R < R_C : régime pseudo-périodique (oscillations d’amplitude décroissante).",
   "R = R_C : régime critique ; R > R_C : régime apériodique (pas d’oscillation).",
   "Pseudo-période : si l’amortissement est faible, T ≈ T₀ = 2π √(L C)."],
-  "fig": {"page": 188, "rect": [0.44, 0.20, 0.87, 0.34], "caption": "Régime pseudo-périodique : q(t) et i(t) amorties"}},
+  "fig": {"page": 188, "rect": [0.47, 0.215, 0.87, 0.35], "caption": "Régime pseudo-périodique : q(t) et i(t) amorties"}},
  {"h": "3. Énergie du circuit RLC", "lines": [
   "E = q²/(2C) + ½ L i² ; dE/dt = i (q/C + L di/dt) = −R i² < 0.",
-  "L’énergie diminue : elle est dissipée par effet Joule dans le résistor ; c’est la cause de l’amortissement."]},
+  "L’énergie diminue : elle est dissipée par effet Joule dans le résistor ; c’est la cause de l’amortissement."],
+  "fig": {"page": 188, "rect": [0.24, 0.63, 0.77, 0.83], "caption": "Énergies magnétique, électrique et totale d’un circuit RLC en fonction du temps"}},
  {"h": "À retenir", "lines": [
   "LC : q’’ + q/(LC) = 0 ; T₀ = 2π√(LC) ; E = Q_m²/(2C) = ½ L I_m² = constante.",
   "RLC : q’’ + (R/L) q’ + q/(LC) = 0 ; dE/dt = −R i².",
@@ -649,7 +650,7 @@ BOARDS["Physique – Chapitre IX : Oscillations électriques forcées — circui
  {"h": "II. Représentation de Fresnel", "lines": [
   "À f = a cos(ω t + φ) on associe un vecteur tournant de module a, faisant l’angle φ avec l’axe Ox à t = 0.",
   "La somme de fonctions sinusoïdales de même pulsation correspond à la somme de leurs vecteurs de Fresnel.",
-  "Exemple : 4 cos ωt + 3 cos(ωt + π/4) = 6,48 cos(ωt + 0,34)."]},
+  "Exemple : 4 cos ωt + 3 cos(ωt + π/4) = 6,48 cos(ωt + 0,33) (φ ≈ 19,1° ≈ 0,33 rad)."]},
  {"h": "III. Dipôles en régime sinusoïdal forcé (i = I_m cos ωt)", "lines": [
   "Résistor : U_m = R I_m ; Z = R ; φ = 0 (u et i en phase).",
   "Bobine idéale : u = L di/dt ; Z_L = L ω ; φ = +π/2 (u en avance sur i).",
@@ -662,7 +663,7 @@ BOARDS["Physique – Chapitre IX : Oscillations électriques forcées — circui
   "Impédance : Z = √(R² + (Lω − 1/(Cω))²) ; U_m = Z I_m.",
   "Déphasage de u par rapport à i : tan φ = (Lω − 1/(Cω))/R ; cos φ = R/Z ; −π/2 < φ < π/2.",
   "Si Lω > 1/(Cω) : circuit inductif, φ > 0 ; si Lω < 1/(Cω) : circuit capacitif, φ < 0."],
-  "fig": {"page": 204, "rect": [0.49, 0.56, 0.88, 0.74], "caption": "Construction de Fresnel du circuit RLC série"}},
+  "fig": {"page": 204, "rect": [0.5, 0.55, 0.89, 0.745], "caption": "Construction de Fresnel du circuit RLC série"}},
  {"h": "V. Visualisation à l’oscilloscope", "lines": [
   "Voie 1 : tension u du générateur ; voie 2 : u_R = R i, image de l’intensité.",
   "Amplitude = nombre de divisions × sensibilité verticale ; période = nombre de divisions × balayage.",
@@ -792,7 +793,7 @@ BOARDS["Physique – Chapitre XII : Interférences lumineuses (fentes de Young)"
  {"h": "II. Dispositif de Young", "lines": [
   "Une fente source F éclaire deux fentes fines F₁ et F₂ (distance a) ; un écran est placé à la distance D.",
   "Dans la zone commune aux deux faisceaux diffractés, on observe des franges alternativement brillantes et sombres : franges d’interférence."],
-  "fig": {"page": 259, "rect": [0.09, 0.13, 0.85, 0.36], "caption": "Fentes de Young : zone d’interférence sur l’écran"}},
+  "fig": {"page": 259, "rect": [0.09, 0.14, 0.87, 0.355], "caption": "Fentes de Young : zone d’interférence sur l’écran"}},
  {"h": "III. Différence de marche", "lines": [
   "M point de l’écran d’abscisse x (origine O au centre) ; d₁ = F₁M, d₂ = F₂M.",
   "d₂² − d₁² = 2 a x et d₁ + d₂ ≈ 2D (car a et x ≪ D).",
@@ -807,7 +808,7 @@ BOARDS["Physique – Chapitre XII : Interférences lumineuses (fentes de Young)"
   "Deux systèmes de franges décalés ; la frange centrale est commune.",
   "Coïncidence des franges brillantes : k₁ λ₁ = k₂ λ₂ ⇒ k₁/k₂ = λ₂/λ₁ (première coïncidence : plus petites valeurs de k₁ et k₂).",
   "Coïncidence des franges sombres : (2k₁ + 1) λ₁ = (2k₂ + 1) λ₂."],
-  "fig": {"page": 262, "rect": [0.50, 0.11, 0.86, 0.45], "caption": "Franges d’une radiation rouge et d’une radiation verte"}},
+  "fig": {"page": 262, "rect": [0.535, 0.12, 0.92, 0.445], "caption": "Franges d’une radiation rouge et d’une radiation verte"}},
  {"h": "VI. Lumière blanche", "lines": [
   "On observe une frange centrale blanche entourée de quelques franges irisées, puis un blanc d’ordre supérieur.",
   "Chaque radiation donne son propre système de franges (i dépend de λ) ; au centre, δ = 0 pour toutes.",
@@ -852,7 +853,7 @@ BOARDS["Physique – Chapitre XIII : Niveaux d’énergie de l’atome d’hydro
   "Série de Lyman : retour au niveau p = 1 (ultraviolet) : 1/λ = R_H (1 − 1/n²).",
   "Série de Balmer : retour au niveau p = 2 (raies visibles) : 1/λ = R_H (1/4 − 1/n²).",
   "Séries de Paschen (p = 3), Brackett (p = 4), Pfund (p = 5) : infrarouge."],
-  "fig": {"page": 277, "rect": [0.17, 0.32, 0.88, 0.66], "caption": "Transitions d’émission : séries de Lyman, Balmer, Paschen…"}},
+  "fig": {"page": 277, "rect": [0.18, 0.335, 0.88, 0.65], "caption": "Transitions d’émission : séries de Lyman, Balmer, Paschen…"}},
  {"h": "À retenir", "lines": [
   "Eₙ = −13,6/n² eV ; énergie d’ionisation 13,6 eV.",
   "h ν = E_n − E_p ; λ = h c / ΔE ; 1/λ = R_H (1/p² − 1/n²).",
@@ -895,7 +896,7 @@ BOARDS["Physique – Chapitre XIV : Effet photoélectrique"] = [
  {"h": "3. Influence de la puissance et de la fréquence", "lines": [
   "2ᵉ loi : I_s est proportionnelle à la puissance P du faisceau ; U₀ n’en dépend pas.",
   "3ᵉ loi : l’énergie cinétique maximale des électrons ne dépend que de ν et croît de façon affine avec ν (U₀ = f(ν) est une droite)."],
-  "fig": {"page": 289, "rect": [0.52, 0.68, 0.89, 0.84], "caption": "Potentiel d’arrêt U₀ en fonction de la fréquence ν"}},
+  "fig": {"page": 289, "rect": [0.595, 0.685, 0.86, 0.835], "caption": "Potentiel d’arrêt U₀ en fonction de la fréquence ν"}},
  {"h": "III. Interprétation d’Einstein (1905)", "lines": [
   "La théorie ondulatoire ne peut pas expliquer l’existence d’une fréquence seuil.",
   "La lumière est formée de photons d’énergie E = h ν (h = 6,62·10⁻³⁴ J·s).",
@@ -957,7 +958,7 @@ BOARDS["Physique – Chapitre XV : Réactions nucléaires"] = [
   "De même : n = n₀ e^(−λt) et m = m₀ e^(−λt).",
   "Activité : A = −dN/dt = λ N = A₀ e^(−λt) (en becquerel, Bq ; 1 Ci = 3,7·10¹⁰ Bq).",
   "Période (demi-vie) : N(T) = N₀/2 ⇒ T = ln 2/λ ; après n périodes, N = N₀/2ⁿ."],
-  "fig": {"page": 308, "rect": [0.48, 0.69, 0.86, 0.87], "caption": "Décroissance de N(t) : N₀/2 à t = T, N₀/4 à t = 2T"}},
+  "fig": {"page": 308, "rect": [0.52, 0.70, 0.86, 0.875], "caption": "Décroissance de N(t) : N₀/2 à t = T, N₀/4 à t = 2T"}},
  {"h": "VII. Applications", "lines": [
   "Médecine : scintigraphie, radiothérapie, traceurs.",
   "Datation (carbone 14), géologie, centrales nucléaires (fission), industrie et agriculture.",

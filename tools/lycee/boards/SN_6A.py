@@ -419,7 +419,7 @@ _F(_T, "II.", 40, (0.098, 0.522, 0.902, 0.893), "Développement de l’embryon e
 _F(_T, "III.", 42, (0.503, 0.587, 0.891, 0.845), "Le placenta : échanges entre sang maternel et sang fœtal")
 _F(_T, "III.", 42, (0.106, 0.589, 0.493, 0.853), "Taux des hormones pendant la grossesse")
 _F("Accouchement, lactation", "II.", 43, (0.102, 0.693, 0.898, 0.924), "Glande mammaire")
-_F("Accouchement, lactation", "III.", 44, (0.09, 0.67, 0.35, 0.82), "Échographie d’un fœtus")
+_F("Accouchement, lactation", "III.", 44, (0.09, 0.67, 0.35, 0.805), "Échographie d’un fœtus")
 _F("Maîtrise de la procréation", "I.", 46, (0.138, 0.161, 0.862, 0.509), "Quelques méthodes contraceptives")
 _T = "Notions de base de génétique"
 _F(_T, "I.", 70, (0.092, 0.538, 0.770, 0.854), "Chromosomes homologues, locus et allèles ; du chromosome à l’ADN")
