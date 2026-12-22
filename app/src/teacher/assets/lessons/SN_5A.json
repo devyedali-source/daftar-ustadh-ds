@@ -60,10 +60,10 @@
      "fig": {
       "page": 11,
       "rect": [
-       0.45,
-       0.06,
-       0.91,
-       0.27
+       0.46,
+       0.063,
+       0.909,
+       0.264
       ],
       "caption": "Longueur des cylindres de pomme de terre selon la concentration de saccharose"
      }
@@ -100,10 +100,10 @@
      "fig": {
       "page": 11,
       "rect": [
-       0.29,
-       0.55,
-       0.8,
-       0.74
+       0.293,
+       0.56,
+       0.796,
+       0.731
       ],
       "caption": "Cellules d’épiderme d’oignon : turgescente (1), isotonie (2), plasmolysée (3)"
      }
@@ -118,9 +118,9 @@
      "fig": {
       "page": 13,
       "rect": [
-       0.11,
-       0.3,
-       0.89,
+       0.115,
+       0.305,
+       0.885,
        0.53
       ],
       "caption": "Globules rouges en milieu hypotonique, isotonique et hypertonique"
@@ -135,10 +135,10 @@
      "fig": {
       "page": 9,
       "rect": [
-       0.28,
-       0.61,
-       0.72,
-       0.79
+       0.285,
+       0.613,
+       0.715,
+       0.785
       ],
       "caption": "Osmomètre de Dutrochet : début et fin de l’expérience"
      }
@@ -228,10 +228,10 @@
      "fig": {
       "page": 15,
       "rect": [
-       0.23,
+       0.237,
        0.35,
-       0.78,
-       0.52
+       0.773,
+       0.515
       ],
       "caption": "Diffusion du sulfate de cuivre à travers une feuille de cellophane"
      }
@@ -256,10 +256,10 @@
      "fig": {
       "page": 16,
       "rect": [
-       0.45,
-       0.68,
-       0.89,
-       0.89
+       0.459,
+       0.691,
+       0.882,
+       0.882
       ],
       "caption": "Flux du glucose et du mannitol en fonction de la concentration extracellulaire"
      }
@@ -296,10 +296,10 @@
      "fig": {
       "page": 18,
       "rect": [
-       0.15,
-       0.12,
-       0.86,
-       0.33
+       0.156,
+       0.13,
+       0.85,
+       0.326
       ],
       "caption": "Modes de transport à travers la membrane : diffusion simple, transport passif et actif"
      }
@@ -313,10 +313,10 @@
      "fig": {
       "page": 20,
       "rect": [
-       0.1,
-       0.6,
-       0.9,
-       0.83
+       0.11,
+       0.61,
+       0.89,
+       0.826
       ],
       "caption": "Endocytose (phagocytose, pinocytose) et exocytose"
      }
@@ -406,9 +406,9 @@
      "fig": {
       "page": 29,
       "rect": [
-       0.18,
+       0.188,
        0.52,
-       0.82,
+       0.812,
        0.67
       ],
       "caption": "Mise en évidence des protides : réaction xanthoprotéique et réaction du biuret"
@@ -420,10 +420,10 @@
      "fig": {
       "page": 30,
       "rect": [
-       0.52,
-       0.62,
-       0.9,
-       0.79
+       0.524,
+       0.627,
+       0.897,
+       0.781
       ],
       "caption": "Test à la liqueur de Fehling sur le petit lait"
      }
@@ -468,10 +468,10 @@
      "fig": {
       "page": 32,
       "rect": [
-       0.21,
-       0.48,
-       0.75,
-       0.71
+       0.213,
+       0.485,
+       0.741,
+       0.707
       ],
       "caption": "Pyramide alimentaire"
      }
@@ -485,10 +485,10 @@
      "fig": {
       "page": 45,
       "rect": [
-       0.38,
-       0.36,
-       0.62,
-       0.69
+       0.386,
+       0.365,
+       0.614,
+       0.681
       ],
       "caption": "Enfant atteint de kwashiorkor"
      }
@@ -587,10 +587,10 @@
      "fig": {
       "page": 40,
       "rect": [
-       0.18,
-       0.6,
-       0.82,
-       0.8
+       0.185,
+       0.601,
+       0.815,
+       0.789
       ],
       "caption": "Le péristaltisme"
      }
@@ -623,10 +623,10 @@
      "fig": {
       "page": 41,
       "rect": [
-       0.14,
-       0.37,
-       0.86,
-       0.68
+       0.142,
+       0.372,
+       0.858,
+       0.673
       ],
       "caption": "Composition du bol alimentaire dans l’estomac au début et après 5 h"
      }
@@ -637,10 +637,10 @@
      "fig": {
       "page": 42,
       "rect": [
-       0.2,
-       0.5,
-       0.8,
-       0.81
+       0.209,
+       0.504,
+       0.791,
+       0.805
       ],
       "caption": "Composition du chyme avant et après son séjour dans l’intestin grêle"
      }
@@ -655,10 +655,10 @@
      "fig": {
       "page": 37,
       "rect": [
-       0.12,
+       0.128,
        0.765,
-       0.88,
-       0.94
+       0.872,
+       0.93
       ],
       "caption": "Formation du complexe enzyme-substrat"
      }
@@ -669,9 +669,9 @@
      "fig": {
       "page": 38,
       "rect": [
-       0.1,
+       0.106,
        0.435,
-       0.88,
+       0.878,
        0.65
       ],
       "caption": "Température et pH optimaux des enzymes"
@@ -683,10 +683,10 @@
      "fig": {
       "page": 37,
       "rect": [
-       0.21,
-       0.19,
-       0.88,
-       0.49
+       0.211,
+       0.195,
+       0.872,
+       0.486
       ],
       "caption": "Énergie d’activation avec et sans catalyseur"
      }
@@ -701,10 +701,10 @@
      "fig": {
       "page": 43,
       "rect": [
-       0.19,
+       0.198,
        0.755,
-       0.81,
-       0.93
+       0.802,
+       0.928
       ],
       "caption": "Une villosité intestinale : absorption des nutriments"
      }
@@ -719,10 +719,10 @@
      "fig": {
       "page": 44,
       "rect": [
-       0.31,
-       0.61,
-       0.69,
-       0.91
+       0.316,
+       0.612,
+       0.684,
+       0.906
       ],
       "caption": "Quelques mauvaises habitudes alimentaires"
      }

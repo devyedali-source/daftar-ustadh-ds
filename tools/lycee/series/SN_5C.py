@@ -56,3 +56,111 @@ SERIES["Unité III : Séisme et volcanisme"] = [
  {"k": "int", "src": "", "q": "Une ville est située au pied d’un volcan explosif endormi, dans une région sismique.\n1) Quels risques ses habitants courent-ils ?\n2) Proposer quatre mesures de prévention.",
   "a": "1) Nuées ardentes, retombées de cendres, coulées de boue, effondrement des bâtiments lors des séismes, éventuels tsunamis si la ville est côtière.\n2) Surveiller le volcan (sismographes, mesure des gaz et des déformations), construire selon des normes parasismiques, établir des plans d’évacuation et faire des exercices, éviter de construire dans les vallées où descendent les coulées."},
 ]
+
+
+def _key(t):
+    ks = [k for k in SERIES if t in k]
+    assert len(ks) == 1, t
+    return ks[0]
+
+
+def _G(t, src, page, rect, caption):
+    """يضيف رسم الكتاب إلى تمرين السلسلة الذي مصدره src."""
+    es = [e for e in SERIES[_key(t)] if e.get("src", "").startswith(src)]
+    assert len(es) == 1, src
+    es[0]["fig"] = {"page": page, "rect": list(rect), "caption": caption}
+
+
+def _X(t, q, a):
+    """تمرين إضافي (extra) بعد تمارين الكتاب، قبل الوضعية الإدماجية."""
+    L = SERIES[_key(t)]
+    i = next((j for j, e in enumerate(L) if e["k"] == "int"), len(L))
+    L.insert(i, {"k": "extra", "src": "", "q": q, "a": a})
+
+
+_T = "Substances dissoutes"
+_X(_T, "1) Calculer la pression osmotique d’une solution de saccharose à 0,3 mol/L à 20 °C.\n"
+       "2) Quelle concentration de NaCl (en mol/L puis en g/L) faut-il pour obtenir la même pression osmotique à la même température ? "
+       "(Na = 23 ; Cl = 35,5 ; R = 0,082)",
+   "1) Le saccharose ne se dissocie pas (i = 1) ; T = 20 + 273 = 293 K. P = 1 × 0,3 × 0,082 × 293 ≈ 7,21 atm.\n"
+   "2) NaCl donne 2 ions (i = 2) : 2 × C = 0,3 → C = 0,15 mol/L. M(NaCl) = 23 + 35,5 = 58,5 g/mol ; 0,15 × 58,5 ≈ 8,78 g/L.")
+_X(_T, "Des fragments d’épiderme d’oignon violet sont placés dans des solutions de saccharose. À 0,20 mol/L aucune cellule n’est plasmolysée ; "
+       "à 0,25 mol/L, environ la moitié des cellules commencent à se plasmolyser (plasmolyse limite) ; à 0,35 mol/L toutes sont plasmolysées. "
+       "La température est de 25 °C.\n"
+       "1) Expliquer ces résultats.\n2) En déduire la pression osmotique du suc vacuolaire.",
+   "1) À 0,20 mol/L le milieu est hypotonique : l’eau entre ou les cellules restent turgescentes. À 0,35 mol/L il est hypertonique : l’eau sort, "
+   "la vacuole se rétracte, toutes les cellules se plasmolysent. À 0,25 mol/L le milieu est à peu près isotonique au suc vacuolaire : "
+   "c’est la plasmolyse limite.\n"
+   "2) À la plasmolyse limite, le suc vacuolaire a la même pression osmotique que la solution : P = 1 × 0,25 × 0,082 × (25 + 273) ≈ 6,11 atm.")
+_X(_T, "On place des globules rouges dans quatre tubes : (1) NaCl à 4 g/L ; (2) NaCl à 9 g/L ; (3) NaCl à 15 g/L ; (4) urée à 18 g/L "
+       "(l’urée traverse librement la membrane). Prévoir et expliquer l’aspect des hématies dans chaque tube.",
+   "(1) Milieu hypotonique : l’eau entre par osmose, les hématies gonflent et éclatent (hémolyse).\n"
+   "(2) Milieu à peu près isotonique : les hématies gardent leur forme.\n"
+   "(3) Milieu hypertonique : l’eau sort, les hématies se ratatinent (crénelées).\n"
+   "(4) L’urée diffuse dans les hématies jusqu’à l’égalité des concentrations ; elle n’intervient donc pas dans l’équilibre osmotique : "
+   "tout se passe comme dans de l’eau pure, l’eau entre et les hématies éclatent (hémolyse).")
+_X(_T, "Une algue d’eau de mer contient 500 fois plus d’ions K⁺ que l’eau de mer. On ajoute du cyanure (poison qui bloque la production d’ATP) : "
+       "le K⁺ cesse de s’accumuler et sort peu à peu de l’algue. Par ailleurs, l’entrée du glucose dans une cellule augmente avec sa concentration "
+       "extérieure puis atteint un maximum (saturation).\n"
+       "1) Quel est le mode de passage du K⁺ ? Justifier.\n2) Quel est le mode de passage du glucose ? Justifier.",
+   "1) Le K⁺ entre contre son gradient de concentration et ce passage cesse sans ATP : c’est un transport actif (pompe membranaire consommant "
+   "de l’énergie). Sans pompe, le K⁺ ressort par diffusion selon son gradient.\n"
+   "2) Le glucose entre dans le sens de son gradient, sans énergie, mais le flux atteint un maximum : le nombre de protéines transporteuses est limité. "
+   "C’est une diffusion facilitée.")
+_T = "La digestion"
+_X(_T, "Un jeune consomme dans la journée 300 g de glucides, 80 g de protides et 70 g de lipides (1 g de glucides ou de protides = 4 kcal ; "
+       "1 g de lipides = 9 kcal).\n"
+       "1) Calculer l’énergie apportée par chaque catégorie et l’énergie totale.\n"
+       "2) Calculer le pourcentage de chaque catégorie et comparer à la répartition conseillée (55 % glucides, 30 % lipides, 15 % protides).",
+   "1) Glucides : 300 × 4 = 1 200 kcal ; protides : 80 × 4 = 320 kcal ; lipides : 70 × 9 = 630 kcal. Total = 2 150 kcal.\n"
+   "2) Glucides : 1 200 ÷ 2 150 ≈ 55,8 % ; protides : 320 ÷ 2 150 ≈ 14,9 % ; lipides : 630 ÷ 2 150 ≈ 29,3 %. "
+   "La répartition est très proche de celle conseillée : la ration est équilibrée sur le plan énergétique.")
+_X(_T, "On mesure l’activité de la pepsine sur l’albumine à 37 °C selon le pH : pH 1 : 60 % ; pH 2 : 100 % ; pH 3 : 70 % ; pH 5 : 20 % ; pH 7 : 0 %.\n"
+       "1) Quel est le pH optimal de la pepsine ?\n2) Où cette enzyme agit-elle dans le tube digestif ? Pourquoi cesse-t-elle d’agir dans le duodénum ?\n"
+       "3) Quelles enzymes poursuivent ensuite la digestion des protides ?",
+   "1) pH 2 (activité maximale).\n"
+   "2) Dans l’estomac, dont le suc gastrique contient de l’acide chlorhydrique (milieu très acide). Dans le duodénum, le suc pancréatique et la bile "
+   "rendent le milieu neutre à basique : la pepsine devient inactive.\n"
+   "3) La trypsine du suc pancréatique et les peptidases du suc intestinal, qui transforment les polypeptides en acides aminés.")
+_X(_T, "On prépare trois tubes à 37 °C contenant de l’huile et quelques gouttes d’un indicateur coloré de pH : tube A : + suc pancréatique ; "
+       "tube B : + suc pancréatique + bile ; tube C : + bile seule. Après 30 min, le milieu devient acide dans A (lentement) et dans B (rapidement) ; "
+       "il ne change pas dans C.\n"
+       "1) Pourquoi le milieu devient-il acide ?\n2) Quel est le rôle de la bile ? Contient-elle une enzyme ?",
+   "1) La lipase du suc pancréatique hydrolyse les lipides en acides gras et glycérol ; les acides gras acidifient le milieu.\n"
+   "2) La bile seule ne digère pas les lipides (tube C) : elle ne contient pas d’enzyme. Elle émulsionne les graisses en fines gouttelettes, ce qui "
+   "augmente la surface d’action de la lipase : la digestion est plus rapide (tube B).")
+_X(_T, "Une heure après un repas riche en amidon, on dose le glucose : sang de l’artère qui irrigue l’intestin : 1 g/L ; sang de la veine porte "
+       "(entre l’intestin et le foie) : 1,8 g/L ; sang des veines sus-hépatiques (sortant du foie) : 1,1 g/L.\n"
+       "1) Expliquer l’augmentation du glucose entre l’artère et la veine porte.\n2) Expliquer la diminution à la sortie du foie.\n"
+       "3) Que devient ce glucose entre les repas ?",
+   "1) L’amidon a été digéré en glucose, absorbé au niveau des villosités de l’intestin grêle et passé dans le sang de la veine porte.\n"
+   "2) Le foie retient l’excès de glucose et le stocke sous forme de glycogène.\n"
+   "3) Entre les repas, le foie hydrolyse le glycogène et libère du glucose dans le sang : la glycémie reste voisine de 1 g/L.")
+_T = "Séisme et volcanisme"
+_X(_T, "Avec vP = 6 km/s et vS = 3,5 km/s, l’écart entre l’arrivée des ondes S et des ondes P est de 20 s à la station A et de 40 s à la station B.\n"
+       "1) Montrer que la distance au foyer vaut d = Δt × vP × vS ÷ (vP − vS).\n2) Calculer les distances pour A et B.\n"
+       "3) Combien de stations faut-il pour localiser l’épicentre ? Comment ?",
+   "1) d = vP × tP = vS × tS et Δt = tS − tP = d/vS − d/vP = d (vP − vS)/(vP × vS), d’où d = Δt × vP × vS ÷ (vP − vS).\n"
+   "2) vP × vS ÷ (vP − vS) = 21 ÷ 2,5 = 8,4 km/s. A : 20 × 8,4 = 168 km ; B : 40 × 8,4 = 336 km.\n"
+   "3) Au moins trois stations : on trace autour de chacune un cercle de rayon égal à sa distance ; l’épicentre est le point commun aux trois cercles.")
+_X(_T, "Le séisme X a une magnitude de 5 sur l’échelle de Richter et le séisme Y une magnitude de 7.\n"
+       "1) Sachant que chaque degré correspond à une énergie environ 30 fois plus grande, combien de fois Y a-t-il libéré plus d’énergie que X ?\n"
+       "2) Le séisme X a-t-il forcément causé moins de dégâts que Y ? Expliquer la différence entre magnitude et intensité.",
+   "1) 2 degrés d’écart : 30 × 30 = 900 fois plus d’énergie environ.\n"
+   "2) Pas forcément. La magnitude mesure l’énergie libérée au foyer (une seule valeur par séisme). L’intensité (échelle MSK) mesure les effets "
+   "observés (dégâts, perception) en un lieu : elle dépend aussi de la profondeur du foyer, de la distance à l’épicentre, du sol et de la qualité "
+   "des constructions. Un séisme de magnitude 5 peu profond sous une ville mal construite peut faire plus de dégâts qu’un séisme de 7 profond "
+   "dans une région désertique.")
+_X(_T, "Comparer deux volcans : volcan A : lave à 1 200 °C, pauvre en silice et en gaz, coulées de lave sur des kilomètres ; volcan B : lave à 800 °C, "
+       "riche en silice et en gaz, explosions, nuées ardentes, dôme de lave.\n"
+       "1) Quel est le type d’éruption de chacun ?\n2) Pourquoi B est-il plus dangereux ?\n"
+       "3) Dans quel contexte de plaques trouve-t-on chacun de ces volcans ?",
+   "1) A : éruption effusive (lave fluide, basaltique, type hawaïen). B : éruption explosive (lave visqueuse, andésitique, type péléen).\n"
+   "2) La lave visqueuse retient les gaz qui s’accumulent et s’échappent brutalement : explosions, projections et nuées ardentes très rapides et "
+   "brûlantes, difficiles à fuir.\n"
+   "3) A : zones de divergence (dorsales) ou points chauds. B : zones de convergence (subduction), comme la ceinture de feu du Pacifique.")
+_X(_T, "L’océan Atlantique s’ouvre à une vitesse moyenne d’environ 2 cm par an au niveau de la dorsale.\n"
+       "1) Combien de temps a-t-il fallu pour créer un océan de 3 000 km de large à cette vitesse ?\n"
+       "2) Où se forme la nouvelle lithosphère océanique ? Quel type de volcanisme y observe-t-on ?",
+   "1) 3 000 km = 300 000 000 cm ; 300 000 000 ÷ 2 = 150 000 000 ans, soit 150 millions d’années.\n"
+   "2) Au niveau de la dorsale (limite divergente), où le magma remonte et refroidit : volcanisme effusif de lave basaltique, souvent sous-marin.")

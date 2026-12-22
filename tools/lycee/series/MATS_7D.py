@@ -131,3 +131,156 @@ SERIES["Chapitre 8 : Lois continues, fluctuation et estimation"] = [
  {"k": "int", "src": "", "q": "Un fournisseur affirme que 90 % de ses graines germent. Une coopérative sème 400 graines : 342 germent.\n1) Calculer la fréquence observée.\n2) Au seuil de 95 %, l’affirmation est-elle acceptable ? (I = p ± 1,96√(p(1 − p)/n))",
   "a": "1) f = 342/400 = 0,855.\n2) I = 0,9 ± 1,96 × √(0,09/400) = 0,9 ± 0,0294 = [0,871 ; 0,929]. f ∉ I : on rejette l’affirmation au risque de 5 %."},
 ]
+
+
+# extras-mats-v2 : 4 exercices supplémentaires par série (mêmes thèmes, solutions vérifiées par calcul)
+def _add(t, items):
+    L = SERIES[t]
+    i = max(k for k, e in enumerate(L) if e['k'] != 'int') + 1
+    L[i:i] = [{'k': 'extra', 'src': '', 'q': e['q'], 'a': e['a']} for e in items]
+
+
+_add('Chapitre 1 : Nombres complexes — forme exponentielle et géométrie', [
+ {
+  "q": "1) Écrire sous forme exponentielle a = −1 + i√3.\n2) En déduire a³, puis calculer a⁶ et a²⁰²⁵.",
+  "a": "1) |a| = √(1 + 3) = 2 ; cos θ = −1/2 et sin θ = √3/2, donc θ = 2π/3 : a = 2e^(i2π/3).\n2) a³ = 8e^(i2π) = 8. Donc a⁶ = 64.\n2025 = 3 × 675 : a²⁰²⁵ = (a³)⁶⁷⁵ = 8⁶⁷⁵ = 2²⁰²⁵ (réel positif)."
+ },
+ {
+  "q": "Résoudre dans ℂ l’équation z² − (3 + i)z + 4 + 3i = 0.",
+  "a": "Δ = (3 + i)² − 4(4 + 3i) = (8 + 6i) − (16 + 12i) = −8 − 6i.\nOn cherche δ = x + iy avec δ² = −8 − 6i : x² − y² = −8, 2xy = −6, x² + y² = |Δ| = 10, d’où x² = 1, y² = 9 et xy < 0 : δ = 1 − 3i.\nz₁ = (3 + i + 1 − 3i)/2 = 2 − i ; z₂ = (3 + i − 1 + 3i)/2 = 1 + 2i.\nVérification : z₁ + z₂ = 3 + i et z₁z₂ = (2 − i)(1 + 2i) = 4 + 3i.\nS = {2 − i ; 1 + 2i}."
+ },
+ {
+  "q": "Dans le plan complexe, A(2 + i), B(4 + 2i) et C(1 + 3i).\n1) Calculer (z_C − z_A)/(z_B − z_A).\n2) En déduire la nature du triangle ABC.",
+  "a": "1) z_C − z_A = −1 + 2i ; z_B − z_A = 2 + i. (−1 + 2i)/(2 + i) = (−1 + 2i)(2 − i)/5 = (−2 + i + 4i + 2)/5 = i.\n2) |i| = 1 donc AC = AB ; arg(i) = π/2 donc (AB→ ; AC→) = π/2. Le triangle ABC est rectangle isocèle en A."
+ },
+ {
+  "q": "Soit r la rotation de centre Ω(1 + i) et d’angle π/2.\n1) Donner l’écriture complexe de r.\n2) Déterminer l’image du point M d’affixe 3 + i.\n3) Quel est le point dont l’image est O ?",
+  "a": "1) z′ − ω = e^(iπ/2)(z − ω) : z′ = i(z − 1 − i) + 1 + i = iz + 2.\n2) z′ = i(3 + i) + 2 = 3i − 1 + 2 = 1 + 3i.\n3) iz + 2 = 0 ⇔ z = −2/i = 2i : c’est le point d’affixe 2i."
+ }
+])
+_add('Chapitre 2 : Limites, continuité et dérivation', [
+ {
+  "q": "Calculer les limites : a) lim (x → +∞) (√(4x² + x) − 2x) ; b) lim (x → 0) sin(3x)/x ; c) lim (x → 1) (√(x + 3) − 2)/(x − 1).",
+  "a": "a) Quantité conjuguée : x/(√(4x² + x) + 2x) = 1/(√(4 + 1/x) + 2) → 1/4.\nb) sin(3x)/x = 3 × sin(3x)/(3x) → 3.\nc) (√(x + 3) − 2)/(x − 1) = (x + 3 − 4)/((x − 1)(√(x + 3) + 2)) = 1/(√(x + 3) + 2) → 1/4."
+ },
+ {
+  "q": "f(x) = x³ − 3x + 1.\n1) Montrer que l’équation f(x) = 0 admet une unique solution α dans [0 ; 1].\n2) Donner un encadrement de α d’amplitude 0,1.",
+  "a": "1) f′(x) = 3x² − 3 = 3(x − 1)(x + 1) < 0 sur ]0 ; 1[ : f est continue et strictement décroissante sur [0 ; 1]. f(0) = 1 > 0 et f(1) = −1 < 0 : d’après le théorème des valeurs intermédiaires (bijection), l’équation a une unique solution α dans [0 ; 1].\n2) f(0,3) = 0,027 − 0,9 + 1 = 0,127 > 0 ; f(0,4) = 0,064 − 1,2 + 1 = −0,136 < 0 : 0,3 < α < 0,4."
+ },
+ {
+  "q": "g(x) = (2x + 1)/(x − 1) sur ]1 ; +∞[.\n1) Montrer que g réalise une bijection de ]1 ; +∞[ sur un intervalle J à préciser.\n2) Expliciter g⁻¹(y) pour y ∈ J.",
+  "a": "1) g′(x) = (2(x − 1) − (2x + 1))/(x − 1)² = −3/(x − 1)² < 0 : g est continue et strictement décroissante. lim (x → 1⁺) g = +∞ ; lim (x → +∞) g = 2. Donc g est une bijection de ]1 ; +∞[ sur J = ]2 ; +∞[.\n2) y = (2x + 1)/(x − 1) ⇔ yx − y = 2x + 1 ⇔ x(y − 2) = y + 1 ⇔ x = (y + 1)/(y − 2). Donc g⁻¹(y) = (y + 1)/(y − 2) pour y > 2."
+ },
+ {
+  "q": "f(x) = x√x sur [0 ; +∞[.\n1) Étudier la dérivabilité de f en 0 (taux d’accroissement).\n2) Calculer f′(x) pour x > 0, puis l’équation de la tangente au point d’abscisse 4.",
+  "a": "1) (f(x) − f(0))/x = √x → 0 quand x → 0⁺ : f est dérivable (à droite) en 0, f′(0) = 0 (tangente horizontale).\n2) f(x) = x^(3/2) : f′(x) = (3/2)√x. f(4) = 8 et f′(4) = 3 : T : y = 3(x − 4) + 8 = 3x − 4."
+ }
+])
+_add('Chapitre 3 : Étude des fonctions', [
+ {
+  "q": "f(x) = x³ − 3x² + 4.\n1) Factoriser f(x) (on remarquera que 2 est racine).\n2) Dresser le tableau de variations de f.\n3) Déterminer le point d’inflexion de la courbe.",
+  "a": "1) f(2) = 8 − 12 + 4 = 0 ; f(x) = (x − 2)(x² − x − 2) = (x − 2)²(x + 1).\n2) f′(x) = 3x² − 6x = 3x(x − 2) : f croissante sur ]−∞ ; 0], décroissante sur [0 ; 2], croissante sur [2 ; +∞[. Maximum local f(0) = 4, minimum local f(2) = 0. Limites : −∞ en −∞, +∞ en +∞.\n3) f″(x) = 6x − 6 s’annule en changeant de signe en x = 1 : point d’inflexion I(1 ; 2)."
+ },
+ {
+  "q": "f(x) = (x² − 3x + 6)/(x − 1).\n1) Déterminer a, b, c tels que f(x) = ax + b + c/(x − 1).\n2) En déduire les asymptotes de la courbe.\n3) Étudier les variations de f.",
+  "a": "1) x² − 3x + 6 = (x − 1)(x − 2) + 4 : f(x) = x − 2 + 4/(x − 1).\n2) lim (x → 1) |f| = ∞ : asymptote verticale x = 1. f(x) − (x − 2) = 4/(x − 1) → 0 en ±∞ : asymptote oblique y = x − 2 (courbe au-dessus pour x > 1, au-dessous pour x < 1).\n3) f′(x) = 1 − 4/(x − 1)² = (x − 3)(x + 1)/(x − 1)². f croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1[ et sur ]1 ; 3], croissante sur [3 ; +∞[. Maximum local f(−1) = −5 ; minimum local f(3) = 3."
+ },
+ {
+  "q": "f(x) = x − 2√x sur [0 ; +∞[.\n1) Étudier la dérivabilité de f en 0.\n2) Dresser le tableau de variations de f.\n3) Montrer que la courbe admet une branche parabolique de direction la droite y = x.",
+  "a": "1) (f(x) − f(0))/x = 1 − 2/√x → −∞ quand x → 0⁺ : f n’est pas dérivable en 0 ; demi-tangente verticale en O.\n2) f′(x) = 1 − 1/√x = (√x − 1)/√x : f décroissante sur [0 ; 1], croissante sur [1 ; +∞[ ; minimum f(1) = −1 ; f(0) = 0 ; lim (+∞) f = +∞ (f(x) = √x(√x − 2)).\n3) f(x)/x = 1 − 2/√x → 1 et f(x) − x = −2√x → −∞ : branche parabolique de direction y = x."
+ },
+ {
+  "q": "f(x) = x + 4/x sur ]0 ; +∞[.\n1) Étudier les variations de f.\n2) En déduire que pour tout x > 0, x + 4/x ≥ 4.\n3) Application : un rectangle a une aire de 4 m². Quelles dimensions donnent un demi-périmètre minimal ?",
+  "a": "1) f′(x) = 1 − 4/x² = (x − 2)(x + 2)/x² : f décroissante sur ]0 ; 2], croissante sur [2 ; +∞[ ; minimum f(2) = 4.\n2) Le minimum de f sur ]0 ; +∞[ est 4 : f(x) ≥ 4.\n3) Côtés x et 4/x : demi-périmètre f(x) = x + 4/x, minimal pour x = 2. Le carré de côté 2 m (demi-périmètre 4 m)."
+ }
+])
+_add('Chapitre 4 : Fonctions logarithme népérien et exponentielle', [
+ {
+  "q": "Résoudre dans ℝ : a) e^(2x) − 5eˣ + 6 = 0 ; b) ln(x − 1) + ln(x + 1) = ln 3 ; c) e^(x) > 3.",
+  "a": "a) X = eˣ > 0 : X² − 5X + 6 = 0 ⇔ X = 2 ou X = 3 ⇔ x = ln 2 ou x = ln 3.\nb) Il faut x > 1. ln((x − 1)(x + 1)) = ln 3 ⇔ x² − 1 = 3 ⇔ x = 2 (x = −2 exclu). S = {2}.\nc) eˣ > 3 ⇔ x > ln 3 : S = ]ln 3 ; +∞[."
+ },
+ {
+  "q": "f(x) = x e^(−x).\n1) Calculer les limites de f en −∞ et en +∞.\n2) Étudier les variations de f.\n3) Montrer que la fonction F(x) = −(x + 1)e^(−x) est une primitive de f.",
+  "a": "1) En −∞ : x → −∞ et e^(−x) → +∞ : f → −∞. En +∞ : f(x) = x/eˣ → 0 (croissance comparée) : asymptote y = 0.\n2) f′(x) = e^(−x) − xe^(−x) = (1 − x)e^(−x) : f croissante sur ]−∞ ; 1], décroissante sur [1 ; +∞[ ; maximum f(1) = 1/e.\n3) F′(x) = −e^(−x) + (x + 1)e^(−x) = xe^(−x) = f(x)."
+ },
+ {
+  "q": "f(x) = (ln x)/x sur ]0 ; +∞[.\n1) Limites en 0 et en +∞.\n2) Variations de f.\n3) En déduire que pour tout x > 0, ln x ≤ x/e.",
+  "a": "1) En 0⁺ : ln x → −∞ et 1/x → +∞ : f → −∞. En +∞ : (ln x)/x → 0.\n2) f′(x) = (1 − ln x)/x² : positive sur ]0 ; e], négative sur [e ; +∞[ ; maximum f(e) = 1/e.\n3) Pour tout x > 0, (ln x)/x ≤ 1/e, donc ln x ≤ x/e."
+ },
+ {
+  "q": "1) Montrer que la fonction F(x) = x ln x − x est une primitive de ln x sur ]0 ; +∞[.\n2) Calculer lim (x → 0⁺) x ln x et lim (x → +∞) (ln x − x).\n3) Résoudre l’inéquation ln(2x − 1) ≤ 0.",
+  "a": "1) F′(x) = ln x + x × (1/x) − 1 = ln x.\n2) lim (x → 0⁺) x ln x = 0 (croissance comparée). ln x − x = x((ln x)/x − 1) → +∞ × (−1) = −∞.\n3) Il faut 2x − 1 > 0, x > 1/2 ; ln(2x − 1) ≤ 0 ⇔ 2x − 1 ≤ 1 ⇔ x ≤ 1. S = ]1/2 ; 1]."
+ }
+])
+_add('Chapitre 5 : Suites numériques — limites, convergence, suites adjacentes', [
+ {
+  "q": "u₀ = 2 et uₙ₊₁ = (1/2)uₙ + 3. On pose vₙ = uₙ − 6.\n1) Montrer que (vₙ) est géométrique.\n2) Exprimer uₙ en fonction de n et donner sa limite.",
+  "a": "1) vₙ₊₁ = (1/2)uₙ + 3 − 6 = (1/2)(uₙ − 6) = (1/2)vₙ : géométrique de raison 1/2, v₀ = −4.\n2) vₙ = −4(1/2)ⁿ, uₙ = 6 − 4(1/2)ⁿ. Comme 0 < 1/2 < 1, (1/2)ⁿ → 0 : lim uₙ = 6. (u₁ = 4, u₂ = 5.)"
+ },
+ {
+  "q": "Montrer par récurrence que pour tout n ≥ 1 : 1 + 3 + 5 + … + (2n − 1) = n².",
+  "a": "Initialisation : n = 1 : 1 = 1².\nHérédité : si 1 + 3 + … + (2n − 1) = n², alors 1 + 3 + … + (2n − 1) + (2n + 1) = n² + 2n + 1 = (n + 1)².\nConclusion : la propriété est vraie pour tout n ≥ 1."
+ },
+ {
+  "q": "Étudier la convergence des suites : a) uₙ = (2n² + 1)/(n² + 3n) ; b) vₙ = (n + (−1)ⁿ)/n ; c) wₙ = 1 + 1/3 + 1/3² + … + 1/3ⁿ⁻¹.",
+  "a": "a) uₙ = (2 + 1/n²)/(1 + 3/n) → 2.\nb) vₙ = 1 + (−1)ⁿ/n et |(−1)ⁿ/n| ≤ 1/n → 0 : vₙ → 1 (gendarmes).\nc) Somme géométrique : wₙ = (1 − (1/3)ⁿ)/(1 − 1/3) = (3/2)(1 − (1/3)ⁿ) → 3/2."
+ },
+ {
+  "q": "uₙ = 1 − 1/n et vₙ = 1 + 1/n² pour n ≥ 1.\n1) Étudier le sens de variation de (uₙ) et de (vₙ).\n2) Montrer que les suites sont adjacentes et donner leur limite commune.",
+  "a": "1) uₙ₊₁ − uₙ = 1/n − 1/(n + 1) > 0 : (uₙ) croissante. vₙ₊₁ − vₙ = 1/(n + 1)² − 1/n² < 0 : (vₙ) décroissante.\n2) vₙ − uₙ = 1/n² + 1/n → 0. Les suites sont adjacentes ; elles convergent vers la même limite 1."
+ }
+])
+_add('Chapitre 6 : Techniques d’intégration et calcul d’aires', [
+ {
+  "q": "Calculer par parties : a) I = ∫₀¹ x eˣ dx ; b) J = ∫₁^e x ln x dx.",
+  "a": "a) u = x, v′ = eˣ : I = [x eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1.\nb) u = ln x, v′ = x : J = [(x²/2) ln x]₁^e − ∫₁^e x/2 dx = e²/2 − [x²/4]₁^e = e²/2 − (e² − 1)/4 = (e² + 1)/4."
+ },
+ {
+  "q": "1) Vérifier que 1/(x(x + 1)) = 1/x − 1/(x + 1).\n2) En déduire K = ∫₁² dx/(x(x + 1)).",
+  "a": "1) 1/x − 1/(x + 1) = (x + 1 − x)/(x(x + 1)) = 1/(x(x + 1)).\n2) K = [ln x − ln(x + 1)]₁² = (ln 2 − ln 3) − (0 − ln 2) = 2 ln 2 − ln 3 = ln(4/3)."
+ },
+ {
+  "q": "Calculer l’aire (en unités d’aire) du domaine limité par la parabole y = 4 − x² et la droite y = x − 2.",
+  "a": "Intersections : 4 − x² = x − 2 ⇔ x² + x − 6 = 0 ⇔ x = −3 ou x = 2. Sur [−3 ; 2], la parabole est au-dessus.\nA = ∫₋₃² (4 − x² − x + 2) dx = [6x − x³/3 − x²/2]₋₃² = (12 − 8/3 − 2) − (−18 + 9 − 9/2) = 22/3 + 27/2 = 125/6 u.a."
+ },
+ {
+  "q": "1) Linéariser sin²x.\n2) En déduire ∫₀^π sin²x dx et la valeur moyenne de sin² sur [0 ; π].",
+  "a": "1) sin²x = (1 − cos 2x)/2.\n2) ∫₀^π sin²x dx = [x/2 − sin(2x)/4]₀^π = π/2. Valeur moyenne : (1/π) × π/2 = 1/2."
+ }
+])
+_add('Chapitre 7 : Équations différentielles', [
+ {
+  "q": "Résoudre y′ − 3y = 0 et trouver la solution vérifiant y(0) = 2.",
+  "a": "Les solutions sont y(x) = Ce^(3x) (C réel). y(0) = C = 2 : y(x) = 2e^(3x)."
+ },
+ {
+  "q": "Résoudre y′ + y = 4, puis déterminer la solution telle que y(0) = 1. Quelle est sa limite en +∞ ?",
+  "a": "Solution constante : y = 4. Solutions générales : y(x) = Ce^(−x) + 4. y(0) = C + 4 = 1 ⇒ C = −3 : y(x) = 4 − 3e^(−x). Limite en +∞ : 4."
+ },
+ {
+  "q": "Résoudre y″ + 9y = 0, puis trouver la solution telle que y(0) = 1 et y′(0) = 6.",
+  "a": "y(x) = A cos 3x + B sin 3x. y(0) = A = 1 ; y′(x) = −3A sin 3x + 3B cos 3x, y′(0) = 3B = 6 ⇒ B = 2. y(x) = cos 3x + 2 sin 3x."
+ },
+ {
+  "q": "Résoudre : a) y″ − 4y′ + 4y = 0 avec y(0) = 1 et y′(0) = 0 ; b) y″ + 2y′ + 5y = 0.",
+  "a": "a) r² − 4r + 4 = 0 : racine double r = 2. y = (Ax + B)e^(2x). y(0) = B = 1 ; y′ = (A + 2Ax + 2B)e^(2x), y′(0) = A + 2 = 0 ⇒ A = −2. y(x) = (1 − 2x)e^(2x).\nb) r² + 2r + 5 = 0 : Δ = −16, r = −1 ± 2i. y(x) = e^(−x)(A cos 2x + B sin 2x), A, B réels."
+ }
+])
+_add('Chapitre 8 : Lois continues, fluctuation et estimation', [
+ {
+  "q": "X suit la loi uniforme sur [−2 ; 6].\n1) Donner sa densité.\n2) Calculer P(X ≤ 1), P(0 ≤ X ≤ 4) et E(X).",
+  "a": "1) f(x) = 1/8 sur [−2 ; 6] (0 ailleurs).\n2) P(X ≤ 1) = (1 − (−2))/8 = 3/8 ; P(0 ≤ X ≤ 4) = 4/8 = 1/2 ; E(X) = (−2 + 6)/2 = 2."
+ },
+ {
+  "q": "La durée de vie T (en heures) d’une ampoule suit la loi exponentielle de paramètre λ = 0,02.\n1) Calculer P(T > 50) et P(T ≤ 50).\n2) Calculer E(T).\n3) Sachant que l’ampoule a déjà fonctionné 100 h, quelle est la probabilité qu’elle fonctionne encore 50 h ?",
+  "a": "1) P(T > 50) = e^(−0,02 × 50) = e^(−1) ≈ 0,368 ; P(T ≤ 50) = 1 − e^(−1) ≈ 0,632.\n2) E(T) = 1/λ = 50 h.\n3) Loi sans mémoire : P_(T > 100)(T > 150) = P(T > 50) = e^(−1) ≈ 0,368."
+ },
+ {
+  "q": "f(x) = (3/8)x² sur [0 ; 2] et 0 ailleurs.\n1) Montrer que f est une densité de probabilité.\n2) X a pour densité f : calculer P(X ≥ 1) et E(X).",
+  "a": "1) f ≥ 0, continue sur [0 ; 2] et ∫₀² (3/8)x² dx = [x³/8]₀² = 1.\n2) P(X ≥ 1) = [x³/8]₁² = 1 − 1/8 = 7/8. E(X) = ∫₀² x × (3/8)x² dx = [3x⁴/32]₀² = 3/2."
+ },
+ {
+  "q": "Un candidat affirme que 80 % des électeurs le soutiennent. Dans un sondage de 400 personnes, 300 le soutiennent.\n1) Calculer la fréquence observée.\n2) Déterminer l’intervalle de fluctuation asymptotique au seuil 95 % et conclure.",
+  "a": "1) f = 300/400 = 0,75.\n2) n = 400 ≥ 30, np = 320 ≥ 5, n(1 − p) = 80 ≥ 5. I = [0,8 − 1,96√(0,8 × 0,2/400) ; 0,8 + 1,96√(0,8 × 0,2/400)] = [0,8 − 0,0392 ; 0,8 + 0,0392] ≈ [0,760 ; 0,840].\nf = 0,75 ∉ I : on rejette l’affirmation au seuil 95 % (risque d’erreur 5 %)."
+ }
+])

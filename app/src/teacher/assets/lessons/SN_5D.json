@@ -95,12 +95,50 @@
      ]
     },
     {
+     "h": "Document : Longueur des cylindres de pomme de terre selon la concentration de saccharose",
+     "lines": [],
+     "fig": {
+      "page": 12,
+      "rect": [
+       0.468,
+       0.326,
+       0.914,
+       0.436
+      ],
+      "caption": "Longueur des cylindres de pomme de terre selon la concentration de saccharose"
+     }
+    },
+    {
      "h": "II. Cellule animale (globules rouges)",
      "lines": [
       "Eau distillée (hypotonique) : l’eau entre, les globules rouges gonflent et éclatent : hémolyse.",
-      "NaCl à 9 g/L (isotonique) : forme normale.",
+      "NaCl à 8 g/L (isotonique) : forme normale.",
       "NaCl à 100 g/L (hypertonique) : l’eau sort, les globules rouges se ratatinent (crénelés)."
-     ]
+     ],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.623,
+       0.244,
+       0.891,
+       0.405
+      ],
+      "caption": "Sang dans l’eau distillée, la solution isotonique et la solution hypertonique"
+     }
+    },
+    {
+     "h": "Document : Globules rouges en milieu hypotonique, isotonique et hypertonique",
+     "lines": [],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.417,
+       0.674,
+       0.905,
+       0.912
+      ],
+      "caption": "Globules rouges en milieu hypotonique, isotonique et hypertonique"
+     }
     },
     {
      "h": "III. L’osmose",
@@ -190,7 +228,31 @@
      "lines": [
       "Dans l’acétate d’ammonium à 4 %, les cellules de chou rouge se plasmolysent puis redeviennent turgescentes et la vacuole vire au bleu : la substance a pénétré dans la cellule.",
       "Diffusion : une substance dissoute se déplace du milieu le plus concentré vers le moins concentré."
-     ]
+     ],
+     "fig": {
+      "page": 16,
+      "rect": [
+       0.53,
+       0.16,
+       0.91,
+       0.28
+      ],
+      "caption": "Diffusion du sulfate de cuivre à travers une membrane (début et fin de l’expérience)"
+     }
+    },
+    {
+     "h": "Document : Principe de l’hémodialyse : diffusion à travers une membrane",
+     "lines": [],
+     "fig": {
+      "page": 29,
+      "rect": [
+       0.527,
+       0.15,
+       0.91,
+       0.348
+      ],
+      "caption": "Principe de l’hémodialyse : diffusion à travers une membrane"
+     }
     },
     {
      "h": "II. Pression osmotique",
@@ -208,7 +270,17 @@
       "Diffusion facilitée : dans le sens du gradient, grâce à des protéines transporteuses, sans énergie (glucose).",
       "Transport actif : contre le gradient, avec consommation d’énergie (ATP) : pompe Na⁺/K⁺.",
       "La membrane est sélective : sa perméabilité varie selon les substances (modèle de la mosaïque fluide : bicouche de phospholipides + protéines)."
-     ]
+     ],
+     "fig": {
+      "page": 18,
+      "rect": [
+       0.492,
+       0.216,
+       0.909,
+       0.349
+      ],
+      "caption": "Flux du glucose et du mannitol en fonction de la concentration extracellulaire"
+     }
     },
     {
      "h": "III. Modes de transport",
@@ -237,11 +309,35 @@
      ]
     },
     {
+     "h": "Document : Modèle de la mosaïque fluide de la membrane plasmique",
+     "lines": [],
+     "fig": {
+      "page": 28,
+      "rect": [
+       0.204,
+       0.383,
+       0.796,
+       0.591
+      ],
+      "caption": "Modèle de la mosaïque fluide de la membrane plasmique"
+     }
+    },
+    {
      "h": "IV. Endocytose et exocytose",
      "lines": [
       "Endocytose : entrée de grosses particules par déformation de la membrane (phagocytose : particules solides ; pinocytose : gouttelettes).",
       "Exocytose : rejet de substances hors de la cellule par fusion de vésicules avec la membrane."
-     ]
+     ],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.604,
+       0.371,
+       0.909,
+       0.667
+      ],
+      "caption": "Phagocytose, pinocytose et exocytose"
+     }
     },
     {
      "h": "À retenir",
@@ -317,6 +413,30 @@
      "a": "La membrane est perméable à l’urée, qui pénètre peu à peu dans la cellule : les concentrations s’égalisent et l’eau rentre (déplasmolyse spontanée). Elle est imperméable au saccharose : la plasmolyse persiste."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "1) Calculer la pression osmotique d’une solution de saccharose à 0,3 mol/L à 20 °C.\n2) Quelle concentration de NaCl (en mol/L puis en g/L) faut-il pour obtenir la même pression osmotique à la même température ? (Na = 23 ; Cl = 35,5 ; R = 0,082)",
+     "a": "1) Le saccharose ne se dissocie pas (i = 1) ; T = 20 + 273 = 293 K. P = 1 × 0,3 × 0,082 × 293 ≈ 7,21 atm.\n2) NaCl donne 2 ions (i = 2) : 2 × C = 0,3 → C = 0,15 mol/L. M(NaCl) = 23 + 35,5 = 58,5 g/mol ; 0,15 × 58,5 ≈ 8,78 g/L."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Des fragments d’épiderme d’oignon violet sont placés dans des solutions de saccharose. À 0,20 mol/L aucune cellule n’est plasmolysée ; à 0,25 mol/L, environ la moitié des cellules commencent à se plasmolyser (plasmolyse limite) ; à 0,35 mol/L toutes sont plasmolysées. La température est de 25 °C.\n1) Expliquer ces résultats.\n2) En déduire la pression osmotique du suc vacuolaire.",
+     "a": "1) À 0,20 mol/L le milieu est hypotonique : l’eau entre ou les cellules restent turgescentes. À 0,35 mol/L il est hypertonique : l’eau sort, la vacuole se rétracte, toutes les cellules se plasmolysent. À 0,25 mol/L le milieu est à peu près isotonique au suc vacuolaire : c’est la plasmolyse limite.\n2) À la plasmolyse limite, le suc vacuolaire a la même pression osmotique que la solution : P = 1 × 0,25 × 0,082 × (25 + 273) ≈ 6,11 atm."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On place des globules rouges dans quatre tubes : (1) NaCl à 4 g/L ; (2) NaCl à 9 g/L ; (3) NaCl à 15 g/L ; (4) urée à 18 g/L (l’urée traverse librement la membrane). Prévoir et expliquer l’aspect des hématies dans chaque tube.",
+     "a": "(1) Milieu hypotonique : l’eau entre par osmose, les hématies gonflent et éclatent (hémolyse).\n(2) Milieu à peu près isotonique : les hématies gardent leur forme.\n(3) Milieu hypertonique : l’eau sort, les hématies se ratatinent (crénelées).\n(4) L’urée diffuse dans les hématies jusqu’à l’égalité des concentrations ; elle n’intervient donc pas dans l’équilibre osmotique : tout se passe comme dans de l’eau pure, l’eau entre et les hématies éclatent (hémolyse)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une algue d’eau de mer contient 500 fois plus d’ions K⁺ que l’eau de mer. On ajoute du cyanure (poison qui bloque la production d’ATP) : le K⁺ cesse de s’accumuler et sort peu à peu de l’algue. Par ailleurs, l’entrée du glucose dans une cellule augmente avec sa concentration extérieure puis atteint un maximum (saturation).\n1) Quel est le mode de passage du K⁺ ? Justifier.\n2) Quel est le mode de passage du glucose ? Justifier.",
+     "a": "1) Le K⁺ entre contre son gradient de concentration et ce passage cesse sans ATP : c’est un transport actif (pompe membranaire consommant de l’énergie). Sans pompe, le K⁺ ressort par diffusion selon son gradient.\n2) Le glucose entre dans le sens de son gradient, sans énergie, mais le flux atteint un maximum : le nombre de protéines transporteuses est limité. C’est une diffusion facilitée."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Un agriculteur arrose son jardin avec une eau trop salée et constate que ses plantes se fanent ; un infirmier prépare du sérum physiologique à 9 g/L de NaCl pour une perfusion.\n1) Expliquer pourquoi les plantes fanent.\n2) Pourquoi le sérum doit-il être à 9 g/L et pas de l’eau pure ? Calculer sa pression osmotique à 37 °C.",
@@ -374,7 +494,45 @@
       "Substances organiques : glucides, lipides, protides ; vitamines.",
       "Substances minérales : eau, sels minéraux (Ca, Fe, P, Na, I…).",
       "Mise en évidence : eau iodée → amidon (bleu) ; liqueur de Fehling à chaud → sucres réducteurs (rouge brique) ; papier → tache translucide des lipides ; réaction du biuret ou xanthoprotéique → protides."
-     ]
+     ],
+     "fig": {
+      "page": 32,
+      "rect": [
+       0.6,
+       0.49,
+       0.91,
+       0.59
+      ],
+      "caption": "Mise en évidence des protides : réaction du biuret"
+     }
+    },
+    {
+     "h": "Document : Test à la liqueur de Fehling sur le petit lait",
+     "lines": [],
+     "fig": {
+      "page": 33,
+      "rect": [
+       0.618,
+       0.064,
+       0.908,
+       0.207
+      ],
+      "caption": "Test à la liqueur de Fehling sur le petit lait"
+     }
+    },
+    {
+     "h": "Document : Séparation des constituants du lait",
+     "lines": [],
+     "fig": {
+      "page": 35,
+      "rect": [
+       0.494,
+       0.104,
+       0.909,
+       0.246
+      ],
+      "caption": "Séparation des constituants du lait"
+     }
     },
     {
      "h": "II. Rôles des aliments",
@@ -382,7 +540,17 @@
       "Aliments énergétiques : glucides (17 kJ/g) et lipides (38 kJ/g).",
       "Aliments bâtisseurs (construction et renouvellement) : protides, calcium, phosphore.",
       "Aliments protecteurs (fonctionnement) : vitamines, sels minéraux, eau."
-     ]
+     ],
+     "fig": {
+      "page": 36,
+      "rect": [
+       0.548,
+       0.747,
+       0.91,
+       0.934
+      ],
+      "caption": "Alimentation des rats : maïs seul, puis avec tryptophane et lysine"
+     }
     },
     {
      "h": "II. Types et rôles des aliments",
@@ -412,14 +580,48 @@
       "Les besoins énergétiques varient selon l’âge, le sexe, l’activité et le climat.",
       "Ration équilibrée : environ 55 % glucides, 30 % lipides, 15 % protides de l’énergie ; apport suffisant de protides animaux et végétaux.",
       "Les 6 groupes d’aliments : lait et produits laitiers ; viandes, poissons, œufs ; céréales et féculents ; fruits et légumes ; matières grasses ; sucres."
-     ]
+     ],
+     "fig": {
+      "page": 40,
+      "rect": [
+       0.144,
+       0.44,
+       0.867,
+       0.759
+      ],
+      "caption": "Dépense énergétique selon l’activité et selon la température extérieure"
+     }
+    },
+    {
+     "h": "Document : Recommandations pour une alimentation équilibrée",
+     "lines": [],
+     "fig": {
+      "page": 36,
+      "rect": [
+       0.217,
+       0.151,
+       0.784,
+       0.319
+      ],
+      "caption": "Recommandations pour une alimentation équilibrée"
+     }
     },
     {
      "h": "IV. Mauvaise alimentation",
      "lines": [
       "Carences : kwashiorkor (manque de protides), marasme (manque global), rachitisme (vitamine D, calcium), anémie (fer), goitre (iode), scorbut (vitamine C).",
       "Excès : obésité, diabète, maladies cardio-vasculaires."
-     ]
+     ],
+     "fig": {
+      "page": 49,
+      "rect": [
+       0.79,
+       0.43,
+       0.91,
+       0.59
+      ],
+      "caption": "Enfant atteint de kwashiorkor"
+     }
     },
     {
      "h": "À retenir",
@@ -500,7 +702,17 @@
      "lines": [
       "Tube digestif : bouche, pharynx, œsophage, estomac, intestin grêle (duodénum, jéjunum, iléon), gros intestin, rectum, anus.",
       "Glandes annexes : glandes salivaires, foie (bile), pancréas (suc pancréatique)."
-     ]
+     ],
+     "fig": {
+      "page": 48,
+      "rect": [
+       0.148,
+       0.529,
+       0.852,
+       0.914
+      ],
+      "caption": "L’appareil digestif et ses fonctions"
+     }
     },
     {
      "h": "II. Digestion mécanique et chimique",
@@ -511,7 +723,17 @@
       "Estomac : pepsine (pH acide, HCl) : protéines → polypeptides.",
       "Intestin grêle : amylase pancréatique, lipase (avec la bile qui émulsionne les lipides), trypsine, peptidases, maltase…",
       "Produits finaux (nutriments) : glucose, acides aminés, acides gras + glycérol."
-     ]
+     ],
+     "fig": {
+      "page": 44,
+      "rect": [
+       0.086,
+       0.063,
+       0.905,
+       0.485
+      ],
+      "caption": "Transformation des aliments le long du tube digestif"
+     }
     },
     {
      "h": "II. Étapes de la digestion",
@@ -536,12 +758,50 @@
      ]
     },
     {
+     "h": "Document : Hydrolyse de l’amidon par la salive : test à l’eau iodée toutes les 5 min",
+     "lines": [],
+     "fig": {
+      "page": 60,
+      "rect": [
+       0.093,
+       0.063,
+       0.91,
+       0.421
+      ],
+      "caption": "Hydrolyse de l’amidon par la salive : test à l’eau iodée toutes les 5 min"
+     }
+    },
+    {
      "h": "III. Les enzymes digestives",
      "lines": [
       "Ce sont des protéines qui catalysent une réaction.",
       "Spécificité : une enzyme agit sur un seul type de substrat.",
       "Action optimale à 37 °C et à un pH précis ; détruites par la chaleur, ralenties par le froid."
-     ]
+     ],
+     "fig": {
+      "page": 42,
+      "rect": [
+       0.529,
+       0.666,
+       0.91,
+       0.852
+      ],
+      "caption": "Action de la salive sur l’amidon : salive bouillie, à 37 °C et à 0 °C"
+     }
+    },
+    {
+     "h": "Document : Digestion expérimentale du blanc d’œuf cuit par le suc gastrique",
+     "lines": [],
+     "fig": {
+      "page": 41,
+      "rect": [
+       0.573,
+       0.31,
+       0.902,
+       0.478
+      ],
+      "caption": "Digestion expérimentale du blanc d’œuf cuit par le suc gastrique"
+     }
     },
     {
      "h": "IV. Absorption et devenir des nutriments",
@@ -549,7 +809,31 @@
       "Absorption au niveau des villosités intestinales (grande surface, paroi fine, riche vascularisation).",
       "Glucose et acides aminés → sang → veine porte → foie ; acides gras et glycérol → lymphe (chylifères).",
       "Les nutriments sont utilisés par les cellules pour produire de l’énergie (respiration) ou construire la matière ; le glucose en excès est stocké sous forme de glycogène (foie, muscles) ou de graisses."
-     ]
+     ],
+     "fig": {
+      "page": 46,
+      "rect": [
+       0.16,
+       0.167,
+       0.847,
+       0.429
+      ],
+      "caption": "Paroi de l’intestin grêle : replis et villosités"
+     }
+    },
+    {
+     "h": "Document : Devenir des nutriments : sang, lymphe et foie",
+     "lines": [],
+     "fig": {
+      "page": 47,
+      "rect": [
+       0.294,
+       0.083,
+       0.706,
+       0.452
+      ],
+      "caption": "Devenir des nutriments : sang, lymphe et foie"
+     }
     },
     {
      "h": "À retenir",
@@ -586,7 +870,17 @@
      "k": "book",
      "src": "p. 56, ex. 4",
      "q": "Trois repas et un goûter sont conseillés. 1) Comment évolue la quantité de nutriments disponibles dans la matinée selon qu’on a pris ou non un petit-déjeuner ? 2) Risque si l’on saute le petit-déjeuner ? 3) Conseil à un ami qui ne veut pas en prendre.",
-     "a": "1) Avec petit-déjeuner, les nutriments (glucose surtout) restent disponibles toute la matinée ; sans petit-déjeuner, les réserves de la nuit sont vite épuisées.\n2) Fatigue, baisse d’attention, « coup de pompe » vers 11 h, grignotage et prise de poids.\n3) Prendre au moins une boisson (lait) et un aliment simple (pain, fruit), ou emporter une collation pour la récréation."
+     "a": "1) Avec petit-déjeuner, les nutriments (glucose surtout) restent disponibles toute la matinée ; sans petit-déjeuner, les réserves de la nuit sont vite épuisées.\n2) Fatigue, baisse d’attention, « coup de pompe » vers 11 h, grignotage et prise de poids.\n3) Prendre au moins une boisson (lait) et un aliment simple (pain, fruit), ou emporter une collation pour la récréation.",
+     "fig": {
+      "page": 56,
+      "rect": [
+       0.11,
+       0.155,
+       0.9,
+       0.41
+      ],
+      "caption": "Évolution de la quantité de nutriments disponibles dans la journée, avec ou sans petit-déjeuner"
+     }
     },
     {
      "k": "book",
@@ -623,6 +917,30 @@
      "src": "",
      "q": "Calculer l’IMC d’un adulte de 92 kg mesurant 1,75 m et interpréter. Proposer deux conseils.",
      "a": "IMC = 92/1,75² ≈ 30 : obésité (≥ 30). Conseils : réduire les graisses et les sucres (boissons sucrées), pratiquer une activité physique régulière."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un jeune consomme dans la journée 300 g de glucides, 80 g de protides et 70 g de lipides (1 g de glucides ou de protides = 4 kcal ; 1 g de lipides = 9 kcal).\n1) Calculer l’énergie apportée par chaque catégorie et l’énergie totale.\n2) Calculer le pourcentage de chaque catégorie et comparer à la répartition conseillée (55 % glucides, 30 % lipides, 15 % protides).",
+     "a": "1) Glucides : 300 × 4 = 1 200 kcal ; protides : 80 × 4 = 320 kcal ; lipides : 70 × 9 = 630 kcal. Total = 2 150 kcal.\n2) Glucides : 1 200 ÷ 2 150 ≈ 55,8 % ; protides : 320 ÷ 2 150 ≈ 14,9 % ; lipides : 630 ÷ 2 150 ≈ 29,3 %. La répartition est très proche de celle conseillée : la ration est équilibrée sur le plan énergétique."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On mesure l’activité de la pepsine sur l’albumine à 37 °C selon le pH : pH 1 : 60 % ; pH 2 : 100 % ; pH 3 : 70 % ; pH 5 : 20 % ; pH 7 : 0 %.\n1) Quel est le pH optimal de la pepsine ?\n2) Où cette enzyme agit-elle dans le tube digestif ? Pourquoi cesse-t-elle d’agir dans le duodénum ?\n3) Quelles enzymes poursuivent ensuite la digestion des protides ?",
+     "a": "1) pH 2 (activité maximale).\n2) Dans l’estomac, dont le suc gastrique contient de l’acide chlorhydrique (milieu très acide). Dans le duodénum, le suc pancréatique et la bile rendent le milieu neutre à basique : la pepsine devient inactive.\n3) La trypsine du suc pancréatique et les peptidases du suc intestinal, qui transforment les polypeptides en acides aminés."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On prépare trois tubes à 37 °C contenant de l’huile et quelques gouttes d’un indicateur coloré de pH : tube A : + suc pancréatique ; tube B : + suc pancréatique + bile ; tube C : + bile seule. Après 30 min, le milieu devient acide dans A (lentement) et dans B (rapidement) ; il ne change pas dans C.\n1) Pourquoi le milieu devient-il acide ?\n2) Quel est le rôle de la bile ? Contient-elle une enzyme ?",
+     "a": "1) La lipase du suc pancréatique hydrolyse les lipides en acides gras et glycérol ; les acides gras acidifient le milieu.\n2) La bile seule ne digère pas les lipides (tube C) : elle ne contient pas d’enzyme. Elle émulsionne les graisses en fines gouttelettes, ce qui augmente la surface d’action de la lipase : la digestion est plus rapide (tube B)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une heure après un repas riche en amidon, on dose le glucose : sang de l’artère qui irrigue l’intestin : 1 g/L ; sang de la veine porte (entre l’intestin et le foie) : 1,8 g/L ; sang des veines sus-hépatiques (sortant du foie) : 1,1 g/L.\n1) Expliquer l’augmentation du glucose entre l’artère et la veine porte.\n2) Expliquer la diminution à la sortie du foie.\n3) Que devient ce glucose entre les repas ?",
+     "a": "1) L’amidon a été digéré en glucose, absorbé au niveau des villosités de l’intestin grêle et passé dans le sang de la veine porte.\n2) Le foie retient l’excès de glucose et le stocke sous forme de glycogène.\n3) Entre les repas, le foie hydrolyse le glycogène et libère du glucose dans le sang : la glycémie reste voisine de 1 g/L."
     },
     {
      "k": "int",
@@ -681,7 +999,17 @@
      "lines": [
       "Une plante verte est autotrophe : elle fabrique sa matière organique à partir de matière minérale (eau, sels minéraux, CO₂) et de lumière.",
       "Cultures sur solutions nutritives (Knop) : la plante se développe normalement si la solution contient N, P, K, Ca, Mg, S, Fe… ; l’absence d’un élément provoque une carence (jaunissement, retard de croissance)."
-     ]
+     ],
+     "fig": {
+      "page": 70,
+      "rect": [
+       0.496,
+       0.672,
+       0.91,
+       0.892
+      ],
+      "caption": "Nécessité des sels minéraux pour la plante (orge germée)"
+     }
     },
     {
      "h": "II. Absorption de l’eau et des sels minéraux",
@@ -690,7 +1018,17 @@
       "L’eau entre par osmose (la vacuole du poil est hypertonique par rapport au sol).",
       "Les ions minéraux entrent par diffusion ou par transport actif (sélectivité, énergie).",
       "La sève brute (eau + sels minéraux) circule dans les vaisseaux du xylème des racines vers les feuilles."
-     ]
+     ],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.75,
+       0.54,
+       0.92,
+       0.69
+      ],
+      "caption": "Poils absorbants de la racine"
+     }
     },
     {
      "h": "II. Les sèves",
@@ -717,12 +1055,78 @@
      ]
     },
     {
+     "h": "Document : Un poil absorbant : entrée de l’eau et des ions",
+     "lines": [],
+     "fig": {
+      "page": 66,
+      "rect": [
+       0.528,
+       0.755,
+       0.909,
+       0.938
+      ],
+      "caption": "Un poil absorbant : entrée de l’eau et des ions"
+     }
+    },
+    {
+     "h": "Document : Coupe de racine : pression osmotique croissante du poil absorbant au cylindre central",
+     "lines": [],
+     "fig": {
+      "page": 68,
+      "rect": [
+       0.112,
+       0.494,
+       0.888,
+       0.726
+      ],
+      "caption": "Coupe de racine : pression osmotique croissante du poil absorbant au cylindre central"
+     }
+    },
+    {
      "h": "III. Circulation et transpiration",
      "lines": [
       "Montée de la sève brute : poussée racinaire et surtout aspiration foliaire due à la transpiration.",
       "Transpiration : perte d’eau sous forme de vapeur par les stomates des feuilles.",
       "La sève élaborée (matière organique) circule dans le phloème des feuilles vers les autres organes."
-     ]
+     ],
+     "fig": {
+      "page": 67,
+      "rect": [
+       0.514,
+       0.257,
+       0.913,
+       0.588
+      ],
+      "caption": "Relation entre l’absorption et la transpiration"
+     }
+    },
+    {
+     "h": "Document : Stomate ouvert et stomate fermé",
+     "lines": [],
+     "fig": {
+      "page": 67,
+      "rect": [
+       0.56,
+       0.77,
+       0.92,
+       0.93
+      ],
+      "caption": "Stomate ouvert et stomate fermé"
+     }
+    },
+    {
+     "h": "Document : Circulation de la sève brute (xylème) et de la sève élaborée (phloème)",
+     "lines": [],
+     "fig": {
+      "page": 93,
+      "rect": [
+       0.234,
+       0.499,
+       0.764,
+       0.93
+      ],
+      "caption": "Circulation de la sève brute (xylème) et de la sève élaborée (phloème)"
+     }
     },
     {
      "h": "À retenir",
@@ -806,7 +1210,31 @@
       "Les cellules respirent en permanence (absorbent O₂, rejettent CO₂), à la lumière comme à l’obscurité.",
       "À forte lumière, la photosynthèse l’emporte sur la respiration.",
       "Les échanges se font par les stomates."
-     ]
+     ],
+     "fig": {
+      "page": 72,
+      "rect": [
+       0.513,
+       0.296,
+       0.91,
+       0.432
+      ],
+      "caption": "Absorption du CO₂ par la potasse (KOH) : rouge de crésol"
+     }
+    },
+    {
+     "h": "Document : Absorption du CO₂ par une feuille verte à la lumière et à l’obscurité",
+     "lines": [],
+     "fig": {
+      "page": 72,
+      "rect": [
+       0.194,
+       0.48,
+       0.806,
+       0.718
+      ],
+      "caption": "Absorption du CO₂ par une feuille verte à la lumière et à l’obscurité"
+     }
     },
     {
      "h": "II. La photosynthèse",
@@ -815,14 +1243,118 @@
       "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (énergie lumineuse).",
       "Le glucose formé est transformé en amidon (mis en évidence par l’eau iodée sur une feuille décolorée).",
       "L’oxygène dégagé provient de l’eau."
-     ]
+     ],
+     "fig": {
+      "page": 76,
+      "rect": [
+       0.408,
+       0.577,
+       0.911,
+       0.729
+      ],
+      "caption": "Le chloroplaste"
+     }
+    },
+    {
+     "h": "Document : Mise en évidence de l’amidon dans les parties éclairées de la feuille",
+     "lines": [],
+     "fig": {
+      "page": 81,
+      "rect": [
+       0.507,
+       0.095,
+       0.909,
+       0.262
+      ],
+      "caption": "Mise en évidence de l’amidon dans les parties éclairées de la feuille"
+     }
+    },
+    {
+     "h": "Document : Séparation des pigments de la chlorophylle brute par chromatographie",
+     "lines": [],
+     "fig": {
+      "page": 78,
+      "rect": [
+       0.61,
+       0.694,
+       0.909,
+       0.935
+      ],
+      "caption": "Séparation des pigments de la chlorophylle brute par chromatographie"
+     }
+    },
+    {
+     "h": "Document : Schéma de la photosynthèse dans le chloroplaste",
+     "lines": [],
+     "fig": {
+      "page": 82,
+      "rect": [
+       0.442,
+       0.402,
+       0.914,
+       0.653
+      ],
+      "caption": "Schéma de la photosynthèse dans le chloroplaste"
+     }
     },
     {
      "h": "III. Facteurs influençant la photosynthèse",
      "lines": [
       "Intensité lumineuse, concentration en CO₂, température, présence de chlorophylle.",
       "Facteur limitant : celui dont la valeur limite l’intensité de la photosynthèse."
-     ]
+     ],
+     "fig": {
+      "page": 75,
+      "rect": [
+       0.568,
+       0.087,
+       0.911,
+       0.27
+      ],
+      "caption": "Photosynthèse nette en fonction de l’éclairement"
+     }
+    },
+    {
+     "h": "Document : Dégagement d’O₂ en fonction de la température",
+     "lines": [],
+     "fig": {
+      "page": 75,
+      "rect": [
+       0.625,
+       0.343,
+       0.908,
+       0.458
+      ],
+      "caption": "Dégagement d’O₂ en fonction de la température"
+     }
+    },
+    {
+     "h": "Document : Photosynthèse en fonction de la concentration en CO₂",
+     "lines": [],
+     "fig": {
+      "page": 75,
+      "rect": [
+       0.69,
+       0.486,
+       0.908,
+       0.644
+      ],
+      "caption": "Photosynthèse en fonction de la concentration en CO₂"
+     }
+    },
+    {
+     "h": "Document : Spectre d’absorption de la chlorophylle brute",
+     "lines": [],
+     "fig": {
+      "page": 80,
+      "rect": [
+       0.096,
+       0.063,
+       0.902,
+       0.286
+      ],
+      "caption": "Spectre d’absorption de la chlorophylle brute"
+     }
     },
     {
      "h": "À retenir",
@@ -877,13 +1409,47 @@
      "k": "book",
      "src": "p. 89, ex. 5",
      "q": "Expériences sur des feuilles testées à l’eau iodée. 1) Pourquoi la feuille est-elle verte ? 2) Que colore l’eau iodée ? 3) Pourquoi la partie blanche d’une feuille panachée reste-t-elle blanche ? 4) Conditions de la photosynthèse mises en évidence ?",
-     "a": "1) Elle contient de la chlorophylle, pigment vert qui capte la lumière (avant le test à l’eau iodée, on la décolore dans l’alcool bouillant).\n2) L’amidon, en bleu-violet.\n3) Elle ne contient pas de chlorophylle : pas de photosynthèse, pas d’amidon.\n4) Il faut de la chlorophylle, de la lumière et du CO₂."
+     "a": "1) Elle contient de la chlorophylle, pigment vert qui capte la lumière (avant le test à l’eau iodée, on la décolore dans l’alcool bouillant).\n2) L’amidon, en bleu-violet.\n3) Elle ne contient pas de chlorophylle : pas de photosynthèse, pas d’amidon.\n4) Il faut de la chlorophylle, de la lumière et du CO₂.",
+     "fig": {
+      "page": 89,
+      "rect": [
+       0.16,
+       0.325,
+       0.84,
+       0.535
+      ],
+      "caption": "Expériences sur des feuilles testées à l’eau iodée"
+     }
     },
     {
      "k": "extra",
      "src": "",
      "q": "Écrire l’équation globale de la photosynthèse et indiquer l’origine de l’oxygène dégagé.",
      "a": "6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O (lumière, chlorophylle). Le dioxygène provient de la photolyse de l’eau."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une plante aquatique est placée dans un récipient fermé. On mesure les échanges d’O₂ (en mL/h) : à l’obscurité, elle absorbe 2 mL/h ; sous un éclairage moyen, elle dégage 6 mL/h.\n1) Expliquer l’absorption d’O₂ à l’obscurité.\n2) En admettant que la respiration ne varie pas, calculer la quantité d’O₂ réellement produite par la photosynthèse sous éclairage.\n3) Qu’appelle-t-on point de compensation ?",
+     "a": "1) À l’obscurité, il n’y a pas de photosynthèse ; la plante respire seulement : elle absorbe de l’O₂ et rejette du CO₂.\n2) Le dégagement mesuré (6 mL/h) est la photosynthèse nette = photosynthèse brute − respiration. Photosynthèse brute = 6 + 2 = 8 mL/h d’O₂.\n3) C’est l’éclairement pour lequel l’O₂ produit par la photosynthèse est égal à l’O₂ consommé par la respiration : les échanges apparents sont nuls."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "D’après l’équation globale 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂ (C = 12 ; O = 16 ; H = 1) :\n1) Quelle masse de glucose une plante fabrique-t-elle en absorbant 264 g de CO₂ ?\n2) Quelle masse d’O₂ rejette-t-elle alors ?\n3) Sous quelle forme le glucose est-il stocké dans la feuille ? Comment le mettre en évidence ?",
+     "a": "1) M(CO₂) = 44 g/mol ; 264 ÷ 44 = 6 mol de CO₂, qui donnent 1 mol de glucose : M(C₆H₁₂O₆) = 6×12 + 12×1 + 6×16 = 180 g.\n2) 6 mol d’O₂ : 6 × 32 = 192 g.\n3) Sous forme d’amidon : on décolore la feuille à l’alcool chaud puis on la plonge dans l’eau iodée, les parties contenant de l’amidon deviennent bleu-noir."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On mesure l’intensité de la photosynthèse (unités arbitraires) d’une plante :\nCO₂ à 0,03 % : éclairement faible : 20 ; moyen : 45 ; fort : 50 ; très fort : 50.\nCO₂ à 0,1 % : éclairement faible : 20 ; moyen : 60 ; fort : 90 ; très fort : 95.\n1) Comment varie la photosynthèse avec l’éclairement à 0,03 % de CO₂ ?\n2) Quel est le facteur limitant sous éclairement fort à 0,03 % de CO₂ ? Justifier.\n3) Pourquoi les maraîchers enrichissent-ils l’air des serres en CO₂ ?",
+     "a": "1) Elle augmente avec l’éclairement puis se stabilise (palier à 50) à partir de l’éclairement fort.\n2) Le CO₂ : sous éclairement fort, augmenter la lumière ne change plus rien (50), mais augmenter le CO₂ fait passer la photosynthèse de 50 à 90. Sous éclairement faible, c’est la lumière qui limite (20 dans les deux cas).\n3) Pour lever la limitation par le CO₂ : la photosynthèse, donc la production de matière organique (croissance, récolte), augmente."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On éclaire une algue filamenteuse avec la lumière décomposée par un prisme, en présence de bactéries attirées par l’oxygène. Les bactéries s’accumulent surtout dans les zones éclairées en bleu-violet et en rouge, très peu dans le vert.\n1) Que montre la répartition des bactéries ?\n2) Mettre ce résultat en relation avec le spectre d’absorption de la chlorophylle.\n3) Pourquoi les feuilles nous paraissent-elles vertes ?",
+     "a": "1) L’algue dégage le plus d’oxygène, donc fait le plus de photosynthèse, dans le bleu-violet et le rouge.\n2) Ce sont les radiations les plus absorbées par la chlorophylle : seule la lumière absorbée est utilisée pour la photosynthèse.\n3) Le vert est très peu absorbé : il est réfléchi ou transmis et parvient à notre œil."
     },
     {
      "k": "int",
@@ -944,7 +1510,31 @@
       "Foyer (hypocentre) : point de rupture ; épicentre : point de la surface à la verticale du foyer.",
       "Ondes sismiques P, S (de volume) et L (de surface) enregistrées par les sismographes.",
       "Intensité (échelle MSK, dégâts) ; magnitude (échelle de Richter, énergie libérée)."
-     ]
+     ],
+     "fig": {
+      "page": 104,
+      "rect": [
+       0.22,
+       0.63,
+       0.78,
+       0.78
+      ],
+      "caption": "Foyer, épicentre et propagation des ondes sismiques"
+     }
+    },
+    {
+     "h": "Document : Sismographes et vitesse des ondes sismiques selon la profondeur",
+     "lines": [],
+     "fig": {
+      "page": 106,
+      "rect": [
+       0.196,
+       0.292,
+       0.802,
+       0.44
+      ],
+      "caption": "Sismographes et vitesse des ondes sismiques selon la profondeur"
+     }
     },
     {
      "h": "II. Les volcans",
@@ -953,7 +1543,31 @@
       "Volcanisme effusif : lave fluide (basalte), coulées : volcans en bouclier.",
       "Volcanisme explosif : lave visqueuse (andésite), nuées ardentes, explosions : stratovolcans.",
       "Produits : laves, gaz, projections (bombes, lapillis, cendres)."
-     ]
+     ],
+     "fig": {
+      "page": 112,
+      "rect": [
+       0.134,
+       0.123,
+       0.866,
+       0.344
+      ],
+      "caption": "Mécanisme d’une éruption effusive"
+     }
+    },
+    {
+     "h": "Document : Volcanisme effusif (basaltique) et explosif (andésitique)",
+     "lines": [],
+     "fig": {
+      "page": 112,
+      "rect": [
+       0.464,
+       0.443,
+       0.909,
+       0.912
+      ],
+      "caption": "Volcanisme effusif (basaltique) et explosif (andésitique)"
+     }
     },
     {
      "h": "III. Tectonique des plaques",
@@ -963,7 +1577,17 @@
       "Convergence (subduction) : plongée d’une plaque, séismes profonds, volcanisme explosif.",
       "Coulissage (failles transformantes) : séismes.",
       "Séismes et volcans soulignent les limites des plaques."
-     ]
+     ],
+     "fig": {
+      "page": 97,
+      "rect": [
+       0.213,
+       0.243,
+       0.79,
+       0.552
+      ],
+      "caption": "Les plaques lithosphériques et leurs mouvements"
+     }
     },
     {
      "h": "I. Tectonique des plaques",
@@ -995,6 +1619,48 @@
        "chaînes de montagnes"
       ]
      ]
+    },
+    {
+     "h": "Document : Subduction de la plaque Nazca sous la plaque sud-américaine",
+     "lines": [],
+     "fig": {
+      "page": 99,
+      "rect": [
+       0.424,
+       0.287,
+       0.911,
+       0.544
+      ],
+      "caption": "Subduction de la plaque Nazca sous la plaque sud-américaine"
+     }
+    },
+    {
+     "h": "Document : Répartition mondiale des séismes et des volcans",
+     "lines": [],
+     "fig": {
+      "page": 113,
+      "rect": [
+       0.206,
+       0.522,
+       0.794,
+       0.93
+      ],
+      "caption": "Répartition mondiale des séismes et des volcans"
+     }
+    },
+    {
+     "h": "Document : Structure interne du globe",
+     "lines": [],
+     "fig": {
+      "page": 115,
+      "rect": [
+       0.09,
+       0.205,
+       0.91,
+       0.722
+      ],
+      "caption": "Structure interne du globe"
+     }
     },
     {
      "h": "IV. Prévention",
@@ -1076,6 +1742,30 @@
      "a": "d/3,5 − d/6 = 25 s ⇒ d(0,2857 − 0,1667) = 25 ⇒ d ≈ 210 km."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Avec vP = 6 km/s et vS = 3,5 km/s, l’écart entre l’arrivée des ondes S et des ondes P est de 20 s à la station A et de 40 s à la station B.\n1) Montrer que la distance au foyer vaut d = Δt × vP × vS ÷ (vP − vS).\n2) Calculer les distances pour A et B.\n3) Combien de stations faut-il pour localiser l’épicentre ? Comment ?",
+     "a": "1) d = vP × tP = vS × tS et Δt = tS − tP = d/vS − d/vP = d (vP − vS)/(vP × vS), d’où d = Δt × vP × vS ÷ (vP − vS).\n2) vP × vS ÷ (vP − vS) = 21 ÷ 2,5 = 8,4 km/s. A : 20 × 8,4 = 168 km ; B : 40 × 8,4 = 336 km.\n3) Au moins trois stations : on trace autour de chacune un cercle de rayon égal à sa distance ; l’épicentre est le point commun aux trois cercles."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Le séisme X a une magnitude de 5 sur l’échelle de Richter et le séisme Y une magnitude de 7.\n1) Sachant que chaque degré correspond à une énergie environ 30 fois plus grande, combien de fois Y a-t-il libéré plus d’énergie que X ?\n2) Le séisme X a-t-il forcément causé moins de dégâts que Y ? Expliquer la différence entre magnitude et intensité.",
+     "a": "1) 2 degrés d’écart : 30 × 30 = 900 fois plus d’énergie environ.\n2) Pas forcément. La magnitude mesure l’énergie libérée au foyer (une seule valeur par séisme). L’intensité (échelle MSK) mesure les effets observés (dégâts, perception) en un lieu : elle dépend aussi de la profondeur du foyer, de la distance à l’épicentre, du sol et de la qualité des constructions. Un séisme de magnitude 5 peu profond sous une ville mal construite peut faire plus de dégâts qu’un séisme de 7 profond dans une région désertique."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Comparer deux volcans : volcan A : lave à 1 200 °C, pauvre en silice et en gaz, coulées de lave sur des kilomètres ; volcan B : lave à 800 °C, riche en silice et en gaz, explosions, nuées ardentes, dôme de lave.\n1) Quel est le type d’éruption de chacun ?\n2) Pourquoi B est-il plus dangereux ?\n3) Dans quel contexte de plaques trouve-t-on chacun de ces volcans ?",
+     "a": "1) A : éruption effusive (lave fluide, basaltique, type hawaïen). B : éruption explosive (lave visqueuse, andésitique, type péléen).\n2) La lave visqueuse retient les gaz qui s’accumulent et s’échappent brutalement : explosions, projections et nuées ardentes très rapides et brûlantes, difficiles à fuir.\n3) A : zones de divergence (dorsales) ou points chauds. B : zones de convergence (subduction), comme la ceinture de feu du Pacifique."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "L’océan Atlantique s’ouvre à une vitesse moyenne d’environ 2 cm par an au niveau de la dorsale.\n1) Combien de temps a-t-il fallu pour créer un océan de 3 000 km de large à cette vitesse ?\n2) Où se forme la nouvelle lithosphère océanique ? Quel type de volcanisme y observe-t-on ?",
+     "a": "1) 3 000 km = 300 000 000 cm ; 300 000 000 ÷ 2 = 150 000 000 ans, soit 150 millions d’années.\n2) Au niveau de la dorsale (limite divergente), où le magma remonte et refroidit : volcanisme effusif de lave basaltique, souvent sous-marin."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Une ville est située au pied d’un volcan explosif endormi, dans une région sismique.\n1) Quels risques ses habitants courent-ils ?\n2) Proposer quatre mesures de prévention.",
@@ -1130,11 +1820,23 @@
     {
      "h": "I. Les grands ensembles géologiques",
      "lines": [
+      "La Mauritanie se subdivise en 5 grands ensembles géologiques :",
       "Dorsale Réguibat (nord) : socle très ancien (précambrien), granites et roches métamorphiques.",
       "Bassin de Taoudéni (est et centre) : roches sédimentaires (grès, calcaires) déposées sur le socle.",
-      "Chaîne des Mauritanides (ouest/sud) : chaîne plissée ancienne.",
-      "Bassin côtier (sénégalo-mauritanien) : sédiments récents ; hydrocarbures en mer."
-     ]
+      "Chaîne des Mauritanides (ouest/sud) : chaîne plissée ancienne (formations sédimentaires et métamorphiques plissées, surtout lors de l’orogenèse hercynienne, ≈ 300 Ma) ; cuivre-or d’Akjoujt.",
+      "Bassin côtier (sénégalo-mauritanien) : sédiments du Jurassique au Quaternaire ; hydrocarbures en mer.",
+      "Bassin de Tindouf (extrême nord) : remplissage sédimentaire surtout gréseux, discordant sur le socle."
+     ],
+     "fig": {
+      "page": 129,
+      "rect": [
+       0.531,
+       0.255,
+       0.909,
+       0.517
+      ],
+      "caption": "Les grands ensembles géologiques de la Mauritanie"
+     }
     },
     {
      "h": "I. Les ensembles géologiques",
@@ -1173,6 +1875,20 @@
      ]
     },
     {
+     "h": "Document : Les ères géologiques",
+     "lines": [],
+     "fig": {
+      "page": 128,
+      "rect": [
+       0.17,
+       0.315,
+       0.83,
+       0.676
+      ],
+      "caption": "Les ères géologiques"
+     }
+    },
+    {
      "h": "II. Les potentialités",
      "lines": [
       "Fer : Kédia d’Idjil (Zouérate), dans la dorsale Réguibat.",
@@ -1180,19 +1896,67 @@
       "Gypse, sel, phosphates, quartz.",
       "Pétrole et gaz : bassin côtier (champ Chinguetti, gaz Grand Tortue).",
       "Eau souterraine : nappes (Trarza, Taoudéni)."
-     ]
+     ],
+     "fig": {
+      "page": 132,
+      "rect": [
+       0.225,
+       0.378,
+       0.776,
+       0.705
+      ],
+      "caption": "Ressources minières de la Mauritanie"
+     }
+    },
+    {
+     "h": "Document : Blocs de prospection de pétrole en Mauritanie",
+     "lines": [],
+     "fig": {
+      "page": 137,
+      "rect": [
+       0.284,
+       0.325,
+       0.907,
+       0.605
+      ],
+      "caption": "Blocs de prospection de pétrole en Mauritanie"
+     }
+    },
+    {
+     "h": "Document : Types d’aquifères de la Mauritanie",
+     "lines": [],
+     "fig": {
+      "page": 141,
+      "rect": [
+       0.174,
+       0.064,
+       0.819,
+       0.709
+      ],
+      "caption": "Types d’aquifères de la Mauritanie"
+     }
     },
     {
      "h": "III. Exploitation et environnement",
      "lines": [
       "Les ressources sont non renouvelables : nécessité d’une exploitation raisonnée.",
       "Impacts : poussières, pollution des eaux, dégradation des sols ; protéger l’environnement."
-     ]
+     ],
+     "fig": {
+      "page": 135,
+      "rect": [
+       0.373,
+       0.122,
+       0.914,
+       0.385
+      ],
+      "caption": "Exploitation du sel à N’Térert (Trarza)"
+     }
     },
     {
      "h": "À retenir",
      "lines": [
-      "Réguibat (socle), Taoudéni (sédiments), Mauritanides (chaîne), bassin côtier.",
+      "Réguibat (socle), Taoudéni (sédiments), Mauritanides (chaîne), bassin côtier, bassin de Tindouf.",
       "Fer à Zouérate, or et cuivre à Akjoujt et Tasiast, hydrocarbures en mer."
      ]
     },
@@ -1236,6 +2000,30 @@
      "src": "",
      "q": "Citer les grands ensembles géologiques de la Mauritanie.",
      "a": "La dorsale Réguibat (socle ancien du nord), le bassin de Taoudéni (couverture sédimentaire), la chaîne des Mauritanides (chaîne plissée), le bassin côtier sénégalo-mauritanien."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Associer chaque ressource à l’ensemble géologique où elle se trouve et au type de roches de cet ensemble : fer de Zouérate ; cuivre-or d’Akjoujt ; pétrole de Chinguetti ; gaz du puits d’Abolag-1.",
+     "a": "Fer de Zouérate : dorsale Réguibat, socle cristallin et métamorphique précambrien.\nCuivre-or d’Akjoujt : chaîne des Mauritanides, formations sédimentaires et métamorphiques plissées.\nPétrole de Chinguetti : bassin côtier sénégalo-mauritanien (offshore), sédiments du Jurassique au Quaternaire.\nGaz d’Abolag-1 : bassin de Taoudéni, réservoirs de calcaires à stromatolithes (roches sédimentaires)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Classer du plus ancien au plus récent : bassin côtier ; dorsale Réguibat ; plissement principal des Mauritanides ; remplissage paléozoïque du bassin de Taoudéni. Indiquer pour chacun l’ère géologique.",
+     "a": "1) Dorsale Réguibat : Précambrien (Archéen > 2,5 milliards d’années et Paléoprotérozoïque).\n2) Bassin de Taoudéni : de l’Infracambrien au Carbonifère (fin du Précambrien et ère primaire).\n3) Mauritanides : principal plissement hercynien, environ 300 millions d’années (fin du Primaire).\n4) Bassin côtier : du Jurassique au Quaternaire (Secondaire, Tertiaire et Quaternaire)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une mine extrait chaque année 12 millions de tonnes de minerai de fer contenant 65 % de fer.\n1) Calculer la masse de fer produite par an.\n2) Le gisement contient encore 600 millions de tonnes de minerai. Pendant combien d’années peut-on l’exploiter à ce rythme ?\n3) Pourquoi dit-on que cette ressource est non renouvelable ? Proposer deux mesures pour limiter les impacts de la mine.",
+     "a": "1) 12 × 0,65 = 7,8 millions de tonnes de fer.\n2) 600 ÷ 12 = 50 ans.\n3) Le minerai s’est formé en des millions d’années : une fois extrait, il ne se reconstitue pas à l’échelle humaine. Mesures : arroser les pistes et couvrir les stocks contre la poussière, traiter les eaux usées, réhabiliter les sites, recycler le fer."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un puits traverse successivement : 10 m de sable, 30 m de grès perméable saturé d’eau, 15 m d’argile, puis 40 m de grès saturé d’eau recouvert par l’argile.\n1) Combien de nappes rencontre-t-il ? Nommer leur type.\n2) Pourquoi l’eau de la nappe profonde peut-elle monter seule dans le puits ?\n3) Laquelle est la plus exposée à la pollution ? Pourquoi ?",
+     "a": "1) Deux nappes : une nappe libre (phréatique) dans le grès sous le sable perméable, et une nappe captive dans le grès profond, entre deux couches imperméables (argile au-dessus).\n2) La nappe captive est sous pression : quand le puits perce l’argile, l’eau remonte dans le forage (parfois jusqu’à jaillir).\n3) La nappe libre : elle est alimentée sur toute sa surface à travers des terrains perméables, les polluants du sol peuvent l’atteindre facilement."
     },
     {
      "k": "int",

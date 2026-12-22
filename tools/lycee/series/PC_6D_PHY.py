@@ -168,3 +168,10 @@ SERIES["Physique – Chapitre IX : Courant alternatif, oscilloscope et transform
  {"k": "int", "src": "", "q": "Une centrale produit une puissance de 10 MW transportée sur une ligne de résistance 10 Ω.\n1) Calculer les pertes par effet Joule si la ligne est sous 20 kV, puis sous 200 kV.\n2) Expliquer l’intérêt des transformateurs dans le transport de l’électricité.",
   "a": "1) I = P/U : 500 A sous 20 kV ⇒ pertes RI² = 2,5 MW (25 %) ; 50 A sous 200 kV ⇒ 25 kW (0,25 %).\n2) Les transformateurs élèvent la tension pour le transport (pertes réduites) puis l’abaissent pour l’utilisation (sécurité)."},
 ]
+
+
+# Exercices supplémentaires communs avec le manuel 6C (définis dans series/PC_6C_PHY.py).
+import importlib.util as _u, os as _os
+_s = _u.spec_from_file_location("_series_6c", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "PC_6C_PHY.py"))
+_m = _u.module_from_spec(_s); _s.loader.exec_module(_m)
+_m._apply_extra(SERIES, _m.EXTRA)

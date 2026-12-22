@@ -256,3 +256,107 @@ BOARDS["Chapitre V : Ensembles géologiques et potentialités de la Mauritanie"]
   "Citer deux impacts de l’exploitation minière et une mesure de protection.",
   "Solution : poussières et pollution des eaux ; réhabilitation des sites et traitement des déchets."]},
 ]
+
+
+def _F(t, h, page, rect, caption):
+    """يضع رسم الكتاب في القسم الذي يشرحه (القسم الذي يبدأ عنوانه بـ h)؛ رسم ثانٍ للقسم نفسه يوضع في قسم «Document» بعده."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    secs = BOARDS[ks[0]]
+    i = [j for j, s in enumerate(secs) if s["h"].startswith(h)][0]
+    f = {"page": page, "rect": list(rect), "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and secs[j]["h"].startswith(("Document", "وثيقة")):
+        j += 1
+    ar = any("؀" <= c <= "ۿ" for c in ks[0])
+    secs.insert(j, {"h": ("وثيقة : " if ar else "Document : ") + caption, "lines": [], "fig": f})
+
+
+def _R(t, old, new):
+    """تصحيح نص في سطور درس (بالرجوع إلى صفحة الكتاب)."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    n = 0
+    for s in BOARDS[ks[0]]:
+        for i, l in enumerate(s.get("lines", [])):
+            if old in l:
+                s["lines"][i] = l.replace(old, new)
+                n += 1
+    assert n, (t, old)
+
+_R("les échanges d’eau", "NaCl à 9 g/L (isotonique)", "NaCl à 8 g/L (isotonique)")
+_T = "les échanges d’eau"
+_F(_T, "I.", 12, (0.468, 0.326, 0.914, 0.436), "Longueur des cylindres de pomme de terre selon la concentration de saccharose")
+_F(_T, "II.", 14, (0.623, 0.244, 0.891, 0.405), "Sang dans l’eau distillée, la solution isotonique et la solution hypertonique")
+_F(_T, "II.", 14, (0.417, 0.674, 0.905, 0.912), "Globules rouges en milieu hypotonique, isotonique et hypertonique")
+_T = "Substances dissoutes, pression osmotique"
+_F(_T, "I.", 16, (0.53, 0.16, 0.91, 0.28), "Diffusion du sulfate de cuivre à travers une membrane (début et fin de l’expérience)")
+_F(_T, "I.", 29, (0.527, 0.150, 0.910, 0.348), "Principe de l’hémodialyse : diffusion à travers une membrane")
+_F(_T, "III.", 18, (0.492, 0.216, 0.909, 0.349), "Flux du glucose et du mannitol en fonction de la concentration extracellulaire")
+_F(_T, "III.", 28, (0.204, 0.383, 0.796, 0.591), "Modèle de la mosaïque fluide de la membrane plasmique")
+_F(_T, "IV.", 20, (0.604, 0.371, 0.909, 0.667), "Phagocytose, pinocytose et exocytose")
+_T = "L’alimentation de l’homme"
+_F(_T, "I.", 32, (0.60, 0.49, 0.91, 0.59), "Mise en évidence des protides : réaction du biuret")
+_F(_T, "I.", 33, (0.618, 0.064, 0.908, 0.207), "Test à la liqueur de Fehling sur le petit lait")
+_F(_T, "I.", 35, (0.494, 0.104, 0.909, 0.246), "Séparation des constituants du lait")
+_F(_T, "II.", 36, (0.548, 0.747, 0.910, 0.934), "Alimentation des rats : maïs seul, puis avec tryptophane et lysine")
+_F(_T, "III.", 40, (0.144, 0.440, 0.867, 0.759), "Dépense énergétique selon l’activité et selon la température extérieure")
+_F(_T, "III.", 36, (0.217, 0.151, 0.784, 0.319), "Recommandations pour une alimentation équilibrée")
+_F(_T, "IV.", 49, (0.79, 0.43, 0.91, 0.59), "Enfant atteint de kwashiorkor")
+_T = "La digestion et le devenir"
+_F(_T, "I.", 48, (0.148, 0.529, 0.852, 0.914), "L’appareil digestif et ses fonctions")
+_F(_T, "II.", 44, (0.086, 0.063, 0.905, 0.485), "Transformation des aliments le long du tube digestif")
+_F(_T, "II.", 60, (0.093, 0.063, 0.910, 0.421), "Hydrolyse de l’amidon par la salive : test à l’eau iodée toutes les 5 min")
+_F(_T, "III.", 42, (0.529, 0.666, 0.910, 0.852), "Action de la salive sur l’amidon : salive bouillie, à 37 °C et à 0 °C")
+_F(_T, "III.", 41, (0.573, 0.310, 0.902, 0.478), "Digestion expérimentale du blanc d’œuf cuit par le suc gastrique")
+_F(_T, "IV.", 46, (0.160, 0.167, 0.847, 0.429), "Paroi de l’intestin grêle : replis et villosités")
+_F(_T, "IV.", 47, (0.294, 0.083, 0.706, 0.452), "Devenir des nutriments : sang, lymphe et foie")
+_T = "Nutrition des plantes"
+_F(_T, "I.", 70, (0.496, 0.672, 0.910, 0.892), "Nécessité des sels minéraux pour la plante (orge germée)")
+_F(_T, "II.", 66, (0.75, 0.54, 0.92, 0.69), "Poils absorbants de la racine")
+_F(_T, "II.", 66, (0.528, 0.755, 0.909, 0.938), "Un poil absorbant : entrée de l’eau et des ions")
+_F(_T, "II.", 68, (0.112, 0.494, 0.888, 0.726), "Coupe de racine : pression osmotique croissante du poil absorbant au cylindre central")
+_F(_T, "III.", 67, (0.514, 0.257, 0.913, 0.588), "Relation entre l’absorption et la transpiration")
+_F(_T, "III.", 67, (0.56, 0.77, 0.92, 0.93), "Stomate ouvert et stomate fermé")
+_F(_T, "III.", 93, (0.234, 0.499, 0.764, 0.930), "Circulation de la sève brute (xylème) et de la sève élaborée (phloème)")
+_T = "Échanges gazeux chlorophylliens"
+_F(_T, "I.", 72, (0.513, 0.296, 0.910, 0.432), "Absorption du CO₂ par la potasse (KOH) : rouge de crésol")
+_F(_T, "I.", 72, (0.194, 0.480, 0.806, 0.718), "Absorption du CO₂ par une feuille verte à la lumière et à l’obscurité")
+_F(_T, "II.", 76, (0.408, 0.577, 0.911, 0.729), "Le chloroplaste")
+_F(_T, "II.", 81, (0.507, 0.095, 0.909, 0.262), "Mise en évidence de l’amidon dans les parties éclairées de la feuille")
+_F(_T, "II.", 78, (0.610, 0.694, 0.909, 0.935), "Séparation des pigments de la chlorophylle brute par chromatographie")
+_F(_T, "II.", 82, (0.442, 0.402, 0.914, 0.653), "Schéma de la photosynthèse dans le chloroplaste")
+_F(_T, "III.", 75, (0.568, 0.087, 0.911, 0.270), "Photosynthèse nette en fonction de l’éclairement")
+_F(_T, "III.", 75, (0.625, 0.343, 0.908, 0.458), "Dégagement d’O₂ en fonction de la température")
+_F(_T, "III.", 75, (0.690, 0.486, 0.908, 0.644), "Photosynthèse en fonction de la concentration en CO₂")
+_F(_T, "III.", 80, (0.096, 0.063, 0.902, 0.286), "Spectre d’absorption de la chlorophylle brute")
+_T = "Mobilité des plaques"
+_F(_T, "I.", 104, (0.22, 0.63, 0.78, 0.78), "Foyer, épicentre et propagation des ondes sismiques")
+_F(_T, "I.", 106, (0.196, 0.292, 0.802, 0.440), "Sismographes et vitesse des ondes sismiques selon la profondeur")
+_F(_T, "II.", 112, (0.134, 0.123, 0.866, 0.344), "Mécanisme d’une éruption effusive")
+_F(_T, "II.", 112, (0.464, 0.443, 0.909, 0.912), "Volcanisme effusif (basaltique) et explosif (andésitique)")
+_F(_T, "III.", 97, (0.213, 0.243, 0.790, 0.552), "Les plaques lithosphériques et leurs mouvements")
+_F(_T, "III.", 99, (0.424, 0.287, 0.911, 0.544), "Subduction de la plaque Nazca sous la plaque sud-américaine")
+_F(_T, "III.", 113, (0.206, 0.522, 0.794, 0.930), "Répartition mondiale des séismes et des volcans")
+_F(_T, "III.", 115, (0.090, 0.205, 0.910, 0.722), "Structure interne du globe")
+_T = "Ensembles géologiques"
+_F(_T, "I.", 129, (0.531, 0.255, 0.909, 0.517), "Les grands ensembles géologiques de la Mauritanie")
+_F(_T, "I.", 128, (0.170, 0.315, 0.830, 0.676), "Les ères géologiques")
+_F(_T, "II.", 132, (0.225, 0.378, 0.776, 0.705), "Ressources minières de la Mauritanie")
+_F(_T, "II.", 137, (0.284, 0.325, 0.907, 0.605), "Blocs de prospection de pétrole en Mauritanie")
+_F(_T, "II.", 141, (0.174, 0.064, 0.819, 0.709), "Types d’aquifères de la Mauritanie")
+_F(_T, "III.", 135, (0.373, 0.122, 0.914, 0.385), "Exploitation du sel à N’Térert (Trarza)")
+_R("Ensembles géologiques", "Chaîne des Mauritanides (ouest/sud) : chaîne plissée ancienne.",
+   "Chaîne des Mauritanides (ouest/sud) : chaîne plissée ancienne (formations sédimentaires et métamorphiques plissées, surtout lors de l’orogenèse hercynienne, ≈ 300 Ma) ; cuivre-or d’Akjoujt.")
+_R("Ensembles géologiques", "Bassin côtier (sénégalo-mauritanien) : sédiments récents ; hydrocarbures en mer.",
+   "Bassin côtier (sénégalo-mauritanien) : sédiments du Jurassique au Quaternaire ; hydrocarbures en mer.")
+for _k in BOARDS:
+    if "Ensembles géologiques" in _k:
+        for _s in BOARDS[_k]:
+            if _s["h"].startswith("I. Les grands ensembles"):
+                _s["lines"].insert(0, "La Mauritanie se subdivise en 5 grands ensembles géologiques :")
+                _s["lines"].append("Bassin de Tindouf (extrême nord) : remplissage sédimentaire surtout gréseux, discordant sur le socle.")
+_R("Ensembles géologiques", "Réguibat (socle), Taoudéni (sédiments), Mauritanides (chaîne), bassin côtier.", "Réguibat (socle), Taoudéni (sédiments), Mauritanides (chaîne), bassin côtier, bassin de Tindouf.")

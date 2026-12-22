@@ -64,7 +64,7 @@ BOARDS["Chimie – Chapitre I : Les alcools — oxydation et déshydratation"] =
   "Si l’oxydant est en excès, l’aldéhyde devient acide : 5 CH₃−CH₂−CHO + 2 MnO₄⁻ + 6H⁺ → 5 CH₃−CH₂−COOH + 2 Mn²⁺ + 3 H₂O.",
   "Dichromate (orange → vert) : Cr₂O₇²⁻ + 6e⁻ + 14H⁺ ⇄ 2Cr³⁺ + 7H₂O.",
   "Propan-2-ol (secondaire) : 3 CH₃−CHOH−CH₃ + Cr₂O₇²⁻ + 8H⁺ → 3 CH₃−CO−CH₃ + 2Cr³⁺ + 7H₂O (propanone)."],
-  "fig": {"page": 29, "rect": [0.63, 0.74, 0.88, 0.89], "caption": "Le dichromate orange devient vert : l’alcool est oxydé"}},
+  "fig": {"page": 29, "rect": [0.675, 0.75, 0.9, 0.89], "caption": "Le dichromate orange devient vert : l’alcool est oxydé"}},
  {"h": "III. Déshydratation des alcools", "lines": [
   "Intramoléculaire (alumine vers 350 °C) : alcool → alcène + eau : CH₃−CH₂−OH → CH₂=CH₂ + H₂O.",
   "Intermoléculaire (conditions plus douces) : 2 alcools → éther-oxyde + eau : 2 CH₃−CH₂−OH → CH₃−CH₂−O−CH₂−CH₃ + H₂O (éthoxyéthane)."]},
@@ -156,7 +156,7 @@ BOARDS["Chimie – Chapitre II : Estérification, hydrolyse et saponification"] 
   "Caractéristiques : totale, lente, exothermique.",
   "Rendement : r = n(savon) / (3 n₀(triester)).",
   "Préparation : huile + soude concentrée + éthanol, chauffage à reflux 20 min, puis relargage dans l’eau salée et filtration."],
-  "fig": {"page": 47, "rect": [0.14, 0.16, 0.90, 0.26], "caption": "Saponification d’un triester par la soude"}},
+  "fig": {"page": 47, "rect": [0.14, 0.17, 0.9, 0.262], "caption": "Saponification d’un triester par la soude"}},
  {"h": "À retenir", "lines": [
   "Estérification / hydrolyse : lentes, limitées, athermiques ; K = n(ester)·n(eau)/(n(acide)·n(alcool)).",
   "Saponification : totale, lente, exothermique ; elle donne un savon.",
@@ -224,7 +224,7 @@ BOARDS["Chimie – Chapitre IV : Évolution quantitative d’un système chimiqu
   "Totale : au moins un réactif disparaît complètement.",
   "Réversible : les produits réagissent pour redonner les réactifs ; on atteint un équilibre αA + βB ⇄ δC + λD.",
   "À l’équilibre : K = [C]^δ [D]^λ / ([A]^α [B]^β) (constante d’équilibre)."],
-  "fig": {"page": 67, "rect": [0.55, 0.32, 0.84, 0.46], "caption": "Courbes de formation d’un produit et de disparition d’un réactif"}},
+  "fig": {"page": 67, "rect": [0.575, 0.32, 0.87, 0.455], "caption": "Courbes de formation d’un produit et de disparition d’un réactif"}},
  {"h": "IV. Avancement et tableau d’avancement", "lines": [
   "Pour aA + bB → cC + dD : quand l’avancement vaut x, il a disparu a·x mol de A et b·x mol de B et il est apparu c·x mol de C et d·x mol de D.",
   "n(A) = n₀(A) − a x ; n(B) = n₀(B) − b x ; n(C) = c x ; n(D) = d x.",
@@ -318,7 +318,7 @@ BOARDS["Chimie – Chapitre VI : Facteurs cinétiques et catalyse"] = [
  {"h": "2. Catalyse hétérogène", "lines": [
   "Un mélange H₂/O₂ ne réagit pas à froid ; avec de la mousse de platine, de la buée apparaît (formation d’eau).",
   "Oxydation ménagée de l’éthanol sur un fil de cuivre chaud : CH₃CH₂OH + ½ O₂ → CH₃CHO + H₂O, puis CH₃CHO + ½ O₂ → CH₃COOH ; la chaleur dégagée maintient le cuivre incandescent."],
-  "fig": {"page": 96, "rect": [0.51, 0.35, 0.88, 0.57], "caption": "La mousse de platine catalyse la réaction H₂ + O₂"}},
+  "fig": {"page": 96, "rect": [0.53, 0.355, 0.88, 0.56], "caption": "La mousse de platine catalyse la réaction H₂ + O₂"}},
  {"h": "3. Catalyse enzymatique", "lines": [
   "L’amylase de la salive catalyse l’hydrolyse de l’amidon en glucose : (C₆H₁₀O₅)ₙ + n H₂O → n C₆H₁₂O₆.",
   "Le glucose est mis en évidence par la liqueur de Fehling (précipité rouge brique de Cu₂O)."]},
@@ -350,7 +350,7 @@ BOARDS["Chimie – Chapitre VII : Solutions acides et basiques — pH, acides et
   "À 25 °C : solution neutre pH = 7 ; acide pH < 7 ; basique pH > 7.",
   "En solution basique : pH = pKe + log[OH⁻] = 14 + log[OH⁻].",
   "Mesure : papier pH (approximatif), indicateurs colorés (zone de virage), pH-mètre (précis)."],
-  "fig": {"page": 120, "rect": [0.14, 0.31, 0.85, 0.49], "caption": "Échelle de pH et concentration en ions H₃O⁺"}},
+  "fig": {"page": 120, "rect": [0.14, 0.32, 0.85, 0.49], "caption": "Échelle de pH et concentration en ions H₃O⁺"}},
  {"h": "Indicateurs colorés", "lines": [
   "Hélianthine : rouge / jaune, zone de virage 3,2 – 4,4.",
   "Bleu de bromothymol (BBT) : jaune / bleu, 6,0 – 7,6.",
@@ -450,7 +450,7 @@ BOARDS["Chimie – Chapitre IX : Dosages acido-basiques et solutions tampons"] =
   "Courbe : début presque rectiligne, deux concavités, un seul point d’inflexion (l’équivalence E).",
   "pH initial = −log Cₐ ; loin après l’équivalence, pH → 14 + log C_b.",
   "Exemple : 20 mL de HCl dosés par la soude à 2·10⁻² mol·L⁻¹ ; V_bE = 10 mL ⇒ Cₐ = 10⁻² mol·L⁻¹."],
-  "fig": {"page": 162, "rect": [0.39, 0.45, 0.91, 0.79], "caption": "Courbe pH = f(V_b) et méthode des tangentes parallèles"}},
+  "fig": {"page": 162, "rect": [0.415, 0.46, 0.91, 0.785], "caption": "Courbe pH = f(V_b) et méthode des tangentes parallèles"}},
  {"h": "III. Base forte par acide fort", "lines": [
   "Même réaction H₃O⁺ + OH⁻ → 2 H₂O ; à l’équivalence C_b·V_b = Cₐ·VₐE et pH_E = 7.",
   "pH initial = 14 + log C_b ; la courbe est décroissante avec un seul point d’inflexion."]},

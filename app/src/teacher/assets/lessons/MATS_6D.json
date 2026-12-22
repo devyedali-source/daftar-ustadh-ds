@@ -256,6 +256,30 @@
      "a": "x² − x − 2 = (x + 1)(x − 2). F(x) = a/(x + 1) + b/(x − 2) avec x + 5 = a(x − 2) + b(x + 1) : x = −1 ⇒ a = −4/3 ; x = 2 ⇒ b = 7/3. F(x) = (−4/3)/(x + 1) + (7/3)/(x − 2)."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "P(x) = x³ − 2x² − 5x + 6.\n1) Vérifier que 1 est racine de P.\n2) Factoriser P(x) en produit de facteurs du premier degré.\n3) Résoudre l’inéquation P(x) > 0.",
+     "a": "1) P(1) = 1 − 2 − 5 + 6 = 0.\n2) Hörner avec 1 : P(x) = (x − 1)(x² − x − 6) = (x − 1)(x − 3)(x + 2).\n3) Tableau de signes : P(x) > 0 ⇔ x ∈ ]−2 ; 1[ ∪ ]3 ; +∞[."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Effectuer la division euclidienne de A(x) = 2x³ − 3x² + 4x − 1 par B(x) = x² − x + 1.",
+     "a": "2x³ − 3x² + 4x − 1 = (x² − x + 1)(2x) − x² + 2x − 1 ; puis −x² + 2x − 1 = (x² − x + 1)(−1) + x.\nQuotient Q(x) = 2x − 1 ; reste R(x) = x (deg R = 1 < 2).\nVérification : (x² − x + 1)(2x − 1) + x = 2x³ − 3x² + 3x − 1 + x."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Décomposer en éléments simples F(x) = (3x − 1)/((x − 1)(x + 1)²), sous la forme a/(x − 1) + b/(x + 1) + c/(x + 1)².",
+     "a": "3x − 1 = a(x + 1)² + b(x − 1)(x + 1) + c(x − 1).\nx = 1 : 2 = 4a ⇒ a = 1/2. x = −1 : −4 = −2c ⇒ c = 2. Coefficient de x² : 0 = a + b ⇒ b = −1/2.\nF(x) = (1/2)/(x − 1) − (1/2)/(x + 1) + 2/(x + 1)²."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "F(x) = (x³ + 2x² − x + 1)/(x² − 1).\n1) Déterminer la partie entière E(x) de F (division euclidienne).\n2) Décomposer la partie restante en éléments simples.",
+     "a": "1) x³ + 2x² − x + 1 = (x² − 1)(x + 2) + 3 : E(x) = x + 2 et F(x) = x + 2 + 3/(x² − 1).\n2) 3/((x − 1)(x + 1)) = α/(x − 1) + β/(x + 1) : α = 3/2 (x = 1), β = −3/2 (x = −1).\nF(x) = x + 2 + (3/2)/(x − 1) − (3/2)/(x + 1)."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Le volume (en m³) d’un bassin en forme de pavé dépend d’un réglage x : V(x) = x³ − 7x² + 14x − 8. On veut savoir pour quels réglages le volume est nul ou positif.\n1) Vérifier que 1 est racine de V et factoriser V(x).\n2) Résoudre V(x) ≥ 0.",
@@ -801,6 +825,30 @@
      "a": "Δ = 8 + 3 = 11 ; Δx = 28 + 5 = 33 ; Δy = 10 − 21 = −11. x = 3, y = −1."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre par la méthode de Gauss : x + y + z = 6 ; 2x − y + z = 3 ; x + 2y − z = 2.",
+     "a": "L₂ ← L₂ − 2L₁ : −3y − z = −9 ; L₃ ← L₃ − L₁ : y − 2z = −4.\nDe la dernière : y = 2z − 4 ; alors −3(2z − 4) − z = −9 ⇔ −7z = −21 ⇔ z = 3 ; y = 2 ; x = 6 − 2 − 3 = 1.\nS = {(1 ; 2 ; 3)}."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "A = (2 1 ; 5 3) (matrice 2 × 2).\n1) Calculer det A et A⁻¹.\n2) En déduire la solution du système 2x + y = 4 ; 5x + 3y = 9.",
+     "a": "1) det A = 2 × 3 − 1 × 5 = 1 ≠ 0. A⁻¹ = (1/1)(3 −1 ; −5 2) = (3 −1 ; −5 2).\n2) X = A⁻¹B : x = 3 × 4 − 1 × 9 = 3 ; y = −5 × 4 + 2 × 9 = −2. S = {(3 ; −2)}."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Calculer le déterminant de M = (1 2 0 ; 0 1 3 ; 2 0 1) par développement suivant la première ligne. Le système MX = B a-t-il une solution unique ?",
+     "a": "det M = 1 × |1 3 ; 0 1| − 2 × |0 3 ; 2 1| + 0 = 1 × 1 − 2 × (0 − 6) = 1 + 12 = 13.\ndet M ≠ 0 : pour tout second membre B, le système a une solution unique (Cramer)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un client achète 7 sacs de céréales : des sacs de type A à 200 UM et des sacs de type B à 300 UM. Il paie 1700 UM.\n1) Écrire un système de deux équations.\n2) Combien a-t-il acheté de sacs de chaque type ?",
+     "a": "1) a + b = 7 ; 200a + 300b = 1700.\n2) a = 7 − b ⇒ 1400 − 200b + 300b = 1700 ⇒ 100b = 300 ⇒ b = 3, a = 4. Il achète 4 sacs A et 3 sacs B."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Un éleveur possède 50 animaux : des poules, des moutons et des vaches. On compte 140 pattes. Il les a achetés 690 000 UM au total : 1000 UM la poule, 15 000 UM le mouton, 60 000 UM la vache.\n1) Écrire le système.\n2) Combien a-t-il d’animaux de chaque sorte ?",
@@ -1105,6 +1153,30 @@
      "src": "",
      "q": "Démontrer par récurrence que pour tout n ≥ 1 : 1 + 3 + 5 + … + (2n − 1) = n².",
      "a": "n = 1 : 1 = 1². Si la somme vaut n² au rang n, au rang n + 1 elle vaut n² + (2n + 1) = (n + 1)². La propriété est vraie pour tout n ≥ 1."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "u₀ = 1 et uₙ₊₁ = (2/3)uₙ + 1. On pose vₙ = uₙ − 3.\n1) Montrer que (vₙ) est géométrique.\n2) Exprimer uₙ en fonction de n, puis donner lim uₙ.",
+     "a": "1) vₙ₊₁ = (2/3)uₙ + 1 − 3 = (2/3)(uₙ − 3) = (2/3)vₙ : raison 2/3, v₀ = −2.\n2) vₙ = −2(2/3)ⁿ ; uₙ = 3 − 2(2/3)ⁿ. Comme 0 < 2/3 < 1, lim uₙ = 3."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Calculer les limites : a) uₙ = √(n² + n) − n ; b) vₙ = (3ⁿ − 2ⁿ)/(3ⁿ + 2ⁿ).",
+     "a": "a) uₙ = n/(√(n² + n) + n) = 1/(√(1 + 1/n) + 1) → 1/2.\nb) On divise par 3ⁿ : vₙ = (1 − (2/3)ⁿ)/(1 + (2/3)ⁿ) → 1 car (2/3)ⁿ → 0."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Démontrer par récurrence que pour tout n ≥ 1 : 1² + 2² + … + n² = n(n + 1)(2n + 1)/6.",
+     "a": "Initialisation : n = 1 : 1 = 1 × 2 × 3/6.\nHérédité : si la formule est vraie au rang n, alors 1² + … + n² + (n + 1)² = n(n + 1)(2n + 1)/6 + (n + 1)² = (n + 1)[n(2n + 1) + 6(n + 1)]/6 = (n + 1)(2n² + 7n + 6)/6 = (n + 1)(n + 2)(2n + 3)/6, c’est la formule au rang n + 1.\nConclusion : vraie pour tout n ≥ 1."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "u₀ = 0 et uₙ₊₁ = √(uₙ + 6).\n1) Montrer par récurrence que 0 ≤ uₙ ≤ 3.\n2) Montrer que (uₙ) est croissante.\n3) En déduire qu’elle converge et calculer sa limite.",
+     "a": "1) u₀ = 0 ∈ [0 ; 3]. Si 0 ≤ uₙ ≤ 3, alors 6 ≤ uₙ + 6 ≤ 9 et √6 ≤ uₙ₊₁ ≤ 3.\n2) uₙ₊₁ − uₙ = (uₙ + 6 − uₙ²)/(√(uₙ + 6) + uₙ) = (3 − uₙ)(uₙ + 2)/(…) ≥ 0.\n3) Croissante et majorée par 3 : elle converge vers l avec l = √(l + 6), l ≥ 0 ⇔ l² − l − 6 = 0 ⇔ l = 3 (−2 exclu)."
     },
     {
      "k": "int",
@@ -1544,6 +1616,30 @@
      "a": "g(x) = cos x − x est continue et strictement décroissante sur [0 ; π/2] ; g(0) = 1 > 0 et g(π/2) = −π/2 < 0 : solution unique (TVI). g(0,7) ≈ 0,065 > 0 et g(0,8) ≈ −0,103 < 0 : 0,7 < α < 0,8."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Montrer que l’équation x³ + x − 3 = 0 a une solution unique α dans ℝ, puis donner un encadrement de α d’amplitude 0,1.",
+     "a": "f(x) = x³ + x − 3 : f′(x) = 3x² + 1 > 0, f est continue et strictement croissante sur ℝ ; lim (−∞) f = −∞ et lim (+∞) f = +∞ : f réalise une bijection de ℝ sur ℝ, l’équation a une unique solution α.\nf(1,2) = 1,728 + 1,2 − 3 = −0,072 < 0 ; f(1,3) = 2,197 + 1,3 − 3 = 0,497 > 0 : 1,2 < α < 1,3."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Calculer : a) lim (x → 3) (x² − 9)/(x − 3) ; b) lim (x → 2) (x − √(x + 2))/(x − 2) ; c) lim (x → 0) (1 − cos x)/x².",
+     "a": "a) (x − 3)(x + 3)/(x − 3) = x + 3 → 6.\nb) Conjuguée : (x² − x − 2)/((x − 2)(x + √(x + 2))) = (x + 1)/(x + √(x + 2)) → 3/4.\nc) 1 − cos x = 2sin²(x/2) : (1 − cos x)/x² = (1/2)(sin(x/2)/(x/2))² → 1/2."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = (x² − 1)/(x − 1) si x ≠ 1 et f(1) = m.\n1) Pour quelle valeur de m la fonction f est-elle continue en 1 ?\n2) g(x) = |x|/x pour x ≠ 0 : g admet-elle un prolongement par continuité en 0 ?",
+     "a": "1) Pour x ≠ 1, f(x) = x + 1 → 2 quand x → 1. f est continue en 1 ⇔ m = 2.\n2) g(x) = 1 pour x > 0 et −1 pour x < 0 : les limites à droite et à gauche sont différentes, g n’a pas de prolongement par continuité en 0."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Calculer lim (x → +∞) x sin(1/x) et lim (x → +∞) (2x + sin x)/x (on utilisera un encadrement pour la seconde).",
+     "a": "1) On pose X = 1/x → 0⁺ : x sin(1/x) = sin X / X → 1.\n2) −1 ≤ sin x ≤ 1 donc (2x − 1)/x ≤ (2x + sin x)/x ≤ (2x + 1)/x pour x > 0 ; les deux bornes tendent vers 2 : la limite est 2 (gendarmes)."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "La concentration d’un médicament dans le sang t heures après une injection est C(t) = 10t/(t² + 1) (en mg/L).\n1) Justifier qu’il existe un instant de [0 ; 1] où la concentration vaut 4 mg/L, puis le calculer.\n2) Quelle est la limite de C(t) quand t → +∞ ? Interpréter.",
@@ -1844,6 +1940,30 @@
      "a": "f′(x) = 3(x − 1)(x + 1) : f croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante sur [1 ; +∞[. f(−1) = 3 > 0 et f(1) = −1 < 0, avec des limites −∞ et +∞ : l’équation a trois solutions (une sur chaque intervalle)."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = (x² + 3)/(x − 1).\n1) Calculer f′(x).\n2) Dresser le tableau de variations de f.",
+     "a": "1) f′(x) = (2x(x − 1) − (x² + 3))/(x − 1)² = (x² − 2x − 3)/(x − 1)² = (x − 3)(x + 1)/(x − 1)².\n2) f croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1[ et ]1 ; 3], croissante sur [3 ; +∞[. Maximum local f(−1) = −2 ; minimum local f(3) = 6."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Calculer la dérivée de : a) f(x) = √(x² + 1) ; b) g(x) = sin(2x)cos x ; c) h(x) = (3x − 1)⁵.",
+     "a": "a) f′(x) = 2x/(2√(x² + 1)) = x/√(x² + 1).\nb) g′(x) = 2cos(2x)cos x − sin(2x)sin x.\nc) h′(x) = 5 × 3(3x − 1)⁴ = 15(3x − 1)⁴."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = x⁴ − 4x³.\n1) Étudier les variations de f.\n2) Montrer que pour tout réel x, x⁴ − 4x³ ≥ −27.",
+     "a": "1) f′(x) = 4x³ − 12x² = 4x²(x − 3) : f′ ≤ 0 sur ]−∞ ; 3] (nulle en 0 sans changer de signe), f′ ≥ 0 sur [3 ; +∞[. f décroissante puis croissante ; minimum f(3) = 81 − 108 = −27.\n2) −27 est le minimum de f sur ℝ : x⁴ − 4x³ ≥ −27."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On découpe aux quatre coins d’une plaque carrée de 20 cm de côté des carrés de côté x, puis on plie pour obtenir une boîte sans couvercle.\n1) Montrer que le volume est V(x) = x(20 − 2x)² avec 0 < x < 10.\n2) Pour quelle valeur de x le volume est-il maximal ?",
+     "a": "1) La base est un carré de côté 20 − 2x et la hauteur est x : V(x) = x(20 − 2x)².\n2) V′(x) = (20 − 2x)² − 4x(20 − 2x) = (20 − 2x)(20 − 6x). Sur ]0 ; 10[, V′ > 0 pour x < 10/3 et V′ < 0 après. Le volume est maximal pour x = 10/3 cm : V = (10/3)(40/3)² = 16000/27 ≈ 592,6 cm³."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Le bénéfice d’une coopérative qui produit x tonnes (0 ≤ x ≤ 10) est B(x) = −2x³ + 30x² − 96x (en milliers d’UM).\n1) Calculer B′(x) et étudier les variations de B.\n2) Quelle production donne le bénéfice maximal ? Quel est ce bénéfice ?",
@@ -2062,6 +2182,30 @@
      "src": "",
      "q": "f(x) = (x² + 1)/x. Montrer que f(x) = x + 1/x, en déduire les asymptotes et les variations sur ]0 ; +∞[.",
      "a": "Asymptotes : x = 0 et y = x. f′(x) = 1 − 1/x² : décroissante sur ]0 ; 1], croissante sur [1 ; +∞[ ; minimum f(1) = 2."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = (2x − 1)/(x + 1).\n1) Écrire f(x) = a + b/(x + 1).\n2) Donner les asymptotes et le centre de symétrie de la courbe.\n3) Étudier les variations de f.",
+     "a": "1) 2x − 1 = 2(x + 1) − 3 : f(x) = 2 − 3/(x + 1).\n2) Asymptote verticale x = −1 ; asymptote horizontale y = 2 ; centre de symétrie Ω(−1 ; 2) (intersection des asymptotes d’une homographique).\n3) f′(x) = 3/(x + 1)² > 0 : f est croissante sur ]−∞ ; −1[ et sur ]−1 ; +∞[."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = x³ − 3x².\n1) Étudier les variations de f.\n2) Montrer que le point I(1 ; −2) est centre de symétrie de la courbe.",
+     "a": "1) f′(x) = 3x² − 6x = 3x(x − 2) : croissante sur ]−∞ ; 0], décroissante sur [0 ; 2], croissante sur [2 ; +∞[. Maximum f(0) = 0, minimum f(2) = −4.\n2) f(2 − x) + f(x) = (2 − x)³ − 3(2 − x)² + x³ − 3x² = (8 − 12x + 6x² − x³) − (12 − 12x + 3x²) + x³ − 3x² = −4 = 2 × (−2). Donc I(1 ; −2) est centre de symétrie."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = x + 1 + 1/(x − 1).\n1) Montrer que la droite Δ : y = x + 1 est asymptote et préciser la position de la courbe par rapport à Δ.\n2) Étudier les variations de f.",
+     "a": "1) f(x) − (x + 1) = 1/(x − 1) → 0 en ±∞ : Δ asymptote oblique. Courbe au-dessus de Δ pour x > 1, au-dessous pour x < 1. Asymptote verticale x = 1.\n2) f′(x) = 1 − 1/(x − 1)² = x(x − 2)/(x − 1)² : croissante sur ]−∞ ; 0], décroissante sur [0 ; 1[ et ]1 ; 2], croissante sur [2 ; +∞[. Maximum local f(0) = 0, minimum local f(2) = 4."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "f(x) = sin x + cos x.\n1) Montrer que f(x) = √2 sin(x + π/4).\n2) En déduire la période, le maximum et le minimum de f.",
+     "a": "1) √2 sin(x + π/4) = √2(sin x cos(π/4) + cos x sin(π/4)) = √2 × (√2/2)(sin x + cos x) = sin x + cos x.\n2) Période 2π. Maximum √2 (pour x = π/4 + 2kπ), minimum −√2 (pour x = 5π/4 + 2kπ)."
     },
     {
      "k": "int",
@@ -2600,6 +2744,30 @@
      "a": "cos x ≥ 1/2 ⇔ x ∈ [0 ; π/3] ∪ [5π/3 ; 2π[ (lecture sur le cercle trigonométrique)."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "En utilisant cos 2a = 2cos²a − 1, calculer la valeur exacte de cos(π/8) et de sin(π/8).",
+     "a": "cos(π/4) = 2cos²(π/8) − 1 ⇒ cos²(π/8) = (1 + √2/2)/2 = (2 + √2)/4. Comme cos(π/8) > 0 : cos(π/8) = √(2 + √2)/2.\nDe même sin²(π/8) = (1 − cos(π/4))/2 = (2 − √2)/4 et sin(π/8) = √(2 − √2)/2."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Résoudre dans [0 ; 2π[ : 2cos²x − 3cos x + 1 = 0.",
+     "a": "On pose X = cos x : 2X² − 3X + 1 = 0 ⇔ X = 1 ou X = 1/2.\ncos x = 1 ⇔ x = 0 ; cos x = 1/2 ⇔ x = π/3 ou x = 5π/3.\nS = {0 ; π/3 ; 5π/3}."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "1) Montrer que √3 cos x − sin x = 2cos(x + π/6).\n2) Résoudre dans ℝ : √3 cos x − sin x = √2.",
+     "a": "1) 2cos(x + π/6) = 2(cos x × √3/2 − sin x × 1/2) = √3 cos x − sin x.\n2) cos(x + π/6) = √2/2 = cos(π/4) ⇔ x + π/6 = π/4 + 2kπ ou x + π/6 = −π/4 + 2kπ ⇔ x = π/12 + 2kπ ou x = −5π/12 + 2kπ (k ∈ ℤ)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "1) Montrer que sin 3x = 3sin x − 4sin³x (écrire 3x = 2x + x).\n2) En déduire la résolution de sin 3x = 2 sin x dans [0 ; π].",
+     "a": "1) sin 3x = sin 2x cos x + cos 2x sin x = 2sin x cos²x + (1 − 2sin²x)sin x = 2sin x(1 − sin²x) + sin x − 2sin³x = 3sin x − 4sin³x.\n2) 3sin x − 4sin³x = 2sin x ⇔ sin x(1 − 4sin²x) = 0 ⇔ sin x = 0 ou sin x = ±1/2. Dans [0 ; π] (où sin x ≥ 0) : x = 0, π, π/6, 5π/6. S = {0 ; π/6 ; 5π/6 ; π}."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "La tension du secteur est u(t) = 220√2 sin(100πt) (en volts, t en secondes).\n1) Quelle est la tension maximale ? À quel instant de [0 ; 0,01] est-elle atteinte ?\n2) À quels instants de [0 ; 0,01] la tension vaut-elle 220 V ?",
@@ -2813,6 +2981,30 @@
      "a": "Coefficients 1, 5, 10, 10, 5, 1 : (a + b)⁵ = a⁵ + 5a⁴b + 10a³b² + 10a²b³ + 5ab⁴ + b⁵."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Un comité de 3 personnes est choisi parmi 6 hommes et 4 femmes.\n1) Combien de comités possibles ?\n2) Combien comportent exactement une femme ?\n3) Combien comportent au moins une femme ?",
+     "a": "1) C₁₀³ = 120.\n2) C₄¹ × C₆² = 4 × 15 = 60.\n3) Contraire « aucune femme » : C₆³ = 20 ; donc 120 − 20 = 100."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Des plaques d’immatriculation comportent 2 lettres (parmi 26) suivies de 3 chiffres.\n1) Combien de plaques possibles ?\n2) Combien si les lettres sont distinctes et les chiffres aussi ?",
+     "a": "1) 26² × 10³ = 676 × 1000 = 676 000 (2-liste et 3-liste).\n2) A₂₆² × A₁₀³ = 650 × 720 = 468 000."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On lance une pièce 8 fois et on note la suite des résultats (P ou F).\n1) Combien de suites possibles ?\n2) Combien de suites comportent exactement 3 « Pile » ?\n3) Combien comportent au plus un « Pile » ?",
+     "a": "1) 2⁸ = 256.\n2) On choisit la place des 3 « Pile » : C₈³ = 56.\n3) C₈⁰ + C₈¹ = 1 + 8 = 9."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Développer (2x − 1)⁴ à l’aide de la formule du binôme.",
+     "a": "(2x − 1)⁴ = Σ C₄ᵏ(2x)ᵏ(−1)⁴⁻ᵏ = (2x)⁴ − 4(2x)³ + 6(2x)² − 4(2x) + 1 = 16x⁴ − 32x³ + 24x² − 8x + 1."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Un QCM comporte 10 questions, chacune avec 4 réponses dont une seule est juste.\n1) De combien de façons peut-on remplir la grille ?\n2) Combien de grilles ont exactement 7 bonnes réponses ?",
@@ -2974,6 +3166,30 @@
      "a": "p(A ∪ B) = 0,5 + 0,4 − 0,2 = 0,7. p_B(A) = 0,2/0,4 = 0,5 = p(A) : A et B sont indépendants."
     },
     {
+     "k": "extra",
+     "src": "",
+     "q": "Une urne contient 5 boules rouges et 4 vertes. On tire simultanément 2 boules.\n1) Probabilité d’obtenir 2 boules rouges ; 2 boules vertes.\n2) Probabilité d’obtenir deux boules de couleurs différentes.",
+     "a": "card Ω = C₉² = 36.\n1) P(RR) = C₅²/36 = 10/36 = 5/18 ; P(VV) = C₄²/36 = 6/36 = 1/6.\n2) P = C₅¹ × C₄¹/36 = 20/36 = 5/9 (on vérifie 10 + 6 + 20 = 36)."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une roue de loterie est partagée en 4 secteurs égaux : un secteur fait gagner 4 UM, deux secteurs font gagner 1 UM et le dernier fait perdre 2 UM. On fait tourner la roue ; X est le gain.\n1) Donner la loi de X.\n2) Calculer E(X) et V(X).",
+     "a": "1) X prend les valeurs −2 ; 1 ; 4 avec P(X = −2) = 1/4, P(X = 1) = 1/2, P(X = 4) = 1/4 (somme 1).\n2) E(X) = −2/4 + 1/2 + 4/4 = 1. E(X²) = 4/4 + 1/2 + 16/4 = 11/2 ; V(X) = 11/2 − 1 = 9/2, σ = 3/√2 ≈ 2,12."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Une usine a deux machines : M₁ fabrique 60 % des pièces (dont 5 % défectueuses), M₂ fabrique 40 % (dont 10 % défectueuses). On prend une pièce au hasard.\n1) Construire l’arbre pondéré.\n2) Calculer la probabilité que la pièce soit défectueuse.\n3) La pièce est défectueuse : probabilité qu’elle vienne de M₂ ?",
+     "a": "1) Branches : M₁ (0,6) puis D (0,05) / D̄ (0,95) ; M₂ (0,4) puis D (0,1) / D̄ (0,9).\n2) P(D) = 0,6 × 0,05 + 0,4 × 0,1 = 0,03 + 0,04 = 0,07.\n3) P_D(M₂) = 0,04/0,07 = 4/7 ≈ 0,571."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On lance un dé équilibré 4 fois de suite. Probabilité d’obtenir au moins un 6 ?",
+     "a": "Événement contraire : aucun 6 lors des 4 lancers (indépendants) : (5/6)⁴ = 625/1296.\nP(au moins un 6) = 1 − 625/1296 = 671/1296 ≈ 0,518."
+    },
+    {
      "k": "int",
      "src": "",
      "q": "Une maladie touche 2 % d’une population. Un test est positif chez 95 % des malades et chez 3 % des personnes saines.\n1) Quelle est la probabilité qu’un test soit positif ?\n2) Une personne a un test positif : quelle est la probabilité qu’elle soit malade ? Commenter.",
@@ -3124,6 +3340,30 @@
      "src": "",
      "q": "Quelle taille d’échantillon faut-il pour que l’intervalle de confiance ait une amplitude inférieure ou égale à 0,04 ?",
      "a": "Amplitude 2/√n ≤ 0,04 ⇔ √n ≥ 50 ⇔ n ≥ 2500."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Dans une ville, 25 % des habitants ont plus de 60 ans. Dans un quartier, on interroge 300 habitants : 63 ont plus de 60 ans.\n1) Calculer la fréquence observée.\n2) Le quartier est-il représentatif de la ville (seuil 95 %) ?",
+     "a": "1) f = 63/300 = 0,21.\n2) n = 300 ≥ 25 et 0,2 ≤ p = 0,25 ≤ 0,8 : I = [0,25 − 1/√300 ; 0,25 + 1/√300] ≈ [0,192 ; 0,308]. f = 0,21 ∈ I : on ne rejette pas l’hypothèse, le quartier peut être considéré comme représentatif."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Un sondage auprès de 2500 personnes donne 52 % d’opinions favorables. Donner un intervalle de confiance au niveau 95 % de la proportion p. Peut-on affirmer que la majorité est favorable ?",
+     "a": "1/√2500 = 1/50 = 0,02 : I = [0,52 − 0,02 ; 0,52 + 0,02] = [0,50 ; 0,54].\nToutes les valeurs de l’intervalle sont ≥ 0,50 ; la borne inférieure vaut exactement 0,50 : on ne peut pas affirmer avec certitude (au niveau 95 %) que p > 0,5, mais c’est très probable."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "Sur 400 élèves interrogés, 232 pratiquent un sport. Donner un intervalle de confiance au niveau 0,95 de la proportion des élèves sportifs.",
+     "a": "f = 232/400 = 0,58 ; n = 400, 1/√400 = 0,05.\nI = [0,58 − 0,05 ; 0,58 + 0,05] = [0,53 ; 0,63]."
+    },
+    {
+     "k": "extra",
+     "src": "",
+     "q": "On veut estimer une proportion avec un intervalle de confiance d’amplitude au plus 0,08 (au niveau 95 %). Quelle taille d’échantillon minimale faut-il ?",
+     "a": "Amplitude de [f − 1/√n ; f + 1/√n] : 2/√n ≤ 0,08 ⇔ √n ≥ 25 ⇔ n ≥ 625. Il faut au moins 625 personnes."
     },
     {
      "k": "int",
