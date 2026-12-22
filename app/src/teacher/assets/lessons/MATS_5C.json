@@ -217,8 +217,8 @@
     {
      "k": "extra",
      "src": "",
-     "q": "Résoudre dans ℝ : a) |2x − 3| = 5 ; b) |x − 1| < 4 ; c) |x + 2| ≥ 3.",
-     "a": "a) 2x − 3 = 5 ou 2x − 3 = −5 ⇔ x = 4 ou x = −1.\nb) −4 < x − 1 < 4 ⇔ −3 < x < 5 : S = ]−3 ; 5[.\nc) x + 2 ≥ 3 ou x + 2 ≤ −3 ⇔ x ≥ 1 ou x ≤ −5 : S = ]−∞ ; −5] ∪ [1 ; +∞[."
+     "q": "Résoudre dans ℝ : a) |4x + 1| = 7 ; b) |x − 1| < 4 ; c) |x + 2| ≥ 3.",
+     "a": "a) 4x + 1 = 7 ou 4x + 1 = −7 ⇔ x = 3/2 ou x = −2.\nb) −4 < x − 1 < 4 ⇔ −3 < x < 5 : S = ]−3 ; 5[.\nc) x + 2 ≥ 3 ou x + 2 ≤ −3 ⇔ x ≥ 1 ou x ≤ −5 : S = ]−∞ ; −5] ∪ [1 ; +∞[."
     },
     {
      "k": "int",
@@ -2421,8 +2421,8 @@
     {
      "k": "extra",
      "src": "",
-     "q": "Résoudre graphiquement puis algébriquement x² > 2x + 3 (comparer la parabole y = x² et la droite y = 2x + 3).",
-     "a": "x² − 2x − 3 > 0 ⇔ (x + 1)(x − 3) > 0 ⇔ x < −1 ou x > 3. La parabole est au-dessus de la droite à l’extérieur des points d’intersection (−1 ; 1) et (3 ; 9). S = ]−∞ ; −1[ ∪ ]3 ; +∞[."
+     "q": "Résoudre graphiquement puis algébriquement x² < x + 6 (comparer la parabole y = x² et la droite y = x + 6).",
+     "a": "x² − x − 6 < 0 ⇔ (x + 2)(x − 3) < 0 ⇔ −2 < x < 3. La parabole est au-dessous de la droite entre les points d’intersection (−2 ; 4) et (3 ; 9). S = ]−2 ; 3[."
     },
     {
      "k": "int",
@@ -3101,8 +3101,8 @@
     {
      "k": "extra",
      "src": "",
-     "q": "1) Effectuer la division euclidienne de 2026 par 17.\n2) 221 est-il premier ? Et 227 ?",
-     "a": "1) 2026 = 17 × 119 + 3 (17 × 119 = 2023).\n2) 221 = 13 × 17 : non premier. 227 : non divisible par 2, 3, 5, 7, 11, 13 (et 17² = 289 > 227) : 227 est premier."
+     "q": "1) Effectuer la division euclidienne de 2026 par 17.\n2) 323 est-il premier ? Et 227 ?",
+     "a": "1) 2026 = 17 × 119 + 3 (17 × 119 = 2023).\n2) 323 = 17 × 19 : non premier. 227 : non divisible par 2, 3, 5, 7, 11, 13 (et 17² = 289 > 227) : 227 est premier."
     },
     {
      "k": "extra",
@@ -3322,8 +3322,8 @@
     {
      "k": "extra",
      "src": "",
-     "q": "ABCDEFGH est un cube. Les droites (AB) et (GH) sont-elles parallèles ? Les droites (AB) et (CG) sont-elles coplanaires ? Justifier.",
-     "a": "GH⃗ = −AB⃗ (car HG⃗ = DC⃗ = AB⃗) : (AB) et (GH) sont parallèles.\n(CG) est perpendiculaire au plan (ABCD) en C et C ∉ (AB) : (AB) et (CG) ne sont ni parallèles ni sécantes ; elles ne sont pas coplanaires."
+     "q": "ABCDEFGH est un cube d’arête a (ABCD face du bas, E au-dessus de A). Calculer la longueur de la diagonale de face [AC], puis celle de la grande diagonale [AG]. Application numérique pour a = 5 cm.",
+     "a": "ABC est rectangle en B : AC² = a² + a² ⇒ AC = a√2.\n(CG) est orthogonale au plan (ABC), donc ACG est rectangle en C : AG² = AC² + CG² = 2a² + a² ⇒ AG = a√3.\nPour a = 5 cm : AC = 5√2 ≈ 7,07 cm ; AG = 5√3 ≈ 8,66 cm."
     },
     {
      "k": "int",
@@ -3519,8 +3519,8 @@
     {
      "k": "extra",
      "src": "",
-     "q": "g : ℝ → ℝ, g(x) = x². g est-elle injective ? surjective ? Et g : [0 ; +∞[ → [0 ; +∞[ ?",
-     "a": "g(−1) = g(1) : non injective ; −1 n’a pas d’antécédent : non surjective.\nSur [0 ; +∞[ → [0 ; +∞[ : y ≥ 0 a un unique antécédent √y : g est bijective."
+     "q": "k : ℕ → ℕ, k(n) = n + 1. k est-elle injective ? surjective ? Même question pour k : ℤ → ℤ, k(n) = n + 1.",
+     "a": "Sur ℕ : n + 1 = m + 1 ⇒ n = m : injective ; 0 n’a pas d’antécédent dans ℕ : non surjective.\nSur ℤ : tout entier m a l’unique antécédent m − 1 ∈ ℤ : k est bijective (k⁻¹(m) = m − 1)."
     },
     {
      "k": "extra",

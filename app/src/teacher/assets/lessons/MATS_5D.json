@@ -2296,8 +2296,8 @@
     {
      "k": "extra",
      "src": "",
-     "q": "ABC est un triangle avec AB = 4, AC = 6 et Â = 60°. Calculer BC.",
-     "a": "BC² = 16 + 36 − 2 × 4 × 6 × cos 60° = 52 − 24 = 28 ; BC = 2√7 ≈ 5,29."
+     "q": "ABC est un triangle avec AB = 3, AC = 8 et Â = 60°. Calculer BC puis l’aire du triangle.",
+     "a": "BC² = 9 + 64 − 2 × 3 × 8 × cos 60° = 73 − 24 = 49 ; BC = 7.\nAire = (1/2) × AB × AC × sin Â = (1/2) × 3 × 8 × √3/2 = 6√3 ≈ 10,4."
     },
     {
      "k": "extra",

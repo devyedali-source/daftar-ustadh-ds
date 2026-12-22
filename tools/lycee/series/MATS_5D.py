@@ -263,6 +263,7 @@ SERIES["Chapitre 12 : Statistiques"] = [
 
 
 
+
 # extras-mats-v2 : 4 exercices supplémentaires par série (mêmes thèmes, solutions vérifiées par calcul)
 def _add(t, items):
     L = SERIES[t]
@@ -456,8 +457,8 @@ _add('Chapitre 9 : Produit scalaire', [
   "a": "cos Â = (AB² + AC² − BC²)/(2AB × AC) = (25 + 49 − 64)/70 = 10/70 = 1/7. AB⃗ · AC⃗ = 5 × 7 × 1/7 = 5."
  },
  {
-  "q": "ABC est un triangle avec AB = 4, AC = 6 et Â = 60°. Calculer BC.",
-  "a": "BC² = 16 + 36 − 2 × 4 × 6 × cos 60° = 52 − 24 = 28 ; BC = 2√7 ≈ 5,29."
+  "q": "ABC est un triangle avec AB = 3, AC = 8 et Â = 60°. Calculer BC puis l’aire du triangle.",
+  "a": "BC² = 9 + 64 − 2 × 3 × 8 × cos 60° = 73 − 24 = 49 ; BC = 7.\nAire = (1/2) × AB × AC × sin Â = (1/2) × 3 × 8 × √3/2 = 6√3 ≈ 10,4."
  },
  {
   "q": "Calculer la distance du point A(2 ; 1) à la droite D : 3x + 4y − 5 = 0.",
