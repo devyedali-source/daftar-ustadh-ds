@@ -499,3 +499,69 @@ BOARDS = {'Chapitre I : Polynômes — degré, égalité, division, racines': [{
                                                            'Solution : intervalle de confiance [0,54 − 0,05 ; 0,54 + 0,05] = [0,49 ; 0,59] : contient des valeurs < 0,5 ; on ne peut pas conclure.']},
                                                 {'h': 'Application 3',
                                                  'lines': ['Quelle taille d’échantillon faut-il pour estimer une proportion à ±2 % près ?', 'Solution : 1/√n ≤ 0,02 ⇒ √n ≥ 50 ⇒ n ≥ 2 500.']}]}
+
+
+# ── رسوم الكتاب في القسم الذي يشرحها (مراجعة مختص الرياضيات) ──
+_EXTRA = set()
+
+
+def _fig(t, h, page, rect, caption):
+    secs = BOARDS[t]
+    i = next(k for k, s in enumerate(secs) if s["h"].startswith(h))
+    f = {"page": page, "rect": rect, "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and id(secs[j]) in _EXTRA:
+        j += 1
+    secs.insert(j, {"h": caption, "lines": [], "fig": f})
+    _EXTRA.add(id(secs[j]))
+
+
+_fig('Chapitre I : Polynômes — degré, égalité, division, racines', 'II. Division', 11, [0.61, 0.4, 0.99, 0.555], 'Division euclidienne de 4x³ − x² + 7x + 1 par x² + x + 1')
+_fig('Chapitre I : Polynômes — degré, égalité, division, racines', 'III. Racines', 12, [0.31, 0.62, 0.74, 0.688], 'Tableau de Hörner : P(x) = x³ − 2x² + 2x − 4 divisé par x − 2')
+_fig('Chapitre II : Équations et inéquations du premier et du second degré', 'I. Premier degré', 21, [0.55, 0.43, 0.99, 0.52], 'Signe du binôme ax + b')
+_fig('Chapitre II : Équations et inéquations du premier et du second degré', 'II. Second degré', 20, [0.11, 0.355, 0.96, 0.587], 'Solutions de ax² + bx + c = 0 selon le signe de Δ')
+_fig('Chapitre II : Équations et inéquations du premier et du second degré', 'II. Second degré', 20, [0.12, 0.6, 0.92, 0.765], 'Somme et produit des racines ; racines évidentes')
+_fig('Chapitre II : Équations et inéquations du premier et du second degré', 'III. Signe du trinôme', 22, [0.12, 0.11, 0.85, 0.3], 'Signe du trinôme ax² + bx + c selon Δ')
+_fig('Chapitre II : Systèmes linéaires (2 et 3 inconnues) et inéquations', 'I. Systèmes de deux', 26, [0.11, 0.22, 0.97, 0.45], 'Δ = 0 : droites parallèles distinctes ou confondues')
+_fig('Chapitre II : Systèmes linéaires (2 et 3 inconnues) et inéquations', 'II. Systèmes de trois', 29, [0.3, 0.758, 0.715, 0.86], 'Opérations sur les lignes (méthode de Gauss)')
+_fig('Chapitre II : Systèmes linéaires (2 et 3 inconnues) et inéquations', 'III. Inéquations', 26, [0.62, 0.57, 0.96, 0.75], 'Demi-plans x − y − 1 < 0 et x − y − 1 > 0')
+_fig('Chapitre II : Systèmes linéaires (2 et 3 inconnues) et inéquations', 'III. Inéquations', 27, [0.28, 0.28, 0.66, 0.535], 'Solutions d’un système d’inéquations : zone non hachurée')
+_fig('Chapitre III : Suites — généralités, arithmétiques et géométriques', 'I. Généralités', 45, [0.64, 0.7, 0.97, 0.93], 'Représentation de la suite uₙ = 6 − n²')
+_fig('Chapitre III : Suites — généralités, arithmétiques et géométriques', 'I. Généralités', 46, [0.57, 0.215, 0.98, 0.48], 'Construction des termes d’une suite récurrente vₙ₊₁ = g(vₙ)')
+_fig('Chapitre III : Limites de suites, récurrence et suites adjacentes', 'II. Limites', 56, [0.11, 0.54, 0.98, 0.672], 'Théorèmes de comparaison et des gendarmes')
+_fig('Chapitre IV : Généralités sur les fonctions et symétries', 'III. Éléments de symétrie', 65, [0.58, 0.225, 0.99, 0.41], 'Centre de symétrie A(α ; β) : f(2α − x) + f(x) = 2β')
+_fig('Chapitre IV : Limites', 'II. Opérations', 72, [0.12, 0.36, 0.98, 0.81], 'Limites d’une somme, d’un produit et d’un quotient')
+_fig('Chapitre IV : Limites', 'IV. Comparaison', 69, [0.26, 0.47, 0.82, 0.565], 'Asymptotes horizontales')
+_fig('Chapitre IV : Limites', 'IV. Comparaison', 70, [0.25, 0.25, 0.88, 0.46], 'Asymptote verticale x = a')
+_fig('Chapitre IV : Continuité et théorème des valeurs intermédiaires', 'II. Théorème', 79, [0.6, 0.19, 0.86, 0.355], 'Théorème des valeurs intermédiaires')
+_fig('Chapitre IV : Continuité et théorème des valeurs intermédiaires', 'II. Théorème', 79, [0.47, 0.355, 0.86, 0.51], 'Corollaire : f(a) × f(b) < 0 ⇒ f(c) = 0')
+_fig('Chapitre IV : Continuité et théorème des valeurs intermédiaires', 'II. Théorème', 79, [0.55, 0.745, 0.84, 0.89], 'Image d’un segment [a ; b] par une fonction continue')
+_fig('Chapitre V : Dérivabilité en un point, tangente et demi-tangentes', 'II. Tangente', 87, [0.73, 0.73, 0.99, 0.93], 'Tangente (T) à la courbe au point d’abscisse x₀')
+_fig('Chapitre V : Dérivées, variations et propriétés des fonctions dérivables', 'II. Opérations', 94, [0.12, 0.215, 0.92, 0.48], 'Tableau récapitulatif des dérivées')
+_fig('Chapitre V : Dérivées, variations et propriétés des fonctions dérivables', 'III. Sens de variation', 94, [0.52, 0.765, 0.9, 0.93], 'Signe de f′ et tableau de variation')
+_fig('Chapitre V : Dérivées, variations et propriétés des fonctions dérivables', 'III. Sens de variation', 95, [0.12, 0.42, 0.95, 0.53], 'Maximum relatif et minimum relatif')
+_fig('Chapitre V : Dérivées, variations et propriétés des fonctions dérivables', 'III. Sens de variation', 96, [0.64, 0.265, 0.86, 0.465], 'Courbe de f(x) = x³ − 3x − 1 : extremums relatifs')
+_fig('Chapitre VI : Étude et représentation de fonctions', 'I. Plan', 109, [0.12, 0.53, 0.86, 0.86], 'Étude de f(x) = −x³ + 6x² − 9x + 4 : tableau et courbe')
+_fig('Chapitre VI : Étude et représentation de fonctions', 'I. Plan', 110, [0.33, 0.37, 0.72, 0.57], 'Courbe d’une fonction homographique et ses asymptotes')
+_fig('Chapitre VI : Étude et représentation de fonctions', 'I. Plan', 111, [0.33, 0.27, 0.76, 0.48], 'Courbe avec asymptote verticale et asymptote oblique')
+_fig('Chapitre VI : Étude et représentation de fonctions', 'III. Fonctions trigonométriques', 122, [0.11, 0.07, 0.86, 0.26], 'Fonction sinus : tableau de variation et courbe')
+_fig('Chapitre VI : Étude et représentation de fonctions', 'III. Fonctions trigonométriques', 122, [0.11, 0.42, 0.86, 0.61], 'Fonction cosinus : tableau de variation et courbe')
+_fig('Chapitre VI : Étude et représentation de fonctions', 'III. Fonctions trigonométriques', 123, [0.11, 0.07, 0.99, 0.26], 'Fonction tangente : tableau de variation et courbe')
+_fig('Chapitre VII : Cercle trigonométrique et angles associés', 'I. Cercle', 131, [0.65, 0.19, 0.93, 0.36], 'Cercle trigonométrique orienté')
+_fig('Chapitre VII : Cercle trigonométrique et angles associés', 'I. Cercle', 132, [0.66, 0.07, 0.95, 0.24], 'cos α et sin α : coordonnées du point M')
+_fig('Chapitre VII : Cercle trigonométrique et angles associés', 'II. Valeurs', 133, [0.12, 0.34, 0.99, 0.535], 'Lignes trigonométriques des angles remarquables')
+_fig('Chapitre VII : Cercle trigonométrique et angles associés', 'III. Angles associés', 134, [0.12, 0.15, 0.88, 0.355], 'Angles associés sur le cercle trigonométrique')
+_fig('Chapitre VII : Formules trigonométriques, équations et inéquations', 'I. Formules', 135, [0.12, 0.22, 0.94, 0.3], 'Formules d’addition')
+_fig('Chapitre VII : Formules trigonométriques, équations et inéquations', 'II. Duplication', 136, [0.12, 0.2, 0.98, 0.38], 'Formules de transformation')
+_fig('Chapitre VII : Formules trigonométriques, équations et inéquations', 'III. Équations', 137, [0.64, 0.67, 0.91, 0.83], 'Équation sin x = sin α sur le cercle')
+_fig('Chapitre VII : Formules trigonométriques, équations et inéquations', 'III. Équations', 142, [0.12, 0.07, 0.98, 0.36], 'Inéquation sin x ≥ 1/2 lue sur le cercle')
+_fig('Chapitre VIII : Dénombrement', 'I. Ensembles', 147, [0.65, 0.19, 0.89, 0.3], 'Diagramme de Venn : A ⊂ Ω')
+_fig('Chapitre VIII : Dénombrement', 'I. Ensembles', 148, [0.62, 0.15, 0.99, 0.36], 'Intersection A ∩ B ; ensembles disjoints')
+_fig('Chapitre VIII : Dénombrement', 'III. Combinaisons', 152, [0.12, 0.12, 0.99, 0.38], 'Triangle de Pascal')
+_fig('Chapitre VIII : Dénombrement', 'III. Combinaisons', 152, [0.12, 0.49, 0.98, 0.66], 'Modèle du tirage de boules dans une urne')
+_fig('Chapitre IX : Probabilités', 'II. Probabilité', 164, [0.68, 0.11, 0.92, 0.27], 'Événements disjoints et quelconques')
+_fig('Chapitre X : Statistique — échantillonnage', 'II. Intervalle', 170, [0.31, 0.19, 0.71, 0.285], 'Intervalle de fluctuation au seuil de 95 %')
+_fig('Chapitre X : Statistique — échantillonnage', 'III. Intervalle', 171, [0.32, 0.135, 0.76, 0.295], 'Nuage des fréquences observées sur 50 échantillons')

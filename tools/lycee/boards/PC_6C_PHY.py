@@ -14,7 +14,7 @@ BOARDS["Physique – Chapitre I : Cinématique — référentiel, position, vite
   "Géocentrique : centre de la Terre + trois étoiles lointaines : satellites, Lune.",
   "De Copernic (héliocentrique) : centre du système solaire + trois étoiles : planètes, comètes.",
   "Sans précision, il s’agit du référentiel terrestre."],
-  "fig": {"page": 9, "rect": [0.59, 0.18, 0.89, 0.38], "caption": "Référentiel géocentrique : centre de la Terre et étoiles lointaines"}},
+  "fig": {"page": 9, "rect": [0.62, 0.18, 0.89, 0.34], "caption": "Référentiel géocentrique : centre de la Terre et étoiles lointaines"}},
  {"h": "III. Repères, mobile et trajectoire", "lines": [
   "Repère d’espace (O, i⃗, j⃗, k⃗) lié au référentiel, vecteurs unitaires et orthogonaux.",
   "Repère de temps : une origine des dates (t = 0) et une unité, la seconde.",
@@ -34,7 +34,7 @@ BOARDS["Physique – Chapitre I : Cinématique — référentiel, position, vite
   "ax = dVx/dt = d²x/dt² … ; a = √(ax² + ay² + az²).",
   "Base de Frenet (τ⃗, n⃗) : aₜ = dV/dt (variation de la valeur de la vitesse), aₙ = V²/ρ (variation de la direction) ; cercle : ρ = R.",
   "Mouvement accéléré si a⃗·V⃗ > 0 ; retardé si a⃗·V⃗ < 0."],
-  "fig": {"page": 17, "rect": [0.65, 0.60, 0.89, 0.76], "caption": "Base de Frenet : vecteurs τ⃗ et n⃗ en un point de la trajectoire"}},
+  "fig": {"page": 17, "rect": [0.67, 0.6, 0.89, 0.73], "caption": "Base de Frenet : vecteurs τ⃗ et n⃗ en un point de la trajectoire"}},
  {"h": "À retenir", "lines": [
   "Le mouvement est relatif au référentiel.",
   "V⃗ = dOM⃗/dt (tangente à la trajectoire) ; a⃗ = dV⃗/dt.",
@@ -57,7 +57,7 @@ BOARDS["Physique – Chapitre I : Mouvements rectilignes et circulaires"] = [
   "Vitesse au point Mᵢ : Vᵢ = Mᵢ₋₁Mᵢ₊₁ / (2τ).",
   "Accélération au point Mᵢ : aᵢ = (Vᵢ₊₁ − Vᵢ₋₁)/(2τ).",
   "Exemple : M₃M₅ = 1,9 cm et 2τ = 0,04 s ⇒ V₄ = 47,5 cm·s⁻¹."],
-  "fig": {"page": 19, "rect": [0.64, 0.08, 0.84, 0.23], "caption": "Enregistrement des positions successives d’un mobile"}},
+  "fig": {"page": 19, "rect": [0.645, 0.255, 0.915, 0.56], "caption": "Enregistrement des positions successives d’un mobile"}},
  {"h": "II. Mouvement rectiligne uniforme (M.R.U)", "lines": [
   "Trajectoire droite et vitesse constante : a = 0, V = constante.",
   "Équation horaire : x = V t + x₀ (x₀ : abscisse à t = 0) ; si x₀ = 0 : x = V t.",
@@ -73,7 +73,7 @@ BOARDS["Physique – Chapitre I : Mouvements rectilignes et circulaires"] = [
   "Diagramme des espaces x = f(t) : parabole (fonction du second degré).",
   "Diagramme des accélérations a = f(t) : droite horizontale.",
   "Ne pas confondre la trajectoire (droite) et le diagramme des espaces (parabole)."],
-  "fig": {"page": 24, "rect": [0.59, 0.47, 0.89, 0.75], "caption": "Diagrammes des vitesses et des espaces d’un M.R.U.V"}},
+  "fig": {"page": 24, "rect": [0.61, 0.47, 0.9, 0.74], "caption": "Diagrammes des vitesses et des espaces d’un M.R.U.V"}},
  {"h": "À retenir", "lines": [
   "M.R.U : x = V t + x₀.",
   "M.R.U.V : V = a t + V₀ ; x = ½ a t² + V₀ t + x₀ ; V² − V₀² = 2a(x − x₀).",
@@ -95,7 +95,7 @@ BOARDS["Physique – Chapitre II : Travail et puissance"] = [
   "Le travail d’une force est l’énergie fournie par cette force quand son point d’application se déplace.",
   "Pour une force constante F⃗ et un déplacement rectiligne AB : W_AB(F⃗) = F⃗·AB⃗ = F·AB·cos α (α : angle entre F⃗ et AB⃗).",
   "Unité : le joule (J)."],
-  "fig": {"page": 36, "rect": [0.09, 0.32, 0.67, 0.40], "caption": "Force F⃗ faisant l’angle α avec le déplacement AB"}},
+  "fig": {"page": 36, "rect": [0.09, 0.328, 0.68, 0.40], "caption": "Force F⃗ faisant l’angle α avec le déplacement AB"}},
  {"h": "Cas particuliers", "lines": [
   "α = 0 : W = F·AB (force dans le sens du déplacement).",
   "α < π/2 : W > 0 : travail moteur (la force favorise le mouvement).",
@@ -106,7 +106,7 @@ BOARDS["Physique – Chapitre II : Travail et puissance"] = [
   "Le travail du poids ne dépend pas du chemin suivi : le poids est une force conservative.",
   "Frottement : W(f⃗) = −f × distance réellement parcourue ; il dépend du chemin (force non conservative). Trajet circulaire : W = −f R α.",
   "Tension d’un ressort de raideur k : W(T⃗)₁→₂ = ½ k x₁² − ½ k x₂²."],
-  "fig": {"page": 37, "rect": [0.18, 0.71, 0.77, 0.87], "caption": "Travail du poids : résistant en montée, moteur en descente"}},
+  "fig": {"page": 37, "rect": [0.18, 0.72, 0.77, 0.87], "caption": "Travail du poids : résistant en montée, moteur en descente"}},
  {"h": "III. Puissance d’une force", "lines": [
   "Puissance moyenne : P_m = W/Δt (watt, W ; 1 kW = 10³ W ; 1 MW = 10⁶ W).",
   "Puissance instantanée : P = δW/δt = F⃗·V⃗ = F V cos α."]},
@@ -140,7 +140,7 @@ BOARDS["Physique – Chapitre III : Énergie cinétique et théorème de l’én
   "Dans un référentiel galiléen, la variation de l’énergie cinétique d’un système entre A et B est égale à la somme des travaux des forces extérieures :",
   "ΔEc = Ec(B) − Ec(A) = Σ W_AB(F⃗ext).",
   "Méthode : système → bilan des forces → travail de chaque force → application du théorème."],
-  "fig": {"page": 54, "rect": [0.57, 0.63, 0.89, 0.77], "caption": "Solide lancé sur un plan incliné : forces P⃗, R⃗ₙ et f⃗"}},
+  "fig": {"page": 54, "rect": [0.585, 0.63, 0.91, 0.775], "caption": "Solide lancé sur un plan incliné : forces P⃗, R⃗ₙ et f⃗"}},
  {"h": "À retenir", "lines": [
   "Ec = ½ m V².",
   "ΔEc = Σ W(F⃗ext).",
@@ -153,7 +153,7 @@ BOARDS["Physique – Chapitre III : Énergie cinétique et théorème de l’én
   "Solution : ΔEc = W(P⃗) ⇒ 0 − ½ m V_A² = −m g (z_B − z_A) ⇒ z_B = 2 + 49/(2 × 9,81) ≈ 4,5 m."]},
  {"h": "Application 3", "lines": [
   "Un point matériel de 50 g est lancé à 6 m·s⁻¹ sur un plan incliné à 60° ; il subit un frottement f = 10⁻² N. Quelle distance AB parcourt-il avant de s’arrêter (g = 10) ?",
-  "Solution : 0 − ½ m V_A² = −(m g sin α + f)·AB ⇒ AB = 0,05 × 36 / (2 × (0,05 × 10 × 0,866 + 0,01)) ≈ 0,9/0,886 ≈ 2,0 m."]},
+  "Solution : 0 − ½ m V_A² = −(m g sin α + f)·AB ⇒ AB = 0,05 × 36 / (2 × (0,05 × 10 × 0,866 + 0,01)) = 1,8/0,886 ≈ 2,0 m."]},
 ]
 
 BOARDS["Physique – Chapitre III : Énergie potentielle et énergie mécanique"] = [
@@ -163,7 +163,7 @@ BOARDS["Physique – Chapitre III : Énergie potentielle et énergie mécanique"
   "Epp = m g z (z : altitude par rapport au niveau de référence choisi, où Epp = 0).",
   "Epp > 0 au-dessus de la référence ; Epp < 0 au-dessous.",
   "ΔEpp(A→B) = m g (z_B − z_A) = −W_AB(P⃗) : la variation ne dépend que de la différence d’altitude."],
-  "fig": {"page": 53, "rect": [0.52, 0.12, 0.85, 0.38], "caption": "Énergie potentielle positive, nulle ou négative selon la référence"}},
+  "fig": {"page": 53, "rect": [0.49, 0.145, 0.86, 0.37], "caption": "Énergie potentielle positive, nulle ou négative selon la référence"}},
  {"h": "II. Énergie potentielle élastique", "lines": [
   "Énergie emmagasinée par un ressort déformé : Epe = ½ k x² (k en N·m⁻¹, x allongement ou compression en m)."]},
  {"h": "III. Énergie mécanique", "lines": [
@@ -199,7 +199,7 @@ BOARDS["Physique – Chapitre IV : Transferts thermiques et calorimétrie"] = [
   "Q = m·c·(θ_f − θ_i) (m en kg, c en J·kg⁻¹·K⁻¹).",
   "c : capacité thermique massique : énergie pour élever de 1 °C la température de 1 kg du corps (eau : 4 185 ; glace : 2 100 ; aluminium : 920 ; fer : 750).",
   "Capacité calorifique d’un système : μ = Σ mᵢcᵢ (J·K⁻¹) ; Q = μ·Δθ."],
-  "fig": {"page": 65, "rect": [0.25, 0.59, 0.88, 0.72], "caption": "Capacités thermiques massiques de quelques corps"}},
+  "fig": {"page": 65, "rect": [0.23, 0.60, 0.77, 0.72], "caption": "Capacités thermiques massiques de quelques corps"}},
  {"h": "IV. Changement d’état", "lines": [
   "Pendant un changement d’état d’un corps pur, la température reste constante.",
   "Q = m·L (L : chaleur latente, en J·kg⁻¹).",
@@ -241,7 +241,7 @@ BOARDS["Physique – Chapitre V : Champ magnétique"] = [
   "La limaille de fer se dispose suivant les lignes de champ ; l’ensemble forme le spectre magnétique.",
   "La ligne de champ est tangente en chaque point à B⃗ ; elle sort par le pôle nord et entre par le pôle sud.",
   "Entre les branches d’un aimant en U, les lignes sont parallèles : le champ est uniforme. Le champ est plus intense près des pôles."],
-  "fig": {"page": 79, "rect": [0.52, 0.71, 0.86, 0.86], "caption": "Spectre magnétique d’un aimant droit"}},
+  "fig": {"page": 79, "rect": [0.555, 0.725, 0.85, 0.865], "caption": "Spectre magnétique d’un aimant droit"}},
  {"h": "IV. Champ terrestre et superposition", "lines": [
   "La Terre possède un champ magnétique (déplacements de son noyau de fer et de nickel).",
   "B⃗ = B⃗ₕ + B⃗ᵥ ; la boussole s’oriente suivant la composante horizontale B⃗ₕ.",
@@ -253,7 +253,7 @@ BOARDS["Physique – Chapitre V : Champ magnétique"] = [
   "Dans un solénoïde long, B⃗ est uniforme : direction de l’axe, sens de la face sud vers la face nord.",
   "B = μ₀ n I avec μ₀ = 4π·10⁻⁷ S.I. (B ∝ I et ∝ n, indépendant du rayon).",
   "Sens : règle de l’observateur d’Ampère ou de la main droite. Face nord : on y voit le courant tourner dans le sens trigonométrique."],
-  "fig": {"page": 82, "rect": [0.59, 0.15, 0.89, 0.23], "caption": "Champ uniforme à l’intérieur d’un solénoïde"}},
+  "fig": {"page": 82, "rect": [0.6, 0.16, 0.84, 0.215], "caption": "Champ uniforme à l’intérieur d’un solénoïde"}},
  {"h": "À retenir", "lines": [
   "B⃗ : direction et sens donnés par une aiguille aimantée (S → N) ; unité : le tesla.",
   "Lignes de champ : sortent par N, entrent par S ; champ uniforme dans un aimant en U et dans un solénoïde.",
@@ -283,13 +283,13 @@ BOARDS["Physique – Chapitre VI : Interaction électrostatique et champ électr
   "Deux charges ponctuelles q_A et q_B distantes de AB : F⃗_A/B = −F⃗_B/A (même direction, sens opposés).",
   "F = K |q_A|·|q_B| / AB² avec K = 9·10⁹ S.I. (dans le vide ou l’air).",
   "Principe de superposition : la force totale sur une charge est la somme vectorielle des forces exercées par chaque autre charge."],
-  "fig": {"page": 93, "rect": [0.08, 0.65, 0.66, 0.79], "caption": "Forces de répulsion et d’attraction entre deux charges"}},
+  "fig": {"page": 93, "rect": [0.075, 0.635, 0.67, 0.79], "caption": "Forces de répulsion et d’attraction entre deux charges"}},
  {"h": "IV. Champ électrostatique", "lines": [
   "En un point où une charge q₀ subit la force F⃗ₑ : E⃗ = F⃗ₑ/q₀ ; E en V·m⁻¹ (ou N·C⁻¹).",
   "q₀ > 0 : E⃗ et F⃗ₑ de même sens ; q₀ < 0 : sens opposés.",
   "Champ uniforme entre les armatures d’un condensateur plan : lignes parallèles, perpendiculaires aux plaques, E⃗ dirigé de la plaque + vers la plaque −, même valeur partout.",
   "Une charge q dans un champ E⃗ subit F⃗ = q E⃗."],
-  "fig": {"page": 95, "rect": [0.69, 0.11, 0.84, 0.33], "caption": "Champ électrique uniforme entre deux plaques"}},
+  "fig": {"page": 95, "rect": [0.71, 0.11, 0.86, 0.315], "caption": "Champ électrique uniforme entre deux plaques"}},
  {"h": "À retenir", "lines": [
   "q = n e ; F = K |q_A||q_B|/d² ; K = 9·10⁹ S.I.",
   "E⃗ = F⃗/q ; F⃗ = q E⃗ ; champ uniforme dans un condensateur plan."]},
@@ -298,8 +298,8 @@ BOARDS["Physique – Chapitre VI : Interaction électrostatique et champ électr
   "Solution : F = 9·10⁹ × 2·10⁻⁶ × 3·10⁻⁶ / 0,3² = 0,054/0,09 = 0,6 N ; signes contraires : attraction."]},
  {"h": "Application 2", "lines": [
   "Une boule de pendule de 2,5 g, chargée de 0,5 μC, est dans un champ horizontal uniforme ; le fil s’incline de 30°. Calculer E (g = 9,8).",
-  "Solution : tan 30° = qE/(mg) ⇒ E = m g tan 30°/q = 2,5·10⁻³ × 9,8 × 0,577 / 5·10⁻⁷ ≈ 2,9·10⁴ V·m⁻¹."],
-  "fig": {"page": 95, "rect": [0.49, 0.66, 0.82, 0.82], "caption": "Pendule électrique en équilibre dans un champ uniforme"}},
+  "Solution : tan 30° = qE/(mg) ⇒ E = m g tan 30°/q = 2,5·10⁻³ × 9,8 × 0,577 / 5·10⁻⁷ ≈ 2,8·10⁴ V·m⁻¹."],
+  "fig": {"page": 95, "rect": [0.51, 0.665, 0.87, 0.82], "caption": "Pendule électrique en équilibre dans un champ uniforme"}},
  {"h": "Application 3", "lines": [
   "Un électron est placé dans un champ E = 2·10⁴ V·m⁻¹. Calculer la force qu’il subit et la comparer à son poids (m = 9,1·10⁻³¹ kg).",
   "Solution : F = e E = 1,6·10⁻¹⁹ × 2·10⁴ = 3,2·10⁻¹⁵ N, de sens opposé à E⃗ ; P = m g ≈ 8,9·10⁻³⁰ N : le poids est négligeable."]},
@@ -323,7 +323,7 @@ BOARDS["Physique – Chapitre VI : Potentiel et différence de potentiel"] = [
   "Particule soumise seulement à la force électrique (poids négligé) : ΔEc = W(F⃗) = −ΔEp.",
   "Donc Ec + Ep = constante : l’énergie totale se conserve.",
   "Une particule de charge q accélérée sous la tension U gagne l’énergie cinétique |q|·U."],
-  "fig": {"page": 100, "rect": [0.59, 0.36, 0.89, 0.54], "caption": "Électrons déviés entre deux plaques chargées"}},
+  "fig": {"page": 100, "rect": [0.6, 0.37, 0.905, 0.535], "caption": "Électrons déviés entre deux plaques chargées"}},
  {"h": "À retenir", "lines": [
   "W_AB = q (V_A − V_B) = q U_AB ; E = U/d.",
   "Ep = q V ; W = −ΔEp ; Ec + Ep = constante.",
@@ -351,14 +351,14 @@ BOARDS["Physique – Chapitre VII : Puissance électrique dans une portion de ci
   "Effet Joule : un conducteur ohmique transforme toute l’énergie reçue en chaleur : W = R·I²·t ; P_J = R·I².",
   "Vérification au calorimètre : (m c + C)(θ − θ₀) = R I² t.",
   "Effets utiles : chauffage, lampe à incandescence, fusible ; nuisibles : échauffement des circuits, pertes en ligne."],
-  "fig": {"page": 110, "rect": [0.49, 0.54, 0.89, 0.71], "caption": "Vérification de la loi de Joule avec un calorimètre"}},
+  "fig": {"page": 110, "rect": [0.48, 0.545, 0.91, 0.71], "caption": "Vérification de la loi de Joule avec un calorimètre"}},
  {"h": "III. Le générateur", "lines": [
   "Caractéristique U = f(I) : droite décroissante ne passant pas par l’origine.",
   "Loi d’Ohm pour un générateur : U_PN = E − r·I (E : force électromotrice ; r : résistance interne).",
   "Puissances : totale P_g = E·I ; fournie au circuit P = U·I ; perdue par effet Joule P_J = r·I² ; E I = U I + r I².",
   "Rendement : ρ = U/E.",
   "En série : E = ΣEᵢ et r = Σrᵢ ; n générateurs identiques en parallèle : E inchangée et r/n."],
-  "fig": {"page": 113, "rect": [0.27, 0.06, 0.61, 0.21], "caption": "Caractéristique U = f(I) d’un générateur"}},
+  "fig": {"page": 113, "rect": [0.24, 0.065, 0.62, 0.215], "caption": "Caractéristique U = f(I) d’un générateur"}},
  {"h": "IV. Le récepteur actif (moteur, électrolyseur)", "lines": [
   "Il transforme l’énergie électrique en une autre forme (mécanique, chimique…) et une partie en chaleur.",
   "Loi d’Ohm pour un récepteur : U_AB = E’ + r’·I (E’ : force contre-électromotrice ; r’ : résistance interne).",
@@ -405,7 +405,7 @@ BOARDS["Physique – Chapitre VIII : Le condensateur"] = [
  {"h": "V. Associations", "lines": [
   "En série (même charge Q) : 1/C_éq = 1/C₁ + 1/C₂ + … ; pour deux : C_éq = C₁C₂/(C₁ + C₂).",
   "En parallèle (même tension) : C_éq = C₁ + C₂ + …"],
-  "fig": {"page": 131, "rect": [0.54, 0.08, 0.86, 0.23], "caption": "Deux condensateurs associés en série"}},
+  "fig": {"page": 131, "rect": [0.595, 0.095, 0.9, 0.245], "caption": "Deux condensateurs associés en série"}},
  {"h": "À retenir", "lines": [
   "Q = C U ; C = ε S/e ; W = ½ C U².",
   "Série : 1/C_éq = Σ 1/Cᵢ ; parallèle : C_éq = Σ Cᵢ."]},
@@ -434,7 +434,7 @@ BOARDS["Physique – Chapitre IX : Courant alternatif, oscilloscope et transform
   "u(t) = U_m cos(ω t + φ) ; i(t) = I_m cos(ω t + φ’) (U_m, I_m : valeurs maximales ; ω : pulsation en rad·s⁻¹ ; φ : phase initiale).",
   "Période : T = 2π/ω (s) ; fréquence : N = 1/T = ω/2π (Hz).",
   "Valeurs efficaces (lues sur voltmètre et ampèremètre en mode AC) : U_eff = U_m/√2 ; I_eff = I_m/√2.",
-  "Expérience : sortie 12 V : U_m = 17,5 V et le voltmètre indique 12,5 V ⇒ U_m/U ≈ 1,42 ≈ √2."]},
+  "Expérience : sortie 12 V : U_m = 17,5 V et le voltmètre indique 12,5 V ⇒ U_m/U = 17,5/12,5 = 1,4 ≈ √2."]},
  {"h": "IV. Le transformateur", "lines": [
   "Il modifie la valeur d’une tension alternative sans changer sa fréquence ni sa forme.",
   "Deux bobines (primaire N₁ spires, reliée à la source ; secondaire N₂ spires, reliée au récepteur) sur un noyau de fer feuilleté.",
@@ -442,7 +442,7 @@ BOARDS["Physique – Chapitre IX : Courant alternatif, oscilloscope et transform
   "Principe : le courant variable du primaire crée un flux variable, conduit par le noyau jusqu’au secondaire, où il induit une tension.",
   "Rapport de transformation : m = U₂/U₁ = N₂/N₁ ; N₂ > N₁ : élévateur ; N₂ < N₁ : abaisseur.",
   "Transformateur parfait : U₁ I₁ = U₂ I₂ ⇒ I₂/I₁ = N₁/N₂ ; puissance apparente P₂ = U₂ I₂ (VA)."],
-  "fig": {"page": 147, "rect": [0.11, 0.33, 0.88, 0.50], "caption": "Tensions au primaire (Y1) et au secondaire (Y2) d’un transformateur"}},
+  "fig": {"page": 147, "rect": [0.13, 0.335, 0.9, 0.505], "caption": "Tensions au primaire (Y1) et au secondaire (Y2) d’un transformateur"}},
  {"h": "À retenir", "lines": [
   "U = S_v × divisions ; T = S_h × divisions ; N = 1/T.",
   "U_eff = U_m/√2.",

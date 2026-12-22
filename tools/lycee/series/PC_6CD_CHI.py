@@ -120,3 +120,89 @@ SERIES["Chimie – Chapitre VII : Électrolyse"] = [
  {"k": "int", "src": "", "q": "Un bijoutier veut argenter une bague de surface 4 cm² avec une couche de 10 μm d’argent (ρ = 10,5 g/cm³ ; M(Ag) = 108 g/mol ; F = 96 500 C/mol). Il électrolyse une solution de nitrate d’argent sous 0,2 A.\n1) Où place-t-il la bague ?\n2) Quelle masse d’argent faut-il déposer ?\n3) Combien de temps dure l’opération ?",
   "a": "1) À la cathode (Ag⁺ + e⁻ → Ag).\n2) V = 4 × 10⁻³ = 4 × 10⁻³ cm³ ⇒ m = 0,042 g.\n3) n(Ag) = 3,9 × 10⁻⁴ mol = n(e⁻) ⇒ Q ≈ 37,5 C ⇒ t = Q/I ≈ 188 s (un peu plus de 3 min)."},
 ]
+
+
+# Exercices supplémentaires (k = "extra") : 4 par série, insérés après les exercices du manuel
+# (avant la situation d’intégration). Calculs vérifiés numériquement.
+EXTRA = {
+"Chimie – Chapitre I : Ressources organiques naturelles et analyse élémentaire": [
+ ("La combustion complète de 0,58 g d’un hydrocarbure CₓHᵧ donne 1,76 g de CO₂ et 0,90 g d’eau. La densité de sa vapeur par rapport à l’air est d = 2.\n1) Calculer les masses de carbone et d’hydrogène contenues dans l’échantillon. Le composé contient-il de l’oxygène ?\n2) Calculer sa masse molaire et déterminer sa formule brute.",
+  "1) m(C) = 1,76 × 12/44 = 0,48 g ; m(H) = 0,90 × 2/18 = 0,10 g. m(C) + m(H) = 0,58 g = masse de l’échantillon : pas d’oxygène.\n2) M = 29 × 2 = 58 g/mol. n = 0,58/58 = 0,01 mol ⇒ x = (0,48/12)/0,01 = 4 ; y = 0,10/0,01 = 10 : C₄H₁₀ (butane ou méthylpropane)."),
+ ("L’analyse d’un composé organique CₓHᵧO_z donne : %C = 48,65 % ; %H = 8,11 % ; le reste est de l’oxygène. Sa masse molaire est M = 74 g/mol.\n1) Calculer %O.\n2) Déterminer la formule brute du composé.",
+  "1) %O = 100 − 48,65 − 8,11 = 43,24 %.\n2) 12x/48,65 = y/8,11 = 16z/43,24 = 74/100 ⇒ x = 0,74 × 48,65/12 = 3 ; y = 0,74 × 8,11 = 6 ; z = 0,74 × 43,24/16 = 2 : C₃H₆O₂."),
+ ("On brûle complètement 11 g de propane C₃H₈ (V_m = 24 L/mol).\n1) Écrire l’équation-bilan de la combustion.\n2) Quel volume de dioxyde de carbone se forme-t-il ? Quelle masse d’eau ?\n3) Comment met-on en évidence expérimentalement chacun de ces produits ?",
+  "1) C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.\n2) n(C₃H₈) = 11/44 = 0,25 mol ⇒ n(CO₂) = 0,75 mol ⇒ V = 0,75 × 24 = 18 L ; n(H₂O) = 1 mol ⇒ m = 18 g.\n3) L’eau se condense en buée sur une paroi froide (présence d’hydrogène) ; le CO₂ trouble l’eau de chaux (présence de carbone)."),
+ ("Dans une raffinerie, on obtient par distillation fractionnée du pétrole brut : gaz (butane, θ_éb ≈ 0 °C), essence (40 à 180 °C), kérosène (180 à 250 °C), gazole (250 à 350 °C) et un résidu (bitume).\n1) Le pétrole brut est-il une ressource renouvelable ? Pourquoi ?\n2) Dans quel ordre ces fractions se condensent-elles du haut vers le bas de la tour ? Justifier.\n3) Citer deux produits de la pétrochimie fabriqués à partir de ces fractions.",
+  "1) Non : il provient de la lente dégradation de micro-organismes pendant des millions d’années ; ses réserves s’épuisent.\n2) Les constituants les plus volatils (θ_éb les plus basses) montent le plus haut : de haut en bas, gaz, essence, kérosène, gazole ; le bitume reste au bas de la tour.\n3) Par exemple des polymères : polyéthylène (sacs), PVC (tuyaux)."),
+],
+"Chimie – Chapitre II : Les alcanes": [
+ ("La densité de vapeur d’un alcane par rapport à l’air est d ≈ 2,48.\n1) Calculer sa masse molaire et déterminer sa formule brute.\n2) Écrire les formules semi-développées et les noms de ses trois isomères.\n3) Lequel a la température d’ébullition la plus basse ? Pourquoi ?",
+  "1) M = 29 × 2,48 ≈ 72 g/mol ; 14n + 2 = 72 ⇒ n = 5 : C₅H₁₂.\n2) Pentane CH₃–CH₂–CH₂–CH₂–CH₃ ; 2-méthylbutane CH₃–CH(CH₃)–CH₂–CH₃ ; 2,2-diméthylpropane (CH₃)₄C.\n3) Le 2,2-diméthylpropane (9 °C) : plus la chaîne est ramifiée, plus la température d’ébullition est basse."),
+ ("La monochloration d’un alcane à la lumière donne un dérivé CₙH₂ₙ₊₁Cl contenant 33,3 % de chlore en masse (Cl = 35,5 g/mol).\n1) Écrire l’équation générale de la réaction.\n2) Déterminer n, la formule brute de l’alcane et celle du dérivé chloré.\n3) Un seul des isomères de cet alcane ne donne qu’un seul dérivé monochloré : lequel ?",
+  "1) CₙH₂ₙ₊₂ + Cl₂ → CₙH₂ₙ₊₁Cl + HCl (substitution).\n2) M = 14n + 36,5 et 35,5/M = 0,333 ⇒ M = 106,5 ⇒ 14n = 70 ⇒ n = 5 : alcane C₅H₁₂, dérivé C₅H₁₁Cl.\n3) Le 2,2-diméthylpropane C(CH₃)₄ : ses 12 atomes d’hydrogène sont équivalents ; il ne donne que le 1-chloro-2,2-diméthylpropane."),
+ ("On brûle complètement 20 cm³ d’un alcane gazeux dans un excès de dioxygène ; on obtient 60 cm³ de CO₂ (volumes mesurés dans les mêmes conditions).\n1) Écrire l’équation de combustion d’un alcane CₙH₂ₙ₊₂.\n2) Déterminer n et nommer l’alcane.\n3) Quel volume de dioxygène a été consommé ?",
+  "1) CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O.\n2) Les volumes sont proportionnels aux quantités : V(CO₂) = n × 20 = 60 cm³ ⇒ n = 3 : propane C₃H₈.\n3) (3 × 3 + 1)/2 = 5 ⇒ V(O₂) = 5 × 20 = 100 cm³."),
+ ("1) Nommer : a) CH₃–CH(C₂H₅)–CH₂–CH₃ ; b) CH₃–CH(CH₃)–CH(CH₃)–CH₂–CH₃ ; c) CH₃–C(CH₃)₂–CH₂–CH₃.\n2) Écrire la formule semi-développée du 3-éthyl-2,4-diméthylpentane et sa formule brute.",
+  "1) a) La chaîne la plus longue a 5 carbones : 3-méthylpentane (et non « 2-éthylbutane »). b) 2,3-diméthylpentane. c) 2,2-diméthylbutane.\n2) CH₃–CH(CH₃)–CH(C₂H₅)–CH(CH₃)–CH₃ : 9 atomes de carbone, C₉H₂₀."),
+],
+"Chimie – Chapitre III : Les alcynes": [
+ ("On hydrogène complètement 2,6 g d’acétylène en présence de nickel (V_m = 24 L/mol).\n1) Écrire l’équation-bilan et nommer le produit.\n2) Quel volume de dihydrogène est consommé ? Quelle masse de produit obtient-on ?",
+  "1) HC≡CH + 2 H₂ → CH₃–CH₃ (éthane).\n2) n(C₂H₂) = 2,6/26 = 0,1 mol ⇒ n(H₂) = 0,2 mol ⇒ V = 4,8 L ; n(C₂H₆) = 0,1 mol ⇒ m = 0,1 × 30 = 3,0 g."),
+ ("Un alcyne A a pour masse molaire M = 54 g/mol.\n1) Déterminer sa formule brute.\n2) Écrire les formules semi-développées et les noms des alcynes isomères correspondants.\n3) L’hydratation de l’isomère à triple liaison interne donne une cétone : écrire l’équation et nommer le produit.",
+  "1) CₙH₂ₙ₋₂ : 14n − 2 = 54 ⇒ n = 4 : C₄H₆.\n2) But-1-yne HC≡C–CH₂–CH₃ ; but-2-yne CH₃–C≡C–CH₃.\n3) CH₃–C≡C–CH₃ + H₂O → CH₃–CO–CH₂–CH₃ : butanone."),
+ ("On fait barboter 4,2 g de propène dans de l’eau de brome en excès.\n1) Qu’observe-t-on ? Écrire l’équation et nommer le produit.\n2) Quelle masse de dibrome a réagi ? Quelle masse de produit obtient-on ?\n3) Écrire l’addition de HBr sur le propène et nommer le produit majoritaire.",
+  "1) L’eau de brome se décolore : CH₂=CH–CH₃ + Br₂ → CH₂Br–CHBr–CH₃ (1,2-dibromopropane).\n2) n(C₃H₆) = 4,2/42 = 0,1 mol ⇒ m(Br₂) = 0,1 × 160 = 16 g ; m(produit) = 0,1 × 202 = 20,2 g.\n3) CH₂=CH–CH₃ + HBr → CH₃–CHBr–CH₃ (2-bromopropane, majoritaire, règle de Markovnikov)."),
+ ("Le PVC est fabriqué à partir de l’acétylène : on additionne HCl pour obtenir le chlorure de vinyle, que l’on polymérise.\n1) Écrire les deux équations.\n2) Quelle masse de PVC obtient-on à partir de 52 kg d’acétylène (rendement 100 %) ?\n3) Une macromolécule de PVC a une masse molaire de 62 500 g/mol : combien de motifs contient-elle ?",
+  "1) HC≡CH + HCl → CH₂=CHCl ; n CH₂=CHCl → –(CH₂–CHCl)ₙ–.\n2) n(C₂H₂) = 52 000/26 = 2000 mol = n(motifs) ; M(CH₂=CHCl) = 62,5 g/mol ⇒ m = 2000 × 62,5 = 125 000 g = 125 kg.\n3) n = 62 500/62,5 = 1000 motifs."),
+],
+"Chimie – Chapitre IV : Les composés aromatiques": [
+ ("Un hydrocarbure aromatique de formule CₙH₂ₙ₋₆ a une masse molaire de 106 g/mol.\n1) Déterminer sa formule brute.\n2) Écrire et nommer ses isomères qui contiennent un noyau benzénique.",
+  "1) 14n − 6 = 106 ⇒ n = 8 : C₈H₁₀.\n2) Quatre isomères : éthylbenzène C₆H₅–C₂H₅ ; 1,2-diméthylbenzène (ortho) ; 1,3-diméthylbenzène (méta) ; 1,4-diméthylbenzène (para)."),
+ ("On réalise la mononitration de 9,2 g de toluène C₆H₅–CH₃ par un mélange d’acides nitrique et sulfurique ; le rendement est de 75 %.\n1) Écrire l’équation de la réaction. De quel type de réaction s’agit-il ?\n2) Calculer la masse de nitrotoluène obtenue.",
+  "1) C₆H₅–CH₃ + HNO₃ → CH₃–C₆H₄–NO₂ + H₂O : substitution.\n2) n(toluène) = 9,2/92 = 0,1 mol ; n(nitrotoluène) = 0,75 × 0,1 = 0,075 mol ; M = 137 g/mol ⇒ m = 0,075 × 137 ≈ 10,3 g."),
+ ("On hydrogène complètement 15,6 g de benzène en présence de nickel (V_m = 24 L/mol).\n1) Écrire l’équation et nommer le produit. Est-ce une substitution ou une addition ?\n2) Volume de dihydrogène nécessaire et masse de produit obtenue.",
+  "1) C₆H₆ + 3 H₂ → C₆H₁₂ (cyclohexane) : addition.\n2) n(C₆H₆) = 15,6/78 = 0,2 mol ⇒ n(H₂) = 0,6 mol ⇒ V = 14,4 L ; m(C₆H₁₂) = 0,2 × 84 = 16,8 g."),
+ ("1) Écrire l’équation de la combustion complète du benzène.\n2) Quel volume d’air (contenant 20 % de dioxygène en volume) faut-il pour brûler complètement 3,9 g de benzène (V_m = 24 L/mol) ?\n3) Calculer le pourcentage massique de carbone dans le benzène. Pourquoi sa flamme dans l’air est-elle fuligineuse ?",
+  "1) C₆H₆ + 15/2 O₂ → 6 CO₂ + 3 H₂O.\n2) n(C₆H₆) = 3,9/78 = 0,05 mol ⇒ n(O₂) = 7,5 × 0,05 = 0,375 mol ⇒ V(O₂) = 9 L ⇒ V(air) = 9/0,20 = 45 L.\n3) %C = 72/78 ≈ 92,3 % : la molécule est très riche en carbone ; dans l’air la combustion est incomplète et il se forme du carbone (suie)."),
+],
+"Chimie – Chapitre V : Isomérie": [
+ ("1) Écrire les formules semi-développées et les noms de tous les alcènes de formule C₄H₈ (en tenant compte de la stéréo-isomérie).\n2) Préciser pour chaque couple le type d’isomérie : but-1-ène / but-2-ène ; but-1-ène / méthylpropène ; (Z)-but-2-ène / (E)-but-2-ène.",
+  "1) But-1-ène CH₂=CH–CH₂–CH₃ ; (Z)-but-2-ène et (E)-but-2-ène CH₃–CH=CH–CH₃ ; méthylpropène CH₂=C(CH₃)–CH₃ : quatre alcènes.\n2) Isomérie de position (place de la double liaison) ; isomérie de chaîne ; stéréo-isomérie de configuration Z/E."),
+ ("Parmi les molécules suivantes, lesquelles possèdent un carbone asymétrique ? Le repérer par un astérisque.\na) CH₃–CHCl–CH₂–CH₃ ; b) CH₃–CHCl–CH₃ ; c) CH₃–CH(CH₃)–CH₂–CH₃ ; d) CH₃–CH(OH)–COOH ; e) CH₃–CH₂–CH(CH₃)–CH₂–CH₂–CH₃.",
+  "a) Oui : C*2 porte H, Cl, CH₃, C₂H₅.\nb) Non : C2 porte deux CH₃.\nc) Non : C2 porte deux CH₃.\nd) Oui : C*2 porte H, OH, CH₃, COOH (acide lactique).\ne) Oui : C*3 porte H, CH₃, C₂H₅, C₃H₇.\nLes molécules a, d et e existent sous forme de deux énantiomères."),
+ ("On considère les composés de formule brute C₃H₆O₂.\n1) Écrire les formules semi-développées et les noms de l’acide carboxylique et des deux esters correspondants.\n2) Quel type d’isomérie existe entre l’acide et un ester ? entre les deux esters ?",
+  "1) Acide propanoïque CH₃–CH₂–COOH ; méthanoate d’éthyle H–COO–CH₂–CH₃ ; éthanoate de méthyle CH₃–COO–CH₃.\n2) Acide / ester : isomérie de fonction. Entre les deux esters : même fonction mais enchaînement différent des atomes : isomérie de constitution (de position du groupe –COO–)."),
+ ("Préciser la relation entre les deux espèces de chaque couple (isomères de chaîne, de position, de fonction, stéréo-isomères de configuration ou simples conformations) :\na) butan-1-ol et butan-2-ol ; b) éthanol et méthoxyméthane ; c) pentane et 2-méthylbutane ; d) (Z)-pent-2-ène et (E)-pent-2-ène ; e) éthane éclipsé et éthane décalé ; f) propanal et propanone.",
+  "a) Isomères de position. b) Isomères de fonction (alcool / éther-oxyde). c) Isomères de chaîne. d) Stéréo-isomères de configuration Z/E (isolables). e) Deux conformations d’une même molécule (rotation autour de C–C, non isolables). f) Isomères de fonction (aldéhyde / cétone)."),
+],
+"Chimie – Chapitre VI : Classification des couples et prévision des réactions": [
+ ("On réalise trois expériences :\n– une lame de plomb plongée dans une solution de sulfate de cuivre se recouvre de cuivre ;\n– une lame de plomb plongée dans une solution de sulfate de zinc ne change pas ;\n– une lame de zinc plongée dans une solution de nitrate de plomb se recouvre de plomb.\n1) Écrire les équations des réactions observées.\n2) Classer les couples Cu²⁺/Cu, Pb²⁺/Pb et Zn²⁺/Zn par pouvoir oxydant croissant.",
+  "1) Pb + Cu²⁺ → Pb²⁺ + Cu ; Zn + Pb²⁺ → Zn²⁺ + Pb.\n2) Pouvoir oxydant croissant : Zn²⁺ < Pb²⁺ < Cu²⁺ (pouvoir réducteur croissant : Cu < Pb < Zn)."),
+ ("On ajoute 1,3 g de poudre de zinc à 100 mL d’une solution de sulfate de cuivre II de concentration 0,1 mol/L (Zn = 65 g/mol ; Cu = 63,5 g/mol).\n1) Écrire l’équation de la réaction. Quel est le réactif limitant ?\n2) Masse de cuivre déposé et masse de zinc restant.\n3) Concentration des ions Zn²⁺ en fin de réaction (volume inchangé).",
+  "1) Zn + Cu²⁺ → Zn²⁺ + Cu. n(Zn) = 1,3/65 = 0,02 mol ; n(Cu²⁺) = 0,1 × 0,1 = 0,01 mol : Cu²⁺ est limitant.\n2) n(Cu) = 0,01 mol ⇒ m = 0,635 g ; il reste 0,01 mol de zinc, soit 0,65 g.\n3) [Zn²⁺] = 0,01/0,1 = 0,1 mol/L (la solution s’est décolorée)."),
+ ("On prépare 250 mL d’une solution S de sulfate de fer II FeSO₄. On dose 10 mL de S, acidifiés, par une solution de permanganate de potassium à 0,02 mol/L : l’équivalence est obtenue pour 8,0 mL.\n1) Écrire l’équation du dosage. Comment repère-t-on l’équivalence ?\n2) Calculer la concentration de S.\n3) Quelle masse de FeSO₄ (M = 152 g/mol) a-t-on dissoute pour préparer S ?",
+  "1) MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O. L’équivalence est atteinte quand la teinte rose (violette) du permanganate persiste.\n2) n(Fe²⁺) = 5 n(MnO₄⁻) ⇒ C = 5 × 0,02 × 8,0/10 = 0,08 mol/L.\n3) n = 0,08 × 0,250 = 0,02 mol ⇒ m = 0,02 × 152 = 3,04 g."),
+ ("On considère la réaction : Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O.\n1) Calculer le nombre d’oxydation du chrome dans Cr₂O₇²⁻ et dans Cr³⁺, et celui du fer dans Fe²⁺ et Fe³⁺.\n2) Quel est l’oxydant ? le réducteur ? Quel élément est oxydé, lequel est réduit ?\n3) Vérifier que la diminution totale des n.o. est égale à leur augmentation totale.",
+  "1) Dans Cr₂O₇²⁻ : 2x + 7(−2) = −2 ⇒ x = +VI ; dans Cr³⁺ : +III. Fer : +II dans Fe²⁺, +III dans Fe³⁺.\n2) Oxydant : Cr₂O₇²⁻ (le chrome est réduit) ; réducteur : Fe²⁺ (le fer est oxydé).\n3) Diminution : 2 atomes de Cr × 3 = 6 ; augmentation : 6 atomes de Fe × 1 = 6 : égalité vérifiée."),
+],
+"Chimie – Chapitre VII : Électrolyse": [
+ ("On électrolyse une solution de chlorure de cuivre II CuCl₂ entre deux électrodes en graphite, sous une intensité de 2 A pendant 30 min (F = 96 500 C/mol ; Cu = 63,5 g/mol ; V_m = 24 L/mol).\n1) Écrire les réactions à la cathode et à l’anode, puis le bilan.\n2) Quantité d’électricité et quantité d’électrons transférés.\n3) Masse de cuivre déposée et volume de dichlore dégagé.",
+  "1) Cathode (−) : Cu²⁺ + 2e⁻ → Cu ; anode (+) : 2Cl⁻ → Cl₂ + 2e⁻. Bilan : Cu²⁺ + 2Cl⁻ → Cu + Cl₂.\n2) Q = I t = 2 × 1800 = 3600 C ; n(e⁻) = 3600/96 500 ≈ 3,73 × 10⁻² mol.\n3) n(Cu) = n(Cl₂) = n(e⁻)/2 ≈ 1,87 × 10⁻² mol ⇒ m(Cu) ≈ 1,18 g ; V(Cl₂) ≈ 0,45 L."),
+ ("On réalise une pile avec une lame de zinc dans une solution de Zn²⁺ et une lame de plomb dans une solution de Pb²⁺ (1 mol/L), reliées par un pont salin. E°(Zn²⁺/Zn) = −0,76 V ; E°(Pb²⁺/Pb) = −0,13 V.\n1) Polarités de la pile et f.é.m.\n2) Réactions aux électrodes et bilan.\n3) Après un certain temps de fonctionnement la lame de zinc a perdu 0,65 g. Quelle quantité d’électricité la pile a-t-elle débitée (Zn = 65 g/mol ; F = 96 500 C/mol) ?",
+  "1) Pôle + : plomb (E° le plus haut) ; pôle − : zinc. E = −0,13 − (−0,76) = 0,63 V.\n2) Pôle − : Zn → Zn²⁺ + 2e⁻ ; pôle + : Pb²⁺ + 2e⁻ → Pb ; bilan : Zn + Pb²⁺ → Zn²⁺ + Pb.\n3) n(Zn) = 0,01 mol ⇒ n(e⁻) = 0,02 mol ⇒ Q = 0,02 × 96 500 = 1930 C."),
+ ("Pour protéger une tôle d’acier, on la recouvre de zinc par électrolyse d’une solution de sulfate de zinc, sous 5 A pendant 20 min (Zn = 65 g/mol ; F = 96 500 C/mol).\n1) La tôle doit-elle être reliée au pôle + ou au pôle − du générateur ? Écrire la réaction à cette électrode.\n2) Calculer la masse de zinc déposée.",
+  "1) Au pôle − : la tôle est la cathode, siège de la réduction Zn²⁺ + 2e⁻ → Zn.\n2) Q = 5 × 1200 = 6000 C ; n(e⁻) = 6000/96 500 ≈ 6,22 × 10⁻² mol ; n(Zn) ≈ 3,11 × 10⁻² mol ⇒ m ≈ 2,02 g."),
+ ("On dispose de deux plaques de fer : l’une est fixée à un bloc de magnésium, l’autre à un morceau de cuivre ; on les laisse dans l’eau de mer. E°(Mg²⁺/Mg) = −2,37 V ; E°(Fe²⁺/Fe) = −0,44 V ; E°(Cu²⁺/Cu) = 0,34 V.\n1) Dans chaque cas, quel métal est oxydé ? Écrire la demi-équation correspondante.\n2) Laquelle des deux plaques de fer est protégée de la corrosion ? Comment appelle-t-on ce mode de protection ?",
+  "1) Fer + magnésium : le magnésium, réducteur le plus fort (E° le plus bas), est oxydé : Mg → Mg²⁺ + 2e⁻. Fer + cuivre : c’est le fer qui est oxydé : Fe → Fe²⁺ + 2e⁻ (le contact du cuivre accélère même sa corrosion).\n2) La plaque reliée au magnésium est protégée : protection par anode sacrificielle (le magnésium s’use et doit être remplacé)."),
+],
+}
+
+
+def _apply_extra(series, extra):
+    for t, items in extra.items():
+        lst = series[t]
+        i = next((j for j, e in enumerate(lst) if e["k"] == "int"), len(lst))
+        series[t] = lst[:i] + [dict(k="extra", src="", q=q, a=a) for q, a in items] + lst[i:]
+
+
+_apply_extra(SERIES, EXTRA)

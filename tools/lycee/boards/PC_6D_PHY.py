@@ -75,7 +75,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                               'Accélération au point Mᵢ : aᵢ = (Vᵢ₊₁ − Vᵢ₋₁)/(2τ).',
                                                                               'Exemple : M₃M₅ = 1,9 cm et 2τ = 0,04 s ⇒ V₄ = 47,5 cm·s⁻¹.'],
                                                                     'fig': {'page': 22,
-                                                                            'rect': [0.67, 0.18, 0.89, 0.49],
+                                                                            'rect': [0.70, 0.18, 0.92, 0.48],
                                                                             'caption': 'Enregistrement des positions successives d’un mobile'}},
                                                                    {'h': 'II. Mouvement rectiligne uniforme (M.R.U)',
                                                                     'lines': ['Trajectoire droite et vitesse constante : a = 0, V = constante.',
@@ -119,7 +119,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                               'Pour une force constante F⃗ et un déplacement rectiligne AB : W_AB(F⃗) = F⃗·AB⃗ = F·AB·cos α (α : angle entre F⃗ et '
                                                               'AB⃗).',
                                                               'Unité : le joule (J).'],
-                                                    'fig': {'page': 39, 'rect': [0.101, 0.361, 0.681, 0.441], 'caption': 'Force F⃗ faisant l’angle α avec le déplacement AB'}},
+                                                    'fig': {'page': 39, 'rect': [0.10, 0.368, 0.70, 0.44], 'caption': 'Force F⃗ faisant l’angle α avec le déplacement AB'}},
                                                    {'h': 'Cas particuliers',
                                                     'lines': ['α = 0 : W = F·AB (force dans le sens du déplacement).',
                                                               'α < π/2 : W > 0 : travail moteur (la force favorise le mouvement).',
@@ -132,7 +132,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                               'circulaire : W = −f R α.',
                                                               'Tension d’un ressort de raideur k : W(T⃗)₁→₂ = ½ k x₁² − ½ k x₂².'],
                                                     'fig': {'page': 40,
-                                                            'rect': [0.186, 0.701, 0.775, 0.86],
+                                                            'rect': [0.18, 0.715, 0.78, 0.86],
                                                             'caption': 'Travail du poids : résistant en montée, moteur en descente'}},
                                                    {'h': 'III. Puissance d’une force',
                                                     'lines': ['Puissance moyenne : P_m = W/Δt (watt, W ; 1 kW = 10³ W ; 1 MW = 10⁶ W).',
@@ -177,7 +177,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                                'Méthode : système → bilan des forces → travail de chaque force → application du '
                                                                                                'théorème.'],
                                                                                      'fig': {'page': 57,
-                                                                                             'rect': [0.563, 0.571, 0.915, 0.725],
+                                                                                             'rect': [0.595, 0.585, 0.93, 0.74],
                                                                                              'caption': 'Solide lancé sur un plan incliné : forces P⃗, R⃗ₙ et f⃗'}},
                                                                                     {'h': 'À retenir',
                                                                                      'lines': ['Ec = ½ m V².',
@@ -198,7 +198,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                                'un frottement f = 10⁻² N. Quelle distance AB parcourt-il avant de s’arrêter (g = '
                                                                                                '10) ?',
                                                                                                'Solution : 0 − ½ m V_A² = −(m g sin α + f)·AB ⇒ AB = 0,05 × 36 / (2 × (0,05 × 10 × '
-                                                                                               '0,866 + 0,01)) ≈ 0,9/0,886 ≈ 2,0 m.']}],
+                                                                                               '0,866 + 0,01)) = 1,8/0,886 ≈ 2,0 m.']}],
  'Physique – Chapitre III : Énergie potentielle et énergie mécanique': [{'h': 'Situation de départ',
                                                                          'lines': ['L’eau retenue derrière un barrage peut faire tourner des turbines. Quelle énergie '
                                                                                    'possède-t-elle avant de tomber ?']},
@@ -209,7 +209,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                    'ΔEpp(A→B) = m g (z_B − z_A) = −W_AB(P⃗) : la variation ne dépend que de la différence '
                                                                                    'd’altitude.'],
                                                                          'fig': {'page': 56,
-                                                                                 'rect': [0.536, 0.118, 0.831, 0.352],
+                                                                                 'rect': [0.55, 0.14, 0.86, 0.35],
                                                                                  'caption': 'Énergie potentielle positive, nulle ou négative selon la référence'}},
                                                                         {'h': 'II. Énergie potentielle élastique',
                                                                          'lines': ['Énergie emmagasinée par un ressort déformé : Epe = ½ k x² (k en N·m⁻¹, x allongement ou '
@@ -314,7 +314,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                          'La ligne de champ est tangente en chaque point à B⃗ ; elle sort par le pôle nord et entre par le pôle sud.',
                                                          'Entre les branches d’un aimant en U, les lignes sont parallèles : le champ est uniforme. Le champ est plus intense près '
                                                          'des pôles.'],
-                                               'fig': {'page': 84, 'rect': [0.601, 0.738, 0.874, 0.858], 'caption': 'Spectre magnétique d’un aimant droit'}},
+                                               'fig': {'page': 84, 'rect': [0.615, 0.74, 0.874, 0.858], 'caption': 'Spectre magnétique d’un aimant droit'}},
                                               {'h': 'IV. Champ terrestre et superposition',
                                                'lines': ['La Terre possède un champ magnétique (déplacements de son noyau de fer et de nickel).',
                                                          'B⃗ = B⃗ₕ + B⃗ᵥ ; la boussole s’oriente suivant la composante horizontale B⃗ₕ.',
@@ -327,7 +327,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                          'B = μ₀ n I avec μ₀ = 4π·10⁻⁷ S.I. (B ∝ I et ∝ n, indépendant du rayon).',
                                                          'Sens : règle de l’observateur d’Ampère ou de la main droite. Face nord : on y voit le courant tourner dans le sens '
                                                          'trigonométrique.'],
-                                               'fig': {'page': 87, 'rect': [0.59, 0.09, 0.87, 0.16], 'caption': 'Champ uniforme à l’intérieur d’un solénoïde'}},
+                                               'fig': {'page': 87, 'rect': [0.59, 0.10, 0.83, 0.155], 'caption': 'Champ uniforme à l’intérieur d’un solénoïde'}},
                                               {'h': 'À retenir',
                                                'lines': ['B⃗ : direction et sens donnés par une aiguille aimantée (S → N) ; unité : le tesla.',
                                                          'Lignes de champ : sortent par N, entrent par S ; champ uniforme dans un aimant en U et dans un solénoïde.',
@@ -366,7 +366,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                               'Principe de superposition : la force totale sur une charge est la somme vectorielle '
                                                                                               'des forces exercées par chaque autre charge.'],
                                                                                     'fig': {'page': 98,
-                                                                                            'rect': [0.063, 0.708, 0.643, 0.848],
+                                                                                            'rect': [0.07, 0.69, 0.66, 0.85],
                                                                                             'caption': 'Forces de répulsion et d’attraction entre deux charges'}},
                                                                                    {'h': 'IV. Champ électrostatique',
                                                                                     'lines': ['En un point où une charge q₀ subit la force F⃗ₑ : E⃗ = F⃗ₑ/q₀ ; E en V·m⁻¹ (ou '
@@ -377,7 +377,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                               'valeur partout.',
                                                                                               'Une charge q dans un champ E⃗ subit F⃗ = q E⃗.'],
                                                                                     'fig': {'page': 100,
-                                                                                            'rect': [0.705, 0.15, 0.855, 0.371],
+                                                                                            'rect': [0.735, 0.155, 0.88, 0.355],
                                                                                             'caption': 'Champ électrique uniforme entre deux plaques'}},
                                                                                    {'h': 'À retenir',
                                                                                     'lines': ['q = n e ; F = K |q_A||q_B|/d² ; K = 9·10⁹ S.I.',
@@ -391,9 +391,9 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                     'lines': ['Une boule de pendule de 2,5 g, chargée de 0,5 μC, est dans un champ horizontal '
                                                                                               'uniforme ; le fil s’incline de 30°. Calculer E (g = 9,8).',
                                                                                               'Solution : tan 30° = qE/(mg) ⇒ E = m g tan 30°/q = 2,5·10⁻³ × 9,8 × 0,577 / 5·10⁻⁷ '
-                                                                                              '≈ 2,9·10⁴ V·m⁻¹.'],
+                                                                                              '≈ 2,8·10⁴ V·m⁻¹.'],
                                                                                     'fig': {'page': 100,
-                                                                                            'rect': [0.635, 0.562, 0.901, 0.689],
+                                                                                            'rect': [0.665, 0.562, 0.901, 0.689],
                                                                                             'caption': 'Pendule électrique en équilibre dans un champ uniforme'}},
                                                                                    {'h': 'Application 3',
                                                                                     'lines': ['Un électron est placé dans un champ E = 2·10⁴ V·m⁻¹. Calculer la force qu’il subit '
@@ -422,7 +422,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                               'Donc Ec + Ep = constante : l’énergie totale se conserve.',
                                                                               'Une particule de charge q accélérée sous la tension U gagne l’énergie cinétique |q|·U.'],
                                                                     'fig': {'page': 105,
-                                                                            'rect': [0.611, 0.179, 0.911, 0.359],
+                                                                            'rect': [0.635, 0.19, 0.94, 0.36],
                                                                             'caption': 'Électrons déviés entre deux plaques chargées'}},
                                                                    {'h': 'À retenir',
                                                                     'lines': ['W_AB = q (V_A − V_B) = q U_AB ; E = U/d.',
@@ -457,7 +457,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                            'Effets utiles : chauffage, lampe à incandescence, fusible ; nuisibles : échauffement '
                                                                                            'des circuits, pertes en ligne.'],
                                                                                  'fig': {'page': 116,
-                                                                                         'rect': [0.495, 0.562, 0.896, 0.733],
+                                                                                         'rect': [0.49, 0.56, 0.95, 0.735],
                                                                                          'caption': 'Vérification de la loi de Joule avec un calorimètre'}},
                                                                                 {'h': 'III. Le générateur',
                                                                                  'lines': ['Caractéristique U = f(I) : droite décroissante ne passant pas par l’origine.',
@@ -469,7 +469,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                            'En série : E = ΣEᵢ et r = Σrᵢ ; n générateurs identiques en parallèle : E inchangée et '
                                                                                            'r/n.'],
                                                                                  'fig': {'page': 118,
-                                                                                         'rect': [0.26, 0.75, 0.64, 0.92],
+                                                                                         'rect': [0.28, 0.76, 0.66, 0.92],
                                                                                          'caption': 'Caractéristique U = f(I) d’un générateur'}},
                                                                                 {'h': 'IV. Le récepteur actif (moteur, électrolyseur)',
                                                                                  'lines': ['Il transforme l’énergie électrique en une autre forme (mécanique, chimique…) et une '
@@ -514,7 +514,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                            'Position 2 : le condensateur se décharge dans L₂ ; il se comporte comme un générateur pendant un court instant.',
                                                            'Intensité : i = dq_A/dt ; à courant constant : Q = I·t.'],
                                                  'fig': {'page': 135,
-                                                         'rect': [0.664, 0.364, 0.915, 0.484],
+                                                         'rect': [0.66, 0.355, 0.94, 0.48],
                                                          'caption': 'Montage de charge (position 1) et de décharge (position 2)'}},
                                                 {'h': 'III. Capacité',
                                                  'lines': ['Q = C·U_AB ⇒ C = Q/U (farad, F) ; 1 μF = 10⁻⁶ F ; 1 nF = 10⁻⁹ F ; 1 pF = 10⁻¹² F.',
@@ -526,7 +526,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                 {'h': 'V. Associations',
                                                  'lines': ['En série (même charge Q) : 1/C_éq = 1/C₁ + 1/C₂ + … ; pour deux : C_éq = C₁C₂/(C₁ + C₂).',
                                                            'En parallèle (même tension) : C_éq = C₁ + C₂ + …'],
-                                                 'fig': {'page': 138, 'rect': [0.534, 0.128, 0.855, 0.279], 'caption': 'Deux condensateurs associés en série'}},
+                                                 'fig': {'page': 138, 'rect': [0.58, 0.145, 0.9, 0.30], 'caption': 'Deux condensateurs associés en série'}},
                                                 {'h': 'À retenir', 'lines': ['Q = C U ; C = ε S/e ; W = ½ C U².', 'Série : 1/C_éq = Σ 1/Cᵢ ; parallèle : C_éq = Σ Cᵢ.']},
                                                 {'h': 'Application 1',
                                                  'lines': ['Un condensateur est chargé à courant constant I = 0,5 mA : après 20 s, U = 4,4 V. Calculer Q et C.',
@@ -561,7 +561,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                             'Période : T = 2π/ω (s) ; fréquence : N = 1/T = ω/2π (Hz).',
                                                                                             'Valeurs efficaces (lues sur voltmètre et ampèremètre en mode AC) : U_eff = U_m/√2 ; '
                                                                                             'I_eff = I_m/√2.',
-                                                                                            'Expérience : sortie 12 V : U_m = 17,5 V et le voltmètre indique 12,5 V ⇒ U_m/U ≈ 1,42 '
+                                                                                            'Expérience : sortie 12 V : U_m = 17,5 V et le voltmètre indique 12,5 V ⇒ U_m/U = 17,5/12,5 = 1,4 '
                                                                                             '≈ √2.']},
                                                                                  {'h': 'IV. Le transformateur',
                                                                                   'lines': ['Il modifie la valeur d’une tension alternative sans changer sa fréquence ni sa forme.',
@@ -575,7 +575,7 @@ BOARDS = {'Physique – Chapitre I : Cinématique — référentiel, position, v
                                                                                             'Transformateur parfait : U₁ I₁ = U₂ I₂ ⇒ I₂/I₁ = N₁/N₂ ; puissance apparente P₂ = U₂ '
                                                                                             'I₂ (VA).'],
                                                                                   'fig': {'page': 155,
-                                                                                          'rect': [0.196, 0.35, 0.812, 0.485],
+                                                                                          'rect': [0.13, 0.355, 0.91, 0.48],
                                                                                           'caption': 'Tensions au primaire (Y1) et au secondaire (Y2) d’un transformateur'}},
                                                                                  {'h': 'À retenir',
                                                                                   'lines': ['U = S_v × divisions ; T = S_h × divisions ; N = 1/T.',

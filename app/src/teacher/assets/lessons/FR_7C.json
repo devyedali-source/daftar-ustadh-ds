@@ -53,10 +53,10 @@
      "fig": {
       "page": 10,
       "rect": [
-       0.06,
-       0.51,
-       0.94,
-       0.95
+       0.053,
+       0.505,
+       0.946,
+       0.955
       ],
       "caption": "Définitions 1 et 2"
      }
@@ -67,10 +67,10 @@
      "fig": {
       "page": 11,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
-       0.76
+       0.946,
+       0.765
       ],
       "caption": "Définitions 3 et 4"
      }
@@ -190,15 +190,29 @@
      ]
     },
     {
-     "h": "Le texte",
+     "h": "Le texte (1/2)",
      "lines": [],
      "fig": {
       "page": 12,
       "rect": [
-       0.06,
-       0.465,
-       0.94,
-       0.95
+       0.053,
+       0.46,
+       0.946,
+       0.955
+      ],
+      "caption": ""
+     }
+    },
+    {
+     "h": "Le texte (2/2)",
+     "lines": [],
+     "fig": {
+      "page": 13,
+      "rect": [
+       0.053,
+       0.03,
+       0.946,
+       0.096
       ],
       "caption": ""
      }
@@ -328,15 +342,29 @@
      ]
     },
     {
-     "h": "Le texte",
+     "h": "Le texte (1/2)",
      "lines": [],
      "fig": {
       "page": 13,
       "rect": [
-       0.06,
-       0.18,
-       0.94,
-       0.95
+       0.053,
+       0.374,
+       0.946,
+       0.955
+      ],
+      "caption": ""
+     }
+    },
+    {
+     "h": "Le texte (2/2)",
+     "lines": [],
+     "fig": {
+      "page": 14,
+      "rect": [
+       0.053,
+       0.03,
+       0.946,
+       0.068
       ],
       "caption": ""
      }
@@ -456,10 +484,10 @@
      "fig": {
       "page": 14,
       "rect": [
-       0.06,
-       0.323,
-       0.94,
-       0.95
+       0.053,
+       0.664,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -470,10 +498,10 @@
      "fig": {
       "page": 15,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
-       0.95
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -601,10 +629,10 @@
      "fig": {
       "page": 17,
       "rect": [
-       0.06,
-       0.094,
-       0.94,
-       0.95
+       0.053,
+       0.09,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -615,9 +643,9 @@
      "fig": {
       "page": 18,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.35
       ],
       "caption": ""
@@ -747,10 +775,10 @@
      "fig": {
       "page": 19,
       "rect": [
-       0.06,
-       0.037,
-       0.94,
-       0.95
+       0.053,
+       0.033,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -761,13 +789,43 @@
      "fig": {
       "page": 20,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.123
       ],
       "caption": ""
      }
+    },
+    {
+     "h": "Compréhension",
+     "lines": [],
+     "table": [
+      [
+       "Question",
+       "Réponse"
+      ],
+      [
+       "1. A- les TIC sont utilisées dans plusieurs domaines de notre société ; B- les TIC sont de moins en moins présentes dans le monde ; C- les TIC n’apportent pas grand-chose à notre société.",
+       "A : les TIC sont utilisées dans plusieurs domaines (affaires, divertissement, communication…)."
+      ],
+      [
+       "2. A- tout le monde fait partie de la « société mondiale de l’information » ; B- la « société mondiale de l’information » est limitée à quelques pays ; C- les pays possédant des ressources limitées peuvent aussi utiliser facilement les TIC.",
+       "B : la « société mondiale de l’information » est limitée (l’accès ne donne pas la capacité d’en faire partie)."
+      ],
+      [
+       "3. A- les pays qui ont des ressources limitées ne peuvent pas étendre l’utilisation des TIC à toutes leurs villes et à tous leurs villages ; B- les TIC sont accessibles partout dans les pays les moins riches ; C- il faut aider les pays pauvres à accéder aux TIC.",
+       "A : les pays aux ressources limitées ne peuvent pas étendre les TIC à toutes leurs villes et à tous leurs villages."
+      ],
+      [
+       "4. A- de nombreuses familles et entreprises ne peuvent pas acheter certains produits des TIC ; B- de nombreuses familles et entreprises peuvent acheter certains produits des TIC ; C- les TIC ne coûtent pas très cher.",
+       "A : de nombreuses familles et entreprises n’ont pas les moyens d’acheter ces produits."
+      ],
+      [
+       "5. A- les TIC sont conçues pour tous les habitants de la planète ; B- les TIC sont conçues pour un nombre très limité de riches dans le monde ; C- il faut empêcher les riches de monopoliser l’usage des TIC.",
+       "B : les TIC sont conçues « par et pour les 30 % les plus riches de la planète »."
+      ]
+     ]
     },
     {
      "h": "Compréhension",
@@ -818,7 +876,7 @@
     {
      "h": "Application 1",
      "lines": [
-      "1.",
+      "Choisissez la bonne réponse et justifiez-la : A- les TIC sont utilisées dans plusieurs domaines de notre société ; B- les TIC sont de moins en moins présentes dans le monde ; C- les TIC n’apportent pas grand-chose à notre société.",
       "Solution : A : les TIC sont utilisées dans plusieurs domaines (affaires, divertissement, communication…)."
      ]
     },
@@ -888,10 +946,10 @@
      "fig": {
       "page": 22,
       "rect": [
-       0.06,
-       0.41,
-       0.94,
-       0.95
+       0.053,
+       0.405,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -902,12 +960,26 @@
      "fig": {
       "page": 23,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.72
       ],
       "caption": ""
+     }
+    },
+    {
+     "h": "Illustrations du texte",
+     "lines": [],
+     "fig": {
+      "page": 24,
+      "rect": [
+       0.065,
+       0.574,
+       0.946,
+       0.765
+      ],
+      "caption": "Cellules souches adultes, ADN, chirurgie"
      }
     },
     {
@@ -1038,10 +1110,10 @@
      "fig": {
       "page": 24,
       "rect": [
-       0.06,
-       0.773,
-       0.94,
-       0.95
+       0.053,
+       0.768,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1052,10 +1124,10 @@
      "fig": {
       "page": 25,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
-       0.95
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1066,12 +1138,26 @@
      "fig": {
       "page": 26,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.377
       ],
       "caption": ""
+     }
+    },
+    {
+     "h": "Schéma : l’énergie solaire photovoltaïque",
+     "lines": [],
+     "fig": {
+      "page": 27,
+      "rect": [
+       0.095,
+       0.092,
+       0.865,
+       0.475
+      ],
+      "caption": "Production d’électricité par des panneaux solaires photovoltaïques"
      }
     },
     {
@@ -1207,10 +1293,10 @@
      "fig": {
       "page": 27,
       "rect": [
-       0.06,
-       0.483,
-       0.94,
-       0.95
+       0.053,
+       0.478,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1221,10 +1307,10 @@
      "fig": {
       "page": 28,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
-       0.294
+       0.946,
+       0.406
       ],
       "caption": ""
      }
@@ -1357,10 +1443,10 @@
      "fig": {
       "page": 29,
       "rect": [
-       0.06,
-       0.151,
-       0.94,
-       0.95
+       0.053,
+       0.147,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1371,9 +1457,9 @@
      "fig": {
       "page": 30,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.265
       ],
       "caption": ""
@@ -1510,10 +1596,10 @@
      "fig": {
       "page": 32,
       "rect": [
-       0.06,
-       0.556,
-       0.94,
-       0.95
+       0.053,
+       0.636,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1524,10 +1610,10 @@
      "fig": {
       "page": 33,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
-       0.95
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1538,9 +1624,9 @@
      "fig": {
       "page": 34,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.15
       ],
       "caption": ""
@@ -1671,10 +1757,10 @@
      "fig": {
       "page": 34,
       "rect": [
-       0.06,
-       0.551,
-       0.94,
-       0.95
+       0.053,
+       0.802,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1685,9 +1771,9 @@
      "fig": {
       "page": 35,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.81
       ],
       "caption": ""
@@ -1813,10 +1899,10 @@
      "fig": {
       "page": 36,
       "rect": [
-       0.06,
-       0.297,
-       0.94,
-       0.95
+       0.053,
+       0.293,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1827,9 +1913,9 @@
      "fig": {
       "page": 37,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.52
       ],
       "caption": ""
@@ -1965,10 +2051,10 @@
      "fig": {
       "page": 38,
       "rect": [
-       0.06,
-       0.322,
-       0.94,
-       0.95
+       0.053,
+       0.318,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -1979,9 +2065,9 @@
      "fig": {
       "page": 39,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.607
       ],
       "caption": ""
@@ -2117,10 +2203,10 @@
      "fig": {
       "page": 40,
       "rect": [
-       0.06,
-       0.294,
-       0.94,
-       0.95
+       0.053,
+       0.289,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -2131,9 +2217,9 @@
      "fig": {
       "page": 41,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.465
       ],
       "caption": ""
@@ -2266,10 +2352,10 @@
      "fig": {
       "page": 43,
       "rect": [
-       0.06,
-       0.375,
-       0.94,
-       0.95
+       0.053,
+       0.37,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -2280,10 +2366,10 @@
      "fig": {
       "page": 44,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
-       0.408
+       0.946,
+       0.578
       ],
       "caption": ""
      }
@@ -2414,10 +2500,10 @@
      "fig": {
       "page": 45,
       "rect": [
-       0.06,
-       0.265,
-       0.94,
-       0.95
+       0.053,
+       0.261,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -2428,9 +2514,9 @@
      "fig": {
       "page": 46,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.465
       ],
       "caption": ""
@@ -2572,10 +2658,10 @@
      "fig": {
       "page": 47,
       "rect": [
-       0.06,
-       0.416,
-       0.94,
-       0.95
+       0.053,
+       0.411,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -2586,9 +2672,9 @@
      "fig": {
       "page": 48,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.61
       ],
       "caption": ""
@@ -2715,10 +2801,10 @@
      "fig": {
       "page": 49,
       "rect": [
-       0.06,
-       0.294,
-       0.94,
-       0.95
+       0.053,
+       0.289,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -2729,9 +2815,9 @@
      "fig": {
       "page": 50,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.351
       ],
       "caption": ""
@@ -2862,10 +2948,10 @@
      "fig": {
       "page": 51,
       "rect": [
-       0.06,
-       0.354,
-       0.94,
-       0.95
+       0.053,
+       0.462,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -2876,9 +2962,9 @@
      "fig": {
       "page": 52,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.522
       ],
       "caption": ""
@@ -3011,10 +3097,10 @@
      "fig": {
       "page": 53,
       "rect": [
-       0.06,
-       0.151,
-       0.94,
-       0.95
+       0.053,
+       0.147,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -3025,10 +3111,10 @@
      "fig": {
       "page": 54,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
-       0.351
+       0.946,
+       0.434
       ],
       "caption": ""
      }
@@ -3152,29 +3238,43 @@
      ]
     },
     {
-     "h": "Le texte (1/2)",
+     "h": "Le texte (1/3)",
      "lines": [],
      "fig": {
       "page": 54,
       "rect": [
-       0.06,
-       0.436,
-       0.94,
-       0.95
+       0.053,
+       0.802,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
     },
     {
-     "h": "Le texte (2/2)",
+     "h": "Le texte (2/3)",
      "lines": [],
      "fig": {
       "page": 55,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
-       0.4
+       0.946,
+       0.955
+      ],
+      "caption": ""
+     }
+    },
+    {
+     "h": "Le texte (3/3)",
+     "lines": [],
+     "fig": {
+      "page": 56,
+      "rect": [
+       0.053,
+       0.03,
+       0.946,
+       0.066
       ],
       "caption": ""
      }
@@ -3292,10 +3392,10 @@
      "fig": {
       "page": 56,
       "rect": [
-       0.06,
-       0.18,
-       0.94,
-       0.95
+       0.053,
+       0.488,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -3306,9 +3406,9 @@
      "fig": {
       "page": 57,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.465
       ],
       "caption": ""
@@ -3435,10 +3535,10 @@
      "fig": {
       "page": 58,
       "rect": [
-       0.06,
-       0.037,
-       0.94,
-       0.95
+       0.053,
+       0.033,
+       0.946,
+       0.955
       ],
       "caption": ""
      }
@@ -3449,9 +3549,9 @@
      "fig": {
       "page": 59,
       "rect": [
-       0.06,
+       0.053,
        0.03,
-       0.94,
+       0.946,
        0.579
       ],
       "caption": ""

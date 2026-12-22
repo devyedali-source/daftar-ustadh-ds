@@ -56,7 +56,17 @@
       "Milieu isotonique (même concentration) : pas d’échange net d’eau.",
       "Milieu hypertonique (plus concentré) : l’eau sort, la vacuole se rétracte, le cytoplasme se décolle de la paroi : cellule plasmolysée.",
       "La plasmolyse est réversible : replacée dans l’eau, la cellule se déplasmolyse."
-     ]
+     ],
+     "fig": {
+      "page": 11,
+      "rect": [
+       0.45,
+       0.06,
+       0.91,
+       0.27
+      ],
+      "caption": "Longueur des cylindres de pomme de terre selon la concentration de saccharose"
+     }
     },
     {
      "h": "I. Cellule végétale à l’œil nu (pomme de terre)",
@@ -85,19 +95,53 @@
      ]
     },
     {
+     "h": "Document : Cellules d’épiderme d’oignon : turgescente (1), isotonie (2), plasmolysée (3)",
+     "lines": [],
+     "fig": {
+      "page": 11,
+      "rect": [
+       0.29,
+       0.55,
+       0.8,
+       0.74
+      ],
+      "caption": "Cellules d’épiderme d’oignon : turgescente (1), isotonie (2), plasmolysée (3)"
+     }
+    },
+    {
      "h": "II. Cellule animale (globules rouges)",
      "lines": [
       "Eau distillée (hypotonique) : l’eau entre, les globules rouges gonflent et éclatent : hémolyse.",
-      "NaCl à 9 g/L (isotonique) : forme normale.",
+      "NaCl à 8 g/L (isotonique) : forme normale.",
       "NaCl à 100 g/L (hypertonique) : l’eau sort, les globules rouges se ratatinent (crénelés)."
-     ]
+     ],
+     "fig": {
+      "page": 13,
+      "rect": [
+       0.11,
+       0.3,
+       0.89,
+       0.53
+      ],
+      "caption": "Globules rouges en milieu hypotonique, isotonique et hypertonique"
+     }
     },
     {
      "h": "III. L’osmose",
      "lines": [
       "L’eau traverse la membrane du milieu le moins concentré vers le milieu le plus concentré : c’est l’osmose.",
       "Le sens des échanges d’eau dépend de la différence de concentration entre la cellule et le milieu."
-     ]
+     ],
+     "fig": {
+      "page": 9,
+      "rect": [
+       0.28,
+       0.61,
+       0.72,
+       0.79
+      ],
+      "caption": "Osmomètre de Dutrochet : début et fin de l’expérience"
+     }
     },
     {
      "h": "À retenir",
@@ -180,7 +224,17 @@
      "lines": [
       "Dans l’acétate d’ammonium à 4 %, les cellules de chou rouge se plasmolysent puis redeviennent turgescentes et la vacuole vire au bleu : la substance a pénétré dans la cellule.",
       "Diffusion : une substance dissoute se déplace du milieu le plus concentré vers le moins concentré."
-     ]
+     ],
+     "fig": {
+      "page": 15,
+      "rect": [
+       0.23,
+       0.35,
+       0.78,
+       0.52
+      ],
+      "caption": "Diffusion du sulfate de cuivre à travers une feuille de cellophane"
+     }
     },
     {
      "h": "II. Pression osmotique",
@@ -198,7 +252,17 @@
       "Diffusion facilitée : dans le sens du gradient, grâce à des protéines transporteuses, sans énergie (glucose).",
       "Transport actif : contre le gradient, avec consommation d’énergie (ATP) : pompe Na⁺/K⁺.",
       "La membrane est sélective : sa perméabilité varie selon les substances (modèle de la mosaïque fluide : bicouche de phospholipides + protéines)."
-     ]
+     ],
+     "fig": {
+      "page": 16,
+      "rect": [
+       0.45,
+       0.68,
+       0.89,
+       0.89
+      ],
+      "caption": "Flux du glucose et du mannitol en fonction de la concentration extracellulaire"
+     }
     },
     {
      "h": "III. Modes de transport",
@@ -227,11 +291,35 @@
      ]
     },
     {
+     "h": "Document : Modes de transport à travers la membrane : diffusion simple, transport passif et actif",
+     "lines": [],
+     "fig": {
+      "page": 18,
+      "rect": [
+       0.15,
+       0.12,
+       0.86,
+       0.33
+      ],
+      "caption": "Modes de transport à travers la membrane : diffusion simple, transport passif et actif"
+     }
+    },
+    {
      "h": "IV. Endocytose et exocytose",
      "lines": [
       "Endocytose : entrée de grosses particules par déformation de la membrane (phagocytose : particules solides ; pinocytose : gouttelettes).",
       "Exocytose : rejet de substances hors de la cellule par fusion de vésicules avec la membrane."
-     ]
+     ],
+     "fig": {
+      "page": 20,
+      "rect": [
+       0.1,
+       0.6,
+       0.9,
+       0.83
+      ],
+      "caption": "Endocytose (phagocytose, pinocytose) et exocytose"
+     }
     },
     {
      "h": "À retenir",
@@ -314,7 +402,31 @@
       "Substances organiques : glucides, lipides, protides ; vitamines.",
       "Substances minérales : eau, sels minéraux (Ca, Fe, P, Na, I…).",
       "Mise en évidence : eau iodée → amidon (bleu) ; liqueur de Fehling à chaud → sucres réducteurs (rouge brique) ; papier → tache translucide des lipides ; réaction du biuret ou xanthoprotéique → protides."
-     ]
+     ],
+     "fig": {
+      "page": 29,
+      "rect": [
+       0.18,
+       0.52,
+       0.82,
+       0.67
+      ],
+      "caption": "Mise en évidence des protides : réaction xanthoprotéique et réaction du biuret"
+     }
+    },
+    {
+     "h": "Document : Test à la liqueur de Fehling sur le petit lait",
+     "lines": [],
+     "fig": {
+      "page": 30,
+      "rect": [
+       0.52,
+       0.62,
+       0.9,
+       0.79
+      ],
+      "caption": "Test à la liqueur de Fehling sur le petit lait"
+     }
     },
     {
      "h": "II. Rôles des aliments",
@@ -352,14 +464,34 @@
       "Les besoins énergétiques varient selon l’âge, le sexe, l’activité et le climat.",
       "Ration équilibrée : environ 55 % glucides, 30 % lipides, 15 % protides de l’énergie ; apport suffisant de protides animaux et végétaux.",
       "Les 6 groupes d’aliments : lait et produits laitiers ; viandes, poissons, œufs ; céréales et féculents ; fruits et légumes ; matières grasses ; sucres."
-     ]
+     ],
+     "fig": {
+      "page": 32,
+      "rect": [
+       0.21,
+       0.48,
+       0.75,
+       0.71
+      ],
+      "caption": "Pyramide alimentaire"
+     }
     },
     {
      "h": "IV. Mauvaise alimentation",
      "lines": [
       "Carences : kwashiorkor (manque de protides), marasme (manque global), rachitisme (vitamine D, calcium), anémie (fer), goitre (iode), scorbut (vitamine C).",
       "Excès : obésité, diabète, maladies cardio-vasculaires."
-     ]
+     ],
+     "fig": {
+      "page": 45,
+      "rect": [
+       0.38,
+       0.36,
+       0.62,
+       0.69
+      ],
+      "caption": "Enfant atteint de kwashiorkor"
+     }
     },
     {
      "h": "À retenir",
@@ -451,7 +583,17 @@
       "Estomac : pepsine (pH acide, HCl) : protéines → polypeptides.",
       "Intestin grêle : amylase pancréatique, lipase (avec la bile qui émulsionne les lipides), trypsine, peptidases, maltase…",
       "Produits finaux (nutriments) : glucose, acides aminés, acides gras + glycérol."
-     ]
+     ],
+     "fig": {
+      "page": 40,
+      "rect": [
+       0.18,
+       0.6,
+       0.82,
+       0.8
+      ],
+      "caption": "Le péristaltisme"
+     }
     },
     {
      "h": "II. Étapes de la digestion",
@@ -476,12 +618,78 @@
      ]
     },
     {
+     "h": "Document : Composition du bol alimentaire dans l’estomac au début et après 5 h",
+     "lines": [],
+     "fig": {
+      "page": 41,
+      "rect": [
+       0.14,
+       0.37,
+       0.86,
+       0.68
+      ],
+      "caption": "Composition du bol alimentaire dans l’estomac au début et après 5 h"
+     }
+    },
+    {
+     "h": "Document : Composition du chyme avant et après son séjour dans l’intestin grêle",
+     "lines": [],
+     "fig": {
+      "page": 42,
+      "rect": [
+       0.2,
+       0.5,
+       0.8,
+       0.81
+      ],
+      "caption": "Composition du chyme avant et après son séjour dans l’intestin grêle"
+     }
+    },
+    {
      "h": "III. Les enzymes digestives",
      "lines": [
       "Ce sont des protéines qui catalysent une réaction.",
       "Spécificité : une enzyme agit sur un seul type de substrat.",
       "Action optimale à 37 °C et à un pH précis ; détruites par la chaleur, ralenties par le froid."
-     ]
+     ],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.12,
+       0.765,
+       0.88,
+       0.94
+      ],
+      "caption": "Formation du complexe enzyme-substrat"
+     }
+    },
+    {
+     "h": "Document : Température et pH optimaux des enzymes",
+     "lines": [],
+     "fig": {
+      "page": 38,
+      "rect": [
+       0.1,
+       0.435,
+       0.88,
+       0.65
+      ],
+      "caption": "Température et pH optimaux des enzymes"
+     }
+    },
+    {
+     "h": "Document : Énergie d’activation avec et sans catalyseur",
+     "lines": [],
+     "fig": {
+      "page": 37,
+      "rect": [
+       0.21,
+       0.19,
+       0.88,
+       0.49
+      ],
+      "caption": "Énergie d’activation avec et sans catalyseur"
+     }
     },
     {
      "h": "IV. Absorption et devenir des nutriments",
@@ -489,7 +697,17 @@
       "Absorption au niveau des villosités intestinales (grande surface, paroi fine, riche vascularisation).",
       "Glucose et acides aminés → sang → veine porte → foie ; acides gras et glycérol → lymphe (chylifères).",
       "Les nutriments sont utilisés par les cellules pour produire de l’énergie (respiration) ou construire la matière ; le glucose en excès est stocké sous forme de glycogène (foie, muscles) ou de graisses."
-     ]
+     ],
+     "fig": {
+      "page": 43,
+      "rect": [
+       0.19,
+       0.755,
+       0.81,
+       0.93
+      ],
+      "caption": "Une villosité intestinale : absorption des nutriments"
+     }
     },
     {
      "h": "V. Hygiène alimentaire",
@@ -497,7 +715,17 @@
       "Manger à heures régulières, mâcher lentement, varier les aliments.",
       "Se laver les mains, laver les fruits et légumes, conserver les aliments au frais.",
       "Éviter l’excès de sucre, de sel et de graisses, l’alcool et le tabac ; boire suffisamment d’eau."
-     ]
+     ],
+     "fig": {
+      "page": 44,
+      "rect": [
+       0.31,
+       0.61,
+       0.69,
+       0.91
+      ],
+      "caption": "Quelques mauvaises habitudes alimentaires"
+     }
     },
     {
      "h": "À retenir",

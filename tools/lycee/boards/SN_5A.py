@@ -142,3 +142,59 @@ BOARDS = {'Unité I : Les échanges cellulaires — échanges d’eau (osmose)':
                                                                     'lines': ['Un blanc d’œuf cuit est placé avec de la pepsine à 37 °C dans deux tubes : l’un à pH 2, l’autre à pH 8. Où sera-t-il '
                                                                               'digéré ? Pourquoi ?',
                                                                               'Solution : à pH 2 : la pepsine (enzyme gastrique) agit en milieu acide.']}]}
+
+
+def _F(t, h, page, rect, caption):
+    """يضع رسم الكتاب في القسم الذي يشرحه (القسم الذي يبدأ عنوانه بـ h)؛ رسم ثانٍ للقسم نفسه يوضع في قسم «Document» بعده."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    secs = BOARDS[ks[0]]
+    i = [j for j, s in enumerate(secs) if s["h"].startswith(h)][0]
+    f = {"page": page, "rect": list(rect), "caption": caption}
+    if not secs[i].get("fig"):
+        secs[i]["fig"] = f
+        return
+    j = i + 1
+    while j < len(secs) and secs[j]["h"].startswith(("Document", "وثيقة")):
+        j += 1
+    ar = any("؀" <= c <= "ۿ" for c in ks[0])
+    secs.insert(j, {"h": ("وثيقة : " if ar else "Document : ") + caption, "lines": [], "fig": f})
+
+
+def _R(t, old, new):
+    """تصحيح نص في سطور درس (بالرجوع إلى صفحة الكتاب)."""
+    ks = [k for k in BOARDS if t in k]
+    assert len(ks) == 1, t
+    n = 0
+    for s in BOARDS[ks[0]]:
+        for i, l in enumerate(s.get("lines", [])):
+            if old in l:
+                s["lines"][i] = l.replace(old, new)
+                n += 1
+    assert n, (t, old)
+
+_R("échanges d’eau (osmose)", "NaCl à 9 g/L (isotonique)", "NaCl à 8 g/L (isotonique)")
+_T = "échanges d’eau (osmose)"
+_F(_T, "I.", 11, (0.45, 0.06, 0.91, 0.27), "Longueur des cylindres de pomme de terre selon la concentration de saccharose")
+_F(_T, "I.", 11, (0.29, 0.55, 0.80, 0.74), "Cellules d’épiderme d’oignon : turgescente (1), isotonie (2), plasmolysée (3)")
+_F(_T, "II.", 13, (0.11, 0.30, 0.89, 0.53), "Globules rouges en milieu hypotonique, isotonique et hypertonique")
+_F(_T, "III.", 9, (0.28, 0.61, 0.72, 0.79), "Osmomètre de Dutrochet : début et fin de l’expérience")
+_T = "Substances dissoutes"
+_F(_T, "I.", 15, (0.23, 0.35, 0.78, 0.52), "Diffusion du sulfate de cuivre à travers une feuille de cellophane")
+_F(_T, "III.", 16, (0.45, 0.68, 0.89, 0.89), "Flux du glucose et du mannitol en fonction de la concentration extracellulaire")
+_F(_T, "III.", 18, (0.15, 0.12, 0.86, 0.33), "Modes de transport à travers la membrane : diffusion simple, transport passif et actif")
+_F(_T, "IV.", 20, (0.10, 0.60, 0.90, 0.83), "Endocytose (phagocytose, pinocytose) et exocytose")
+_T = "Unité II : L’alimentation"
+_F(_T, "I.", 29, (0.18, 0.52, 0.82, 0.67), "Mise en évidence des protides : réaction xanthoprotéique et réaction du biuret")
+_F(_T, "I.", 30, (0.52, 0.62, 0.90, 0.79), "Test à la liqueur de Fehling sur le petit lait")
+_F(_T, "III.", 32, (0.21, 0.48, 0.75, 0.71), "Pyramide alimentaire")
+_F(_T, "IV.", 45, (0.38, 0.36, 0.62, 0.69), "Enfant atteint de kwashiorkor")
+_T = "La digestion chez l’homme"
+_F(_T, "II.", 40, (0.18, 0.60, 0.82, 0.80), "Le péristaltisme")
+_F(_T, "II.", 41, (0.14, 0.37, 0.86, 0.68), "Composition du bol alimentaire dans l’estomac au début et après 5 h")
+_F(_T, "II.", 42, (0.20, 0.50, 0.80, 0.81), "Composition du chyme avant et après son séjour dans l’intestin grêle")
+_F(_T, "III.", 37, (0.12, 0.765, 0.88, 0.94), "Formation du complexe enzyme-substrat")
+_F(_T, "III.", 38, (0.10, 0.435, 0.88, 0.65), "Température et pH optimaux des enzymes")
+_F(_T, "III.", 37, (0.21, 0.19, 0.88, 0.49), "Énergie d’activation avec et sans catalyseur")
+_F(_T, "IV.", 43, (0.19, 0.755, 0.81, 0.93), "Une villosité intestinale : absorption des nutriments")
+_F(_T, "V.", 44, (0.31, 0.61, 0.69, 0.91), "Quelques mauvaises habitudes alimentaires")
