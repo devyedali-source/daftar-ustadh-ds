@@ -46,7 +46,7 @@ BOARDS["Chimie – Chapitre II : Les alcanes"] = [
   "Les alcanes sont des hydrocarbures saturés : seulement des atomes C et H reliés par des liaisons simples.",
   "Formule générale : CₙH₂ₙ₊₂.",
   "Méthane CH₄ ; éthane C₂H₆ ; propane C₃H₈ ; butane C₄H₁₀ ; pentane C₅H₁₂ ; hexane C₆H₁₄ ; heptane C₇H₁₆ ; octane C₈H₁₈ ; nonane C₉H₂₀ ; décane C₁₀H₂₂."],
-  "fig": {"page": 20, "rect": [0.10, 0.22, 0.78, 0.56], "caption": "Les dix premiers alcanes linéaires"}},
+  "fig": {"page": 20, "rect": [0.10, 0.235, 0.78, 0.56], "caption": "Les dix premiers alcanes linéaires"}},
  {"h": "II. Groupes alkyles et formules", "lines": [
   "En retirant un H terminal à un alcane, on obtient un groupe alkyle CₙH₂ₙ₊₁− (terminaison « -yle ») : méthyle CH₃− ; éthyle C₂H₅−.",
   "Formule développée : toutes les liaisons sont représentées ; semi-développée : seules les liaisons C−C sont dessinées.",
@@ -102,7 +102,7 @@ BOARDS["Chimie – Chapitre III : Les alcènes"] = [
  {"h": "IV. L’éthylène", "lines": [
   "C₂H₄ : molécule plane, angles ≈ 120°, d(C=C) = 1,33 Å ; M = 28 g·mol⁻¹ ; d = 28/29 ≈ 0,97.",
   "Préparation au laboratoire : déshydratation de l’éthanol par l’acide sulfurique : C₂H₅OH → C₂H₄ + H₂O."],
-  "fig": {"page": 41, "rect": [0.08, 0.45, 0.83, 0.73], "caption": "Préparation de l’éthylène par déshydratation de l’éthanol"}},
+  "fig": {"page": 41, "rect": [0.085, 0.45, 0.86, 0.73], "caption": "Préparation de l’éthylène par déshydratation de l’éthanol"}},
  {"h": "V. Propriétés chimiques", "lines": [
   "Combustion : CₙH₂ₙ + 3n/2 O₂ → n CO₂ + n H₂O.",
   "Addition d’un halogène (décoloration de l’eau de brome) : CH₂=CH₂ + Br₂ → CH₂Br−CH₂Br.",
@@ -142,7 +142,7 @@ BOARDS["Chimie – Chapitre III : Les alcynes"] = [
   "Hydratation : HC≡CH + H₂O → CH₃−CHO (éthanal).",
   "Addition de HCl : HC≡CH + HCl → CH₂=CHCl (chlorure de vinyle) puis CH₃−CHCl₂.",
   "Trimérisation à 600 °C : 3 HC≡CH → C₆H₆ (benzène)."],
-  "fig": {"page": 47, "rect": [0.47, 0.62, 0.89, 0.78], "caption": "Préparation de l’acétylène à partir du carbure de calcium"}},
+  "fig": {"page": 47, "rect": [0.485, 0.64, 0.885, 0.77], "caption": "Préparation de l’acétylène à partir du carbure de calcium"}},
  {"h": "À retenir", "lines": [
   "Alcynes : CₙH₂ₙ₋₂, triple liaison C≡C, nom en « -yne ».",
   "Acétylène : CaC₂ + 2 H₂O → C₂H₂ + Ca(OH)₂ ; additions possibles deux fois."]},
@@ -164,7 +164,7 @@ BOARDS["Chimie – Chapitre IV : Les composés aromatiques"] = [
   "Molécule plane : les 12 atomes sont dans un même plan ; angles de 120° ; d(C−C) = 1,4 Å ; d(C−H) = 1,08 Å.",
   "Les six liaisons C−C sont identiques : six électrons délocalisés, représentés par un cercle dans l’hexagone : c’est le noyau benzénique.",
   "M = 78 g·mol⁻¹ ; densité de vapeur d = 78/29 ≈ 2,69."],
-  "fig": {"page": 56, "rect": [0.12, 0.17, 0.90, 0.80], "caption": "Molécule de benzène : modèles et formules"}},
+  "fig": {"page": 56, "rect": [0.18, 0.21, 0.76, 0.56], "caption": "Molécule de benzène : modèles et formules"}},
  {"h": "II. Propriétés physiques", "lines": [
   "Liquide incolore à odeur forte (20 °C), d ≈ 0,9 ; se solidifie à 5,5 °C, bout à 80 °C.",
   "Non miscible à l’eau ; excellent solvant (iode, graisses)."]},
@@ -179,7 +179,7 @@ BOARDS["Chimie – Chapitre IV : Les composés aromatiques"] = [
  {"h": "IV. Quelques dérivés du benzène", "lines": [
   "Toluène C₆H₅−CH₃ ; phénol C₆H₅−OH ; acide benzoïque C₆H₅−COOH ; aniline (phénylamine) C₆H₅−NH₂.",
   "Trinitrotoluène (TNT) C₇H₅N₃O₆ : les dérivés polynitrés sont des explosifs."],
-  "fig": {"page": 60, "rect": [0.05, 0.74, 0.9, 0.94], "caption": "Le trinitrotoluène (TNT)"}},
+  "fig": {"page": 60, "rect": [0.08, 0.75, 0.87, 0.93], "caption": "Le trinitrotoluène (TNT)"}},
  {"h": "À retenir", "lines": [
   "Benzène C₆H₆ : plan, six électrons délocalisés.",
   "Il donne surtout des substitutions (Cl₂/FeCl₃, nitration, sulfonation), plus difficilement des additions."]},
@@ -237,7 +237,7 @@ BOARDS["Chimie – Chapitre V : Isomérie"] = [
  {"h": "III. Stéréo-isomérie de conformation", "lines": [
   "Même formule plane, structures spatiales différentes obtenues par rotation autour des liaisons simples (ex. éthane éclipsé et décalé, projection de Newman).",
   "Ce sont des conformations d’une même molécule, non isolables."],
-  "fig": {"page": 75, "rect": [0.05, 0.47, 0.90, 0.88], "caption": "Conformations éclipsée et décalée de l’éthane"}},
+  "fig": {"page": 75, "rect": [0.15, 0.47, 0.75, 0.83], "caption": "Conformations éclipsée et décalée de l’éthane"}},
  {"h": "IV. Stéréo-isomérie de configuration", "lines": [
   "Énantiomères : images l’une de l’autre dans un miroir, non superposables ; molécule chirale grâce à un carbone asymétrique C* (4 groupes différents). Ex. : acide lactique CH₃−C*H(OH)−COOH.",
   "Diastéréo-isomères Z/E : autour d’une double liaison portant deux groupes différents sur chaque carbone ; Z : H du même côté, E : de part et d’autre ((2Z)- et (2E)-but-2-ène)."],
@@ -265,7 +265,7 @@ BOARDS["Chimie – Chapitre VI : Oxydoréduction — définitions et couples"] =
  {"h": "II. Deux expériences", "lines": [
   "Zinc + acide chlorhydrique : dégagement de H₂ (détonation à la flamme) et formation d’ions Zn²⁺ : Zn → Zn²⁺ + 2e⁻ ; 2H⁺ + 2e⁻ → H₂ ; bilan : Zn + 2H⁺ → Zn²⁺ + H₂.",
   "Cuivre + nitrate d’argent : dépôt d’argent et solution bleue : Cu → Cu²⁺ + 2e⁻ ; Ag⁺ + e⁻ → Ag ; bilan : Cu + 2Ag⁺ → Cu²⁺ + 2Ag."],
-  "fig": {"page": 82, "rect": [0.60, 0.06, 0.93, 0.22], "caption": "Action de l’acide chlorhydrique sur le zinc"}},
+  "fig": {"page": 82, "rect": [0.575, 0.10, 0.86, 0.29], "caption": "Action de l’acide chlorhydrique sur le zinc"}},
  {"h": "III. Définitions", "lines": [
   "Oxydoréduction : réaction avec transfert d’électrons du réducteur vers l’oxydant.",
   "Réducteur : espèce qui cède des électrons ; oxydant : espèce qui capte des électrons.",
@@ -316,7 +316,7 @@ BOARDS["Chimie – Chapitre VI : Classification des couples et prévision des r�
   "Bilan : 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.",
   "Équivalence : la première goutte de MnO₄⁻ en excès donne une teinte rose persistante ; n(Fe²⁺) = 5 n(MnO₄⁻) ⇒ C₁V₁ = 5 C₂V₂.",
   "En général : n₂·C_ox·V_ox = n₁·C_red·V_red (n : nombres d’électrons échangés)."],
-  "fig": {"page": 93, "rect": [0.69, 0.33, 0.92, 0.455], "caption": "Dosage des ions Fe²⁺ par le permanganate : avant et à l’équivalence (teinte rose persistante)"}},
+  "fig": {"page": 93, "rect": [0.69, 0.33, 0.905, 0.455], "caption": "Dosage des ions Fe²⁺ par le permanganate : avant et à l’équivalence (teinte rose persistante)"}},
  {"h": "À retenir", "lines": [
   "Oxydant fort ↔ réducteur conjugué faible.",
   "Règle du gamma : oxydant le plus fort + réducteur le plus fort.",
@@ -352,7 +352,7 @@ BOARDS["Chimie – Chapitre VII : Piles et potentiels d’oxydoréduction"] = [
   "Plus E° est grand, plus l’oxydant est fort ; plus E° est petit, plus le réducteur est fort.",
   "f.é.m. d’une pile : E = E°(pôle +) − E°(pôle −) ; le pôle + est le couple de plus haut potentiel.",
   "La réaction spontanée se fait entre l’oxydant du couple de plus haut E° et le réducteur du couple de plus bas E° ; elle est pratiquement totale si ΔE° ≥ 0,3 V."],
-  "fig": {"page": 104, "rect": [0.69, 0.53, 0.97, 0.82], "caption": "Échelle des potentiels standard"}},
+  "fig": {"page": 104, "rect": [0.69, 0.53, 0.91, 0.82], "caption": "Échelle des potentiels standard"}},
  {"h": "IV. Piles commerciales", "lines": [
   "Pile Leclanché (zinc-carbone), piles alcalines, piles au lithium.",
   "Énergie électrique fournie : W = E·I·t (ou Q·E)."]},

@@ -1573,8 +1573,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                             'Le trolleybus numéro 9 glisse en « gémissant », porte dans son « ventre » une « cargaison de visages pareils », une « '
                                                                             'grappe d’œufs blanchâtres », s’arrête puis repart vers un terminus « toujours recommencé ».',
                                                                             'La ville est vivante, mais ses hommes sont anonymes et uniformes, prisonniers d’un mouvement répétitif.']},
-                                                                 {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 98, 'rect': [0.06, 0.049, 0.94, 0.942], 'caption': ''}},
-                                                                 {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 99, 'rect': [0.06, 0.052, 0.94, 0.294], 'caption': ''}},
+                                                                 {'h': 'Le texte', 'lines': [], 'fig': {'page': 98, 'rect': [0.06, 0.049, 0.94, 0.648], 'caption': ''}},
                                                                  {'h': 'Compréhension',
                                                                   'lines': [],
                                                                   'table': [['Question', 'Réponse'],
@@ -1612,8 +1611,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                   'enterrait le monde urbain dans la Badya ».',
                                                                                   'Les ordures et les excréments s’accumulent ; la ville grossit de façon « cancérogène » : sa croissance est l’une '
                                                                                   'des plus rapides du monde.']},
-                                                                       {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 100, 'rect': [0.06, 0.049, 0.94, 0.933], 'caption': ''}},
-                                                                       {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 101, 'rect': [0.06, 0.052, 0.94, 0.204], 'caption': ''}},
+                                                                       {'h': 'Le texte', 'lines': [], 'fig': {'page': 100, 'rect': [0.06, 0.049, 0.94, 0.59], 'caption': ''}},
                                                                        {'h': 'Compréhension',
                                                                         'lines': [],
                                                                         'table': [['Question', 'Réponse'],
@@ -1661,8 +1659,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                              'ses intentions.',
                                                                                              'Finalement l’acteur se fond dans le spectateur, qui imite inconsciemment ses expressions et croit '
                                                                                              'prononcer lui-même ses mots.']},
-                                                                                  {'h': 'Le texte (1/2)', 'lines': [], 'fig': {'page': 102, 'rect': [0.06, 0.049, 0.94, 0.942], 'caption': ''}},
-                                                                                  {'h': 'Le texte (2/2)', 'lines': [], 'fig': {'page': 103, 'rect': [0.06, 0.052, 0.94, 0.274], 'caption': ''}},
+                                                                                  {'h': 'Le texte', 'lines': [], 'fig': {'page': 102, 'rect': [0.06, 0.049, 0.94, 0.65], 'caption': ''}},
                                                                                   {'h': 'Compréhension',
                                                                                    'lines': [],
                                                                                    'table': [['Question', 'Réponse'],
@@ -1857,7 +1854,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                               'non recommandables.',
                                                                               'Certains enseignants, mal à l’aise, refusent de les utiliser, et leur coût élevé crée une discrimination entre '
                                                                               'établissements riches et pauvres.']},
-                                                                   {'h': 'Le texte', 'lines': [], 'fig': {'page': 115, 'rect': [0.06, 0.049, 0.94, 0.524], 'caption': ''}},
+                                                                   {'h': 'Le texte', 'lines': [], 'fig': {'page': 115, 'rect': [0.06, 0.049, 0.94, 0.855], 'caption': ''}},
                                                                    {'h': 'Compréhension',
                                                                     'lines': [],
                                                                     'table': [['Question', 'Réponse'],
@@ -1987,7 +1984,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                                         'des semences.',
                                                                                         'Beaucoup de problèmes seraient résolus si les biotechnologies se focalisaient sur des priorités locales '
                                                                                         'définies de façon transparente avec toutes les parties prenantes.']},
-                                                                             {'h': 'Le texte', 'lines': [], 'fig': {'page': 123, 'rect': [0.06, 0.049, 0.94, 0.524], 'caption': ''}},
+                                                                             {'h': 'Le texte', 'lines': [], 'fig': {'page': 123, 'rect': [0.06, 0.049, 0.94, 0.618], 'caption': ''}},
                                                                              {'h': 'Compréhension',
                                                                               'lines': [],
                                                                               'table': [['Question', 'Réponse'],
@@ -2313,7 +2310,7 @@ BOARDS = {'Relations internationales – La mondialisation': [{'h': 'Situation d
                                                                      'En France, trois filières : l’État (ENAC, SEFA), gratuite, sur concours, niveau bac + 2 ; les cadets d’Air France (bac + 1, 28 '
                                                                      'mois, poste quasi garanti mais très peu de places) ; la filière privée, plus longue et plus coûteuse, dans les aéro-clubs.',
                                                                      'La carrière évolue sans cesse grâce aux stages.']},
-                                                          {'h': 'Le texte', 'lines': [], 'fig': {'page': 143, 'rect': [0.06, 0.049, 0.94, 0.475], 'caption': ''}},
+                                                          {'h': 'Le texte', 'lines': [], 'fig': {'page': 143, 'rect': [0.06, 0.049, 0.94, 0.885], 'caption': ''}},
                                                           {'h': 'Compréhension',
                                                            'lines': [],
                                                            'table': [['Question', 'Réponse'],

@@ -174,7 +174,7 @@
       "page": 13,
       "rect": [
        0.12,
-       0.09,
+       0.1,
        0.66,
        0.42
       ],
@@ -457,7 +457,7 @@
        0.16,
        0.21,
        0.61,
-       0.43
+       0.42
       ],
       "caption": "Appareil génital de la femme (vue de face)"
      }
@@ -566,7 +566,7 @@
       "page": 22,
       "rect": [
        0.14,
-       0.06,
+       0.07,
        0.79,
        0.45
       ],
@@ -791,7 +791,7 @@
        0.09,
        0.41,
        0.9,
-       0.54
+       0.53
       ],
       "caption": "Courbe de température au cours du cycle"
      }
@@ -917,7 +917,7 @@
        0.34,
        0.53,
        0.9,
-       0.73
+       0.72
       ],
       "caption": "Variation des taux de FSH et de LH au cours du cycle"
      }
@@ -1205,7 +1205,7 @@
       "page": 45,
       "rect": [
        0.48,
-       0.28,
+       0.29,
        0.9,
        0.51
       ],
@@ -1221,7 +1221,7 @@
        0.59,
        0.1,
        0.87,
-       0.24
+       0.23
       ],
       "caption": "Le blastocyste"
      }
@@ -1254,7 +1254,7 @@
        0.52,
        0.23,
        0.91,
-       0.5
+       0.49
       ],
       "caption": "Hormones du corps jaune et du placenta pendant la grossesse"
      }
@@ -1266,7 +1266,7 @@
       "page": 50,
       "rect": [
        0.6,
-       0.17,
+       0.18,
        0.9,
        0.44
       ],
@@ -1311,7 +1311,7 @@
       "page": 54,
       "rect": [
        0.46,
-       0.47,
+       0.48,
        0.91,
        0.82
       ],
@@ -1822,7 +1822,7 @@
        0.27,
        0.18,
        0.67,
-       0.42
+       0.41
       ],
       "caption": "Schéma du sac embryonnaire"
      }
@@ -2315,9 +2315,9 @@
       "page": 125,
       "rect": [
        0.1,
-       0.1,
+       0.28,
        0.36,
-       0.57
+       0.565
       ],
       "caption": "Croisement de pois jaunes et verts : F1 et F2"
      }
@@ -2468,9 +2468,9 @@
       "page": 131,
       "rect": [
        0.36,
-       0.06,
+       0.075,
        0.65,
-       0.2
+       0.195
       ],
       "caption": "Muflier : fleurs rouges × fleurs blanches → fleurs roses"
      }
@@ -2633,7 +2633,7 @@
       "page": 138,
       "rect": [
        0.38,
-       0.15,
+       0.16,
        0.9,
        0.46
       ],
@@ -2651,12 +2651,12 @@
      "fig": {
       "page": 137,
       "rect": [
-       0.32,
+       0.42,
        0.44,
-       0.91,
-       0.8
+       0.905,
+       0.61
       ],
-      "caption": "Croisements réciproques de drosophiles (couleur des yeux)"
+      "caption": "Croisement de Morgan : mâle aux yeux blancs × femelle aux yeux rouges"
      }
     },
     {
@@ -2676,6 +2676,20 @@
        "♀ X^R//X^b [R], ♂ X^b//Y [b]"
       ]
      ]
+    },
+    {
+     "h": "Document : Croisement réciproque : mâle aux yeux rouges × femelle aux yeux blancs",
+     "lines": [],
+     "fig": {
+      "page": 137,
+      "rect": [
+       0.33,
+       0.61,
+       0.905,
+       0.79
+      ],
+      "caption": "Croisement réciproque : mâle aux yeux rouges × femelle aux yeux blancs"
+     }
     },
     {
      "h": "III. Gène porté par Z",
@@ -2820,7 +2834,7 @@
        0.19,
        0.62,
        0.83,
-       0.75
+       0.745
       ],
       "caption": "Échiquier du test-cross : 4 phénotypes à 1/4"
      }
@@ -2933,7 +2947,7 @@
       "page": 147,
       "rect": [
        0.09,
-       0.76,
+       0.77,
        0.41,
        0.91
       ],
@@ -3164,7 +3178,7 @@
       "page": 162,
       "rect": [
        0.47,
-       0.27,
+       0.28,
        0.92,
        0.42
       ],
@@ -3178,9 +3192,9 @@
       "page": 163,
       "rect": [
        0.36,
-       0.3,
+       0.315,
        0.91,
-       0.46
+       0.445
       ],
       "caption": "Arbre généalogique : héméralopie (allèle dominant)"
      }
@@ -3884,11 +3898,11 @@
       "page": 207,
       "rect": [
        0.18,
-       0.33,
-       0.9,
-       0.76
+       0.44,
+       0.83,
+       0.75
       ],
-      "caption": "Mise en évidence du potentiel de repos"
+      "caption": "Enregistrement du potentiel de repos à l’oscilloscope"
      }
     },
     {
@@ -3949,7 +3963,7 @@
       "page": 210,
       "rect": [
        0.63,
-       0.16,
+       0.17,
        0.91,
        0.29
       ],
@@ -3984,7 +3998,7 @@
       "page": 210,
       "rect": [
        0.24,
-       0.4,
+       0.45,
        0.78,
        0.83
       ],
@@ -4392,10 +4406,10 @@
      "fig": {
       "page": 224,
       "rect": [
-       0.08,
-       0.4,
-       0.4,
-       0.92
+       0.09,
+       0.455,
+       0.74,
+       0.925
       ],
       "caption": "Sections des racines et du nerf rachidien : dégénérescence"
      }
@@ -4702,7 +4716,7 @@
        0.1,
        0.27,
        0.46,
-       0.52
+       0.51
       ],
       "caption": "Coupe longitudinale du cœur"
      }
@@ -5678,9 +5692,9 @@
       "page": 302,
       "rect": [
        0.41,
-       0.73,
+       0.74,
        0.86,
-       0.96
+       0.955
       ],
       "caption": "Plasmocyte : cellule sécrétrice d’anticorps"
      }
@@ -5696,7 +5710,7 @@
       "page": 303,
       "rect": [
        0.47,
-       0.58,
+       0.59,
        0.91,
        0.92
       ],
@@ -5743,7 +5757,7 @@
        0.35,
        0.26,
        0.92,
-       0.51
+       0.5
       ],
       "caption": "Destruction d’une cellule infectée par un lymphocyte T cytotoxique"
      }
