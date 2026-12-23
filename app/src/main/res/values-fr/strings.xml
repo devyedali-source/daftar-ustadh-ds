@@ -299,14 +299,28 @@
     <string name="doc_tool_image">Image</string>
     <string name="doc_tool_formula">Formule</string>
     <string name="doc_help_title">Comment rédiger la feuille ?</string>
-    <string name="doc_help">• Les boutons de formules (a/b, √, xⁿ, lim, ∫…) écrivent la formule entre deux $ ; elle s\'affiche mise en forme dans l\'aperçu et le PDF.\n• « Exercice » écrit un titre comme : # Exercice 1 || (4 points) ; ce qui suit || s\'affiche à l\'autre bout de la ligne.\n• « Cadre » encadre la ligne, par ex. : > Données : g = 10 m/s²\n• « Tableau » : chaque ligne commence et finit par | avec | entre les cases ; la 1re ligne est l\'en-tête. Utile pour un tableau de variations avec ↗ et ↘.\n• « Courbe » trace la fonction que vous écrivez sur l\'intervalle choisi : x^2-2x+1, ln(x), 1/x, e^x, sqrt(x)…\n• « Image » ajoute une figure depuis votre téléphone (figure géométrique, montage expérimental…) à sa place dans le texte.\n• **gras** pour le gras, et ⚗ ce pour les équations chimiques comme \\ce{Cr2O7^2-}.\n• « Aperçu de la feuille » montre la feuille telle qu\'elle sera imprimée : l\'en-tête en haut et votre cachet à la fin.</string>
+    <string name="doc_help">• « Versets » : choisissez la sourate et les versets ; l\'application les insère depuis le Mushaf (lecture Hafs), vocalisés, en écriture du Mushaf, sans les taper. Le texte écrit entre ﴿ ﴾ s\'affiche aussi en écriture du Mushaf.\n• Les boutons de formules (a/b, √, xⁿ, lim, ∫, matrice…) écrivent la formule entre deux $ ; elle s\'affiche mise en forme dans l\'aperçu et le PDF. ⚗ ce pour les équations chimiques comme \\ce{Cr2O7^2-}.\n• « Exercice » écrit un titre comme : # Exercice 1 || (4 points) ; ce qui suit || s\'affiche à l\'autre bout de la ligne.\n• « Vers » : écrivez le premier hémistiche, puis ***, puis le second ; ils s\'affichent face à face.\n• « Texte numéroté » : écrivez le texte ligne par ligne entre [[texte]] et [[/texte]] ; les lignes sont numérotées toutes les 5.\n• « Cadre » encadre la ligne, par ex. : > Données : g = 10 m/s²\n• « Tableau » : chaque ligne commence et finit par | avec | entre les cases ; la 1re ligne est l\'en-tête. Utile pour un tableau de variations avec ↗ et ↘.\n• « Courbe » trace la fonction sur l\'intervalle choisi, avec des points nommés et des asymptotes si vous voulez.\n• « Image » ajoute une figure depuis votre téléphone (figure géométrique, carte, montage expérimental…) à sa place.\n• « Lignes de réponse » ajoute des lignes pointillées, ☐ une case à cocher, « Centrer » centre la ligne, « Nouvelle page » commence la suite sur une nouvelle page.\n• **gras** pour le gras.\n• « Aperçu de la feuille » montre la feuille telle qu\'elle sera imprimée : l\'en-tête en haut et votre cachet à la fin.</string>
     <string name="doc_graph_title">Insérer une courbe</string>
     <string name="doc_graph_hint">Écrivez la fonction avec x : x^2 - 3x + 1, 2x/(x-1), ln(x), e^(-x), sqrt(x), sin(x). L\'intervalle de y est facultatif.</string>
+    <string name="doc_graph_points">Points nommés (facultatif)</string>
+    <string name="doc_graph_asy">Asymptotes (facultatif)</string>
     <string name="doc_optional">facultatif</string>
     <string name="doc_insert">Insérer</string>
     <string name="doc_img_limit">Cette feuille a atteint le nombre maximal d\'images. Supprimez une image ou placez les figures dans une autre feuille.</string>
     <string name="doc_img_fail">Impossible d\'ouvrir l\'image</string>
     <string name="doc_pdf_fail">Impossible de créer le PDF, réessayez</string>
+    <string name="doc_tool_quran">Versets</string>
+    <string name="doc_tool_verse">Vers</string>
+    <string name="doc_tool_text">Texte numéroté</string>
+    <string name="doc_tool_lines">Lignes de réponse</string>
+    <string name="doc_tool_center">Centrer</string>
+    <string name="doc_tool_page">Nouvelle page</string>
+    <string name="doc_quran_title">Insérer des versets du Coran</string>
+    <string name="doc_quran_sura">Chercher la sourate (nom ou numéro)</string>
+    <string name="doc_quran_count">%1$d versets</string>
+    <string name="doc_quran_change">Changer</string>
+    <string name="doc_quran_from">Du verset</string>
+    <string name="doc_quran_to">Au verset</string>
     <string name="doc_body">Texte</string>
     <string name="pdf_pages">%1$d pages — touchez une page pour l\'agrandir</string>
     <string name="share">Partager</string>

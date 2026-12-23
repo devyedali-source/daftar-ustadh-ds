@@ -7,7 +7,13 @@
  *   | x | -∞ | 0 | +∞ |              جدول (السطر الأول عناوين)
  *   [[courbe: f(x)=x^2-1 ; g(x)=2x ; x=-3..3 ; y=-2..8]]   منحنى
  *   [[img:ID]]  أو  [[img:ID|50]]    صورة (عرض 50%)
- *   **عريض**  __مسطر__
+ *   **عريض**  __مسطر__   ﴿نص قرآني﴾ بخط المصحف
+ *   [[قرآن: 24:1-3]]                 آيات من المصحف (رواية حفص) بخط المصحف ومشكولة، يجلبها التطبيق
+ *   صدر البيت *** عجز البيت           بيت شعر
+ *   [[سطور: 3]]                       سطور منقطة للإجابة
+ *   [[نص]] ... [[/نص]]                نص مرقّم الأسطر (كل 5 أسطر)
+ *   ^ سطر                             سطر في الوسط
+ *   [[صفحة]]                          صفحة جديدة
  */
 (function () {
   "use strict";
@@ -29,8 +35,11 @@
     out += fmt(s.slice(last));
     return out;
   }
+  // نص قرآني منسوخ بترميز خط مجمع الملك فهد: علامات التنوين المتتابع بالرموز القياسية ليعرضها خط المصحف
+  function qfix(q) { return q.replace(/\u0656/g, "\u08F2").replace(/\u0657/g, "\u08F0").replace(/\u065E/g, "\u08F1"); }
   function fmt(t) {
-    return esc(t).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/__([^_]+)__/g, "<u>$1</u>");
+    return esc(t).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/__([^_]+)__/g, "<u>$1</u>")
+      .replace(/﴿([^﴾]*)﴾/g, function (_, q) { return '<span class="qr">﴿' + qfix(q) + "﴾</span>"; });
   }
 
   /* ---------- المنحنيات ---------- */
@@ -132,10 +141,25 @@
   }
 
   function plot(spec) {
-    var fns = [], xr = [-5, 5], yr = null;
+    var fns = [], xr = [-5, 5], yr = null, pts = [], asy = [];
     spec.split(";").forEach(function (part) {
       var s = part.trim(); if (!s) return;
       var m;
+      // نقاط مسماة: pts=A(1,2) B(0,-1)
+      if ((m = /^(?:pts|points|نقاط)\s*=(.*)$/i.exec(s))) {
+        var re = /([A-Za-z][\w']*)\s*\(\s*(-?[\d.]+)\s*[,|]\s*(-?[\d.]+)\s*\)/g, pm;
+        while ((pm = re.exec(m[1])) !== null) pts.push({ n: pm[1], x: num(pm[2]), y: num(pm[3]) });
+        return;
+      }
+      // مقاربات: asy=x=1, y=2, y=2x+1
+      if ((m = /^(?:asy|asymptotes?|مقاربات)\s*=(.*)$/i.exec(s))) {
+        m[1].split(",").forEach(function (a) {
+          var am, t2 = a.trim();
+          if ((am = /^x\s*=\s*(-?[\d.]+)$/i.exec(t2))) asy.push({ v: num(am[1]) });
+          else if ((am = /^y\s*=(.+)$/i.exec(t2))) asy.push({ f: compile(am[1]) });
+        });
+        return;
+      }
       if ((m = /^x\s*[=:∈]\s*\[?\s*(-?[\d.,]+)\s*(?:\.\.|;|à|to)\s*(-?[\d.,]+)\s*\]?$/i.exec(s))) { xr = [num(m[1]), num(m[2])]; return; }
       if ((m = /^y\s*[=:∈]\s*\[?\s*(-?[\d.,]+)\s*(?:\.\.|;|à|to)\s*(-?[\d.,]+)\s*\]?$/i.exec(s))) { yr = [num(m[1]), num(m[2])]; return; }
       if ((m = /^([A-Za-z]\w*)\s*\(\s*x\s*\)\s*=(.+)$/.exec(s))) fns.push({ name: m[1], f: compile(m[2]) });
@@ -151,7 +175,8 @@
     });
     if (!yr) {
       var ys = [];
-      data.forEach(function (pts) { pts.forEach(function (q) { if (isFinite(q[1])) ys.push(q[1]); }); });
+      data.forEach(function (pp) { pp.forEach(function (q) { if (isFinite(q[1])) ys.push(q[1]); }); });
+      pts.forEach(function (q) { ys.push(q.y); });
       ys.sort(function (a, b) { return a - b; });
       if (!ys.length) throw new Error("y");
       var lo = ys[Math.floor(ys.length * 0.03)], hi = ys[Math.ceil(ys.length * 0.97) - 1];
@@ -204,9 +229,35 @@
         }
       }
     });
-    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + " " + H + '" width="' + W + '" height="' + H + '">' + g + "</svg>";
+    asy.forEach(function (a) {
+      if (a.v !== undefined) { if (a.v > xr[0] && a.v < xr[1]) g += '<line x1="' + X(a.v) + '" y1="' + T + '" x2="' + X(a.v) + '" y2="' + (H - B) + '" stroke="#000" stroke-width="1.1" stroke-dasharray="5 4"/>'; }
+      else {
+        var d2 = "", first = true;
+        for (var i2 = 0; i2 <= 60; i2++) { var xx = xr[0] + (xr[1] - xr[0]) * i2 / 60, yy = a.f(xx);
+          if (!isFinite(yy)) { first = true; continue; }
+          d2 += (first ? "M" : "L") + X(xx).toFixed(2) + "," + Y(yy).toFixed(2); first = false; }
+        g += '<path d="' + d2 + '" fill="none" stroke="#000" stroke-width="1.1" stroke-dasharray="5 4" clip-path="url(#cp)"/>';
+      }
+    });
+    pts.forEach(function (q) {
+      if (q.x < xr[0] || q.x > xr[1] || q.y < yr[0] || q.y > yr[1]) return;
+      g += '<circle cx="' + X(q.x) + '" cy="' + Y(q.y) + '" r="3" fill="#000"/>' +
+        '<text x="' + (X(q.x) + 5) + '" y="' + (Y(q.y) - 6) + '" font-size="12" font-weight="bold" fill="#000">' + esc(q.n) + "</text>";
+    });
+    return '<svg xmlns="http://www.w3.org/2000/svg" direction="ltr" viewBox="0 0 ' + W + " " + H + '" width="' + W + '" height="' + H + '">' + g + "</svg>";
   }
   function num(s) { return parseFloat(String(s).replace(",", ".")); }
+
+  /* ---------- القرآن الكريم ---------- */
+  // الآيات يضعها التطبيق في DOC.quran من نص المصحف المحفوظ فيه (لا يكتبها الأستاذ بيده)
+  function quran(su, a1, a2, raw) {
+    var Q = (D.quran || {})[su + ":" + a1 + "-" + a2];
+    if (!Q || !Q.v || !Q.v.length) return '<p class="err">' + esc(raw) + "</p>";
+    var h = '<div class="quran"><span class="br">﴿</span>';
+    Q.v.forEach(function (v) { h += esc(v.t) + ' <span class="an">' + v.a + "</span> "; });
+    h += '<span class="br">﴾</span><span class="ref">[' + esc(Q.s) + ": " + (a1 === a2 ? a1 : a1 + " - " + a2) + "]</span></div>";
+    return h;
+  }
 
   /* ---------- النص كله ---------- */
   function body(src) {
@@ -225,8 +276,39 @@
         out.push(h + "</table>");
         continue;
       }
+      // نص مرقّم الأسطر
+      if (/^\[\[\s*(نص|texte|text)\s*\]\]$/i.test(tr)) {
+        i++;
+        var rowsT = [], n = 0;
+        while (i < lines.length && !/^\[\[\s*\/\s*(نص|texte|text)\s*\]\]$/i.test(lines[i].trim())) {
+          var l2 = lines[i]; i++;
+          if (!l2.trim()) { rowsT.push('<div class="gap" style="height:8px"></div>'); continue; }
+          n++;
+          rowsT.push("<div>" + (n % 5 === 0 ? '<span class="ln">' + n + "</span>" : "") + inline(l2) + "</div>");
+        }
+        i++;
+        out.push('<div class="ntext">' + rowsT.join("") + "</div>");
+        continue;
+      }
       i++;
       if (!tr) { out.push('<p class="gap"></p>'); continue; }
+      if ((m = /^\[\[\s*(?:قرآن|القرآن|coran|quran)\s*:\s*(\d+)\s*:\s*(\d+)(?:\s*-\s*(\d+))?\s*\]\]$/i.exec(tr))) {
+        out.push(quran(+m[1], +m[2], m[3] ? +m[3] : +m[2], tr));
+        continue;
+      }
+      if ((m = /^\[\[\s*(?:سطور|lignes|lines)\s*:\s*(\d+)\s*\]\]$/i.exec(tr))) {
+        var k2 = Math.min(40, +m[1]), ls = "";
+        for (var q2 = 0; q2 < k2; q2++) ls += "<div></div>";
+        out.push('<div class="lines">' + ls + "</div>");
+        continue;
+      }
+      if (/^\[\[\s*(?:صفحة|page)\s*\]\]$/i.test(tr)) { out.push('<div class="pbreak"></div>'); continue; }
+      if (tr.indexOf("***") > 0) {
+        var hs = tr.split("***");
+        out.push('<div class="bayt"><span>' + inline(hs[0].trim()) + "</span><span>" + inline(hs.slice(1).join(" ").trim()) + "</span></div>");
+        continue;
+      }
+      if ((m = /^\^\s*(.*)$/.exec(tr))) { out.push('<p class="c">' + inline(m[1]) + "</p>"); continue; }
       if ((m = /^\[\[\s*(?:courbe|curve|منحنى)\s*:(.+)\]\]$/i.exec(tr))) {
         try { out.push('<div class="fig">' + plot(m[1]) + "</div>"); }
         catch (e) { out.push("<p class=\"err\">" + esc(tr) + " " + esc(e.message) + "</p>"); }

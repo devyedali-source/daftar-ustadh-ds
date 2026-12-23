@@ -86,9 +86,10 @@ fun LevelDocuments(
     fun export(d: DocumentEntity) { if (stamp.isBlank()) { exportAfterStamp = d; editStamp = true } else onExport(d) }
     fun subjectName(code: String) = levelSubjects.firstOrNull { it.first == code }?.second
     val stampLines = stamp.lines().map { it.trim() }.filter { it.isNotEmpty() }
+    val appContext = LocalContext.current.applicationContext
     fun sheet(d: DocumentEntity): String {
         val lang = DocLang.of(d.subjectCode, frUi)
-        return DocSheet.html(d.type, d.title, d.body, d.images, DocHead.parse(d.header),
+        return DocSheet.html(appContext, d.type, d.title, d.body, d.images, DocHead.parse(d.header),
             d.subjectCode.takeIf { it.isNotBlank() }?.let { subjectNameFor(it, lang) }, lang, stampLines, screen = true)
     }
 
@@ -221,7 +222,12 @@ private val MATH_SNIPS = listOf(
     Snip("ln", "\\ln(‸)"), Snip("eˣ", "e^{‸}"), Snip("ℝ", "\\mathbb{R}"), Snip("∈", "\\in "), Snip("∞", "\\infty"),
     Snip("≤", "\\leq "), Snip("≥", "\\geq "), Snip("≠", "\\neq "), Snip("±", "\\pm "), Snip("×", "\\times "),
     Snip("π", "\\pi"), Snip("α", "\\alpha"), Snip("β", "\\beta"), Snip("θ", "\\theta"), Snip("Δ", "\\Delta"),
-    Snip("λ", "\\lambda"), Snip("ω", "\\omega"), Snip("⚗ ce", "\\ce{‸}")
+    Snip("λ", "\\lambda"), Snip("ω", "\\omega"), Snip("μ", "\\mu"), Snip("σ", "\\sigma"), Snip("φ", "\\varphi"),
+    Snip("( ⋮ )", "\\begin{pmatrix} ‸ & \\\\  & \\end{pmatrix}"), Snip("Cⁿₖ", "\\binom{‸}{}"), Snip("ÂBC", "\\widehat{‸}"),
+    Snip("z̄", "\\overline{‸}"), Snip("°", "^{\\circ}"), Snip("⇒", "\\Rightarrow "), Snip("⇔", "\\Leftrightarrow "),
+    Snip("∀", "\\forall "), Snip("∃", "\\exists "), Snip("∪", "\\cup "), Snip("∩", "\\cap "), Snip("⊂", "\\subset "),
+    Snip("≈", "\\approx "), Snip("·", "\\cdot "), Snip("[a;b]", "\\left[‸\\,;\\,\\right]"),
+    Snip("unité", "\\ \\text{‸}"), Snip("⚗ ce", "\\ce{‸}"), Snip("⚗ →", "\\ce{ ‸ -> }")
 )
 
 /** محرر الورقة: النوع، المادة، رأس الورقة، العنوان، والنص مع شريط المعادلات والجداول والمنحنيات والصور، ومعاينة. */
@@ -258,6 +264,7 @@ private fun DocumentEditor(
     }
     var preview by remember { mutableStateOf(false) }
     var graphDialog by remember { mutableStateOf(false) }
+    var quranDialog by remember { mutableStateOf(false) }
     var showHelp by remember { mutableStateOf(false) }
     val lang = DocLang.of(subject, frUi)
     // تاريخ الورقة الجديدة: الشهر الحالي بلغة المادة (يتبع المادة حتى يكتبه الأستاذ بيده)
@@ -301,6 +308,8 @@ private fun DocumentEditor(
         }
     }
 
+    if (quranDialog) QuranDialog(onInsert = { ref -> quranDialog = false; insert("\n[[قرآن: $ref]]\n", math = false) },
+        onDismiss = { quranDialog = false })
     if (graphDialog) GraphDialog(onInsert = { spec -> graphDialog = false; insert("\n[[courbe: $spec]]\n", math = false) },
         onDismiss = { graphDialog = false })
     if (showHelp) AlertDialog(onDismissRequest = { showHelp = false },
@@ -357,7 +366,15 @@ private fun DocumentEditor(
                 ToolChip("▦ " + stringResource(R.string.doc_tool_table)) { insert("\n| x | ‸ |  |  |\n| f(x) |  |  |  |\n", math = false) }
                 ToolChip("📈 " + stringResource(R.string.doc_tool_graph)) { graphDialog = true }
                 ToolChip("🖼 " + stringResource(R.string.doc_tool_image)) { pickImage.launch("image/*") }
+                ToolChip("📖 " + stringResource(R.string.doc_tool_quran)) { quranDialog = true }
                 ToolChip("$ " + stringResource(R.string.doc_tool_formula)) { insert("$‸$", math = false) }
+                ToolChip("✒ " + stringResource(R.string.doc_tool_verse)) { insert("\n‸ *** \n", math = false) }
+                ToolChip("«»") { insert("«‸»", math = false) }
+                ToolChip("📃 " + stringResource(R.string.doc_tool_text)) { insert("\n[[نص]]\n‸\n[[/نص]]\n", math = false) }
+                ToolChip("…… " + stringResource(R.string.doc_tool_lines)) { insert("\n[[سطور: 3]]\n", math = false) }
+                ToolChip("☐") { insert("☐ ", math = false) }
+                ToolChip("⇔ " + stringResource(R.string.doc_tool_center)) { insert("\n^ ‸", math = false) }
+                ToolChip("⤓ " + stringResource(R.string.doc_tool_page)) { insert("\n[[صفحة]]\n", math = false) }
                 ToolChip("↗") { insert("↗", math = false) }
                 ToolChip("↘") { insert("↘", math = false) }
                 ToolChip("**B**") { insert("**‸**", math = false) }
@@ -387,6 +404,59 @@ private fun ToolChip(label: String, onClick: () -> Unit) {
     AssistChip(onClick = onClick, label = { Text(label, fontSize = 13.sp, maxLines = 1) })
 }
 
+/** إدراج آيات من المصحف: السورة ومن آية إلى آية؛ النص يُؤخذ من المصحف المحفوظ في التطبيق. */
+@Composable
+private fun QuranDialog(onInsert: (String) -> Unit, onDismiss: () -> Unit) {
+    val context = LocalContext.current
+    val names = remember { try { com.elyedali.daftarustadh.data.QuranText.suraNames(context) } catch (e: Exception) { emptyList() } }
+    var query by remember { mutableStateOf("") }
+    var sura by remember { mutableStateOf(0) }
+    var from by remember { mutableStateOf("1") }
+    var to by remember { mutableStateOf("") }
+    val count = remember(sura) { if (sura > 0) com.elyedali.daftarustadh.data.QuranText.ayahCount(context, sura) else 0 }
+    val a1 = from.trim().toIntOrNull()
+    val a2 = to.trim().toIntOrNull() ?: a1
+    val ok = sura > 0 && a1 != null && a2 != null && a1 >= 1 && a2 >= a1 && a2 <= count && a2 - a1 < 60
+    val previewText = remember(sura, a1, a2, ok) {
+        if (!ok) "" else com.elyedali.daftarustadh.data.QuranText.ayat(context, sura, a1!!, a2!!).joinToString(" ") { (a, t) -> "$t ($a)" }
+    }
+    AlertDialog(onDismissRequest = onDismiss,
+        title = { Text("📖 " + stringResource(R.string.doc_quran_title)) },
+        text = {
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                if (sura == 0) {
+                    OutlinedTextField(query, { query = it }, label = { Text(stringResource(R.string.doc_quran_sura)) }, singleLine = true,
+                        modifier = Modifier.fillMaxWidth())
+                    val shown = names.mapIndexed { k, n -> (k + 1) to n }
+                        .filter { (k, n) -> query.isBlank() || n.contains(query.trim()) || k.toString() == query.trim() }
+                    LazyColumn(Modifier.fillMaxWidth().heightIn(max = 260.dp)) {
+                        items(shown, key = { it.first }) { (k, n) ->
+                            Text("$k. $n", modifier = Modifier.fillMaxWidth().clickable { sura = k; from = "1"; to = "" }.padding(vertical = 9.dp))
+                        }
+                    }
+                } else {
+                    Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+                        Text("سورة " + names.getOrElse(sura - 1) { "" } + " — " + stringResource(R.string.doc_quran_count, count),
+                            fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                        TextButton(onClick = { sura = 0 }) { Text(stringResource(R.string.doc_quran_change)) }
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        OutlinedTextField(from, { from = it.filter(Char::isDigit) }, label = { Text(stringResource(R.string.doc_quran_from)) },
+                            singleLine = true, modifier = Modifier.weight(1f))
+                        OutlinedTextField(to, { to = it.filter(Char::isDigit) }, label = { Text(stringResource(R.string.doc_quran_to)) },
+                            singleLine = true, modifier = Modifier.weight(1f))
+                    }
+                    if (previewText.isNotEmpty()) Text(previewText, fontSize = 15.sp, lineHeight = 26.sp,
+                        modifier = Modifier.heightIn(max = 180.dp).verticalScroll(rememberScrollState()))
+                }
+            }
+        },
+        confirmButton = {
+            TextButton(enabled = ok, onClick = { onInsert(if (a1 == a2) "$sura:$a1" else "$sura:$a1-$a2") }) { Text(stringResource(R.string.doc_insert)) }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } })
+}
+
 /** إدراج منحنى: الدالة (ودالة ثانية اختيارًا) ومجال x (ومجال y اختيارًا). */
 @Composable
 private fun GraphDialog(onInsert: (String) -> Unit, onDismiss: () -> Unit) {
@@ -396,13 +466,15 @@ private fun GraphDialog(onInsert: (String) -> Unit, onDismiss: () -> Unit) {
     var x2 by remember { mutableStateOf("4") }
     var y1 by remember { mutableStateOf("") }
     var y2 by remember { mutableStateOf("") }
+    var pts by remember { mutableStateOf("") }
+    var asy by remember { mutableStateOf("") }
     fun n(s: String) = s.trim().replace(',', '.').toDoubleOrNull()
     val ok = f.isNotBlank() && n(x1) != null && n(x2) != null && n(x1)!! < n(x2)!!
     AlertDialog(onDismissRequest = onDismiss,
         title = { Text("📈 " + stringResource(R.string.doc_graph_title)) },
         text = {
             CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     OutlinedTextField(f, { f = it }, label = { Text("f(x) =") }, singleLine = true, placeholder = { Text("x^2 - 2x + 1") })
                     OutlinedTextField(g, { g = it }, label = { Text("g(x) = (" + stringResource(R.string.doc_optional) + ")") }, singleLine = true,
                         placeholder = { Text("ln(x)") })
@@ -414,6 +486,10 @@ private fun GraphDialog(onInsert: (String) -> Unit, onDismiss: () -> Unit) {
                         OutlinedTextField(y1, { y1 = it }, label = { Text("y min") }, singleLine = true, modifier = Modifier.weight(1f))
                         OutlinedTextField(y2, { y2 = it }, label = { Text("y max") }, singleLine = true, modifier = Modifier.weight(1f))
                     }
+                    OutlinedTextField(pts, { pts = it }, label = { Text(stringResource(R.string.doc_graph_points)) }, singleLine = true,
+                        placeholder = { Text("A(1,2) B(0,-1)") }, modifier = Modifier.fillMaxWidth())
+                    OutlinedTextField(asy, { asy = it }, label = { Text(stringResource(R.string.doc_graph_asy)) }, singleLine = true,
+                        placeholder = { Text("x=1, y=2") }, modifier = Modifier.fillMaxWidth())
                     Text(stringResource(R.string.doc_graph_hint), fontSize = 12.sp)
                 }
             }
@@ -424,6 +500,8 @@ private fun GraphDialog(onInsert: (String) -> Unit, onDismiss: () -> Unit) {
                 if (g.isNotBlank()) parts += "g(x)=${g.trim()}"
                 parts += "x=${x1.trim()}..${x2.trim()}"
                 if (n(y1) != null && n(y2) != null && n(y1)!! < n(y2)!!) parts += "y=${y1.trim()}..${y2.trim()}"
+                if (pts.isNotBlank()) parts += "pts=" + pts.trim().replace(';', ',')
+                if (asy.isNotBlank()) parts += "asy=" + asy.trim().replace(';', ',')
                 onInsert(parts.joinToString(" ; "))
             }) { Text(stringResource(R.string.doc_insert)) }
         },

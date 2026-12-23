@@ -30,7 +30,7 @@ body { font-family: "Noto Naskh Arabic", "Noto Sans", sans-serif; font-size: 12.
 .body th { font-weight: 800; }
 .body .fig { text-align: center; margin: 6px 0; page-break-inside: avoid; break-inside: avoid; }
 .body .fig img { max-width: 100%; }
-.body .fig svg { max-width: 100%; height: auto; }
+.body .fig svg { max-width: 100%; height: auto; direction: ltr; unicode-bidi: isolate; }
 .body .err { color: #000; border: 1px dashed #000; padding: 2px 6px; font-size: 10pt; }
 .katex { font-size: 1.08em; }
 .katex-display { margin: 4px 0; }
@@ -43,3 +43,27 @@ body { font-family: "Noto Naskh Arabic", "Noto Sans", sans-serif; font-size: 12.
 .stamp { border: 1.6px solid #000; outline: 0.7px solid #000; outline-offset: -4px; border-radius: 9px; padding: 6px 14px; min-width: 170px; }
 .stamp div { font-size: 10pt; font-weight: 700; }
 .stamp div:first-child { font-size: 11pt; font-weight: 800; }
+
+/* القرآن الكريم: خط المصحف (رواية حفص) مشكولًا كما في المصحف */
+@font-face { font-family: "AmiriQuran"; src: url("fonts/amiri-quran.ttf"); }
+.qr { font-family: "AmiriQuran", serif; font-size: 1.25em; line-height: 1.9; }
+.quran { border: 1.4px solid #000; border-radius: 6px; padding: 8px 14px 6px; margin: 8px 0; direction: rtl; text-align: justify;
+  text-align-last: center; font-family: "AmiriQuran", serif; font-size: 17.5pt; line-height: 2.15; page-break-inside: avoid; break-inside: avoid; }
+.quran .an { font-family: "Noto Sans", sans-serif; font-size: 9pt; font-weight: 700; display: inline-block; min-width: 1.7em; height: 1.7em;
+  line-height: 1.7em; text-align: center; border: 1.2px solid #000; border-radius: 50%; margin: 0 3px; vertical-align: middle; direction: ltr; }
+.quran .ref { display: block; text-align: left; font-family: "Noto Naskh Arabic", sans-serif; font-size: 10.5pt; line-height: 1.4; }
+.quran .br { font-size: 1.05em; }
+
+/* الشعر: الصدر والعجز متقابلان */
+.bayt { display: flex; justify-content: center; gap: 2.2em; margin: 3px 0; direction: rtl; page-break-inside: avoid; break-inside: avoid; }
+.bayt span { flex: 0 1 44%; text-align: center; }
+
+/* سطور الإجابة، الفاصل، التوسيط، النص المرقّم */
+.lines div { border-bottom: 1px dotted #000; height: 30px; }
+.pbreak { break-after: page; page-break-after: always; height: 0; }
+.body p.c { text-align: center; }
+.ntext { position: relative; padding-left: 30px; margin: 6px 0; text-align: justify; }
+.ntext div { position: relative; }
+.ntext .ln { position: absolute; left: -30px; width: 24px; text-align: center; font-size: 9pt; font-weight: 700; top: 0.2em; }
+[dir="rtl"] .ntext { padding-left: 0; padding-right: 30px; }
+[dir="rtl"] .ntext .ln { left: auto; right: -30px; }

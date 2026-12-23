@@ -1,12 +1,14 @@
 package com.elyedali.daftarustadh.ui
 
 import android.annotation.SuppressLint
+import android.content.Context
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
 import com.elyedali.daftarustadh.data.DocType
+import com.elyedali.daftarustadh.data.QuranText
 import com.elyedali.daftarustadh.data.SubjectNames
 import org.json.JSONObject
 import java.util.Calendar
@@ -68,9 +70,22 @@ object DocSheet {
      * screen = للمعاينة على الهاتف (هوامش داخلية)، وإلا للطباعة (هوامش صفحة A4).
      */
     fun html(
+        context: Context,
         type: String, title: String, body: String, images: String, head: DocHead,
         subjectName: String?, lang: DocLang, stampLines: List<String>, screen: Boolean
     ): String {
+        // الآيات المشار إليها في النص تُؤخذ من نص المصحف المحفوظ في التطبيق
+        val quran = JSONObject()
+        val suras = try { QuranText.suraNames(context) } catch (e: Exception) { emptyList() }
+        QuranText.REF.findAll(body).forEach { m ->
+            val su = m.groupValues[1].toIntOrNull() ?: return@forEach
+            val a1 = m.groupValues[2].toIntOrNull() ?: return@forEach
+            val a2 = m.groupValues[3].toIntOrNull() ?: a1
+            val ayat = try { QuranText.ayat(context, su, a1, a2) } catch (e: Exception) { emptyList() }
+            if (ayat.isNotEmpty()) quran.put("$su:$a1-$a2", JSONObject()
+                .put("s", "سورة " + suras.getOrElse(su - 1) { "" })
+                .put("v", org.json.JSONArray(ayat.map { (a, t) -> JSONObject().put("a", a).put("t", t) })))
+        }
         val labels = when (lang) {
             DocLang.AR -> JSONObject().put("teacher", "الأستاذ:").put("subject", "المادة:").put("duration", "المدة:").put("cls", "القسم:")
             DocLang.FR -> JSONObject().put("teacher", "Prof :").put("subject", "Matière :").put("duration", "Durée :").put("cls", "Classe :")
@@ -86,6 +101,7 @@ object DocSheet {
             .put("head", JSONObject(head.copy(duration = if (DocType.timed(type)) head.duration else "").toJson()))
             .put("body", body).put("images", imgs)
             .put("stamp", org.json.JSONArray(stampLines))
+            .put("quran", quran)
         val dir = if (lang == DocLang.AR) "rtl" else "ltr"
         val code = when (lang) { DocLang.AR -> "ar"; DocLang.FR -> "fr"; DocLang.EN -> "en" }
         // JSONObject يكتب «</» بـ «<\/» فلا يُغلق السكربت مبكرًا

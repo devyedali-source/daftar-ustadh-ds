@@ -577,7 +577,7 @@ class MainActivity : AppCompatActivity() {
                 fun exportLevelDocument(d: DocumentEntity, stamp: String, year: String) {
                     busy {
                         val lang = com.elyedali.daftarustadh.ui.DocLang.of(d.subjectCode, isFrUi)
-                        val html = com.elyedali.daftarustadh.ui.DocSheet.html(
+                        val html = com.elyedali.daftarustadh.ui.DocSheet.html(this@MainActivity,
                             d.type, d.title, d.body, d.images, com.elyedali.daftarustadh.ui.DocHead.parse(d.header),
                             d.subjectCode.takeIf { it.isNotBlank() }?.let { docSubjectName(year, d.levelCode, it, lang) }, lang,
                             stamp.lines().map { it.trim() }.filter { it.isNotEmpty() }, screen = false)
