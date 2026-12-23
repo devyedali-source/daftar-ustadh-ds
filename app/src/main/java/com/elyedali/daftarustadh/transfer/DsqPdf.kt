@@ -28,7 +28,7 @@ object DsqPdf {
      * @param extra صفحات إضافية تُرسم بعد صفحة التعريف (مثل جدول الأستاذ)؛ تأخذ رقم الصفحة التالية وترجع الذي بعدها. */
     fun wrap(context: Context, data: ByteArray, title: String, extra: ((PdfDocument, Int) -> Int)? = null): ByteArray {
         val seal = BitmapFactory.decodeResource(context.resources, R.drawable.img_mauritania_seal)
-        // التطبيق الذي يُفتح فيه الملف: سجلات الأساتذة وغيابهم وملف القسم الكامل لـ«إدارة DS»، والباقي لـ«دفتر الأستاذ DS»
+        // التطبيق الذي يُفتح فيه الملف: سجلات الأساتذة وغيابهم وملف القسم الكامل لـ«دفتر الإدارة DS»، والباقي لـ«دفتر الأستاذ DS»
         val app = try {
             when (val any = TransferCodec.decodeAny(data)) {
                 is RecordFile, is RecordsBundle, is AbsenceFile, is AdminFullFile -> AppRole.ADMIN_APP_NAME

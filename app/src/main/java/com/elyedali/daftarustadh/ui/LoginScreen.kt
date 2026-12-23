@@ -67,6 +67,9 @@ fun LoginScreen(onSignedIn: (FirebaseUser) -> Unit) {
             verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically)) {
             Image(painterResource(R.drawable.img_mauritania_seal), null, Modifier.size(110.dp))
             Text(stringResource(R.string.app_name), fontSize = 26.sp, fontWeight = FontWeight.Black, color = MaterialTheme.colorScheme.primary)
+            stringResource(R.string.login_subtitle).takeIf { it.isNotBlank() }?.let {
+                Text(it, fontSize = 17.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurface)
+            }
             Text(stringResource(R.string.login_hint), textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
             if (busy) CircularProgressIndicator()
             else Button(onClick = {

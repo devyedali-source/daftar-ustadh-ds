@@ -98,7 +98,7 @@
     <string name="share_full_file">Fichier complet de la classe</string>
     <string name="share_full_file_hint">Toutes les informations des élèves, pour un enseignant chargé de la classe</string>
     <string name="share_chooser">Envoyer le fichier de la classe</string>
-    <string name="file_invalid">Lecture impossible : ce n\'est pas un fichier « دفتر الأستاذ DS » ou « إدارة DS », il est endommagé, ou il vient d\'une version plus récente (mettez l\'application à jour puis réessayez).</string>
+    <string name="file_invalid">Lecture impossible : ce n\'est pas un fichier « دفتر الأستاذ DS » ou « دفتر الإدارة DS », il est endommagé, ou il vient d\'une version plus récente (mettez l\'application à jour puis réessayez).</string>
     <string name="file_conflict">La classe %1$s existe déjà chez vous depuis une autre source. Mettez-vous d\'accord sur un seul fichier : celui de son créateur.</string>
     <string name="file_ok_teacher">La classe %1$s a été ajoutée à « Mes classes ».</string>
     <string name="file_ok_full">La classe %1$s a été ajoutée au mode administration.</string>
@@ -527,7 +527,7 @@
     <string name="act_after_send">Après paiement, les classes sont activées et le bulletin annuel (dernier trimestre) s\'ouvre.</string>
     <string name="act_locked">Activation de la classe requise</string>
     <string name="act_activate_class">Activer la classe</string>
-    <string name="act_msg_intro">Je veux activer des classes dans l\'application إدارة DS (dernier trimestre).</string>
+    <string name="act_msg_intro">Je veux activer des classes dans l\'application دفتر الإدارة DS (dernier trimestre).</string>
     <string name="act_msg_school">Établissement : %1$s</string>
     <string name="act_msg_wilaya">Wilaya : %1$s</string>
     <string name="act_msg_year">Année scolaire : %1$s</string>
@@ -1102,7 +1102,7 @@
     <string name="inst_locked">Établissement activé : son nom et sa wilaya sont verrouillés. Pour les modifier, envoyez une demande au gestionnaire ; après son accord, la modification est ouverte une seule fois.</string>
     <string name="inst_edit_request">Demander la modification</string>
     <string name="inst_edit_pending">Demande en attente. Après l\'accord, rouvrez cette page pour modifier.</string>
-    <string name="inst_edit_msg">Je veux modifier les informations de l\'établissement dans l\'appli إدارة DS.\nÉtablissement : %1$s\nWilaya : %2$s</string>
+    <string name="inst_edit_msg">Je veux modifier les informations de l\'établissement dans l\'appli دفتر الإدارة DS.\nÉtablissement : %1$s\nWilaya : %2$s</string>
     <string name="leg_source">🏛️ Source : %1$s</string>
     <string name="src_title">Sources officielles</string>
     <string name="src_text">Les textes officiels, les coefficients et les listes d\'établissements de l\'application proviennent de leurs sources officielles, consultables directement :</string>
@@ -1124,4 +1124,5 @@
     <string name="az_less">Afficher moins</string>
     <string name="gm_dialog_title">Absence : %1$s</string>
     <string name="gm_dialog_intro">Pour chaque case de ce trimestre : note normale (à saisir vous-même) ou absent.</string>
+    <string name="login_subtitle"></string>
 </resources>

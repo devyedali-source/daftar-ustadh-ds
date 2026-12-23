@@ -98,7 +98,7 @@
     <string name="share_full_file">ملف معلومات القسم الكامل</string>
     <string name="share_full_file_hint">كل معلومات الطلاب، لأستاذ مكلّف بإدارة القسم</string>
     <string name="share_chooser">إرسال ملف القسم</string>
-    <string name="file_invalid">تعذّرت قراءة هذا الملف: ليس من ملفات «دفتر الأستاذ DS» أو «إدارة DS»، أو أنه تالف، أو أُرسل من إصدار أحدث من التطبيق (حدّث التطبيق ثم أعد المحاولة).</string>
+    <string name="file_invalid">تعذّرت قراءة هذا الملف: ليس من ملفات «دفتر الأستاذ DS» أو «دفتر الإدارة DS»، أو أنه تالف، أو أُرسل من إصدار أحدث من التطبيق (حدّث التطبيق ثم أعد المحاولة).</string>
     <string name="file_conflict">القسم %1$s موجود عندك من مصدر آخر. اتفقوا على ملف واحد للقسم: ملف من أنشأه.</string>
     <string name="file_ok_teacher">تمت إضافة القسم %1$s إلى «أقسامي».</string>
     <string name="file_ok_full">تمت إضافة القسم %1$s إلى وضع الإدارة.</string>
@@ -527,7 +527,7 @@
     <string name="act_after_send">بعد الدفع تفعّل الإدارة الأقسام، فيُفتح الكشف السنوي (الفصل الأخير).</string>
     <string name="act_locked">يحتاج تفعيل القسم</string>
     <string name="act_activate_class">تفعيل القسم</string>
-    <string name="act_msg_intro">أريد تفعيل أقسام في تطبيق إدارة DS (الفصل الأخير).</string>
+    <string name="act_msg_intro">أريد تفعيل أقسام في تطبيق دفتر الإدارة DS (الفصل الأخير).</string>
     <string name="act_msg_school">المؤسسة: %1$s</string>
     <string name="act_msg_wilaya">الولاية: %1$s</string>
     <string name="act_msg_year">السنة الدراسية: %1$s</string>
@@ -989,7 +989,7 @@
     <string name="op_st_approved">مقبولة</string>
     <string name="op_st_rejected">مرفوضة</string>
     <string name="op_search">بحث برمز الطلب أو البريد أو المؤسسة</string>
-    <string name="op_app_admin">إدارة DS</string>
+    <string name="op_app_admin">دفتر الإدارة DS</string>
     <string name="op_app_teacher">دفتر الأستاذ DS</string>
     <string name="op_classes">%1$d قسم</string>
     <string name="op_approve">قبول وتفعيل</string>
@@ -1102,7 +1102,7 @@
     <string name="inst_locked">المؤسسة مفعّلة: اسمها وولايتها مقفلان. لتعديلهما أرسل طلبًا إلى مدير الأقسام، وبعد موافقته يُفتح التعديل مرة واحدة.</string>
     <string name="inst_edit_request">طلب تعديل بيانات المؤسسة</string>
     <string name="inst_edit_pending">طلبك قيد الانتظار. بعد الموافقة افتح هذه الصفحة من جديد فيُفتح التعديل.</string>
-    <string name="inst_edit_msg">أريد تعديل بيانات المؤسسة في تطبيق إدارة DS.\nالمؤسسة: %1$s\nالولاية: %2$s</string>
+    <string name="inst_edit_msg">أريد تعديل بيانات المؤسسة في تطبيق دفتر الإدارة DS.\nالمؤسسة: %1$s\nالولاية: %2$s</string>
     <string name="leg_source">🏛️ المصدر: %1$s</string>
     <string name="src_title">المصادر الرسمية</string>
     <string name="src_text">النصوص الرسمية والضوارب ولوائح المؤسسات في التطبيق مأخوذة من مصادرها الرسمية، ويمكنك الرجوع إليها مباشرة:</string>
@@ -1124,4 +1124,6 @@
     <string name="az_less">عرض أقل</string>
     <string name="gm_dialog_title">غياب %1$s</string>
     <string name="gm_dialog_intro">اختر لكل خانة من خانات هذا الفصل: نقطة عادية تكتبها بنفسك، أو غائب.</string>
+    <!-- سطر تحت اسم التطبيق في واجهة الدخول (فارغ في دفتر الأستاذ) -->
+    <string name="login_subtitle"></string>
 </resources>

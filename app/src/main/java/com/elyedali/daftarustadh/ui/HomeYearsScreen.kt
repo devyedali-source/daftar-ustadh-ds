@@ -551,7 +551,7 @@ private fun SetupRow(n: Int, title: String, status: String?, desc: String, done:
 const val MODE_ADMIN = "admin"
 const val MODE_TEACHER = "teacher"
 
-/** وضع هذا التطبيق: «إدارة DS» = وضع الإدارة، «دفتر الأستاذ DS» = وضع الأستاذ. */
+/** وضع هذا التطبيق: «دفتر الإدارة DS» = وضع الإدارة، «دفتر الأستاذ DS» = وضع الأستاذ. */
 val APP_MODE: String get() = if (com.elyedali.daftarustadh.AppRole.isAdmin) MODE_ADMIN else MODE_TEACHER
 
 @Composable

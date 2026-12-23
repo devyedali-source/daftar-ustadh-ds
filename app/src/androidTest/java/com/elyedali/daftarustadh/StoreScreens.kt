@@ -25,7 +25,7 @@ import org.junit.runner.RunWith
 import java.io.File
 import kotlin.random.Random
 
-/** لقطات متجر «إدارة DS» من الشاشات الحقيقية نفسها (نفس الكود)، ببيانات مثال. */
+/** لقطات متجر «دفتر الإدارة DS» من الشاشات الحقيقية نفسها (نفس الكود)، ببيانات مثال. */
 @RunWith(AndroidJUnit4::class)
 class StoreScreens {
     @get:Rule val rule = createComposeRule()

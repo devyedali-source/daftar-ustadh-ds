@@ -374,7 +374,7 @@ class MainActivity : AppCompatActivity() {
                 val teachingClasses by remember { classDao.observeTeaching() }.collectAsState(initial = emptyList())
                 val allClasses by remember { classDao.observeAll() }.collectAsState(initial = emptyList())
                 val homeGenderCounts by remember { studentDao.observeGenderCounts() }.collectAsState(initial = emptyList())
-                // وضع التطبيق ثابت: «إدارة DS» = الإدارة، «دفتر الأستاذ DS» = الأستاذ
+                // وضع التطبيق ثابت: «دفتر الإدارة DS» = الإدارة، «دفتر الأستاذ DS» = الأستاذ
                 val homeMode: String = com.elyedali.daftarustadh.ui.APP_MODE
                 // تطبيق الأستاذ: المؤسسة المختارة بعد السنة (قد يدرّس في أكثر من مؤسسة)
                 var teacherSchool by rememberSaveable { mutableStateOf<String?>(null) }

@@ -494,7 +494,7 @@ object DriveSync {
 
     private fun createFile(token: String, name: String): String {
         val meta = JSONObject().put("name", name).put("mimeType", "application/gzip")
-            .put("description", if (AppRole.isAdmin) "إدارة DS — نسخة المزامنة" else "دفتر الأستاذ DS — نسخة المزامنة")
+            .put("description", if (AppRole.isAdmin) "دفتر الإدارة DS — نسخة المزامنة" else "دفتر الأستاذ DS — نسخة المزامنة")
         val (_, b) = http("https://www.googleapis.com/drive/v3/files?fields=id", "POST", token, meta.toString().toByteArray(), "application/json; charset=utf-8")
         return JSONObject(String(b)).getString("id")
     }
