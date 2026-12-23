@@ -57,7 +57,10 @@ import java.util.UUID
 fun docTypeLabel(t: String): String = stringResource(
     when (t) {
         DocType.TEST -> R.string.doc_test; DocType.EXAM -> R.string.doc_exam; DocType.SERIES -> R.string.doc_series
-        DocType.LESSON -> R.string.doc_lesson; DocType.REQUEST -> R.string.doc_request; else -> R.string.doc_other
+        DocType.LESSON -> R.string.doc_lesson; DocType.REQUEST -> R.string.doc_request
+        DocType.ANNOUNCE -> R.string.adoc_announce; DocType.CIRCULAR -> R.string.adoc_circular; DocType.NOTE -> R.string.adoc_note
+        DocType.CONVOCATION -> R.string.adoc_convocation; DocType.MINUTES -> R.string.adoc_minutes; DocType.LETTER -> R.string.adoc_letter
+        else -> R.string.doc_other
     }
 )
 
@@ -257,7 +260,8 @@ private fun PaperEditor(
     onSave: (DocumentEntity) -> Unit,
     onExport: (DocumentEntity) -> Unit,
     onEditStamp: () -> Unit,
-    onClose: () -> Unit
+    onClose: () -> Unit,
+    admin: AdminInfo? = null
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -266,7 +270,11 @@ private fun PaperEditor(
     var title by remember { mutableStateOf(doc.title) }
     var head by remember {
         mutableStateOf(DocHead.parse(doc.header).let { h ->
-            if (h.date.isBlank()) h.copy(date = DocSheet.monthYear(DocLang.of(doc.subjectCode, frUi))) else h
+            when {
+                h.date.isNotBlank() -> h
+                admin != null -> h.copy(date = SimpleDateFormat("dd/MM/yyyy", Locale.US).format(Date()))
+                else -> h.copy(date = DocSheet.monthYear(DocLang.of(doc.subjectCode, frUi)))
+            }
         })
     }
     // نص الورقة كما حُفظ آخر مرة في هذه الشاشة (يُحدَّث قبل إعادة رسم الورقة فقط)
@@ -286,7 +294,7 @@ private fun PaperEditor(
     var newLines by remember { mutableStateOf(false) }
     var askClose by remember { mutableStateOf(false) }
     var showHelp by remember { mutableStateOf(false) }
-    val lang = DocLang.of(subject, frUi)
+    val lang = if (admin != null) DocLang.ofAdmin(head) else DocLang.of(subject, frUi)
     val stampEmpty = stringResource(R.string.doc_stamp_tap)
 
     fun imagesJson(html: String): String {
@@ -294,7 +302,7 @@ private fun PaperEditor(
         return if (used.length() == 0) "" else used.toString()
     }
     fun pageHtml(b: String) = DocSheet.html(context, type, title, b, imagesJson(b), head,
-        subject.takeIf { it.isNotBlank() }?.let { subjectNameFor(it, lang) }, lang, stampLines, DocMode.EDIT, stampEmpty)
+        subject.takeIf { it.isNotBlank() }?.let { subjectNameFor(it, lang) }, lang, stampLines, DocMode.EDIT, stampEmpty, admin)
     fun js(code: String) { web?.evaluateJavascript(code, null) }
     /** نص الورقة الحالي من الصفحة. */
     fun withBody(then: (String) -> Unit) {
@@ -334,7 +342,10 @@ private fun PaperEditor(
     androidx.activity.compose.BackHandler { if (dirty) askClose = true else onClose() }
 
     // ---- النوافذ ----
-    if (metaDialog) MetaDialog(type, subject, title, head, levelSubjects, frUi,
+    if (metaDialog && admin != null) AdminMetaDialog(type, title, head,
+        onDone = { t, ti, h -> type = t; title = ti; head = h; metaDialog = false; dirty = true; reload() },
+        onDismiss = { metaDialog = false })
+    else if (metaDialog) MetaDialog(type, subject, title, head, levelSubjects, frUi,
         onDone = { t, s, ti, h ->
             val langChanged = DocLang.of(s, frUi) != lang
             type = t; subject = s; title = ti
@@ -391,7 +402,7 @@ private fun PaperEditor(
             OutlinedButton(onClick = { metaDialog = true }, contentPadding = PaddingValues(horizontal = 10.dp)) {
                 Text("⚙ " + stringResource(R.string.doc_meta), fontSize = 13.sp)
             }
-            Text(listOfNotNull(docTypeLabel(type), levelSubjects.firstOrNull { it.first == subject }?.second).joinToString(" — "),
+            Text(listOfNotNull(docTypeLabel(type), levelSubjects.firstOrNull { it.first == subject }?.second, title.takeIf { admin != null && it.isNotBlank() }).joinToString(" — "),
                 fontSize = 12.sp, modifier = Modifier.weight(1f), maxLines = 1)
             TextButton(onClick = { showHelp = true }, contentPadding = PaddingValues(0.dp)) { Text("❔") }
         }
@@ -419,7 +430,7 @@ private fun PaperEditor(
         }
         // شريط الإدراج
         ToolRow {
-            Tool("# " + stringResource(R.string.doc_tool_exercise)) { js("DOCED.exercise(${q(exLabel.first)}, ${q(exLabel.second)})") }
+            if (admin == null) Tool("# " + stringResource(R.string.doc_tool_exercise)) { js("DOCED.exercise(${q(exLabel.first)}, ${q(exLabel.second)})") }
             Tool("∑ " + stringResource(R.string.doc_tool_formula)) { newMath = true }
             Tool("📖 " + stringResource(R.string.doc_tool_quran)) { newQuran = true }
             Tool("📈 " + stringResource(R.string.doc_tool_graph)) { newGraph = true }
@@ -474,6 +485,124 @@ private fun Tool(label: String, bold: Boolean = false, italic: Boolean = false, 
             fontWeight = if (bold) FontWeight.Black else null,
             fontStyle = if (italic) FontStyle.Italic else null,
             textDecoration = if (underline) TextDecoration.Underline else null)
+    }
+}
+
+/** بيانات وثيقة الإدارة: النوع، الموضوع، الرقم، مكان التحرير وتاريخه، اسم المدير، ولغة الوثيقة. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun AdminMetaDialog(type0: String, title0: String, head0: DocHead, onDone: (String, String, DocHead) -> Unit, onDismiss: () -> Unit) {
+    var type by remember { mutableStateOf(type0) }
+    var title by remember { mutableStateOf(title0) }
+    var number by remember { mutableStateOf(head0.number) }
+    var place by remember { mutableStateOf(head0.place) }
+    var date by remember { mutableStateOf(head0.date) }
+    var director by remember { mutableStateOf(head0.director) }
+    var lang by remember { mutableStateOf(head0.lang.ifBlank { "ar" }) }
+    AlertDialog(onDismissRequest = onDismiss,
+        title = { Text("⚙ " + stringResource(R.string.doc_meta)) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    (DocType.ADMIN_ALL + listOf(type0).filter { it !in DocType.ADMIN_ALL }).forEach { t ->
+                        FilterChip(selected = type == t, onClick = { type = t }, label = { Text(docTypeLabel(t)) })
+                    }
+                }
+                Text(stringResource(R.string.adoc_lang), fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    FilterChip(selected = lang == "ar", onClick = { lang = "ar" }, label = { Text("العربية") })
+                    FilterChip(selected = lang == "fr", onClick = { lang = "fr" }, label = { Text("Français") })
+                }
+                OutlinedTextField(title, { title = it }, label = { Text(stringResource(R.string.adoc_subject)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                OutlinedTextField(number, { number = it }, label = { Text(stringResource(R.string.adoc_number)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                OutlinedTextField(place, { place = it }, label = { Text(stringResource(R.string.adoc_place)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                OutlinedTextField(date, { date = it }, label = { Text(stringResource(R.string.adoc_date)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                OutlinedTextField(director, { director = it }, label = { Text(stringResource(R.string.adoc_director)) }, singleLine = true, modifier = Modifier.fillMaxWidth())
+            }
+        },
+        confirmButton = {
+            TextButton(onClick = {
+                onDone(type, title.trim(), head0.copy(number = number.trim(), place = place.trim(), date = date.trim(), director = director.trim(), lang = lang))
+            }) { Text(stringResource(R.string.ok)) }
+        },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } })
+}
+
+/**
+ * «منشورات الإدارة»: إعلان، منشور، مذكرة مصلحة، استدعاء، محضر، مراسلة — بالرأسية الرسمية للمؤسسة،
+ * يكتبها المدير على الورقة نفسها كما ستُطبع، ويوقعها باسمه وتاريخها، ويسحبها PDF.
+ */
+@Composable
+fun AdminDocuments(
+    admin: AdminInfo,
+    documents: List<DocumentEntity>,
+    lastHeader: String,
+    onSave: (DocumentEntity) -> Unit,
+    onDelete: (DocumentEntity) -> Unit,
+    onExport: (DocumentEntity) -> Unit,
+    onLastHeader: (String) -> Unit,
+    institutionId: String,
+    onBack: () -> Unit
+) {
+    var viewingId by rememberSaveable { mutableStateOf<String?>(null) }
+    var editing by remember { mutableStateOf<DocumentEntity?>(null) }
+    var toDelete by remember { mutableStateOf<DocumentEntity?>(null) }
+    val appContext = LocalContext.current.applicationContext
+    toDelete?.let { d ->
+        SensitiveConfirmDialog(stringResource(R.string.doc_delete), d.title.ifBlank { docTypeLabel(d.type) },
+            onConfirm = { onDelete(d); toDelete = null; if (viewingId == d.id) viewingId = null }, onDismiss = { toDelete = null })
+    }
+    editing?.let { cur ->
+        PaperEditor(cur, isNew = documents.none { it.id == cur.id }, emptyList(), emptyList(), false, { _, _ -> null },
+            onSave = { onSave(it); onLastHeader(it.header); viewingId = it.id; editing = null },
+            onExport = { onSave(it); onLastHeader(it.header); onExport(it) },
+            onEditStamp = {}, onClose = { editing = null }, admin = admin)
+        return
+    }
+    documents.firstOrNull { it.id == viewingId }?.let { d ->
+        val head = DocHead.parse(d.header)
+        val html = DocSheet.html(appContext, d.type, d.title, d.body, d.images, head, null, DocLang.ofAdmin(head), emptyList(), DocMode.VIEW,
+            admin = admin)
+        DocumentView(d, d.title.takeIf { it.isNotBlank() }, html,
+            onEdit = { editing = d }, onExport = { onExport(d) }, onDelete = { toDelete = d },
+            onEditStamp = {}, stampMissing = false, onClose = { viewingId = null })
+        return
+    }
+    androidx.activity.compose.BackHandler(onBack = onBack)
+    LazyColumn(Modifier.fillMaxSize().padding(horizontal = 16.dp), contentPadding = PaddingValues(vertical = 12.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                TextButton(onClick = onBack, contentPadding = PaddingValues(0.dp)) { Text("→") }
+                Text("📢 " + stringResource(R.string.adoc_title), fontWeight = FontWeight.Black, fontSize = 17.sp,
+                    color = MaterialTheme.colorScheme.primary)
+            }
+        }
+        item { Text(admin.schoolName, fontWeight = FontWeight.Bold) }
+        item {
+            ActionCard(Icons.Filled.Create, stringResource(R.string.adoc_new), stringResource(R.string.adoc_new_desc),
+                tint = MaterialTheme.colorScheme.secondary) {
+                // الوثيقة الجديدة: اسم المدير ومكان التحرير واللغة من آخر وثيقة، وتاريخ اليوم
+                val last = DocHead.parse(lastHeader)
+                val head = DocHead(place = last.place, director = last.director, lang = last.lang.ifBlank { "ar" },
+                    date = SimpleDateFormat("dd/MM/yyyy", Locale.US).format(Date()))
+                editing = DocumentEntity(UUID.randomUUID().toString(), institutionId, DocType.ANNOUNCE, "", "", System.currentTimeMillis(),
+                    levelCode = DocType.ADMIN_LEVEL, header = head.toJson())
+            }
+        }
+        if (documents.isEmpty()) item { Text(stringResource(R.string.doc_none), color = MaterialTheme.colorScheme.onSurfaceVariant) }
+        items(documents, key = { it.id }) { d ->
+            Card(Modifier.fillMaxWidth().clickable { viewingId = d.id }) {
+                Row(Modifier.padding(12.dp)) {
+                    Column(Modifier.weight(1f)) {
+                        Text(d.title.ifBlank { docTypeLabel(d.type) }, style = MaterialTheme.typography.titleMedium)
+                        Text(listOf(docTypeLabel(d.type), DocHead.parse(d.header).date.ifBlank { dateFmt.format(Date(d.updatedAt)) }).joinToString(" — "),
+                            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                    TextButton(onClick = { onExport(d) }) { Text(stringResource(R.string.doc_pdf)) }
+                }
+            }
+        }
     }
 }
 

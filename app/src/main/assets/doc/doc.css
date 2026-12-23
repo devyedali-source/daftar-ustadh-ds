@@ -80,3 +80,25 @@ font[size="4"] { font-size: 15pt; } font[size="5"] { font-size: 18pt; } font[siz
 .stamp div { font-size: 10pt; font-weight: 700; }
 .stamp div:first-child { font-size: 11pt; font-weight: 800; }
 .stamp.empty { border-style: dashed; outline: none; font-size: 10pt; color: #000; }
+
+/* تحريرات الإدارة: الرأسية الرسمية وتوقيع المدير */
+.ahead { margin-bottom: 14px; }
+.ahead .off { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.ahead .off .ar, .ahead .off .fr { flex: 1; text-align: center; font-size: 10pt; line-height: 1.45; }
+.ahead .off .ar { direction: rtl; }
+.ahead .off .fr { direction: ltr; font-size: 9.5pt; }
+.ahead .off .b { font-weight: 800; }
+.ahead .seal { width: 86px; flex: 0 0 86px; text-align: center; }
+.ahead .seal img { width: 80px; }
+.ahead .ainfo { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; border-top: 1.4px solid #000; border-bottom: 1.4px solid #000;
+  padding: 4px 2px; margin-top: 8px; font-size: 11pt; }
+.ahead .atitle { text-align: center; margin: 14px 0 4px; }
+.ahead .atitle .t { display: inline-block; font-size: 18pt; font-weight: 800; border: 1.6px solid #000; border-radius: 6px; padding: 2px 26px; }
+.ahead .atitle .s { font-size: 13.5pt; font-weight: 700; margin-top: 6px; text-decoration: underline; text-underline-offset: 4px; }
+.asign { margin-top: 24px; display: flex; flex-direction: column; align-items: flex-end; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+.asign > div { min-width: 220px; }
+.asign .when { font-size: 11pt; margin-bottom: 6px; }
+.asign .who { font-size: 12.5pt; font-weight: 800; }
+.asign .name { font-size: 12pt; font-weight: 700; margin-top: 2px; }
+.asign .space { height: 70px; }
+.m-edit .asign .space { border: 1px dashed #999; border-radius: 6px; }

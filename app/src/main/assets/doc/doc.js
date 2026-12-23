@@ -155,7 +155,29 @@
   }
 
   /* ---------- الرأس والطابع ---------- */
+  /* رأسية الإدارة الرسمية: العربية يمينًا والفرنسية يسارًا والشعار في الوسط، ثم المؤسسة والرقم، ثم نوع الوثيقة وعنوانها */
+  function adminHeader() {
+    var A = D.admin, h = D.head || {}, L = A.labels || {};
+    var ar = (A.ar || []).map(function (t, i) { return "<div" + (i === 0 ? ' class="b"' : "") + ">" + esc(t) + "</div>"; }).join("");
+    var fr = (A.fr || []).map(function (t, i) { return "<div" + (i === 0 ? ' class="b"' : "") + ">" + esc(t) + "</div>"; }).join("");
+    var right = document.documentElement.dir === "rtl";
+    var info = "<div><b>" + esc(L.school) + "</b> " + esc(A.school || "") + (A.wilaya ? " — <b>" + esc(L.wilaya) + "</b> " + esc(A.wilaya) : "") + "</div>" +
+      (h.number ? "<div><b>" + esc(L.number) + "</b> " + esc(h.number) + "</div>" : "");
+    return '<div class="ahead" id="head"><div class="off"><div class="ar">' + ar + '</div><div class="seal">' +
+      (A.seal ? '<img src="data:image/png;base64,' + A.seal + '">' : "") + '</div><div class="fr">' + fr + "</div></div>" +
+      '<div class="ainfo">' + info + "</div>" +
+      '<div class="atitle"><div class="t">' + esc(D.typeLabel || "") + "</div>" + (D.title ? '<div class="s">' + esc(D.title) + "</div>" : "") + "</div></div>";
+  }
+  /* توقيع المدير في آخر الوثيقة: مكان التحرير وتاريخه، ثم «المدير» واسمه، ومكان الختم والتوقيع */
+  function adminSign() {
+    var A = D.admin, h = D.head || {}, L = A.labels || {};
+    var when = (h.place ? esc(L.place) + " " + esc(h.place) + " " : "") + (h.date ? esc(L.at) + " " + esc(h.date) : "");
+    return '<div class="asign" id="stamp">' + (when ? '<div class="when">' + when + "</div>" : "") +
+      '<div class="who">' + esc(L.director) + "</div>" + (h.director ? '<div class="name">' + esc(h.director) + "</div>" : "") +
+      '<div class="space"></div></div>';
+  }
   function header() {
+    if (D.admin) return adminHeader();
     var h = D.head || {}, L = D.labels || {};
     var title = D.title ? esc(D.title) : esc(D.typeLabel || "");
     var r2 = [];
@@ -169,6 +191,7 @@
       (r2.length ? '<div class="r2">' + r2.join("") + "</div>" : "") + "</div>";
   }
   function stamp() {
+    if (D.admin) return adminSign();
     var s = D.stamp || [];
     if (!s.length) return MODE === "edit" ? '<div class="end" id="stamp"><div class="sig">' + esc(D.signature || "") +
       '</div><div class="stamp empty">' + esc(D.stampEmpty || "") + "</div></div>" : "";

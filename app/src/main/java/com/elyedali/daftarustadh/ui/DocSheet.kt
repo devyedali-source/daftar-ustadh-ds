@@ -13,28 +13,42 @@ import com.elyedali.daftarustadh.data.SubjectNames
 import org.json.JSONObject
 import java.util.Calendar
 
-/** رأس ورقة «تحريراتي»: يُحفظ JSON في الوثيقة، وآخر رأس مستعمل يُقترح للورقة الجديدة. */
+/**
+ * رأس ورقة «تحريراتي»: يُحفظ JSON في الوثيقة، وآخر رأس مستعمل يُقترح للورقة الجديدة.
+ * number/place/director/lang لتحريرات الإدارة (رقم المراسلة، مكان التحرير، اسم المدير، لغة الوثيقة).
+ */
 data class DocHead(
     val school: String = "",
     val cls: String = "",
     val teacher: String = "",
     val date: String = "",
-    val duration: String = ""
+    val duration: String = "",
+    val number: String = "",
+    val place: String = "",
+    val director: String = "",
+    val lang: String = ""
 ) {
     fun toJson(): String = JSONObject().put("school", school).put("cls", cls).put("teacher", teacher)
-        .put("date", date).put("duration", duration).toString()
+        .put("date", date).put("duration", duration).put("number", number).put("place", place)
+        .put("director", director).put("lang", lang).toString()
 
     companion object {
         fun parse(s: String): DocHead = try {
             val o = JSONObject(s)
-            DocHead(o.optString("school"), o.optString("cls"), o.optString("teacher"), o.optString("date"), o.optString("duration"))
+            DocHead(o.optString("school"), o.optString("cls"), o.optString("teacher"), o.optString("date"), o.optString("duration"),
+                o.optString("number"), o.optString("place"), o.optString("director"), o.optString("lang"))
         } catch (e: Exception) { DocHead() }
     }
 }
 
+/** بيانات المؤسسة لتحريرات الإدارة (الرأسية الرسمية). */
+data class AdminInfo(val schoolName: String, val wilayaAr: String, val wilayaFr: String)
+
 /** لغة الورقة: المواد التي تُدرَّس بالفرنسية فرنسية، والإنجليزية إنجليزية، وغيرها عربية. */
 enum class DocLang { AR, FR, EN;
     companion object {
+        /** لغة وثيقة الإدارة: يختارها المدير (عربية افتراضيًا). */
+        fun ofAdmin(head: DocHead): DocLang = if (head.lang == "fr") FR else AR
         fun of(subjectCode: String, frUi: Boolean): DocLang = when {
             subjectCode == "ANG" -> EN
             subjectCode in SubjectNames.TAUGHT_IN_FRENCH -> FR
@@ -49,11 +63,14 @@ enum class DocMode { EDIT, VIEW, PRINT }
 object DocSheet {
     fun typeLabel(type: String, lang: DocLang): String = when (lang) {
         DocLang.AR -> when (type) { DocType.TEST -> "اختبار"; DocType.EXAM -> "امتحان"; DocType.SERIES -> "سلسلة تمارين"
-            DocType.LESSON -> "درس"; DocType.REQUEST -> "طلب"; else -> "" }
+            DocType.LESSON -> "درس"; DocType.REQUEST -> "طلب"; DocType.ANNOUNCE -> "إعلان"; DocType.CIRCULAR -> "منشور"
+            DocType.NOTE -> "مذكرة مصلحة"; DocType.CONVOCATION -> "استدعاء"; DocType.MINUTES -> "محضر"; DocType.LETTER -> "مراسلة"; else -> "" }
         DocLang.FR -> when (type) { DocType.TEST -> "Devoir"; DocType.EXAM -> "Composition"; DocType.SERIES -> "Série d'exercices"
-            DocType.LESSON -> "Cours"; DocType.REQUEST -> "Demande"; else -> "" }
+            DocType.LESSON -> "Cours"; DocType.REQUEST -> "Demande"; DocType.ANNOUNCE -> "Avis"; DocType.CIRCULAR -> "Circulaire"
+            DocType.NOTE -> "Note de service"; DocType.CONVOCATION -> "Convocation"; DocType.MINUTES -> "Procès-verbal"; DocType.LETTER -> "Correspondance"; else -> "" }
         DocLang.EN -> when (type) { DocType.TEST -> "Test"; DocType.EXAM -> "Exam"; DocType.SERIES -> "Exercises"
-            DocType.LESSON -> "Lesson"; DocType.REQUEST -> "Request"; else -> "" }
+            DocType.LESSON -> "Lesson"; DocType.REQUEST -> "Request"; DocType.ANNOUNCE -> "Announcement"; DocType.CIRCULAR -> "Circular"
+            DocType.NOTE -> "Memo"; DocType.CONVOCATION -> "Notice of meeting"; DocType.MINUTES -> "Minutes"; DocType.LETTER -> "Letter"; else -> "" }
     }
 
     private val MONTHS_AR = listOf("يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر")
@@ -87,7 +104,8 @@ object DocSheet {
     fun html(
         context: Context,
         type: String, title: String, body: String, images: String, head: DocHead,
-        subjectName: String?, lang: DocLang, stampLines: List<String>, mode: DocMode, stampEmpty: String = ""
+        subjectName: String?, lang: DocLang, stampLines: List<String>, mode: DocMode, stampEmpty: String = "",
+        admin: AdminInfo? = null
     ): String {
         // الآيات المشار إليها في الورقة تُؤخذ من نص المصحف المحفوظ في التطبيق
         val quran = JSONObject()
@@ -112,6 +130,19 @@ object DocSheet {
             .put("body", body).put("images", imgs)
             .put("stamp", org.json.JSONArray(stampLines))
             .put("quran", quran)
+        if (admin != null) {
+            val fr = lang == DocLang.FR
+            doc.put("admin", JSONObject()
+                .put("ar", org.json.JSONArray(com.elyedali.daftarustadh.pdf.OfficialHeader.AR))
+                .put("fr", org.json.JSONArray(com.elyedali.daftarustadh.pdf.OfficialHeader.FR))
+                .put("seal", sealBase64(context))
+                .put("school", admin.schoolName)
+                .put("wilaya", if (fr) admin.wilayaFr.ifBlank { admin.wilayaAr } else admin.wilayaAr)
+                .put("labels", if (fr) JSONObject().put("school", "Établissement :").put("wilaya", "Wilaya :").put("number", "N° :")
+                    .put("place", "Fait à").put("at", "le").put("director", "Le Directeur").put("year", "Année scolaire :")
+                    else JSONObject().put("school", "المؤسسة:").put("wilaya", "الولاية:").put("number", "الرقم:")
+                    .put("place", "حرر في").put("at", "بتاريخ").put("director", "المدير").put("year", "السنة الدراسية:")))
+        }
         val dir = if (lang == DocLang.AR) "rtl" else "ltr"
         val code = when (lang) { DocLang.AR -> "ar"; DocLang.FR -> "fr"; DocLang.EN -> "en" }
         // على الهاتف: الصفحة بعرض ورقة A4 كاملة (تُصغَّر لتظهر كلها، وتُكبَّر بالأصابع)
@@ -127,6 +158,18 @@ object DocSheet {
     }
 
     const val BASE_URL = "file:///android_asset/doc/"
+
+    @Volatile private var seal: String? = null
+    /** شعار الجمهورية (للرأسية الرسمية لتحريرات الإدارة)، مصغرًا. */
+    fun sealBase64(context: Context): String = seal ?: synchronized(this) {
+        seal ?: try {
+            val bmp = android.graphics.BitmapFactory.decodeResource(context.resources, com.elyedali.daftarustadh.R.drawable.img_mauritania_seal)
+            val small = android.graphics.Bitmap.createScaledBitmap(bmp, 220, (220f * bmp.height / bmp.width).toInt().coerceAtLeast(1), true)
+            val out = java.io.ByteArrayOutputStream()
+            small.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, out)
+            android.util.Base64.encodeToString(out.toByteArray(), android.util.Base64.NO_WRAP)
+        } catch (e: Exception) { "" }.also { seal = it }
+    }
 }
 
 /** تصفح الورقة وقراءتها كما ستُطبع: ورقة A4 كاملة، تُكبَّر وتُصغَّر بالأصابع. */

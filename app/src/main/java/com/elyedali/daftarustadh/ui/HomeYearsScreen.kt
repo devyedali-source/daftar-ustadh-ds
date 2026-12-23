@@ -280,7 +280,9 @@ fun HomeYearsScreen(
                                     "PRINT_TIMETABLES" to ("🗓️ " + stringResource(R.string.ps_timetables_title)),
                                     "TT_SETTINGS" to ("🛠️ " + stringResource(R.string.tt_settings_title))),
                                 // الجدول الزمني وإرسال ملفات الأساتذة ورفع نتائجهم: في «ترتيب العمل» أسفله
-                                ("📒 " + stringResource(R.string.ps_records_title)) to listOf("PRINT_RECORDS" to "")
+                                ("📒 " + stringResource(R.string.ps_records_title)) to listOf("PRINT_RECORDS" to ""),
+                                // منشورات الإدارة: إعلان، منشور، مذكرة، استدعاء، محضر، مراسلة
+                                ("📢 " + stringResource(R.string.adoc_title)) to listOf("ADMIN_DOCS" to "")
                             ) else listOf(
                                 // إعدادات السجل (الملاحظات) لكل مادة داخل صفحة نتائجها
                                 ("👤 " + stringResource(R.string.tp_title)) to listOf("TEACHER_PROFILE" to "")

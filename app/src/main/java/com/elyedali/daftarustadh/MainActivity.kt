@@ -109,6 +109,8 @@ private const val TEACHER_NAME_KEY = "teacher_name"
 private const val DOC_STAMP_KEY = "doc_stamp"
 /** آخر رأس ورقة استعمله الأستاذ في «تحريراتي» (المؤسسة، القسم، اسمه): يُقترح للورقة الجديدة. */
 private const val DOC_LAST_HEAD_KEY = "doc_last_header"
+/** آخر رأس وثيقة كتبتها الإدارة (اسم المدير، مكان التحرير، اللغة). */
+private const val ADOC_LAST_HEAD_KEY = "adoc_last_header"
 /** العربية بأرقام لاتينية. */
 private const val AR_LATN = "ar-u-nu-latn"
 /** بصمة الجدول الزمني المعتمد. */
@@ -117,7 +119,7 @@ private const val TT_APPROVED_KEY = "timetable_approved"
 private const val TT_MANUAL_KEY = "timetable_manual"
 
 private enum class Screen { HOME, INSTITUTION, CLASSES, TEACHING, TEACHER_CLASS, STUDENTS, IMPORT, GRADES, REMARKS, RESULTS, KASHF_SETTINGS, GENERAL_REMARKS, STATS,
-    ALL_CLASSES, ADMIN_CLASS, TEACHER_HUB, LEGISLATION, EXCHANGES, BOOKS, PHONE_BOOKS, ACTIVATION, TIMETABLE, MY_TIMETABLE, TEACHER_PROFILE, SHARE_RECORDS, PRINT_SHOP, ABSENCE_CENTER, QUICK_GRADES, ABOUT, RECORDS_FOLLOW, OWNER_PANEL }
+    ALL_CLASSES, ADMIN_CLASS, TEACHER_HUB, LEGISLATION, EXCHANGES, BOOKS, PHONE_BOOKS, ACTIVATION, TIMETABLE, MY_TIMETABLE, TEACHER_PROFILE, SHARE_RECORDS, PRINT_SHOP, ABSENCE_CENTER, ADMIN_DOCS, QUICK_GRADES, ABOUT, RECORDS_FOLLOW, OWNER_PANEL }
 
 /** نتيجة فتح ملف قسم، تُعرض في نافذة. */
 /** فتح ملف PDF بزر «فتح ملف»: ملفات PDF للطباعة فقط، والتطبيق يفتح ملفات ‎.dsq. */
@@ -587,6 +589,31 @@ class MainActivity : AppCompatActivity() {
                             return@busy
                         }
                         val fileName = ("${d.title.ifBlank { com.elyedali.daftarustadh.ui.DocSheet.typeLabel(d.type, lang).ifBlank { "Document" } }} - ${d.levelCode}.pdf")
+                            .replace(Regex("[\\\\/:*?\"<>|]"), " ")
+                        ShareHelper.share(this@MainActivity, bytes, fileName, getString(R.string.doc_pdf), "application/pdf")
+                    }
+                }
+
+                val adocLastHead by remember { metaDao.observe(ADOC_LAST_HEAD_KEY) }.collectAsState(initial = null)
+
+                /** بيانات المؤسسة لرأسية منشورات الإدارة. */
+                fun adminInfo(i: com.elyedali.daftarustadh.data.InstitutionEntity) = com.elyedali.daftarustadh.ui.AdminInfo(
+                    i.schoolName, i.wilaya, SchoolDirectory.wilaya(this@MainActivity, i.wilaya)?.nameFr.orEmpty())
+
+                /** سحب منشور الإدارة PDF: الرأسية الرسمية، النص، وتوقيع المدير باسمه وتاريخ الوثيقة. */
+                fun exportAdminDocument(d: DocumentEntity, i: com.elyedali.daftarustadh.data.InstitutionEntity) {
+                    busy {
+                        val head = com.elyedali.daftarustadh.ui.DocHead.parse(d.header)
+                        val lang = com.elyedali.daftarustadh.ui.DocLang.ofAdmin(head)
+                        val html = com.elyedali.daftarustadh.ui.DocSheet.html(this@MainActivity, d.type, d.title, d.body, d.images, head,
+                            null, lang, emptyList(), com.elyedali.daftarustadh.ui.DocMode.PRINT, admin = adminInfo(i))
+                        val bytes = com.elyedali.daftarustadh.pdf.HtmlPdf.build(this@MainActivity, html, com.elyedali.daftarustadh.ui.DocSheet.BASE_URL)
+                        if (bytes == null) {
+                            android.widget.Toast.makeText(this@MainActivity, getString(R.string.doc_pdf_fail), android.widget.Toast.LENGTH_LONG).show()
+                            return@busy
+                        }
+                        val label = com.elyedali.daftarustadh.ui.DocSheet.typeLabel(d.type, lang)
+                        val fileName = ("${listOf(label, d.title).filter { it.isNotBlank() }.joinToString(" - ").ifBlank { "Document" }} - ${head.date}.pdf")
                             .replace(Regex("[\\\\/:*?\"<>|]"), " ")
                         ShareHelper.share(this@MainActivity, bytes, fileName, getString(R.string.doc_pdf), "application/pdf")
                     }
@@ -1785,6 +1812,21 @@ class MainActivity : AppCompatActivity() {
                         onOpenTimetable = { ttInitialClass = null; ttInitialTab = 0; ttBack = Screen.ABSENCE_CENTER; screen = Screen.TIMETABLE }
                     )
 
+                    screen == Screen.ADMIN_DOCS && inst != null -> {
+                        val all by remember { documentDao.observeByLevel(com.elyedali.daftarustadh.data.DocType.ADMIN_LEVEL) }.collectAsState(initial = emptyList())
+                        com.elyedali.daftarustadh.ui.AdminDocuments(
+                            admin = adminInfo(inst),
+                            documents = all.filter { it.classId == inst.id },
+                            lastHeader = adocLastHead.orEmpty(),
+                            onSave = { d -> scope.launch { documentDao.save(d) } },
+                            onDelete = { d -> scope.launch { documentDao.delete(d) } },
+                            onExport = { d -> exportAdminDocument(d, inst) },
+                            onLastHeader = { h -> scope.launch { metaDao.put(AppMetaEntity(ADOC_LAST_HEAD_KEY, h)) } },
+                            institutionId = inst.id,
+                            onBack = { screen = Screen.HOME }
+                        )
+                    }
+
                     screen == Screen.PRINT_SHOP -> {
                         val noStudents = classesWithoutStudents.joinToString(com.elyedali.daftarustadh.ui.listSep()) { it.name }
                         val n = managedClasses.size
@@ -2583,6 +2625,7 @@ class MainActivity : AppCompatActivity() {
                                 "UPLOAD_MANY" -> openBatch()
                                 "RECORDS_FOLLOW" -> screen = Screen.RECORDS_FOLLOW
                                 "ABSENCE_CENTER" -> screen = Screen.ABSENCE_CENTER
+                                "ADMIN_DOCS" -> screen = Screen.ADMIN_DOCS
                                 "STATS" -> screen = Screen.STATS
                                 "ACTIVATION" -> { activationBack = Screen.HOME; screen = Screen.ACTIVATION }
                                 "TEACHER_PROFILE" -> screen = Screen.TEACHER_PROFILE

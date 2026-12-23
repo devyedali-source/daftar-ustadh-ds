@@ -41,6 +41,16 @@ object DocType {
     const val REQUEST = "request"
     const val OTHER = "other"
     val ALL = listOf(TEST, EXAM, SERIES, LESSON)
+    // تحريرات الإدارة (منشوراتها)، يوقعها المدير
+    const val ANNOUNCE = "announce"       // إعلان
+    const val CIRCULAR = "circular"       // منشور
+    const val NOTE = "note"               // مذكرة مصلحة
+    const val CONVOCATION = "convocation" // استدعاء
+    const val MINUTES = "minutes"         // محضر
+    const val LETTER = "letter"           // مراسلة
+    val ADMIN_ALL = listOf(ANNOUNCE, CIRCULAR, NOTE, CONVOCATION, MINUTES, LETTER)
+    /** مستوى وثائق الإدارة في جدول الوثائق (classId = المؤسسة). */
+    const val ADMIN_LEVEL = "@admin"
     /** للاختبار والامتحان مدة في رأس الورقة. */
     fun timed(t: String) = t == TEST || t == EXAM
 }
