@@ -299,7 +299,7 @@
     <string name="doc_tool_image">Image</string>
     <string name="doc_tool_formula">Formule</string>
     <string name="doc_help_title">Comment rédiger la feuille ?</string>
-    <string name="doc_help">• « Versets » : choisissez la sourate et les versets ; l\'application les insère depuis le Mushaf (lecture Hafs), vocalisés, en écriture du Mushaf, sans les taper. Le texte écrit entre ﴿ ﴾ s\'affiche aussi en écriture du Mushaf.\n• Les boutons de formules (a/b, √, xⁿ, lim, ∫, matrice…) écrivent la formule entre deux $ ; elle s\'affiche mise en forme dans l\'aperçu et le PDF. ⚗ ce pour les équations chimiques comme \\ce{Cr2O7^2-}.\n• « Exercice » écrit un titre comme : # Exercice 1 || (4 points) ; ce qui suit || s\'affiche à l\'autre bout de la ligne.\n• « Vers » : écrivez le premier hémistiche, puis ***, puis le second ; ils s\'affichent face à face.\n• « Texte numéroté » : écrivez le texte ligne par ligne entre [[texte]] et [[/texte]] ; les lignes sont numérotées toutes les 5.\n• « Cadre » encadre la ligne, par ex. : > Données : g = 10 m/s²\n• « Tableau » : chaque ligne commence et finit par | avec | entre les cases ; la 1re ligne est l\'en-tête. Utile pour un tableau de variations avec ↗ et ↘.\n• « Courbe » trace la fonction sur l\'intervalle choisi, avec des points nommés et des asymptotes si vous voulez.\n• « Image » ajoute une figure depuis votre téléphone (figure géométrique, carte, montage expérimental…) à sa place.\n• « Lignes de réponse » ajoute des lignes pointillées, ☐ une case à cocher, « Centrer » centre la ligne, « Nouvelle page » commence la suite sur une nouvelle page.\n• **gras** pour le gras.\n• « Aperçu de la feuille » montre la feuille telle qu\'elle sera imprimée : l\'en-tête en haut et votre cachet à la fin.</string>
+    <string name="doc_help">• Écrivez directement sur la feuille telle qu\'elle sera imprimée ; zoomez avec deux doigts.\n• Pour mettre en forme des mots : sélectionnez-les (appui long) puis choisissez : B gras, I italique, U souligné, A+ et A− agrandir/réduire, ▭ cadre autour, ou ( ) [ ] « » ﴿ ﴾ pour les entourer. Sans sélection, la mise en forme s\'applique à ce que vous tapez ensuite, et ▭ encadre toute la ligne.\n• « Titre » fait de la ligne un grand titre ; « Droite/Centre/Gauche » l\'aligne ; 1. et • font une liste ; ↶ ↷ annuler/rétablir.\n• « Exercice » place un titre d\'exercice avec les points à l\'autre bout ; touchez le texte pour le changer.\n• « Formule » ouvre une fenêtre avec les boutons fractions, racines, puissances, limites, intégrales, matrices, symboles et équations chimiques, avec l\'aperçu avant l\'insertion. Touchez une formule sur la feuille pour la modifier ou la supprimer.\n• « Versets » : choisissez la sourate et les versets ; ils sont insérés depuis le Mushaf (Hafs), vocalisés, en écriture du Mushaf.\n• « Courbe » trace la fonction sur l\'intervalle choisi, avec points nommés et asymptotes ; touchez-la pour la modifier.\n• « Image » ajoute depuis votre téléphone une figure, une carte ou un montage ; touchez-la pour changer sa taille ou la supprimer.\n• « Tableau » puis « + ligne » « + colonne » « − ligne » « − colonne » avec le curseur dans le tableau. Utile pour un tableau de variations avec ↗ et ↘.\n• « Vers » : deux hémistiches face à face ; « Texte numéroté » numérote les lignes toutes les 5 ; « Lignes de réponse » ; ☐ case à cocher ; « Nouvelle page ».\n• Touchez l\'en-tête pour changer le type, la matière, le titre, l\'établissement, la classe, la date et la durée ; touchez le cachet pour le changer.</string>
     <string name="doc_graph_title">Insérer une courbe</string>
     <string name="doc_graph_hint">Écrivez la fonction avec x : x^2 - 3x + 1, 2x/(x-1), ln(x), e^(-x), sqrt(x), sin(x). L\'intervalle de y est facultatif.</string>
     <string name="doc_graph_points">Points nommés (facultatif)</string>
@@ -321,6 +321,23 @@
     <string name="doc_quran_change">Changer</string>
     <string name="doc_quran_from">Du verset</string>
     <string name="doc_quran_to">Au verset</string>
+    <string name="doc_zoom_hint">zoomez la feuille avec deux doigts</string>
+    <string name="doc_stamp_tap">Touchez ici pour écrire votre cachet</string>
+    <string name="doc_img_width">Largeur de l\'image</string>
+    <string name="doc_quran_fixed">Les versets sont pris du Mushaf tels quels et ne se modifient pas. Vous pouvez les supprimer et insérer d\'autres versets.</string>
+    <string name="doc_unsaved">Modifications non enregistrées. Les enregistrer ?</string>
+    <string name="doc_discard">Quitter sans enregistrer</string>
+    <string name="doc_meta">Infos de la feuille</string>
+    <string name="doc_t_title">Titre</string>
+    <string name="doc_t_box">Cadre</string>
+    <string name="doc_t_right">Droite</string>
+    <string name="doc_t_center">Centre</string>
+    <string name="doc_t_left">Gauche</string>
+    <string name="doc_t_clear">Effacer la mise en forme</string>
+    <string name="doc_t_row">ligne</string>
+    <string name="doc_t_col">colonne</string>
+    <string name="doc_t_in_table">Placez d\'abord le curseur dans le tableau</string>
+    <string name="doc_math_display">Sur sa propre ligne (centrée et plus grande)</string>
     <string name="doc_body">Texte</string>
     <string name="pdf_pages">%1$d pages — touchez une page pour l\'agrandir</string>
     <string name="share">Partager</string>

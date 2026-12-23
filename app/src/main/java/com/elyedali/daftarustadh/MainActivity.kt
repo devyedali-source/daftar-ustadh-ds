@@ -580,7 +580,7 @@ class MainActivity : AppCompatActivity() {
                         val html = com.elyedali.daftarustadh.ui.DocSheet.html(this@MainActivity,
                             d.type, d.title, d.body, d.images, com.elyedali.daftarustadh.ui.DocHead.parse(d.header),
                             d.subjectCode.takeIf { it.isNotBlank() }?.let { docSubjectName(year, d.levelCode, it, lang) }, lang,
-                            stamp.lines().map { it.trim() }.filter { it.isNotEmpty() }, screen = false)
+                            stamp.lines().map { it.trim() }.filter { it.isNotEmpty() }, com.elyedali.daftarustadh.ui.DocMode.PRINT)
                         val bytes = com.elyedali.daftarustadh.pdf.HtmlPdf.build(this@MainActivity, html, com.elyedali.daftarustadh.ui.DocSheet.BASE_URL)
                         if (bytes == null) {
                             android.widget.Toast.makeText(this@MainActivity, getString(R.string.doc_pdf_fail), android.widget.Toast.LENGTH_LONG).show()

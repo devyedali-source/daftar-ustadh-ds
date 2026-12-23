@@ -39,5 +39,8 @@ object QuranText {
     }
 
     /** مراجع [[قرآن: س:آ-آ]] في نص الورقة. */
+    /** مراجع الآيات في ورقة المحرر: data-ref="س:آ-آ". */
+    val REF_HTML = Regex("""data-ref="(\d+:\d+-\d+)"""")
+
     val REF = Regex("""\[\[\s*(?:قرآن|القرآن|coran|quran)\s*:\s*(\d+)\s*:\s*(\d+)(?:\s*-\s*(\d+))?\s*]]""", RegexOption.IGNORE_CASE)
 }
