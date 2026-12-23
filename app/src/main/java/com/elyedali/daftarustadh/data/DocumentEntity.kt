@@ -25,15 +25,24 @@ data class DocumentEntity(
     val body: String,
     val updatedAt: Long,
     @ColumnInfo(defaultValue = "") val levelCode: String = "",
-    @ColumnInfo(defaultValue = "") val subjectCode: String = ""
+    @ColumnInfo(defaultValue = "") val subjectCode: String = "",
+    /** رأس الورقة (JSON): المؤسسة، القسم، الأستاذ، التاريخ، المدة. */
+    @ColumnInfo(defaultValue = "") val header: String = "",
+    /** صور الورقة (JSON: المعرّف ← JPEG بـbase64)، ويشير إليها النص بـ [[img:المعرّف]]. */
+    @ColumnInfo(defaultValue = "") val images: String = ""
 )
 
 object DocType {
-    const val EXAM = "exam"
+    const val TEST = "test"         // اختبار
+    const val EXAM = "exam"         // امتحان
+    const val SERIES = "series"     // سلسلة تمارين
+    const val LESSON = "lesson"     // درس
+    // نوعان قديمان: يبقيان لعرض الوثائق التي كُتبت بهما، ولا يُختاران في وثيقة جديدة
     const val REQUEST = "request"
-    const val LESSON = "lesson"
     const val OTHER = "other"
-    val ALL = listOf(EXAM, REQUEST, LESSON, OTHER)
+    val ALL = listOf(TEST, EXAM, SERIES, LESSON)
+    /** للاختبار والامتحان مدة في رأس الورقة. */
+    fun timed(t: String) = t == TEST || t == EXAM
 }
 
 @Dao

@@ -1,0 +1,45 @@
+/* ورقة «تحريراتي»: نفس الصفحة للمعاينة في التطبيق وللـPDF. الكتابة سوداء كلها لتُطبع جيدًا بالأبيض والأسود. */
+html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+body { font-family: "Noto Naskh Arabic", "Noto Sans", sans-serif; font-size: 12.5pt; line-height: 1.55; }
+.page { padding: 4px 2px 10px; }
+.screen .page { padding: 10px 12px 18px; }
+
+/* الرأسية */
+.head { border: 1.6px solid #000; border-radius: 3px; margin-bottom: 14px; }
+.head .r1 { display: flex; align-items: stretch; border-bottom: 1px solid #000; }
+.head .r1 > div { padding: 6px 8px; display: flex; align-items: center; }
+.head .school { flex: 1.1; font-weight: 700; }
+.head .ttl { flex: 1.8; justify-content: center; text-align: center; font-weight: 800; font-size: 13.5pt;
+  border-inline-start: 1px solid #000; border-inline-end: 1px solid #000; flex-direction: column; }
+.head .ttl small { font-weight: 700; font-size: 10.5pt; }
+.head .cls { flex: 1.1; justify-content: flex-end; font-weight: 700; }
+.head .r2 { display: flex; flex-wrap: wrap; }
+.head .r2 > div { flex: 1 1 auto; padding: 4px 8px; font-size: 10.5pt; }
+.head .r2 > div + div { border-inline-start: 1px solid #000; }
+.head b { font-weight: 800; }
+
+/* النص */
+.body p { margin: 0 0 2px; min-height: 0.9em; }
+.body p.gap { min-height: 8px; }
+.body h3 { font-size: 13pt; margin: 12px 0 4px; display: flex; justify-content: space-between; gap: 10px;
+  text-decoration: underline; text-underline-offset: 3px; }
+.body h3 span.r { text-decoration: none; font-weight: 700; }
+.body .box { border: 1.2px solid #000; padding: 4px 10px; margin: 6px auto; text-align: center; font-weight: 700; width: fit-content; max-width: 95%; }
+.body table { border-collapse: collapse; margin: 6px auto; }
+.body td, .body th { border: 1px solid #000; padding: 3px 9px; text-align: center; }
+.body th { font-weight: 800; }
+.body .fig { text-align: center; margin: 6px 0; page-break-inside: avoid; break-inside: avoid; }
+.body .fig img { max-width: 100%; }
+.body .fig svg { max-width: 100%; height: auto; }
+.body .err { color: #000; border: 1px dashed #000; padding: 2px 6px; font-size: 10pt; }
+.katex { font-size: 1.08em; }
+.katex-display { margin: 4px 0; }
+.math { unicode-bidi: isolate; direction: ltr; display: inline-block; }
+.dmath { display: block; direction: ltr; text-align: center; margin: 4px 0; }
+
+/* الطابع في آخر الورقة */
+.end { margin-top: 18px; display: flex; flex-direction: column; align-items: flex-end; page-break-inside: avoid; break-inside: avoid; }
+.end .sig { font-weight: 700; font-size: 10.5pt; margin-bottom: 4px; }
+.stamp { border: 1.6px solid #000; outline: 0.7px solid #000; outline-offset: -4px; border-radius: 9px; padding: 6px 14px; min-width: 170px; }
+.stamp div { font-size: 10pt; font-weight: 700; }
+.stamp div:first-child { font-size: 11pt; font-weight: 800; }

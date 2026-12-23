@@ -107,6 +107,8 @@ import java.util.UUID
 private const val TEACHER_NAME_KEY = "teacher_name"
 /** طابع الأستاذ في «تحريراتي» (أسطر يكتبها بنفسه). */
 private const val DOC_STAMP_KEY = "doc_stamp"
+/** آخر رأس ورقة استعمله الأستاذ في «تحريراتي» (المؤسسة، القسم، اسمه): يُقترح للورقة الجديدة. */
+private const val DOC_LAST_HEAD_KEY = "doc_last_header"
 /** العربية بأرقام لاتينية. */
 private const val AR_LATN = "ar-u-nu-latn"
 /** بصمة الجدول الزمني المعتمد. */
@@ -559,21 +561,32 @@ class MainActivity : AppCompatActivity() {
                 // طابع الأستاذ في «تحريراتي»: يكتبه مرة ويعدّله متى شاء، ويظهر أسفل كل تحرير وفي الـPDF
                 val docStamp by remember { metaDao.observe(DOC_STAMP_KEY) }.collectAsState(initial = null)
 
-                /** سحب تحرير مستوى PDF: المستوى (ومادة الامتحان)، العنوان والنص، والتوقيع والطابع أسفل الصفحة. */
+                val docLastHead by remember { metaDao.observe(DOC_LAST_HEAD_KEY) }.collectAsState(initial = null)
+
+                /** اسم مادة المستوى بلغة الورقة (لرأسها). */
+                fun docSubjectName(year: String, level: String, code: String, lang: com.elyedali.daftarustadh.ui.DocLang): String? {
+                    val sub = CurriculumRepository.level(this@MainActivity, year, level)?.subjects?.firstOrNull { it.code == code } ?: return null
+                    return when (lang) {
+                        com.elyedali.daftarustadh.ui.DocLang.AR -> sub.nameAr
+                        com.elyedali.daftarustadh.ui.DocLang.FR -> sub.nameFr
+                        com.elyedali.daftarustadh.ui.DocLang.EN -> "English"
+                    }
+                }
+
+                /** سحب تحرير مستوى PDF: الورقة المنظمة كما في المعاينة (الرأس، المعادلات، المنحنيات، الصور، والطابع في آخرها). */
                 fun exportLevelDocument(d: DocumentEntity, stamp: String, year: String) {
                     busy {
-                        val sub = d.subjectCode.takeIf { it.isNotBlank() }?.let { code ->
-                            CurriculumRepository.level(this@MainActivity, year, d.levelCode)?.subjects?.firstOrNull { it.code == code } }
-                        val info = DocumentPdf.Info(
-                            infoLineAr = "المستوى: ⁦${d.levelCode}⁩",
-                            infoLineFr = "Niveau : ${d.levelCode}",
-                            subjectLine = sub?.let { "المادة: ${it.nameAr} — Matière : ${it.nameFr}" },
-                            title = d.title,
-                            body = d.body,
-                            stampLines = stamp.lines().map { it.trim() }.filter { it.isNotEmpty() }
-                        )
-                        val bytes = withContext(Dispatchers.Default) { DocumentPdf.build(info) }
-                        val fileName = ("${d.title.ifBlank { "Document" }} - ${d.levelCode}.pdf")
+                        val lang = com.elyedali.daftarustadh.ui.DocLang.of(d.subjectCode, isFrUi)
+                        val html = com.elyedali.daftarustadh.ui.DocSheet.html(
+                            d.type, d.title, d.body, d.images, com.elyedali.daftarustadh.ui.DocHead.parse(d.header),
+                            d.subjectCode.takeIf { it.isNotBlank() }?.let { docSubjectName(year, d.levelCode, it, lang) }, lang,
+                            stamp.lines().map { it.trim() }.filter { it.isNotEmpty() }, screen = false)
+                        val bytes = com.elyedali.daftarustadh.pdf.HtmlPdf.build(this@MainActivity, html, com.elyedali.daftarustadh.ui.DocSheet.BASE_URL)
+                        if (bytes == null) {
+                            android.widget.Toast.makeText(this@MainActivity, getString(R.string.doc_pdf_fail), android.widget.Toast.LENGTH_LONG).show()
+                            return@busy
+                        }
+                        val fileName = ("${d.title.ifBlank { com.elyedali.daftarustadh.ui.DocSheet.typeLabel(d.type, lang).ifBlank { "Document" } }} - ${d.levelCode}.pdf")
                             .replace(Regex("[\\\\/:*?\"<>|]"), " ")
                         ShareHelper.share(this@MainActivity, bytes, fileName, getString(R.string.doc_pdf), "application/pdf")
                     }
@@ -2471,10 +2484,13 @@ class MainActivity : AppCompatActivity() {
                                 val docs by remember(lv) { documentDao.observeByLevel(lv) }.collectAsState(initial = emptyList())
                                 com.elyedali.daftarustadh.ui.LevelDocuments(
                                     level = lv, levelSubjects = subs, documents = docs, stamp = docStamp.orEmpty(),
+                                    lastHeader = docLastHead.orEmpty(), frUi = isFrUi,
+                                    subjectNameFor = { code, lang -> docSubjectName(year, lv, code, lang) },
                                     onSaveStamp = { st -> scope.launch { metaDao.put(AppMetaEntity(DOC_STAMP_KEY, st)) } },
                                     onSave = { d -> scope.launch { documentDao.save(d) } },
                                     onDelete = { d -> scope.launch { documentDao.delete(d) } },
-                                    onExport = { d -> exportLevelDocument(d, docStamp.orEmpty(), year) }
+                                    onExport = { d -> exportLevelDocument(d, docStamp.orEmpty(), year) },
+                                    onLastHeader = { h -> scope.launch { metaDao.put(AppMetaEntity(DOC_LAST_HEAD_KEY, h)) } }
                                 )
                             }
                         )
