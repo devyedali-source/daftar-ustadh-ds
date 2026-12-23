@@ -216,8 +216,8 @@ private data class Snip(val label: String, val text: String, val math: Boolean =
 
 private val MATH_SNIPS = listOf(
     Snip("a/b", "\\frac{‸}{}"), Snip("√", "\\sqrt{‸}"), Snip("xⁿ", "^{‸}"), Snip("xₙ", "_{‸}"),
-    Snip("AB→", "\\overrightarrow{‸}"), Snip("|x|", "\\left|‸\\right|"), Snip("lim", "\\lim_{x \\to +\\infty} ‸"),
-    Snip("∫", "\\int_{a}^{b} ‸ \\,dx"), Snip("Σ", "\\sum_{k=0}^{n} ‸"), Snip("{ ⋮", "\\begin{cases} ‸ \\\\  \\end{cases}"),
+    Snip("AB→", "\\overrightarrow{‸}"), Snip("|x|", "\\left|‸\\right|"), Snip("lim", "\\displaystyle\\lim_{x \\to +\\infty} ‸"),
+    Snip("∫", "\\displaystyle\\int_{a}^{b} ‸ \\,dx"), Snip("Σ", "\\displaystyle\\sum_{k=0}^{n} ‸"), Snip("{ ⋮", "\\begin{cases} ‸ \\\\  \\end{cases}"),
     Snip("ln", "\\ln(‸)"), Snip("eˣ", "e^{‸}"), Snip("ℝ", "\\mathbb{R}"), Snip("∈", "\\in "), Snip("∞", "\\infty"),
     Snip("≤", "\\leq "), Snip("≥", "\\geq "), Snip("≠", "\\neq "), Snip("±", "\\pm "), Snip("×", "\\times "),
     Snip("π", "\\pi"), Snip("α", "\\alpha"), Snip("β", "\\beta"), Snip("θ", "\\theta"), Snip("Δ", "\\Delta"),
