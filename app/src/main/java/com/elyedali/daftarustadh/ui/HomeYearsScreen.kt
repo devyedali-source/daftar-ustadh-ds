@@ -228,6 +228,8 @@ fun HomeYearsScreen(
                     }
                 } else if (pickingInst) {
                     // اختيار المؤسسة: تُفتح أو تُعدَّل بياناتها، وزر «➕ مؤسسة» أسفل الصفحة لإنشاء أخرى
+                    val isFrUi = androidx.compose.ui.platform.LocalConfiguration.current.locales[0].language == "fr"
+                    val ctxInst = androidx.compose.ui.platform.LocalContext.current
                     LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp, 16.dp, 16.dp, 110.dp),
                         verticalArrangement = Arrangement.spacedBy(12.dp)) {
                         item {
@@ -247,8 +249,11 @@ fun HomeYearsScreen(
                                     Box(Modifier.size(46.dp).background(MaterialTheme.colorScheme.secondaryContainer, CircleShape),
                                         contentAlignment = Alignment.Center) { Text("🏫", fontSize = 22.sp) }
                                     Column(Modifier.weight(1f).padding(horizontal = 12.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                                        Text(e.name.ifBlank { stringResource(R.string.inst_unnamed) }, fontWeight = FontWeight.Black, fontSize = 16.sp, maxLines = 2)
-                                        if (e.wilaya.isNotBlank()) Text(e.wilaya, fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                        // الواجهة الفرنسية: اسم المؤسسة بالفرنسية إن كُتب، والولاية بالفرنسية
+                                        val shownName = if (isFrUi) e.nameFr.ifBlank { e.name } else e.name
+                                        Text(shownName.ifBlank { stringResource(R.string.inst_unnamed) }, fontWeight = FontWeight.Black, fontSize = 16.sp, maxLines = 2)
+                                        if (e.wilaya.isNotBlank()) Text(if (isFrUi) com.elyedali.daftarustadh.data.SchoolDirectory.wilaya(ctxInst, e.wilaya)?.nameFr ?: e.wilaya else e.wilaya,
+                                            fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                                         if (!registered) Text(stringResource(R.string.inst_tap_register), fontSize = 12.sp, color = Color(0xFFE65100), fontWeight = FontWeight.Bold)
                                         else if (isCur) Text("● " + stringResource(R.string.inst_current), fontSize = 11.sp, color = Color(0xFF2E7D32), fontWeight = FontWeight.Bold)
                                     }

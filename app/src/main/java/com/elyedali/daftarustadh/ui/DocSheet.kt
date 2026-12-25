@@ -42,7 +42,7 @@ data class DocHead(
 }
 
 /** بيانات المؤسسة لتحريرات الإدارة (الرأسية الرسمية). */
-data class AdminInfo(val schoolName: String, val wilayaAr: String, val wilayaFr: String)
+data class AdminInfo(val schoolName: String, val wilayaAr: String, val wilayaFr: String, val schoolNameFr: String = "")
 
 /** لغة الورقة: المواد التي تُدرَّس بالفرنسية فرنسية، والإنجليزية إنجليزية، وغيرها عربية. */
 enum class DocLang { AR, FR, EN;
@@ -136,7 +136,7 @@ object DocSheet {
                 .put("ar", org.json.JSONArray(com.elyedali.daftarustadh.pdf.OfficialHeader.AR))
                 .put("fr", org.json.JSONArray(com.elyedali.daftarustadh.pdf.OfficialHeader.FR))
                 .put("seal", sealBase64(context))
-                .put("school", admin.schoolName)
+                .put("school", if (fr) admin.schoolNameFr.ifBlank { admin.schoolName } else admin.schoolName)
                 .put("wilaya", if (fr) admin.wilayaFr.ifBlank { admin.wilayaAr } else admin.wilayaAr)
                 .put("labels", if (fr) JSONObject().put("school", "Établissement :").put("wilaya", "Wilaya :").put("number", "N° :")
                     .put("place", "Fait à").put("at", "le").put("director", "Le Directeur").put("year", "Année scolaire :")

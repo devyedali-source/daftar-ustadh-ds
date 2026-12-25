@@ -35,7 +35,9 @@ object ReportCardPdf {
         val subjectRemarks: (String) -> List<RemarkLevel>,
         val generalRemarks: List<RemarkLevel>,
         val date: String,
-        val seal: Bitmap?
+        val seal: Bitmap?,
+        /** اسم المؤسسة بالفرنسية للجزء الفرنسي من الكشف (فارغ = العربي). */
+        val schoolNameFr: String = ""
     )
 
     fun build(term: Int, reports: List<StudentReport>, info: Info): ByteArray =
@@ -82,7 +84,7 @@ object ReportCardPdf {
         )
         val rowsFr = listOf(
             "Année Scolaire : ${info.schoolYear}",
-            "Établissement : ${info.schoolName}",
+            "Établissement : ${info.schoolNameFr.ifBlank { info.schoolName }}",
             "Nom et Prénom : ${s.nameFr.ifBlank { s.nameAr }}",
             "Classe : ${info.className} — N° d'ordre : ${s.rollNumber}",
             "Numéro National : ${s.nationalId} — RIM : ${s.rim}"

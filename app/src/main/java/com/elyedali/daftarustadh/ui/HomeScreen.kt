@@ -93,7 +93,7 @@ fun HomeScreen(
                         Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large)
                             .background(Color.White.copy(alpha = 0.14f)).padding(12.dp)
                     ) {
-                        Text(institution.schoolName, style = MaterialTheme.typography.titleMedium, color = Color.White)
+                        Text(institution.displayName(isFr), style = MaterialTheme.typography.titleMedium, color = Color.White)
                         Text(
                             listOf(if (isFr && w != null) w.nameFr else institution.wilaya, stringResource(stageRes), institution.schoolYear).joinToString(" • "),
                             style = MaterialTheme.typography.bodySmall, color = Color.White.copy(alpha = 0.85f)

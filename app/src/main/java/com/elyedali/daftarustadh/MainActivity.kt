@@ -332,9 +332,9 @@ class MainActivity : AppCompatActivity() {
                     }
                 }
                 // تطبيق الإدارة: اسم المؤسسة المفتوحة في قائمة «مؤسساتي»
-                LaunchedEffect(inst?.schoolName, inst?.wilaya) {
+                LaunchedEffect(inst?.schoolName, inst?.wilaya, inst?.nameFr) {
                     if (AppRole.isAdmin && inst != null)
-                        com.elyedali.daftarustadh.data.Institutions.rename(this@MainActivity, db.instKey, inst.schoolName, inst.wilaya)
+                        com.elyedali.daftarustadh.data.Institutions.rename(this@MainActivity, db.instKey, inst.schoolName, inst.wilaya, inst.nameFr)
                 }
                 var showInstitutions by remember { mutableStateOf(false) }
                 if (showInstitutions) com.elyedali.daftarustadh.ui.InstitutionsDialog(
@@ -545,6 +545,7 @@ class MainActivity : AppCompatActivity() {
                         val info = ReportCardPdf.Info(
                             schoolYear = c.schoolYear,
                             schoolName = owner.schoolName,
+                            schoolNameFr = owner.frName,
                             className = c.name,
                             passThreshold = thresholds[c.levelCode] ?: KashfSettings.DEFAULT_THRESHOLD,
                             subjectRemarks = { code -> remarkScaleOf(code) },
@@ -598,7 +599,7 @@ class MainActivity : AppCompatActivity() {
 
                 /** بيانات المؤسسة لرأسية منشورات الإدارة. */
                 fun adminInfo(i: com.elyedali.daftarustadh.data.InstitutionEntity) = com.elyedali.daftarustadh.ui.AdminInfo(
-                    i.schoolName, i.wilaya, SchoolDirectory.wilaya(this@MainActivity, i.wilaya)?.nameFr.orEmpty())
+                    i.schoolName, i.wilaya, SchoolDirectory.wilaya(this@MainActivity, i.wilaya)?.nameFr.orEmpty(), i.frName)
 
                 /** سحب منشور الإدارة PDF: الرأسية الرسمية، النص، وتوقيع المدير باسمه وتاريخ الوثيقة. */
                 fun exportAdminDocument(d: DocumentEntity, i: com.elyedali.daftarustadh.data.InstitutionEntity) {
@@ -648,7 +649,7 @@ class MainActivity : AppCompatActivity() {
                             ))
                         val info = DocumentPdf.Info(
                             infoLineAr = "المؤسسة: ${owner.schoolName} — السنة الدراسية: \u2066${c.schoolYear}\u2069 — القسم: \u2066${c.name}\u2069",
-                            infoLineFr = "Établissement : ${owner.schoolName} — Année scolaire : ${c.schoolYear} — Classe : ${c.name}",
+                            infoLineFr = "Établissement : ${owner.frName} — Année scolaire : ${c.schoolYear} — Classe : ${c.name}",
                             subjectLine = examSub?.let { "المادة: ${it.nameAr} — Matière : ${it.nameFr}" },
                             title = d.title,
                             body = d.body,
@@ -670,7 +671,7 @@ class MainActivity : AppCompatActivity() {
                             subtitle = "القسم: \u2066${c.name}\u2069 — السنة الدراسية: \u2066${c.schoolYear}\u2069 — الضارب: ${subject.coefficient}" +
                                 " — الولاية: ${owner.wilaya} — المؤسسة: ${owner.schoolName}",
                             schoolLine = "Classe : ${c.name} — Année scolaire : ${c.schoolYear} — Coef. ${subject.coefficient}" +
-                                (wilaya?.let { " — Wilaya : ${it.nameFr}" } ?: "") + " — Établissement : ${owner.schoolName}",
+                                (wilaya?.let { " — Wilaya : ${it.nameFr}" } ?: "") + " — Établissement : ${owner.frName}",
                             rollHeader = "ر.ن\nN°",
                             nameHeader = "الاسم الكامل\nNom et Prénom",
                             gradeHeaders = (1..3).flatMap { t ->
@@ -942,7 +943,7 @@ class MainActivity : AppCompatActivity() {
                             timetablePdf(
                                 "جدول القسم \u2066${c.name}\u2069 — Emploi du temps de la classe ${c.name}",
                                 "المؤسسة: ${owner.schoolName} — الولاية: ${owner.wilaya} — السنة الدراسية: \u2066${c.schoolYear}\u2069",
-                                "Établissement : ${owner.schoolName} — Année scolaire : ${c.schoolYear}"
+                                "Établissement : ${owner.frName} — Année scolaire : ${c.schoolYear}"
                             ) { d, p -> at[d to p]?.let { s -> val (ar, fr) = subjectArFr(s.subjectCode); "$ar\n$fr" + if (s.teacherName.isNotBlank()) "\n${s.teacherName}" else "" }.orEmpty() }
                         }
                         val name = "جدول القسم ${c.name} - Emploi du temps ${c.name} - ${owner.schoolName} - ${c.schoolYear}.pdf"
@@ -967,7 +968,7 @@ class MainActivity : AppCompatActivity() {
                                 com.elyedali.daftarustadh.pdf.AllClassesTimetablePdf.Info(
                                     title = "الجدول العام لجميع الأقسام — Emploi du temps général",
                                     lineAr = "المؤسسة: ${owner.schoolName} — الولاية: ${owner.wilaya} — السنة الدراسية: \u2066$year\u2069",
-                                    lineFr = "Établissement : ${owner.schoolName} — Année scolaire : $year",
+                                    lineFr = "Établissement : ${owner.frName} — Année scolaire : $year",
                                     classNames = cls.map { it.name },
                                     dayLabels = st.days.map { "${dayAr[it]}\n${dayFr[it]}" },
                                     periodLabels = st.days.map { d -> (0 until st.periodsOn(d)).map { "${it + 1}\n${st.label(it)}" } },
@@ -997,7 +998,7 @@ class MainActivity : AppCompatActivity() {
                             timetablePdf(
                                 "جدول الأستاذ: $teacher — Emploi du temps du professeur",
                                 "المؤسسة: ${owner.schoolName} — الولاية: ${owner.wilaya} — السنة الدراسية: \u2066${adminYear ?: owner.schoolYear}\u2069",
-                                "Établissement : ${owner.schoolName} — Année scolaire : ${adminYear ?: owner.schoolYear}"
+                                "Établissement : ${owner.frName} — Année scolaire : ${adminYear ?: owner.schoolYear}"
                             ) { d, p -> mine[d to p]?.let { l -> val (ar, fr) = subjectArFr(l.first().subjectCode); l.joinToString(" / ") { names[it.classId].orEmpty() } + "\n$ar\n$fr" }.orEmpty() }
                         }
                         val name = "جدول الأستاذ $teacher - Emploi du temps - ${owner.schoolName} - ${adminYear ?: owner.schoolYear}.pdf"
@@ -1070,7 +1071,7 @@ class MainActivity : AppCompatActivity() {
                     return timetableInfo(
                         "جدول الأستاذ: $teacher — Emploi du temps du professeur",
                         "المؤسسة: ${owner.schoolName} — السنة الدراسية: \u2066${adminYear ?: owner.schoolYear}\u2069",
-                        "Établissement : ${owner.schoolName} — Année scolaire : ${adminYear ?: owner.schoolYear}"
+                        "Établissement : ${owner.frName} — Année scolaire : ${adminYear ?: owner.schoolYear}"
                     ) { d, p -> slotsMine[d to p]?.let { l -> val (ar, fr) = subjectArFr(l.first().subjectCode); l.joinToString(" / ") { names[it.classId].orEmpty() } + "\n$ar\n$fr" }.orEmpty() }
                 }
 
@@ -1080,7 +1081,7 @@ class MainActivity : AppCompatActivity() {
                         return com.elyedali.daftarustadh.pdf.TextbookPdf.Info(
                             title = "دفتر النصوص — Cahier de textes",
                             lineAr = "المؤسسة: ${owner.schoolName} — الولاية: ${owner.wilaya} — القسم: \u2066${c.name}\u2069 — السنة الدراسية: \u2066${c.schoolYear}\u2069",
-                            lineFr = "Établissement : ${owner.schoolName} — Wilaya : $wilayaFr — Classe : ${c.name} — Année scolaire : ${c.schoolYear}",
+                            lineFr = "Établissement : ${owner.frName} — Wilaya : $wilayaFr — Classe : ${c.name} — Année scolaire : ${c.schoolYear}",
                             shortLine = "دفتر النصوص — Cahier de textes — \u2066${c.name}\u2069 — \u2066${c.schoolYear}\u2069",
                             headers = listOf(
                                 "التاريخ\nDate", "التوقيت\nHoraire", "المادة\nMatière", "المجال\nDomaine",
@@ -1456,7 +1457,7 @@ class MainActivity : AppCompatActivity() {
                     return com.elyedali.daftarustadh.pdf.AbsencePdf.Info(
                         title = "دفتر الغياب — Registre d'appel",
                         lineAr = "المؤسسة: ${owner.schoolName} — الولاية: ${owner.wilaya} — القسم: \u2066${c.name}\u2069 — السنة الدراسية: \u2066${c.schoolYear}\u2069",
-                        lineFr = "Établissement : ${owner.schoolName} — Wilaya : $wilayaFr — Classe : ${c.name} — Année scolaire : ${c.schoolYear}",
+                        lineFr = "Établissement : ${owner.frName} — Wilaya : $wilayaFr — Classe : ${c.name} — Année scolaire : ${c.schoolYear}",
                         shortLine = "دفتر الغياب — Registre d'appel — \u2066${c.name}\u2069 — \u2066${c.schoolYear}\u2069",
                         months = schoolMonths(c.schoolYear),
                         // فارغ: أسطر بلا أسماء تُملأ باليد
@@ -1518,7 +1519,7 @@ class MainActivity : AppCompatActivity() {
                                             val info = timetableInfo(
                                                 "جدول الأستاذ: $t — Emploi du temps du professeur",
                                                 "المؤسسة: ${owner.schoolName} — الولاية: ${owner.wilaya} — السنة الدراسية: ⁦${adminYear ?: owner.schoolYear}⁩",
-                                                "Établissement : ${owner.schoolName} — Année scolaire : ${adminYear ?: owner.schoolYear}"
+                                                "Établissement : ${owner.frName} — Année scolaire : ${adminYear ?: owner.schoolYear}"
                                             ) { d, p -> mine[d to p]?.let { l -> val (ar, fr) = subjectArFr(l.first().subjectCode); l.joinToString(" / ") { names[it.classId].orEmpty() } + "\n$ar\n$fr" }.orEmpty() }
                                             no = com.elyedali.daftarustadh.pdf.TimetablePdf.drawInto(doc, no, info.copy(seal = seal))
                                         }
@@ -2597,7 +2598,7 @@ class MainActivity : AppCompatActivity() {
                                 else selectedYear = null
                             }
                         },
-                        institutionName = inst?.schoolName,
+                        institutionName = inst?.displayName(isFrUi),
                         teacherName = teacherProfile?.name ?: teacherName,
                         onTool = { key ->
                             when (key) {
@@ -2670,7 +2671,7 @@ class MainActivity : AppCompatActivity() {
                             val n = (teacherProfile?.name ?: teacherName).orEmpty()
                             if (n.isBlank()) { askNameUpload = t to progPairs; askNameFor = "" } else uploadTermRecords(t, progPairs, n)
                         },
-                        adminInstitutions = if (AppRole.isAdmin) remember(inst?.schoolName, inst?.wilaya, selectedYear) {
+                        adminInstitutions = if (AppRole.isAdmin) remember(inst?.schoolName, inst?.wilaya, inst?.nameFr, selectedYear) {
                             com.elyedali.daftarustadh.data.Institutions.list(this@MainActivity) } else emptyList(),
                         activeInstKey = db.instKey,
                         instChosen = !AppRole.isAdmin || adminInstChosen,

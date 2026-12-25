@@ -78,6 +78,7 @@ fun InstitutionScreen(
     var wilayaName by rememberSaveable { mutableStateOf(existing?.wilaya ?: "") }
     var schoolName by rememberSaveable { mutableStateOf(existing?.schoolName ?: "") }
     var schoolListId by rememberSaveable { mutableStateOf(existing?.schoolListId) }
+    var nameFr by rememberSaveable { mutableStateOf(existing?.nameFr ?: "") }
     var manualEntry by rememberSaveable { mutableStateOf(existing != null && existing.schoolListId == null) }
     var stage by rememberSaveable { mutableStateOf(existing?.stage ?: "") }
     var schoolYear by rememberSaveable { mutableStateOf(fixedYear ?: existing?.schoolYear ?: SchoolYear.current()) }
@@ -160,6 +161,17 @@ fun InstitutionScreen(
                 }
             }
 
+            // اسم المؤسسة بالفرنسية: لائحة الوزارة عربية فقط، فتكتبه الإدارة مرة واحدة (يبقى قابلًا للتعديل حتى بعد التفعيل)
+            OutlinedTextField(
+                value = nameFr,
+                onValueChange = { nameFr = it },
+                label = { Text(stringResource(R.string.school_name_fr)) },
+                placeholder = { Text("Collège de filles") },
+                supportingText = { Text(stringResource(R.string.school_name_fr_hint)) },
+                singleLine = true,
+                modifier = Modifier.fillMaxWidth()
+            )
+
             // نوع المؤسسة
             Text(stringResource(R.string.stage), style = MaterialTheme.typography.titleSmall)
             listOf(
@@ -206,7 +218,9 @@ fun InstitutionScreen(
                                 schoolListId = if (manualEntry) null else schoolListId,
                                 stage = stage,
                                 schoolYear = schoolYear,
-                                createdAt = existing?.createdAt ?: System.currentTimeMillis()
+                                createdAt = existing?.createdAt ?: System.currentTimeMillis(),
+                                isOwn = existing?.isOwn ?: true,
+                                nameFr = nameFr.trim()
                             )
                         )
                     }

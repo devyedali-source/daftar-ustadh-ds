@@ -63,7 +63,7 @@ fun ClassesScreen(
 
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         Column(Modifier.fillMaxSize().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            ScreenHeader(stringResource(R.string.classes_title), onBack, listOf(institution.schoolName, institution.schoolYear))
+            ScreenHeader(stringResource(R.string.classes_title), onBack, listOf(institution.displayName(LocalConfiguration.current.locales[0].language == "fr"), institution.schoolYear))
             Button(onClick = { showCreate = true }, modifier = Modifier.fillMaxWidth()) {
                 Text("+  " + stringResource(R.string.create_class))
             }

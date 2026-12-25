@@ -48,7 +48,7 @@ object ClassFileCodec {
             .put("type", file.type.code)
             .put("exportedAt", System.currentTimeMillis())
             .put("institution", JSONObject()
-                .put("id", i.id).put("wilaya", i.wilaya).put("schoolName", i.schoolName)
+                .put("id", i.id).put("wilaya", i.wilaya).put("schoolName", i.schoolName).put("nameFr", i.nameFr)
                 .put("schoolListId", i.schoolListId ?: JSONObject.NULL)
                 .put("stage", i.stage).put("schoolYear", i.schoolYear))
             .put("class", JSONObject()
@@ -94,7 +94,8 @@ object ClassFileCodec {
                 stage = io.getString("stage"),
                 schoolYear = io.getString("schoolYear"),
                 createdAt = now,
-                isOwn = false
+                isOwn = false,
+                nameFr = io.optString("nameFr")
             )
             val schoolClass = ClassEntity(
                 id = co.getString("id"),

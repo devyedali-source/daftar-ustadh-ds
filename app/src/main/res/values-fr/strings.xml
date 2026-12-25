@@ -1125,4 +1125,6 @@
     <string name="gm_dialog_title">Absence : %1$s</string>
     <string name="gm_dialog_intro">Pour chaque case de ce trimestre : note normale (à saisir vous-même) ou absent.</string>
     <string name="login_subtitle"></string>
+    <string name="school_name_fr">Nom de l\'établissement en français</string>
+    <string name="school_name_fr_hint">La liste du ministère est en arabe seulement : écrivez le nom en français pour l\'interface française, les relevés et les documents en français. Vide = le nom arabe.</string>
 </resources>

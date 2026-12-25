@@ -19,8 +19,14 @@ data class InstitutionEntity(
     val schoolYear: String,
     val createdAt: Long,
     /** true = المؤسسة التي سجّلها المستخدم بنفسه؛ false = مؤسسة وصلت مع ملف قسم. */
-    @ColumnInfo(defaultValue = "1") val isOwn: Boolean = true
-)
+    @ColumnInfo(defaultValue = "1") val isOwn: Boolean = true,
+    /** اسم المؤسسة بالفرنسية كما تكتبه الإدارة (لائحة الوزارة عربية فقط)؛ فارغ = الاسم العربي. */
+    @ColumnInfo(defaultValue = "") val nameFr: String = ""
+) {
+    /** الاسم في الواجهة الفرنسية والكتابات الفرنسية (الكشوف، الوثائق): الفرنسي إن كُتب، وإلا العربي. */
+    val frName: String get() = nameFr.trim().ifBlank { schoolName }
+    fun displayName(fr: Boolean): String = if (fr) frName else schoolName
+}
 
 object Stage {
     const val COLLEGE = "college"
