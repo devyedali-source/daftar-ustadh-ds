@@ -324,6 +324,8 @@ object DriveSync {
                 for (k in 0 until rows.length()) {
                     val o = rows.getJSONObject(k)
                     if (t == "app_meta" && o.optString("key") in SKIP_META) continue
+                    // البيانات التجريبية القديمة (معرّفاتها تبدأ بـ «demo-») لا تعود من نسخة Drive
+                    if (DEMO_COLS.any { c -> o.optString(c).startsWith("demo-") }) continue
                     if (skip.isNotEmpty() && keyOf(o, pk) in skip) continue
                     var rowVerb = verb
                     if (!replace && timeCol != null && pk.isNotEmpty() && o.has(timeCol)) {
@@ -362,6 +364,7 @@ object DriveSync {
     }
 
     private const val KEY_SEP = "\u0001"
+    private val DEMO_COLS = listOf("id", "classId", "institutionId", "studentId")
 
     /** أعمدة المفتاح الأساسي للجدول بترتيبها. */
     private fun pkCols(w: androidx.sqlite.db.SupportSQLiteDatabase, t: String): List<String> {

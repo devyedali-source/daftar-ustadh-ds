@@ -231,10 +231,12 @@ class MainActivity : AppCompatActivity() {
                     com.elyedali.daftarustadh.auth.DsSubscriptions.apply(db)
                     // حساب آخر على نفس الهاتف: لا تختلط البيانات
                     if (com.elyedali.daftarustadh.sync.DriveSync.prepareAccount(this@MainActivity, db)) { restartFresh(); return@LaunchedEffect }
-                    // بيانات تجريبية لحساب صاحب التطبيق فقط
+                    // لا بيانات تجريبية في التطبيقين لأي حساب (ولا لصاحب التطبيق): تُحذف إن بقيت من نسخ سابقة
                     withContext(Dispatchers.IO) {
-                        // غير صاحب التطبيق: لا تبقى عنده أي بيانات تجريبية، فقط ما سجّله هو
-                        com.elyedali.daftarustadh.data.DemoData.removeIfNotOwner(db, me.email)
+                        if (com.elyedali.daftarustadh.data.DemoData.removeIfNotOwner(db, me.email) &&
+                            db.institutionDao().getOwn() == null)
+                            // قائمة «مؤسساتي» كانت تحمل اسم المؤسسة التجريبية: تعود فارغة للتسجيل
+                            com.elyedali.daftarustadh.data.Institutions.rename(this@MainActivity, db.instKey, "", "", "")
                         if (db.instKey == com.elyedali.daftarustadh.data.Institutions.MAIN)
                             com.elyedali.daftarustadh.data.DemoData.seedIfNeeded(this@MainActivity, db, me.email.orEmpty())
                     }

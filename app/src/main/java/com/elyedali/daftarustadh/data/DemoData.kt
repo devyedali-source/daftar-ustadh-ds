@@ -15,17 +15,21 @@ object DemoData {
     private const val SEEDED_KEY = "demo_seeded"
     private const val YEAR = "2026-2027"
 
-    /** البيانات التجريبية لحساب صاحب التطبيق فقط، ولا أحد غيره (ولا في نسخ التجربة). */
-    fun allowedFor(email: String?): Boolean = email != null && email.equals(OWNER_EMAIL, ignoreCase = true)
+    /** لا بيانات تجريبية في التطبيقين لأي حساب، ولا لصاحب التطبيق (طلبه). */
+    @Suppress("UNUSED_PARAMETER")
+    fun allowedFor(email: String?): Boolean = false
 
     /**
      * أي حساب غير صاحب التطبيق: تُحذف البيانات التجريبية إن وُجدت في هاتفه (من نسخ تجربة سابقة)،
      * فلا يبقى له إلا ما سجّله هو. كل معرّفاتها تبدأ بـ «demo-»، فلا يُمسّ شيء حقيقي.
      */
-    fun removeIfNotOwner(db: DaftarDatabase, email: String?) {
-        if (allowedFor(email)) return
+    /** يرجع true إن كانت المؤسسة التجريبية موجودة وحُذفت. */
+    fun removeIfNotOwner(db: DaftarDatabase, email: String?): Boolean {
+        if (allowedFor(email)) return false
+        var hadInst = false
         db.runInTransaction(Runnable {
             val w = db.openHelper.writableDatabase
+            w.query("SELECT 1 FROM `institution` WHERE `id` LIKE 'demo-%' LIMIT 1").use { c -> hadInst = c.moveToFirst() }
             val tables = ArrayList<String>()
             w.query("SELECT name FROM sqlite_master WHERE type='table'").use { c -> while (c.moveToNext()) tables += c.getString(0) }
             for (t in tables) {
@@ -38,6 +42,7 @@ object DemoData {
             }
             w.execSQL("DELETE FROM app_meta WHERE `key` = '$SEEDED_KEY'")
         })
+        return hadInst
     }
 
     suspend fun seedIfNeeded(context: Context, db: DaftarDatabase, email: String? = null) {
