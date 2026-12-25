@@ -2730,7 +2730,9 @@ class MainActivity : AppCompatActivity() {
                                         levelCode = level,
                                         number = number,
                                         createdAt = System.currentTimeMillis(),
-                                        teaching = selfWork
+                                        teaching = selfWork,
+                                        // قسم العمل الحر ليس من أقسام الإدارة: يُعرف كقسم تدريس فيُستبدل بقسم الإدارة حين يصل ملفه
+                                        managed = !selfWork
                                     )
                                 )
                                 onResult(rowId != -1L)

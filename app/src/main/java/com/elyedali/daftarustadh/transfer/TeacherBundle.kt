@@ -77,7 +77,11 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
 
     private suspend fun replaceOld(file: ClassFile): Moved {
         val incoming = file.schoolClass
-        val olds = db.classDao().findTeaching(incoming.schoolYear, incoming.levelCode, incoming.number).filter { old ->
+        // قسم العمل الحر (أنشأه الأستاذ قبل أن يصله ملف الإدارة) يُستبدل أيضًا وتُنقل نقاطه إلى قسم الإدارة
+        val candidates = (db.classDao().findTeaching(incoming.schoolYear, incoming.levelCode, incoming.number) +
+            (if (com.elyedali.daftarustadh.AppRole.isAdmin) emptyList()
+             else db.classDao().findSelfWork(incoming.schoolYear, incoming.levelCode, incoming.number))).distinctBy { it.id }
+        val olds = candidates.filter { old ->
             old.id != incoming.id && (old.institutionId == incoming.institutionId ||
                 db.institutionDao().getById(old.institutionId)?.let {
                     // نفس المؤسسة: نفس الاسم والولاية، أو نفس المدرسة المختارة من لائحة المدارس (ولو كُتب اسمها بشكل آخر)
