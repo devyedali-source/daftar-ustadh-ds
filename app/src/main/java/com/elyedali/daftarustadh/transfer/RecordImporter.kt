@@ -41,7 +41,19 @@ sealed class RecordCheck {
 
 class RecordImporter(private val db: DaftarDatabase) {
 
-    private fun norm(t: String) = t.trim().replace(Regex("\\s+"), " ").lowercase()
+    /** نفس التلميذ رغم اختلاف الكتابة: الحركات والهمزات والمسافات لا تهم، ويكفي تطابق الاسمين الأولين. */
+    private fun sameStudentName(a: String, b: String): Boolean {
+        fun w(t: String) = t.lowercase().replace(Regex("[\\u064B-\\u0652\\u0670\\u0640]"), "")
+            .replace(Regex("[أإآ]"), "ا").replace('ة', 'ه').replace('ى', 'ي')
+            .replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim().split(" ").filter { it.isNotBlank() }
+        val x = w(a); val y = w(b)
+        if (x.isEmpty() || y.isEmpty()) return false
+        return x == y || (x.size >= 2 && y.size >= 2 && x.take(2) == y.take(2))
+    }
+
+    // اسم المؤسسة كما يكتبه الناس: «اعدادية» = «إعدادية»، والحركات والمسافات لا تهم
+    private fun norm(t: String) = t.trim().lowercase().replace(Regex("[\\u064B-\\u0652\\u0670\\u0640]"), "")
+        .replace(Regex("[أإآ]"), "ا").replace('ة', 'ه').replace('ى', 'ي').replace(Regex("\\s+"), " ")
 
     suspend fun check(file: RecordFile): RecordCheck {
         val byId = db.classDao().getById(file.classId)
@@ -57,6 +69,9 @@ class RecordImporter(private val db: DaftarDatabase) {
             // المؤسسة نفسها: نفس رمزها في لائحة المدارس، أو نفس الاسم والولاية (سجل الوضع الحر)
             val sameList = own.schoolListId != null && own.schoolListId == file.schoolListId
             val sameName = norm(own.schoolName) == norm(file.schoolName) && norm(own.wilaya) == norm(file.wilaya)
+            // قسم من مؤسسة أخرى لها إدارتها (وصل الأستاذَ في ملف منها) واسمها غير اسم مؤسستك: ليس من أقسامك أبدًا.
+            // (الاسم نفسه برمز آخر = إدارتك أعادت تثبيت تطبيقها: يُقبل)
+            if (file.fromAdmin && !sameList && !sameName) return RecordCheck.WrongClass(file)
             val slot = db.classDao().findSlot(own.id, file.schoolYear, file.levelCode, file.number)
                 ?: return RecordCheck.WrongClass(file)
             classByName = true
@@ -82,7 +97,11 @@ class RecordImporter(private val db: DaftarDatabase) {
         var byRoll = 0
         file.students.filter { it.id !in mapping && it.roll > 0 }.forEach { fs ->
             val target = byRollNumber[fs.roll]
-            if (target != null && target.id !in usedTargets) { mapping[fs.id] = target.id; usedTargets += target.id; byRoll++ }
+            // القسم عُرف برمزه (أرسلته الإدارة): تلميذ لا يُعرف برقمه الخفي حذفته الإدارة غالبًا،
+            // فلا تُكتب نقاطه على تلميذ آخر أخذ رقم ندائه إلا إن كان الاسم نفسه (تلميذ أُعيد إدخاله)
+            if (target != null && target.id !in usedTargets && (classByName || (sameStudentName(fs.name, target.nameAr) || sameStudentName(fs.name, target.nameFr)))) {
+                mapping[fs.id] = target.id; usedTargets += target.id; byRoll++
+            }
         }
         // الوضع الحر (القسم عُرف باسمه): إن كان عدد التلاميذ مطابقًا يُطابقون حسب ترتيبهم في القائمة،
         // ولا يهم اختلاف أرقام النداء أو الأسماء
@@ -96,7 +115,8 @@ class RecordImporter(private val db: DaftarDatabase) {
             }
             byOrder = true
         }
-        val lastSent = db.appMetaDao().get(exportedKey(c.id, file.subjectCode))?.toLongOrNull() ?: 0L
+        // «أقدم» داخل الفصل نفسه فقط: تصحيح الفصل الأول بعد إرسال الفصل الثاني لا يجعل سجل الفصل الثاني قديمًا
+        val lastSent = db.appMetaDao().get(exportedKey(c.id, file.subjectCode, termOf(file)))?.toLongOrNull() ?: 0L
         return RecordCheck.Ready(
             older = file.exportedAt > 0 && file.exportedAt < lastSent,
             term = termOf(file),
@@ -116,7 +136,10 @@ class RecordImporter(private val db: DaftarDatabase) {
         )
     }
 
-    private fun exportedKey(classId: String, subject: String) = "record_exported|$classId|$subject"
+    private fun exportedKey(classId: String, subject: String, term: Int) = "record_exported|$classId|$subject|$term"
+
+    /** الإدارة اختارت طريقة حساب الفروض بنفسها لهذه المادة: لا يغيّرها سجل يصل بعد ذلك من الأستاذ. */
+    fun adminModeKey(classId: String, subject: String) = "mode_admin|$classId|$subject"
     private fun recordTimesKey(classId: String, subject: String) = "record_times|$classId|$subject"
 
     /**
@@ -164,30 +187,56 @@ class RecordImporter(private val db: DaftarDatabase) {
         val tracked = times.minOrNull()
         fun editedByAdmin(g: GradeEntity?) = g != null && prevReceived != null &&
             (if (tracked != null && g.updatedAt >= tracked) g.updatedAt !in times else g.updatedAt > prevReceived)
+        // فصل الخانة (امتحان E1..E3 أو اختبار T1.2...)
+        fun slotTerm(slot: String): Int? = (1..3).firstOrNull { S.exam(it) == slot } ?: S.testTerm(slot)
+        // آخر سجل وصل لكل فصل: سجلٌ أحدثُ منه يحمل حالة خانات ذلك الفصل كما هي عند الأستاذ الآن،
+        // فتعديلُه نقطةً من فصل سابق يصل مع سجل الفصل الحالي (كان يضيع بصمت حتى يعيد سجل ذلك الفصل)
+        val lastByTerm = (1..3).associateWith { k -> db.appMetaDao().get(exportedKey(c.id, file.subjectCode, k))?.toLongOrNull() ?: 0L }
+        fun newerThanTerm(slot: String) = file.exportedAt > 0 && slotTerm(slot)?.let { k -> k < term && file.exportedAt > (lastByTerm[k] ?: 0L) } == true
         file.students.forEach { s ->
             val sid = target(s.id) ?: return@forEach
             val mine = existing[sid].orEmpty()
             // خانات هذا الفصل: تحلّ محلّ السابق (وتُفرَّغ إن لم تكن في السجل)
-            (mine.keys + S.exam(term)).filter { owns(it) && it !in s.grades && !editedByAdmin(mine[it]) }
+            // اختبار فصل سابق غاب من السجل الأخير يُمسح فقط إن كان السجل يحمل للتلميذ شيئًا من ذلك الفصل
+            // (أستاذ غيّر هاتفه ولم يبق عنده إلا الفصل الأخير: لا تُمحى اختبارات الفصل الأول بصمت)
+            val fileTerms = s.grades.keys.mapNotNull { slotTerm(it) }.toSet()
+            fun mayClear(slot: String) = slotTerm(slot)?.let { k -> k >= term || k in fileTerms } ?: true
+            (mine.keys + S.exam(term)).filter { owns(it) && it !in s.grades && !editedByAdmin(mine[it]) && mayClear(it) }
+                .forEach { slot -> gradeDao.clear(sid, file.subjectCode, slot) }
+            // خانة فصل سابق مسحها الأستاذ بعد إرسال سجل ذلك الفصل: تُمسح أيضًا إن كان السجل أحدث منه
+            // ويحمل للتلميذ نقاطًا أخرى من ذلك الفصل (فغيابها مسحٌ مقصود لا هاتف جديد)
+            mine.keys.filter { !owns(it) && it !in s.grades && slotTerm(it)?.let { k -> k < term && k in fileTerms } == true &&
+                newerThanTerm(it) && !editedByAdmin(mine[it]) }
                 .forEach { slot -> gradeDao.clear(sid, file.subjectCode, slot) }
             s.grades.forEach { (slot, v) ->
-                if ((owns(slot) && !editedByAdmin(mine[slot])) || mine[slot] == null)
+                val old = mine[slot]
+                // غائب برّرته الإدارة (بمبرر) ثم حضر امتحان استدراك: النقطة الحقيقية (بلا علامة غياب) تحلّ محل التبرير
+                val makeUp = owns(slot) && old?.mark == com.elyedali.daftarustadh.data.GradeMark.JUSTIFIED && s.marks[slot] == null
+                // خانة فصل سابق: تُحدَّث إن كان السجل أحدث من آخر سجل لذلك الفصل واختلفت القيمة، ولم تصحّحها الإدارة
+                // (ولا تُمسح خانة فصل سابق غابت من السجل: قد يكون الأستاذ غيّر هاتفه ولم يبق عنده إلا الفصل الحالي)
+                val earlierUpdate = !owns(slot) && old != null && newerThanTerm(slot) && !editedByAdmin(old) &&
+                    (old.value != v || old.mark != s.marks[slot])
+                if ((owns(slot) && !editedByAdmin(old)) || old == null || makeUp || earlierUpdate)
                     gradeDao.save(GradeEntity(sid, c.id, file.subjectCode, slot, v, now, s.marks[slot]))
             }
         }
         // وقت هذا الرفع (آخر 60 رفعًا تكفي لسنة دراسية)
         db.appMetaDao().put(com.elyedali.daftarustadh.data.AppMetaEntity(timesKey, (times.sorted() + now).takeLast(60).joinToString(",")))
         if (file.exportedAt > 0) {
-            val key = exportedKey(c.id, file.subjectCode)
-            val prev = db.appMetaDao().get(key)?.toLongOrNull() ?: 0L
-            if (file.exportedAt > prev) db.appMetaDao().put(com.elyedali.daftarustadh.data.AppMetaEntity(key, file.exportedAt.toString()))
+            // هذا الفصل وكل فصل سابق: السجل يحمل حالتها عند تصديره، فسجلٌ أقدم منه لأي منها يُعدّ قديمًا
+            (1..term).forEach { k ->
+                val key = exportedKey(c.id, file.subjectCode, k)
+                val prev = db.appMetaDao().get(key)?.toLongOrNull() ?: 0L
+                if (file.exportedAt > prev) db.appMetaDao().put(com.elyedali.daftarustadh.data.AppMetaEntity(key, file.exportedAt.toString()))
+            }
         }
+        val adminMode = db.appMetaDao().get(adminModeKey(c.id, file.subjectCode))?.takeIf { it.isNotBlank() }
         gradeDao.saveRecord(
             SubjectRecordEntity(
                 classId = c.id,
                 subjectCode = file.subjectCode,
                 teacherName = file.teacherName,
-                testsMode = file.testsMode.ifBlank { TestsMode.AVERAGE },
+                testsMode = adminMode ?: file.testsMode.ifBlank { TestsMode.AVERAGE },
                 receivedAt = now
             )
         )

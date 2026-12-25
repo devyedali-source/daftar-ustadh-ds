@@ -808,7 +808,7 @@
     <string name="bu_working">Import et vérification des fichiers…</string>
     <string name="bu_title">Résultat de l\'import des fichiers des enseignants</string>
     <string name="bu_imported">%1$d registres importés :</string>
-    <string name="bu_duplicates">%1$d fichiers en double ignorés (le plus récent de chaque registre est retenu).</string>
+    <string name="bu_duplicates">%1$d doublon(s) ignoré(s) : copie du même fichier, ou autre relevé de la même classe, matière et trimestre (le plus récent est retenu).</string>
     <string name="bu_rejected">%1$d fichiers non importés :</string>
     <string name="bu_wrong_class">le registre de %1$s n\'appartient pas à vos classes ou à votre année</string>
     <string name="bu_not_record">pas un registre de notes دفتر الأستاذ DS</string>
@@ -1119,6 +1119,7 @@
     <string name="record_confirm_all">Tout (tous les fichiers)</string>
     <string name="record_confirm_file">Fichier entier : %1$s</string>
     <string name="record_confirm_upload_n">Importer la sélection (%1$d)</string>
+    <string name="record_mode_kept">Le mode de calcul des devoirs reste celui que vous avez choisi ; le professeur en a envoyé un autre</string>
     <string name="record_confirm_skipped">non importé (votre choix)</string>
     <string name="az_title">Absences non justifiées ce trimestre : %1$d note(s) 0</string>
     <string name="az_hint">Ces élèves ont 0 car le professeur les a notés « absent non justifié ». Si l\'absence est justifiée, touchez « Justifiée » : la note devient 10. Votre correction est conservée même si le professeur renvoie son fichier.</string>

@@ -47,13 +47,28 @@ object GradeMath {
 
     /** يقرأ نقطة كتبها المستخدم: يقبل الفاصلة أو النقطة، والأرقام العربية، ومن 0 إلى 20 (مقرّبة لرقمين). */
     fun parse(text: String): Double? {
-        val t = text.trim()
-            .map { c -> if (c in '٠'..'٩') ('0' + (c - '٠')) else c }
-            .joinToString("").replace(',', '.').replace('٫', '.')
+        val t = normalize(text)
         if (t.isEmpty()) return null
         val v = t.toDoubleOrNull() ?: return null
         // تُحفظ النقطة مقرّبة لرقمين بعد الفاصلة: ما يظهر في الخانة والكشف هو نفسه ما يدخل في الحساب
         return if (v in 0.0..20.0) round2(v) else null
+    }
+
+    /** الأرقام العربية والفارسية ← لاتينية، والفاصلة (, ٫ ،) ← نقطة. */
+    private fun normalize(text: String): String = text.trim()
+        .map { c -> when (c) { in '٠'..'٩' -> '0' + (c - '٠'); in '۰'..'۹' -> '0' + (c - '۰'); ',', '٫', '،' -> '.'; else -> c } }
+        .joinToString("")
+
+    /**
+     * نص يمكن قبوله أثناء الكتابة في خانة النقطة: نقطة صحيحة، أو بداية نقطة لم تكتمل بعد
+     * (فاصلة وحدها «,» قبل «5»، أو «12,»)، ولا يتجاوز 20. (كانت الفاصلة في أول النقطة تُرفض فتصير «,5» خمسة.)
+     */
+    fun acceptsTyping(text: String): Boolean {
+        val t = normalize(text)
+        if (t.isEmpty()) return true
+        if (!Regex("^[0-9]{0,2}\\.?[0-9]*$").matches(t)) return false
+        val v = (if (t.startsWith(".")) "0$t" else t).trimEnd('.').toDoubleOrNull() ?: return t == "."
+        return v in 0.0..20.0
     }
 
     /** عرض النقطة بأرقام لاتينية وبرقمين بعد الفاصلة على الأكثر: 12.5، 13.75، 14. */

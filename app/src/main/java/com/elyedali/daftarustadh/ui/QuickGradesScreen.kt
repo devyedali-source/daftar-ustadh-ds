@@ -202,9 +202,9 @@ fun QuickGradesScreen(
                         OutlinedTextField(
                             value = v,
                             onValueChange = { t ->
-                                val v = t.filter { it.isDigit() || it == '.' || it == ',' || it in '٠'..'٩' || it == '٫' }.take(5)
-                                // لا تُقبل نقطة أكبر من 20
-                                if (v.isBlank() || GradeMath.parse(v) != null) { entries[st.rollNumber] = v; saved = null }
+                                val v = t.filter { it.isDigit() || it == '.' || it == ',' || it in '٠'..'٩' || it in '۰'..'۹' || it == '٫' || it == '،' }.take(6)
+                                // لا تُقبل نقطة أكبر من 20؛ وتُقبل بداية نقطة لم تكتمل («,» قبل «5»)
+                                if (GradeMath.acceptsTyping(v)) { entries[st.rollNumber] = v; saved = null }
                             },
                             modifier = Modifier.width(110.dp),
                             singleLine = true,

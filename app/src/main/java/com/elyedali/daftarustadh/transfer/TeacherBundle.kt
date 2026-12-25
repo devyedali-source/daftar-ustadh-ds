@@ -73,14 +73,19 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
      * من طلاب القسم القديم إلى طلاب الجديد بأرقام النداء، فلا يُرفض الملف ولا يضيع ما رصده.
      */
     /** ما يُنقل من القسم القديم إلى الجديد: النقاط، وحصص الغياب مع غائبيها. */
-    private class Moved(val grades: List<GradeEntity>, val sessions: List<Pair<com.elyedali.daftarustadh.data.AbsenceSessionEntity, List<String>>>)
+    private class Moved(val grades: List<GradeEntity>, val sessions: List<Pair<com.elyedali.daftarustadh.data.AbsenceSessionEntity, List<String>>>,
+                        /** طريقة معدل الاختبارات التي اختارها الأستاذ لكل مادة في القسم القديم (أفضل نتيجة...). */
+                        val modes: Map<String, String> = emptyMap())
 
     private suspend fun replaceOld(file: ClassFile): Moved {
         val incoming = file.schoolClass
         // قسم العمل الحر (أنشأه الأستاذ قبل أن يصله ملف الإدارة) يُستبدل أيضًا وتُنقل نقاطه إلى قسم الإدارة
+        // فقط حين يصل قسم الإدارة أول مرة يحلّ محلّ قسم العمل الحر: إعادة إرسال الحزمة لا تمسّ قسم عمل حر بقي إلى جانبه
+        val firstArrival = db.classDao().getById(incoming.id) == null
         val candidates = (db.classDao().findTeaching(incoming.schoolYear, incoming.levelCode, incoming.number) +
-            (if (com.elyedali.daftarustadh.AppRole.isAdmin) emptyList()
+            (if (com.elyedali.daftarustadh.AppRole.isAdmin || !firstArrival) emptyList()
              else db.classDao().findSelfWork(incoming.schoolYear, incoming.levelCode, incoming.number))).distinctBy { it.id }
+            .filter { firstArrival || db.institutionDao().getById(it.institutionId)?.isOwn != true }
         val olds = candidates.filter { old ->
             old.id != incoming.id && (old.institutionId == incoming.institutionId ||
                 db.institutionDao().getById(old.institutionId)?.let {
@@ -92,7 +97,9 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
         val newByRoll = file.students.associateBy { it.rollNumber }
         val moved = ArrayList<GradeEntity>()
         val sessions = ArrayList<Pair<com.elyedali.daftarustadh.data.AbsenceSessionEntity, List<String>>>()
+        val modes = HashMap<String, String>()
         olds.forEach { old ->
+            db.gradeDao().listTeacherSubjects(old.id).forEach { ts -> if (ts.testsMode.isNotBlank()) modes[ts.subjectCode] = ts.testsMode }
             val oldStudents = db.studentDao().listByClass(old.id).associateBy { it.id }
             db.gradeDao().listClasses(listOf(old.id)).forEach { g ->
                 val roll = oldStudents[g.studentId]?.rollNumber ?: return@forEach
@@ -119,7 +126,7 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
             if (old.institutionId != incoming.institutionId)
                 db.timetableDao().clearTeacherTimetable(old.institutionId, old.schoolYear)
         }
-        return Moved(moved, sessions)
+        return Moved(moved, sessions, modes)
     }
 
     private class ConflictAbort(val className: String) : Exception()
@@ -136,10 +143,22 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
                 is ImportOutcome.Success -> {
                     saved += r.className
                     codes.forEach { db.gradeDao().addTeacherSubject(TeacherSubjectEntity(file.schoolClass.id, it)); subjects++ }
+                    // اختيار الأستاذ في القسم القديم (مثل «أفضل نتيجة») ينتقل مع نقاطه، ولا يرجع إلى «المعدل»
+                    moved.modes.filterKeys { it in codes }.forEach { (code, mode) ->
+                        db.gradeDao().saveTeacherSubject(TeacherSubjectEntity(file.schoolClass.id, code, mode))
+                    }
                     // مادة سحبتها الإدارة منه في هذا القسم (أسندتها لأستاذ آخر): تُزال من قائمته فلا يرسل سجلها
                     db.gradeDao().listTeacherSubjects(file.schoolClass.id).filter { it.subjectCode !in codes }
                         .forEach { db.gradeDao().removeTeacherSubject(it.classId, it.subjectCode) }
                     moved.grades.forEach { db.gradeDao().save(it) }
+                    // حزمة الإدارة هي اللائحة الرسمية: تلميذ حذفته الإدارة أو نقلته لا يبقى عند الأستاذ «شبحًا»
+                    // (يتكرر رقم ندائه ويمنع اكتمال الرصد)
+                    if (!com.elyedali.daftarustadh.AppRole.isAdmin) {
+                        val official = file.students.map { it.id }.toSet()
+                        db.studentDao().listByClass(file.schoolClass.id).filter { it.id !in official }.forEach { st ->
+                            db.gradeDao().deleteByStudent(st.id); db.absenceDao().deleteByStudent(st.id); db.studentDao().delete(st)
+                        }
+                    }
                     // حصة موجودة في الجديد (وصلت من قبل) لا يُكتب فوقها
                     moved.sessions.forEach { (s, ids) ->
                         if (db.absenceDao().listAbsences(s.id).isEmpty() &&

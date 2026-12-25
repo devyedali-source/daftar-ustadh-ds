@@ -255,11 +255,14 @@ private fun GradeField(
     androidx.compose.foundation.text.BasicTextField(
         value = shown,
         onValueChange = { v ->
-            val t = v.take(5)
-            // لا تُقبل كتابة نقطة خارج 0–20 (مثل 30): يبقى ما كان مكتوبًا ولا تُحفظ نقطة خاطئة
-            if (t.isNotBlank() && GradeMath.parse(t) == null) return@BasicTextField
+            // 6 حروف تكفي لـ«12,125» (تُقرَّب 12.13)؛ المسافة في أولها أو آخرها لا تُحسب حرفًا
+            val t = v.trim().take(6)
+            // لا تُقبل كتابة نقطة خارج 0–20 (مثل 30): يبقى ما كان مكتوبًا ولا تُحفظ نقطة خاطئة.
+            // وتُقبل بداية نقطة لم تكتمل («,» ثم «5» = 0.5) دون حفظ حتى تكتمل
+            if (!GradeMath.acceptsTyping(t)) return@BasicTextField
             text = t
             if (text.isBlank()) onSetGrade(studentId, slot, null, null)
+            else if (GradeMath.parse(text) == null) Unit
             else GradeMath.parse(text)?.let { onSetGrade(studentId, slot, it, null) }
         },
         singleLine = true,

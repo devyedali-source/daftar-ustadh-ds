@@ -808,7 +808,7 @@
     <string name="bu_working">جارٍ رفع الملفات وفحصها…</string>
     <string name="bu_title">نتيجة رفع ملفات الأساتذة</string>
     <string name="bu_imported">رُفع %1$d سجلًا:</string>
-    <string name="bu_duplicates">تُجووز %1$d ملفًا مكررًا (أُخذ الأحدث من كل سجل).</string>
+    <string name="bu_duplicates">تُجووز %1$d مكررًا: نسخة من نفس الملف، أو سجل آخر لنفس القسم والمادة والفصل (أُخذ الأحدث).</string>
     <string name="bu_rejected">لم يُرفع %1$d ملفًا:</string>
     <string name="bu_wrong_class">سجل القسم %1$s ليس من أقسام مؤسستك أو سنتك</string>
     <string name="bu_not_record">ليس سجل نتائج من دفتر الأستاذ DS</string>
@@ -1119,6 +1119,7 @@
     <string name="record_confirm_all">الكل (كل الملفات)</string>
     <string name="record_confirm_file">الملف كاملًا: %1$s</string>
     <string name="record_confirm_upload_n">رفع المحدد (%1$d)</string>
+    <string name="record_mode_kept">طريقة حساب الفروض بقيت كما اخترتها أنت، والأستاذ أرسل طريقة أخرى</string>
     <string name="record_confirm_skipped">لم يُرفع بقرارك</string>
     <string name="az_title">غياب بدون تبرير في هذا الفصل: %1$d نقطة 0</string>
     <string name="az_hint">هؤلاء أخذوا 0 لأن الأستاذ سجّلهم «غائب بدون تبرير». إن كان الغياب مبررًا اضغط «مبرَّر» فتصير النقطة 10. تصحيحك يبقى ولو أعاد الأستاذ إرسال ملفه.</string>

@@ -132,19 +132,27 @@ private class WrongAppException(val app: String) : Exception()
  * الإدارة تعرف رقم واتسابه ومن أرسل الملف، فلا يُعدّ الاختلاف البسيط أستاذًا آخر.
  */
 private fun sameTeacher(a: String, b: String): Boolean {
-    fun n(t: String) = t.lowercase().replace(Regex("[أإآ]"), "ا").replace('ة', 'ه').replace('ى', 'ي')
+    fun n(t: String) = t.lowercase()
+        // الحركات والشدّة والتطويل لا تغيّر الاسم («محمّد» = «محمد»)
+        .replace(Regex("[\\u064B-\\u0652\\u0670\\u0640]"), "")
+        .replace(Regex("[أإآ]"), "ا").replace('ة', 'ه').replace('ى', 'ي')
         .replace(Regex("^\\s*(الاستاذ|الاستاذه|استاذ|prof\\.?|m\\.|mme)\\s+"), "")
         .replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim()
+        // «عبد الله» = «عبدالله»، و«منت» = «بنت»
+        .replace(Regex("(^|\\s)عبد\\s+"), "$1عبد").replace(Regex("(^|\\s)منت(\\s|$)"), "$1بنت$2")
     val x = n(a); val y = n(b)
     if (x == y) return true
     // سجل بلا اسم أستاذ لا يُعدّ من الأستاذ المسند للمادة
     if (x.isEmpty() || y.isEmpty()) return false
-    val wx = x.split(" ").toSet(); val wy = y.split(" ").toSet()
-    // كل كلمات الاسم الأقصر موجودة في الأطول (مثل «محمد أحمد» و«محمد أحمد سالم»)؛
+    // كلمات الاسم بتكرارها («محمد ولد محمد» فيه «محمد» مرتين)، دون «ولد/بنت/ابن» التي يشترك فيها الجميع
+    val links = setOf("ولد", "بنت", "ابن", "بن", "ould", "mint", "ben")
+    fun words(t: String) = t.split(" ").filter { it.isNotBlank() && it !in links }.groupingBy { it }.eachCount()
+    val wx = words(x); val wy = words(y)
+    // كل كلمات الاسم الأقصر موجودة في الأطول بعددها (مثل «محمد أحمد» و«محمد أحمد سالم»)؛
     // والاسم الأقصر كلمتان على الأقل: اسم من كلمة واحدة («محمد») يشترك فيه أساتذة كثيرون
-    val shorter = if (wx.size <= wy.size) wx else wy
+    val shorter = if (wx.values.sum() <= wy.values.sum()) wx else wy
     val longer = if (shorter === wx) wy else wx
-    return shorter.size >= 2 && longer.containsAll(shorter)
+    return shorter.values.sum() >= 2 && shorter.all { (w, k) -> (longer[w] ?: 0) >= k }
 }
 
 /** نتيجة رفع ملفات النتائج دفعة واحدة. */
@@ -713,7 +721,9 @@ class MainActivity : AppCompatActivity() {
                             teacherName = metaDao.get(com.elyedali.daftarustadh.transfer.TeacherBundleImporter.nameKey(owner.id))
                                 ?.takeIf { it.isNotBlank() } ?: name,
                             testsMode = mode,
-                            students = TransferCodec.buildRecordStudents(list, g)
+                            students = TransferCodec.buildRecordStudents(list, g),
+                            // مؤسسة لها إدارة (وصل قسمها في ملف): سجلها لا يُرفع في مؤسسة أخرى
+                            fromAdmin = !owner.isOwn
                         )
                         return RecordPart(record, list, recordLabels(c, owner, subject, name),
                             g.groupBy { it.studentId }.mapValues { e -> e.value.associate { it.slot to it.value } })
@@ -1235,11 +1245,13 @@ class MainActivity : AppCompatActivity() {
                 suspend fun finishRecordsBatchImpl(ready: List<RecordCheck.Ready>, rejectedIn: List<String>, duplicatesIn: Int, older: Int) {
                         val rejected = ArrayList(rejectedIn)
                         var duplicates = duplicatesIn
-                        // سجلان لنفس المادة في نفس القسم: يُؤخذ الأحدث إرسالًا، ثم الأكثر نقاطًا
-                        val chosen = ready.groupBy { it.schoolClass.id + "|" + it.file.subjectCode }.values.map { group ->
+                        // سجلان لنفس المادة في نفس القسم ولنفس الفصل: يُؤخذ الأحدث إرسالًا، ثم الأكثر نقاطًا.
+                        // (سجلا فصلين مختلفين يُرفعان كلاهما: تصحيح الفصل الأول لا يُسقط سجل الفصل الثاني)
+                        // ويُرفع الفصل الأقدم أولًا، فلا يكتب سجلُ فصلٍ سابق فوق خانات فصل لاحق
+                        val chosen = ready.groupBy { it.schoolClass.id + "|" + it.file.subjectCode + "|" + recordImporter.termOf(it.file) }.values.map { group ->
                             duplicates += group.size - 1
                             group.maxWith(compareBy<RecordCheck.Ready>({ it.file.exportedAt }, { r -> r.file.students.sumOf { it.grades.size } }))
-                        }
+                        }.sortedWith(compareBy({ recordImporter.termOf(it.file) }, { it.file.exportedAt }))
                         val imported = ArrayList<String>()
                         val warnings = ArrayList<String>()
                         chosen.forEach { chk ->
@@ -1249,6 +1261,10 @@ class MainActivity : AppCompatActivity() {
                             imported += label
                             if (chk.unknownStudents.isNotEmpty() || chk.missingStudents.isNotEmpty())
                                 warnings += label + ": " + getString(R.string.bu_students_diff, chk.unknownStudents.size, chk.missingStudents.size)
+                            // الإدارة اختارت طريقة حساب الفروض بنفسها: بقيت كما هي ولو أرسل الأستاذ طريقة أخرى
+                            metaDao.get(recordImporter.adminModeKey(chk.schoolClass.id, chk.file.subjectCode))?.let { am ->
+                                if (chk.file.testsMode.isNotBlank() && chk.file.testsMode != am) warnings += label + ": " + getString(R.string.record_mode_kept)
+                            }
                             if (chk.byOrder)
                                 warnings += label + ": " + getString(R.string.record_by_order, chk.matched)
                             else if (chk.classByName || chk.byRoll > 0)
@@ -1256,7 +1272,8 @@ class MainActivity : AppCompatActivity() {
                         }
                         // الفصل الذي يُفحص: آخر فصل وصلت امتحاناته في هذه الملفات
                         val term = chosen.maxOfOrNull { recordImporter.termOf(it.file) } ?: 1
-                        val classes = managedClasses.sortedWith(compareBy({ it.levelCode }, { it.number }))
+                        // القسم المنتهي اشتراكه رصدُه مقفل: لا يُذكر في «ما ينقص»
+                        val classes = managedClasses.filter { it.id !in expiredClasses }.sortedWith(compareBy({ it.levelCode }, { it.number }))
                         val all = gradeDao.listClasses(classes.map { it.id })
                         val missing = ArrayList<String>()
                         classes.forEach { c ->
@@ -2404,6 +2421,8 @@ class MainActivity : AppCompatActivity() {
                                     if (gradesFromAdmin) {
                                         val old = gradeDao.getRecord(c.id, code)
                                         gradeDao.saveRecord(SubjectRecordEntity(c.id, code, old?.teacherName ?: "", mode, old?.receivedAt ?: System.currentTimeMillis()))
+                                        // اختيار الإدارة يبقى ولا يغيّره سجل يصل بعده من الأستاذ
+                                        metaDao.put(AppMetaEntity(recordImporter.adminModeKey(c.id, code), mode))
                                     } else gradeDao.saveTeacherSubject(TeacherSubjectEntity(c.id, code, mode))
                                 }
                             },

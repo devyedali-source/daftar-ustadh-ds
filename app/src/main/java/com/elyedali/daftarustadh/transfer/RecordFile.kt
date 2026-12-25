@@ -37,7 +37,9 @@ data class RecordFile(
     val students: List<RecordStudent>,
     val exportedAt: Long = 0L,  // وقت إرسال الأستاذ للسجل: عند تكرار نفس السجل يُؤخذ الأحدث
     /** الفصل الذي اختاره الأستاذ عند الرفع (ملف سجلات الأستاذ كلها)؛ 0 = غير معروف (يُستنتج من الامتحانات). */
-    val term: Int = 0
+    val term: Int = 0,
+    /** القسم وصل الأستاذَ من إدارة مؤسسته (ملف أو حزمة)، لا عمل حر كتب هو اسم مؤسسته. */
+    val fromAdmin: Boolean = false
 ) {
     val className: String get() = "$levelCode$number"
 }
@@ -113,7 +115,8 @@ object TransferCodec {
             .put("exportedAt", exportedAt)
             .put("institution", JSONObject()
                 .put("id", r.institutionId).put("wilaya", r.wilaya).put("schoolName", r.schoolName)
-                .put("schoolListId", r.schoolListId ?: JSONObject.NULL))
+                .put("schoolListId", r.schoolListId ?: JSONObject.NULL)
+                .put("fromAdmin", r.fromAdmin))
             .put("class", JSONObject()
                 .put("id", r.classId).put("schoolYear", r.schoolYear)
                 .put("levelCode", r.levelCode).put("number", r.number))
@@ -177,7 +180,8 @@ object TransferCodec {
                 teacherName = json.optString("teacherName"),
                 testsMode = json.optString("testsMode"),
                 exportedAt = json.optLong("exportedAt"),
-                students = students
+                students = students,
+                fromAdmin = i.optBoolean("fromAdmin", false)
             )
         } catch (e: Exception) {
             throw InvalidClassFileException()
