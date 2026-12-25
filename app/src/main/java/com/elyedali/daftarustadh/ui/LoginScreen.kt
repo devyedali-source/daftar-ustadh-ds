@@ -4,6 +4,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -63,9 +64,11 @@ fun LoginScreen(onSignedIn: (FirebaseUser) -> Unit, onLanguage: (String) -> Unit
             error = failMsg + if (e is ApiException) " (${e.statusCode})" else ""
         }
     }
-    Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
-        // قابلة للتمرير: مع خط كبير أو شاشة صغيرة لا يختفي زر الدخول
-        Column(Modifier.fillMaxSize().verticalScroll(androidx.compose.foundation.rememberScrollState()).padding(28.dp), horizontalAlignment = Alignment.CenterHorizontally,
+    // قابلة للتمرير: مع خط كبير أو شاشة صغيرة لا يختفي زر الدخول، وتبقى في وسط الشاشة إذا اتسعت
+    Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) { androidx.compose.foundation.layout.BoxWithConstraints(Modifier.fillMaxSize()) {
+        val screenH = maxHeight
+        Column(Modifier.fillMaxWidth().verticalScroll(androidx.compose.foundation.rememberScrollState())
+            .heightIn(min = screenH).padding(28.dp), horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically)) {
             // لغة الواجهة: العربية أو الفرنسية (بلا أعلام دول)
             val isFr = androidx.compose.ui.platform.LocalConfiguration.current.locales[0].language == "fr"
@@ -91,5 +94,5 @@ fun LoginScreen(onSignedIn: (FirebaseUser) -> Unit, onLanguage: (String) -> Unit
             error?.let { Text(it, color = MaterialTheme.colorScheme.error, textAlign = TextAlign.Center, fontSize = 13.sp) }
             Text(stringResource(R.string.drawer_footer), fontSize = 11.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
-    }
+    } }
 }
