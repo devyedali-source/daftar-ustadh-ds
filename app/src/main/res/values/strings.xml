@@ -1116,6 +1116,9 @@
     <string name="record_confirm_teacher">السجل باسم الأستاذ %1$s، والمادة مسندة في الجدول الزمني إلى %2$s.</string>
     <string name="record_confirm_upload">رفع</string>
     <string name="record_confirm_skip">عدم الرفع</string>
+    <string name="record_confirm_all">الكل (كل الملفات)</string>
+    <string name="record_confirm_file">الملف كاملًا: %1$s</string>
+    <string name="record_confirm_upload_n">رفع المحدد (%1$d)</string>
     <string name="record_confirm_skipped">لم يُرفع بقرارك</string>
     <string name="az_title">غياب بدون تبرير في هذا الفصل: %1$d نقطة 0</string>
     <string name="az_hint">هؤلاء أخذوا 0 لأن الأستاذ سجّلهم «غائب بدون تبرير». إن كان الغياب مبررًا اضغط «مبرَّر» فتصير النقطة 10. تصحيحك يبقى ولو أعاد الأستاذ إرسال ملفه.</string>

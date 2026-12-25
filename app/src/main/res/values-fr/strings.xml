@@ -1116,6 +1116,9 @@
     <string name="record_confirm_teacher">Relevé au nom de %1$s, mais la matière est attribuée à %2$s dans l\'emploi du temps.</string>
     <string name="record_confirm_upload">Importer</string>
     <string name="record_confirm_skip">Ne pas importer</string>
+    <string name="record_confirm_all">Tout (tous les fichiers)</string>
+    <string name="record_confirm_file">Fichier entier : %1$s</string>
+    <string name="record_confirm_upload_n">Importer la sélection (%1$d)</string>
     <string name="record_confirm_skipped">non importé (votre choix)</string>
     <string name="az_title">Absences non justifiées ce trimestre : %1$d note(s) 0</string>
     <string name="az_hint">Ces élèves ont 0 car le professeur les a notés « absent non justifié ». Si l\'absence est justifiée, touchez « Justifiée » : la note devient 10. Votre correction est conservée même si le professeur renvoie son fichier.</string>

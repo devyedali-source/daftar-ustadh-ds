@@ -158,9 +158,12 @@ private data class BatchResult(
 )
 
 /** سجلات تنتظر تأكيد الإدارة قبل رفعها (أستاذ في العمل الحر، أو غير المسند للمادة)، مع ما سبقها في نفس الدفعة. */
+/** سجل (قسم ومادة) ينتظر التأكيد: ملفه، ووصفه، وأسباب طلب التأكيد. */
+private data class ConfirmItem(val check: RecordCheck.Ready, val fileName: String, val label: String, val reasons: List<String>)
+
 private data class PendingRecords(
     val ready: List<RecordCheck.Ready>,
-    val confirm: List<Triple<RecordCheck.Ready, String, List<String>>>,   // (السجل، وصفه، أسباب طلب التأكيد)
+    val confirm: List<ConfirmItem>,
     val rejected: List<String>,
     val duplicates: Int,
     val older: Int
@@ -1278,7 +1281,7 @@ class MainActivity : AppCompatActivity() {
                         val rejected = ArrayList<String>()
                         val ready = ArrayList<RecordCheck.Ready>()
                         val seenBytes = HashSet<String>()
-                        val toConfirm = ArrayList<Triple<RecordCheck.Ready, String, List<String>>>()
+                        val toConfirm = ArrayList<ConfirmItem>()
                         var duplicates = 0
                         var older = 0
                         for (uri in uris) {
@@ -1323,7 +1326,7 @@ class MainActivity : AppCompatActivity() {
                                                 else if (chk.classByName) reasons += getString(R.string.record_confirm_free)
                                                 if (assigned != null && !sameTeacher(assigned, any.teacherName))
                                                     reasons += getString(R.string.record_confirm_teacher, any.teacherName.ifBlank { "—" }, assigned)
-                                                if (reasons.isEmpty()) ready += chk else toConfirm += Triple(chk, label, reasons)
+                                                if (reasons.isEmpty()) ready += chk else toConfirm += ConfirmItem(chk, name, label, reasons)
                                             }
                                         }
                                         is RecordCheck.WrongClass -> rejected += "$label — " + getString(R.string.bu_wrong_class, any.className)
@@ -2971,34 +2974,64 @@ class MainActivity : AppCompatActivity() {
                 }
                 // سجلات تحتاج تأكيد الإدارة قبل رفعها: تُرفع بضغطة «رفع»، أو تُترك
                 pendingRecords?.let { p ->
+                    // الإدارة ترى أقسام كل ملف وموادّه، فتوافق على قسم ومادة بعينهما أو على الملف كاملًا
+                    val picked = remember(p) { androidx.compose.runtime.mutableStateListOf(*Array(p.confirm.size) { true }) }
+                    val byFile = remember(p) { p.confirm.indices.groupBy { p.confirm[it].fileName } }
                     AlertDialog(
                         onDismissRequest = {},
                         title = { Text(stringResource(R.string.record_confirm_title)) },
                         text = {
                             androidx.compose.foundation.layout.Column(
                                 Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()),
-                                verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(6.dp)
+                                verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(4.dp)
                             ) {
                                 Text(stringResource(R.string.record_confirm_intro))
-                                p.confirm.forEach { (_, label, reasons) ->
-                                    Text("• $label", fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
-                                    reasons.forEach { reason ->
-                                        Text("⚠️ $reason", color = androidx.compose.ui.graphics.Color(0xFFE65100),
-                                            style = androidx.compose.material3.MaterialTheme.typography.bodySmall)
+                                androidx.compose.foundation.layout.Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically,
+                                    modifier = Modifier.clickable { val all = picked.all { it }; picked.indices.forEach { picked[it] = !all } }) {
+                                    androidx.compose.material3.Checkbox(picked.all { it }, { v -> picked.indices.forEach { picked[it] = v } })
+                                    Text(stringResource(R.string.record_confirm_all), fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
+                                }
+                                byFile.forEach { (file, idx) ->
+                                    val teacher = p.confirm[idx.first()].check.file.teacherName
+                                    androidx.compose.material3.HorizontalDivider()
+                                    androidx.compose.foundation.layout.Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically,
+                                        modifier = Modifier.clickable { val all = idx.all { picked[it] }; idx.forEach { picked[it] = !all } }) {
+                                        androidx.compose.material3.Checkbox(idx.all { picked[it] }, { v -> idx.forEach { picked[it] = v } })
+                                        Text("📄 " + stringResource(R.string.record_confirm_file, file) + (if (teacher.isNotBlank()) " — $teacher" else ""),
+                                            fontWeight = androidx.compose.ui.text.font.FontWeight.Bold)
+                                    }
+                                    idx.forEach { i ->
+                                        val it0 = p.confirm[i]
+                                        val f = it0.check.file
+                                        androidx.compose.foundation.layout.Row(verticalAlignment = androidx.compose.ui.Alignment.Top,
+                                            modifier = Modifier.padding(start = 18.dp).clickable { picked[i] = !picked[i] }) {
+                                            androidx.compose.material3.Checkbox(picked[i], { picked[i] = it })
+                                            androidx.compose.foundation.layout.Column(Modifier.padding(top = 12.dp)) {
+                                                Text("${f.className} — ${if (isFrUi) f.subjectNameFr else f.subjectNameAr}",
+                                                    fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold)
+                                                it0.reasons.forEach { reason ->
+                                                    Text("⚠️ $reason", color = androidx.compose.ui.graphics.Color(0xFFE65100),
+                                                        style = androidx.compose.material3.MaterialTheme.typography.bodySmall)
+                                                }
+                                            }
+                                        }
                                     }
                                 }
                             }
                         },
                         confirmButton = {
-                            TextButton(onClick = {
+                            val n = picked.count { it }
+                            TextButton(enabled = n > 0, onClick = {
                                 pendingRecords = null; batchWorking = true
-                                scope.launch { finishRecordsBatchImpl(p.ready + p.confirm.map { it.first }, p.rejected, p.duplicates, p.older) }
-                            }) { Text("⬆️ " + stringResource(R.string.record_confirm_upload)) }
+                                val yes = p.confirm.filterIndexed { i, _ -> picked[i] }
+                                val skipped = p.confirm.filterIndexed { i, _ -> !picked[i] }.map { it.label + " — " + getString(R.string.record_confirm_skipped) }
+                                scope.launch { finishRecordsBatchImpl(p.ready + yes.map { it.check }, p.rejected + skipped, p.duplicates, p.older) }
+                            }) { Text("⬆️ " + stringResource(R.string.record_confirm_upload_n, n)) }
                         },
                         dismissButton = {
                             TextButton(onClick = {
                                 pendingRecords = null; batchWorking = true
-                                val skipped = p.confirm.map { it.second + " — " + getString(R.string.record_confirm_skipped) }
+                                val skipped = p.confirm.map { it.label + " — " + getString(R.string.record_confirm_skipped) }
                                 scope.launch { finishRecordsBatchImpl(p.ready, p.rejected + skipped, p.duplicates, p.older) }
                             }) { Text(stringResource(R.string.record_confirm_skip)) }
                         }
