@@ -2167,7 +2167,8 @@ class MainActivity : AppCompatActivity() {
                                         onShare = { type -> share(c, type) },
                                         showHeader = false,
                                         onCards = { shareClassCards(c) },
-                                        onDemo = if (com.elyedali.daftarustadh.data.DemoData.allowedFor(signedIn?.email)) ({
+                                        // بيانات 50 طالبًا افتراضيًا: لمدير الأقسام (صاحب التطبيق) فقط، وفي قسم فارغ فقط
+                                        onDemo = if (com.elyedali.daftarustadh.auth.DsAuth.isOwner) ({
                                             scope.launch { studentDao.saveAll(com.elyedali.daftarustadh.data.DemoData.sampleStudents(c.id)) }
                                         }) else null
                                     )
@@ -2286,7 +2287,10 @@ class MainActivity : AppCompatActivity() {
                                     onImport = { importBack = Screen.TEACHER_HUB; screen = Screen.IMPORT },
                                     onShowSubjects = {},
                                     onBack = { screen = hubBack },
-                                    showHeader = false
+                                    showHeader = false,
+                                    onDemo = if (com.elyedali.daftarustadh.auth.DsAuth.isOwner) ({
+                                        scope.launch { studentDao.saveAll(com.elyedali.daftarustadh.data.DemoData.sampleStudents(c.id)) }
+                                    }) else null
                                 ) else StudentsScreen(
                                     schoolClass = c,
                                     students = students,
@@ -2334,7 +2338,10 @@ class MainActivity : AppCompatActivity() {
                             onShare = if (readOnly) null else { type -> share(c, type) },
                             readOnly = readOnly,
                             subtitle = schoolNames[c.institutionId],
-                            onOpenResults = if (readOnly) null else { { screen = Screen.RESULTS } }
+                            onOpenResults = if (readOnly) null else { { screen = Screen.RESULTS } },
+                            onDemo = if (!readOnly && com.elyedali.daftarustadh.auth.DsAuth.isOwner) ({
+                                scope.launch { studentDao.saveAll(com.elyedali.daftarustadh.data.DemoData.sampleStudents(c.id)) }
+                            }) else null
                         )
                         if (showSubjects) ClassSubjectsDialog(
                             c,

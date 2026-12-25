@@ -132,27 +132,36 @@ object DemoData {
     }
 
     /**
-     * طلاب افتراضيون لقسم فارغ (زر «بيانات افتراضية» في صفحة الطلاب): أسماء بالعربية والفرنسية،
-     * أرقام نداء من 1، الجنس، RIM والرقم الوطني وهاتف الوكيل. معرّفاتهم تبدأ بـ «demo-».
+     * طلاب افتراضيون لقسم فارغ (زر «بيانات افتراضية» في صفحة الطلاب، لمدير الأقسام فقط): 50 طالبًا
+     * بأسماء مختلفة بالعربية والفرنسية، أرقام نداء من 1، الجنس، RIM والرقم الوطني وهاتف الوكيل.
+     * معرّفاتهم تبدأ بـ «smp-» (لا «demo-»)، فتبقى ولا يحذفها حذف البيانات التجريبية القديمة.
      */
-    fun sampleStudents(classId: String, size: Int = 5): List<StudentEntity> {
+    fun sampleStudents(classId: String, size: Int = 50): List<StudentEntity> {
         val now = System.currentTimeMillis()
         val rnd = Random(now)
         val shift = rnd.nextInt(NAMES.size)
         return (0 until size).map { i ->
-            val (ar, fr) = NAMES[(i + shift) % NAMES.size]
+            val (ar0, fr0) = NAMES[(i + shift) % NAMES.size]
+            // بعد استنفاد الأسماء: الاسم نفسه مع لقب آخر، فلا يتكرر اسم في القسم
+            val round = i / NAMES.size
+            val (ar, fr) = if (round == 0) ar0 to fr0 else FAMILY[(i + round) % FAMILY.size].let { (fa, ff) -> "$ar0 $fa" to "$fr0 $ff" }
             StudentEntity(
-                id = "demo-$classId-$now-s${i + 1}", classId = classId, rollNumber = i + 1,
+                id = "smp-$classId-$now-s${i + 1}", classId = classId, rollNumber = i + 1,
                 nameAr = ar, nameFr = fr,
                 rim = "26" + (100000 + rnd.nextInt(899999)).toString(),
                 nationalId = (1000000000L + rnd.nextLong(8999999999L)).toString(),
                 guardianPhone1 = listOf("2", "3", "4")[rnd.nextInt(3)] + (1000000 + rnd.nextInt(8999999)),
                 guardianPhone2 = if (rnd.nextBoolean()) "4" + (1000000 + rnd.nextInt(8999999)) else "",
                 createdAt = now,
-                gender = if (ar in GIRLS) Gender.GIRL else Gender.BOY
+                gender = if (ar0 in GIRLS) Gender.GIRL else Gender.BOY
             )
         }
     }
+
+    private val FAMILY = listOf(
+        "سالم" to "Salem", "الشيخ" to "Cheikh", "بابه" to "Babe", "اعل" to "Ely", "محمود" to "Mahmoud",
+        "الحسن" to "El Hassen", "ابراهيم" to "Brahim", "يحيى" to "Yahya", "عبد الله" to "Abdallahi", "المصطفى" to "El Moustapha"
+    )
 
     private suspend fun seedClass(
         context: Context, db: DaftarDatabase, rnd: Random, inst: InstitutionEntity,
