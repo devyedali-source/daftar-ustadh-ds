@@ -1,5 +1,6 @@
 package com.elyedali.daftarustadh.ui
 
+import androidx.compose.foundation.layout.safeDrawingPadding
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Color as AColor
@@ -111,7 +112,7 @@ fun PdfViewerScreen(
             var scale by remember { mutableFloatStateOf(1f) }
             var offset by remember { mutableStateOf(Offset.Zero) }
             Box(
-                Modifier.fillMaxSize().background(Color.Black)
+                Modifier.fillMaxSize().background(Color.Black).safeDrawingPadding()
                     .pointerInput(Unit) {
                         detectTransformGestures { _, pan, zoom, _ ->
                             scale = (scale * zoom).coerceIn(1f, 5f)
