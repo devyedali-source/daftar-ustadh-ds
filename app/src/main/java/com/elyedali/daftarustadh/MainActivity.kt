@@ -215,7 +215,10 @@ class MainActivity : AppCompatActivity() {
                 // الدخول بحساب Google أولًا (مرة واحدة؛ يبقى الحساب محفوظًا ويعمل التطبيق بعدها بلا إنترنت)
                 var signedIn by remember { mutableStateOf(com.elyedali.daftarustadh.auth.DsAuth.user) }
                 if (signedIn == null) {
-                    com.elyedali.daftarustadh.ui.LoginScreen(onSignedIn = { signedIn = it })
+                    com.elyedali.daftarustadh.ui.LoginScreen(onSignedIn = { signedIn = it }, onLanguage = { code ->
+                        // اختيار لغة الواجهة قبل الدخول (مثل الصفحة الرئيسية)
+                        AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(if (code == "fr") "fr" else AR_LATN))
+                    })
                     return@DaftarTheme
                 }
                 // تنبيه التحديث من المتجر: فحص مرة في كل تشغيل (كما في دفتر المعلم)

@@ -4,6 +4,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -40,7 +41,7 @@ import kotlinx.coroutines.launch
 
 /** صفحة الدخول بحساب Google (أول فتح للتطبيق). */
 @Composable
-fun LoginScreen(onSignedIn: (FirebaseUser) -> Unit) {
+fun LoginScreen(onSignedIn: (FirebaseUser) -> Unit, onLanguage: (String) -> Unit = {}) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var busy by remember { mutableStateOf(false) }
@@ -63,8 +64,17 @@ fun LoginScreen(onSignedIn: (FirebaseUser) -> Unit) {
         }
     }
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
-        Column(Modifier.fillMaxSize().padding(28.dp), horizontalAlignment = Alignment.CenterHorizontally,
+        // قابلة للتمرير: مع خط كبير أو شاشة صغيرة لا يختفي زر الدخول
+        Column(Modifier.fillMaxSize().verticalScroll(androidx.compose.foundation.rememberScrollState()).padding(28.dp), horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically)) {
+            // لغة الواجهة: العربية أو الفرنسية (بلا أعلام دول)
+            val isFr = androidx.compose.ui.platform.LocalConfiguration.current.locales[0].language == "fr"
+            androidx.compose.foundation.layout.Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                androidx.compose.material3.FilterChip(selected = !isFr, onClick = { if (isFr) onLanguage("ar") },
+                    label = { Text("العربية", fontWeight = FontWeight.Bold, fontSize = 15.sp) })
+                androidx.compose.material3.FilterChip(selected = isFr, onClick = { if (!isFr) onLanguage("fr") },
+                    label = { Text("Français", fontWeight = FontWeight.Bold, fontSize = 15.sp) })
+            }
             Image(painterResource(R.drawable.img_mauritania_seal), null, Modifier.size(110.dp))
             Text(stringResource(R.string.app_name), fontSize = 26.sp, fontWeight = FontWeight.Black, color = MaterialTheme.colorScheme.primary)
             stringResource(R.string.login_subtitle).takeIf { it.isNotBlank() }?.let {
