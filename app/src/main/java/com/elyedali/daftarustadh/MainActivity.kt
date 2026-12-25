@@ -2334,7 +2334,17 @@ class MainActivity : AppCompatActivity() {
                                     showHeader = false,
                                     onDemo = if (com.elyedali.daftarustadh.auth.DsAuth.isOwner) ({
                                         scope.launch { studentDao.saveAll(com.elyedali.daftarustadh.data.DemoData.sampleStudents(c.id)) }
-                                    }) else null
+                                    }) else null,
+                                    // يرصد على أرقام النداء فقط: أرقام من 1 إلى n بلا أسماء (الموجود لا يتكرر)
+                                    onRollsOnly = { n ->
+                                        scope.launch {
+                                            val have = studentDao.listByClass(c.id).map { it.rollNumber }.toSet()
+                                            val now = System.currentTimeMillis()
+                                            studentDao.saveAll((1..n).filter { it !in have }.map { r ->
+                                                com.elyedali.daftarustadh.data.StudentEntity(java.util.UUID.randomUUID().toString(), c.id, r, "", "", "", "", "", "", now)
+                                            })
+                                        }
+                                    }
                                 ) else StudentsScreen(
                                     schoolClass = c,
                                     students = students,

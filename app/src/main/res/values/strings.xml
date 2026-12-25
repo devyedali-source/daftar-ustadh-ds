@@ -744,6 +744,13 @@
     <string name="tp_name_hint">يُكتب اسمك في الطابع تحت «توقيع الأستاذ» في سجلات النتائج والوثائق التي تسحبها، فاكتبه كما تريد أن يظهر.</string>
     <string name="gm_hint">سجّل غياب الطالب عن الاختبار أو الامتحان: الغائب بتبرير يأخذ 10، والغائب بدون تبرير يأخذ 0.</string>
     <string name="gm_tip">💡 لتسجيل غياب طالب عن اختبار أو امتحان اضغط على اسمه (بتبرير = 10، بدون تبرير = 0).</string>
+    <string name="gm_exempt">معفى من هذه المادة (السنة كلها)</string>
+    <string name="gm_short_exempt">معفى</string>
+    <string name="gm_exempt_hint">لا تُطلب له نقاط في هذه المادة، ولا تدخل هي ولا ضاربها في معدله العام، ويُكتب في الكشف «معفى».</string>
+    <string name="rolls_only_button">أرقام النداء فقط (بدون أسماء)</string>
+    <string name="rolls_only_hint">ترصد النقاط على أرقام النداء دون كتابة الأسماء: تُضاف الأرقام من 1 إلى العدد الذي تكتبه (الموجود منها لا يتكرر). يمكنك كتابة الاسم لاحقًا بالضغط على الرقم.</string>
+    <string name="rolls_only_count">عدد طلاب القسم</string>
+    <string name="rolls_only_noname">بدون اسم</string>
     <string name="gm_present">نقطة عادية</string>
     <string name="gm_justified">غائب بتبرير (10)</string>
     <string name="gm_unjustified">غائب بدون تبرير (0)</string>
@@ -1130,7 +1137,7 @@
     <string name="az_justify">مبرَّر (10)</string>
     <string name="az_more">عرض الكل (%1$d)</string>
     <string name="az_less">عرض أقل</string>
-    <string name="gm_dialog_title">غياب %1$s</string>
+    <string name="gm_dialog_title">غياب أو إعفاء: %1$s</string>
     <string name="gm_dialog_intro">اختر لكل خانة من خانات هذا الفصل: نقطة عادية تكتبها بنفسك، أو غائب.</string>
     <!-- سطر تحت اسم التطبيق في واجهة الدخول (فارغ في دفتر الأستاذ) -->
     <string name="login_subtitle"></string>

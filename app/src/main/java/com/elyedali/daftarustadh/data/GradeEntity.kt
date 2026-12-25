@@ -22,12 +22,16 @@ data class GradeEntity(
     val mark: String? = null   // غياب: AJ = غائب بتبرير (10)، AN = غائب بدون تبرير (0)؛ null = نقطة عادية
 )
 
-/** الغياب عن اختبار أو امتحان: بتبرير يأخذ 10، وبدون تبرير يأخذ 0. */
+/**
+ * الغياب عن اختبار أو امتحان: بتبرير يأخذ 10، وبدون تبرير يأخذ 0.
+ * والإعفاء من المادة (EX، في الخانة GradeSlot.EXEMPT): المادة لا تدخل في حساب هذا الطالب طوال السنة.
+ */
 object GradeMark {
     const val JUSTIFIED = "AJ"
     const val UNJUSTIFIED = "AN"
+    const val EXEMPT = "EX"
     fun valueOf(mark: String): Double = if (mark == JUSTIFIED) 10.0 else 0.0
-    fun isValid(mark: String?) = mark == JUSTIFIED || mark == UNJUSTIFIED
+    fun isValid(mark: String?) = mark == JUSTIFIED || mark == UNJUSTIFIED || mark == EXEMPT
 }
 
 /** المواد التي يدرّسها الأستاذ في قسم، وطريقة حساب معدل الاختبارات في الفصل الثالث. */
@@ -48,6 +52,8 @@ object GradeSlot {
     const val T2 = "T2"; const val E2 = "E2"
     const val T3 = "T3"; const val E3 = "E3"
     val ALL = listOf(T1, E1, T2, E2, T3, E3)
+    /** خانة الإعفاء من المادة للسنة كلها (علامتها GradeMark.EXEMPT): ليست اختبارًا ولا امتحانًا. */
+    const val EXEMPT = "X"
     /** الاختبار رقم n في الفصل: الأول «T1» (كما كان)، والإضافية «T1.2» و«T1.3»... */
     fun test(term: Int, n: Int = 1) = if (n <= 1) "T$term" else "T$term.$n"
     fun exam(term: Int) = "E$term"
@@ -58,7 +64,7 @@ object GradeSlot {
     fun testTerm(slot: String): Int? = TEST_RE.matchEntire(slot)?.groupValues?.get(1)?.toIntOrNull()
     fun testIndex(slot: String): Int = TEST_RE.matchEntire(slot)?.groupValues?.get(2)?.toIntOrNull() ?: 1
     /** خانة معروفة: امتحان أو اختبار (بما فيه الاختبارات الإضافية). */
-    fun isKnown(slot: String) = slot in ALL || isTest(slot)
+    fun isKnown(slot: String) = slot in ALL || isTest(slot) || slot == EXEMPT
     /** اختبارات فصل واحد مرتبة: (الخانة، النقطة). */
     fun testsOf(term: Int, grades: Map<String, Double>): List<Pair<String, Double>> =
         grades.filterKeys { testTerm(it) == term }.toList().sortedBy { testIndex(it.first) }

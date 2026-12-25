@@ -127,7 +127,11 @@ object ReportCardPdf {
         y += headH
         val rowH = if (r.lines.size > 11) 21f else 24f
         r.lines.forEach { ln ->
-            val values: List<String> = if (annual) listOf(
+            val values: List<String> = if (ln.exempt) {
+                // معفى: لا نقاط، ولا ضارب يدخل في معدله
+                val n = if (annual) 7 else if (term == 1) 4 else 5
+                List(n) { k -> if (k == n - 3) "معفى\nDispensé" else "" }
+            } else if (annual) listOf(
                 num(ln.e1), num(ln.e2?.times(2)), num(ln.e3?.times(3)), num(ln.testsAvg?.times(3)),
                 num(ln.average), ln.subject.coefficient.toString(), num(ln.total)
             ) else if (term == 1) listOf(

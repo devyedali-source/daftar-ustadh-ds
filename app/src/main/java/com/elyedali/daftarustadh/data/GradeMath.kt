@@ -81,9 +81,12 @@ object GradeMath {
      * فالأستاذ الذي استلم المادة وسط السنة (رصد الفصلين الأولين غيره) يرفع فصله. الإدارة تجمع الفصول وتتحقق بـ isComplete.
      */
     fun isCompleteForTeacher(term: Int, grades: Map<String, Double>): Boolean =
-        if (term < 3) isComplete(term, grades) else grades[GradeSlot.E3] != null && GradeSlot.allTests(grades).isNotEmpty()
+        if (term < 3 || isExempt(grades)) isComplete(term, grades) else grades[GradeSlot.E3] != null && GradeSlot.allTests(grades).isNotEmpty()
 
-    fun isComplete(term: Int, grades: Map<String, Double>): Boolean = when (term) {
+    /** الطالب معفى من المادة: لا نقاط تُطلب منه، ولا تدخل المادة في معدله. */
+    fun isExempt(grades: Map<String, Double>): Boolean = grades.containsKey(GradeSlot.EXEMPT)
+
+    fun isComplete(term: Int, grades: Map<String, Double>): Boolean = if (isExempt(grades)) true else when (term) {
         1 -> grades[GradeSlot.E1] != null
         2 -> grades[GradeSlot.E2] != null
         else -> GradeSlot.allTests(grades).isNotEmpty() &&

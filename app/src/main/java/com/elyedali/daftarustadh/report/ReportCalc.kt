@@ -17,7 +17,9 @@ data class SubjectLine(
     val testsShown: String = "",
     val average: Double?,          // معدل المادة لهذا الكشف
     val total: Double?,            // المعدل × الضارب
-    val teacherName: String
+    val teacherName: String,
+    /** الطالب معفى من هذه المادة: لا معدل لها، ولا يدخل ضاربها في معدله العام. */
+    val exempt: Boolean = false
 )
 
 data class StudentReport(
@@ -67,17 +69,20 @@ object ReportCalc {
     ): List<StudentReport> {
         val ordered = orderSubjects(subjects)
         val g = index(grades)
-        val coefSum = ordered.sumOf { it.coefficient }
+        // مجموع الضوارب لكل طالب: المادة التي أُعفي منها لا يدخل ضاربها
+        fun coefOf(s: StudentEntity) = ordered.filter { !GradeMath.isExempt(g[s.id]?.get(it.code).orEmpty()) }.sumOf { it.coefficient }
         val partial = students.map { s ->
             val lines = ordered.map { sub ->
                 val m = g[s.id]?.get(sub.code).orEmpty()
                 val rec = records.firstOrNull { it.subjectCode == sub.code }
                 val mode = rec?.testsMode ?: teachingModes[sub.code] ?: TestsMode.AVERAGE
-                val avg = GradeMath.subjectAverage(term, m, mode)
+                val exempt = GradeMath.isExempt(m)
+                val avg = if (exempt) null else GradeMath.subjectAverage(term, m, mode)
                 SubjectLine(
                     subject = sub,
                     e1 = m[GradeSlot.E1], e2 = m[GradeSlot.E2], e3 = m[GradeSlot.E3],
-                    testsAvg = GradeMath.testsAverage(m, mode),
+                    testsAvg = if (exempt) null else GradeMath.testsAverage(m, mode),
+                    exempt = exempt,
                     // كل الاختبارات المرفوعة حتى هذا الفصل (في ف2: اختبارات ف1 وف2)، شكلية لا تدخل في الحساب
                     testsShown = if (term <= 2) (1..term).flatMap { t -> GradeSlot.testsOf(t, m).map { it.second } }
                         .joinToString("/ ") { GradeMath.format(it) } else "",
@@ -91,7 +96,7 @@ object ReportCalc {
             Triple(s, lines, total)
         }
         // المعدل العام مقرّبًا لرقمين كما يُطبع، والرتبة عليه هو نفسه: المتساويان في الكشف متساويان في الرتبة
-        val averages = partial.map { (s, _, total) -> s.id to (if (coefSum == 0) 0.0 else GradeMath.div2(java.math.BigDecimal.valueOf(total), coefSum)) }.toMap()
+        val averages = partial.map { (s, _, total) -> s.id to coefOf(s).let { cs -> if (cs == 0) 0.0 else GradeMath.div2(java.math.BigDecimal.valueOf(total), cs) } }.toMap()
         val rounded = averages
         return partial.map { (s, lines, total) ->
             val mine = rounded.getValue(s.id)
@@ -99,7 +104,7 @@ object ReportCalc {
                 student = s,
                 lines = lines,
                 total = total,
-                coefficients = coefSum,
+                coefficients = coefOf(s),
                 generalAverage = averages.getValue(s.id),
                 rank = 1 + rounded.values.count { it > mine },
                 classSize = students.size

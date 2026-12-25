@@ -103,19 +103,25 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
         olds.forEach { old ->
             db.gradeDao().listTeacherSubjects(old.id).forEach { ts -> if (ts.testsMode.isNotBlank()) modes[ts.subjectCode] = ts.testsMode }
             val oldStudents = db.studentDao().listByClass(old.id).associateBy { it.id }
-            // طالب القسم القديم ← طالب الإدارة: باسمه أولًا (الأستاذ رقّم قائمته بترتيب آخر)، ثم برقم النداء
-            // إن لم يكن اسم صاحب الرقم عند الإدارة اسمًا آخر واضحًا
+            // طالب القسم القديم ← طالب الإدارة: برقم النداء أولًا (هو الأساس)؛ إلا إن اختلف الاسمان اختلافًا كبيرًا
+            // (لا كلمة مشتركة) وطابق الاسمُ طالبًا آخر عند الإدارة: فهو ذلك الطالب (الأستاذ رقّم قائمته بترتيب آخر)
             val target = HashMap<String, String>()
             val taken = HashSet<String>()
-            oldStudents.values.forEach { os ->
-                val hits = file.students.filter { it.id !in taken && (sameName(os.nameAr, it.nameAr) || sameName(os.nameFr, it.nameFr)) }
-                if (hits.size == 1) { target[os.id] = hits[0].id; taken += hits[0].id }
+            fun same(a: com.elyedali.daftarustadh.data.StudentEntity, b: com.elyedali.daftarustadh.data.StudentEntity) =
+                sameName(a.nameAr, b.nameAr) || sameName(a.nameFr, b.nameFr) || sameName(a.nameAr, b.nameFr) || sameName(a.nameFr, b.nameAr)
+            fun big(a: com.elyedali.daftarustadh.data.StudentEntity, b: com.elyedali.daftarustadh.data.StudentEntity): Boolean {
+                val wa = words(a.nameAr) + words(a.nameFr); val wb = words(b.nameAr) + words(b.nameFr)
+                return wa.isNotEmpty() && wb.isNotEmpty() && !same(a, b) && wa.none { it in wb }
             }
-            oldStudents.values.filter { it.id !in target }.forEach { os ->
+            val moveByName = oldStudents.values.mapNotNull { os ->
+                val to = newByRoll[os.rollNumber]
+                if (to != null && !big(os, to)) return@mapNotNull null
+                file.students.filter { same(os, it) }.singleOrNull()?.let { os.id to it.id }
+            }.toMap()
+            moveByName.forEach { (o, n) -> if (n !in taken) { target[o] = n; taken += n } }
+            oldStudents.values.filter { it.id !in target }.sortedBy { it.rollNumber }.forEach { os ->
                 val to = newByRoll[os.rollNumber] ?: return@forEach
                 if (to.id in taken) return@forEach
-                val named = os.nameAr.isNotBlank() && to.nameAr.isNotBlank()
-                if (named && file.students.any { sameName(os.nameAr, it.nameAr) }) return@forEach
                 target[os.id] = to.id; taken += to.id
             }
             db.gradeDao().listClasses(listOf(old.id)).forEach { g ->
@@ -146,11 +152,14 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
     }
 
     /** نفس اسم الطالب رغم اختلاف الكتابة (الحركات، الهمزات، «ولد/بنت/منت»): يكفي تطابق الاسمين الأولين. */
-    private fun sameName(a: String, b: String): Boolean {
+    private fun words(t: String): List<String> {
         val links = setOf("ولد", "بنت", "منت", "ابن", "بن", "ould", "mint", "ben")
-        fun w(t: String) = norm(t).replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim().replace(Regex("(^|\\s)عبد\\s+"), "$1عبد")
+        return norm(t).replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim().replace(Regex("(^|\\s)عبد\\s+"), "$1عبد")
             .split(" ").filter { it.isNotBlank() && it !in links }
-        val x = w(a); val y = w(b)
+    }
+
+    private fun sameName(a: String, b: String): Boolean {
+        val x = words(a); val y = words(b)
         if (x.isEmpty() || y.isEmpty()) return false
         return x == y || (x.size >= 2 && y.size >= 2 && x.take(2) == y.take(2))
     }

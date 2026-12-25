@@ -63,8 +63,14 @@ fun StudentsScreen(
     /** الإدارة: بطاقات طلاب القسم (PDF) لمشاركتها مع الوراقة. */
     onCards: (() -> Unit)? = null,
     /** نسخ التجربة: ملء القسم الفارغ بطلاب افتراضيين. */
-    onDemo: (() -> Unit)? = null
+    onDemo: (() -> Unit)? = null,
+    /**
+     * أستاذ يعمل بمفرده: يرصد على أرقام النداء دون كتابة الأسماء. يضيف أرقام النداء من 1 إلى n
+     * (الموجود منها لا يتكرر)، ويُقبل حفظ طالب بلا اسم. null: الاسم مطلوب.
+     */
+    onRollsOnly: ((Int) -> Unit)? = null
 ) {
+    var rollsDialog by remember { mutableStateOf(false) }
     var shareMenu by remember { mutableStateOf(false) }
     var editing by remember { mutableStateOf<StudentEntity?>(null) }
     var adding by remember { mutableStateOf(false) }
@@ -124,6 +130,11 @@ fun StudentsScreen(
                     Text("🧪 " + stringResource(R.string.demo_students_button), maxLines = 2)
                 }
             }
+            if (!readOnly && onRollsOnly != null) {
+                OutlinedButton(onClick = { rollsDialog = true }, modifier = Modifier.fillMaxWidth()) {
+                    Text("🔢 " + stringResource(R.string.rolls_only_button), maxLines = 2)
+                }
+            }
             LazyColumn {
                 items(students, key = { it.id }) { s ->
                     Row(
@@ -134,6 +145,8 @@ fun StudentsScreen(
                         Column(Modifier.weight(1f)) {
                             if (s.nameAr.isNotBlank()) Text(s.nameAr)
                             if (s.nameFr.isNotBlank()) Text(s.nameFr, style = MaterialTheme.typography.bodySmall)
+                            if (s.nameAr.isBlank() && s.nameFr.isBlank()) Text(stringResource(R.string.rolls_only_noname),
+                                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.outline)
                         }
                         Column(horizontalAlignment = Alignment.End) {
                             if (s.gender.isNotBlank()) Text(genderLabel(s.gender), style = MaterialTheme.typography.labelSmall,
@@ -147,10 +160,29 @@ fun StudentsScreen(
         }
     }
 
+    if (rollsDialog && onRollsOnly != null) {
+        var n by remember { mutableStateOf(((students.maxOfOrNull { it.rollNumber } ?: 0).coerceAtLeast(40)).toString()) }
+        val v = n.toIntOrNull()?.takeIf { it in 1..200 }
+        AlertDialog(
+            onDismissRequest = { rollsDialog = false },
+            title = { Text(stringResource(R.string.rolls_only_button)) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(stringResource(R.string.rolls_only_hint), style = MaterialTheme.typography.bodySmall)
+                    OutlinedTextField(value = n, onValueChange = { t -> n = t.filter { it.isDigit() }.take(3) }, singleLine = true,
+                        label = { Text(stringResource(R.string.rolls_only_count)) },
+                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number))
+                }
+            },
+            confirmButton = { TextButton(enabled = v != null, onClick = { onRollsOnly(v!!); rollsDialog = false }) { Text(stringResource(R.string.ok)) } },
+            dismissButton = { TextButton(onClick = { rollsDialog = false }) { Text(stringResource(R.string.cancel)) } }
+        )
+    }
     if (adding || editing != null) {
         StudentEditDialog(
             classId = schoolClass.id,
             existing = editing,
+            allowNoName = onRollsOnly != null,
             others = students.filter { it.id != editing?.id },
             onSave = { onSave(it); adding = false; editing = null },
             onDelete = editing?.let { e -> { toDelete = e; editing = null } },
@@ -171,6 +203,7 @@ fun StudentsScreen(
 private fun StudentEditDialog(
     classId: String,
     existing: StudentEntity?,
+    allowNoName: Boolean = false,
     others: List<StudentEntity>,
     onSave: (StudentEntity) -> Unit,
     onDelete: (() -> Unit)?,
@@ -201,7 +234,7 @@ private fun StudentEditDialog(
 
     val rollNumber = roll.toIntOrNull()
     val rollTaken = rollNumber != null && others.any { it.rollNumber == rollNumber }
-    val canSave = rollNumber != null && rollNumber > 0 && !rollTaken && (nameAr.isNotBlank() || nameFr.isNotBlank())
+    val canSave = rollNumber != null && rollNumber > 0 && !rollTaken && (allowNoName || nameAr.isNotBlank() || nameFr.isNotBlank())
     val digits = KeyboardOptions(keyboardType = KeyboardType.Number)
     val phone = KeyboardOptions(keyboardType = KeyboardType.Phone)
 

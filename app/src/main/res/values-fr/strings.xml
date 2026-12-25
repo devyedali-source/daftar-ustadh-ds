@@ -744,6 +744,13 @@
     <string name="tp_name_hint">Votre nom figure dans le cachet sous « Signature du professeur » sur vos registres et documents : écrivez-le tel qu\'il doit apparaître.</string>
     <string name="gm_hint">Absence au devoir ou à la composition : absent justifié = 10, absent non justifié = 0.</string>
     <string name="gm_tip">💡 Pour noter l\'absence d\'un élève à un devoir ou une composition, touchez son nom (justifiée = 10, non justifiée = 0).</string>
+    <string name="gm_exempt">Dispensé(e) de cette matière (toute l\'année)</string>
+    <string name="gm_short_exempt">Dispensé(e)</string>
+    <string name="gm_exempt_hint">Aucune note demandée dans cette matière ; ni elle ni son coefficient n\'entrent dans sa moyenne générale. Le relevé indique « Dispensé ».</string>
+    <string name="rolls_only_button">Numéros d\'appel seulement (sans noms)</string>
+    <string name="rolls_only_hint">Saisissez les notes sur les numéros d\'appel sans écrire les noms : les numéros de 1 au nombre indiqué sont ajoutés (ceux qui existent ne sont pas répétés). Vous pouvez écrire un nom plus tard en touchant le numéro.</string>
+    <string name="rolls_only_count">Nombre d\'élèves de la classe</string>
+    <string name="rolls_only_noname">Sans nom</string>
     <string name="gm_present">Note normale</string>
     <string name="gm_justified">Absent justifié (10)</string>
     <string name="gm_unjustified">Absent non justifié (0)</string>
@@ -1130,7 +1137,7 @@
     <string name="az_justify">Justifiée (10)</string>
     <string name="az_more">Tout afficher (%1$d)</string>
     <string name="az_less">Afficher moins</string>
-    <string name="gm_dialog_title">Absence : %1$s</string>
+    <string name="gm_dialog_title">Absence ou dispense : %1$s</string>
     <string name="gm_dialog_intro">Pour chaque case de ce trimestre : note normale (à saisir vous-même) ou absent.</string>
     <string name="login_subtitle"></string>
     <string name="school_name_fr">Nom de l\'établissement en français</string>

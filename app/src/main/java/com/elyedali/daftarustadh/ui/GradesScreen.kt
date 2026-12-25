@@ -171,11 +171,14 @@ fun GradesScreen(
             LazyColumn {
                 items(students, key = { it.id }) { s ->
                     val g = byStudent[s.id].orEmpty()
-                    val avg = GradeMath.subjectAverage(term, g, testsMode)
+                    val exempt = GradeMath.isExempt(g)
+                    val avg = if (exempt) null else GradeMath.subjectAverage(term, g, testsMode)
                     val remark = RemarkScale.remarkFor(avg, scale)
                     Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f).clickable { absentFor = s }) {
                             Text("${s.rollNumber}. " + (if (isFr && s.nameFr.isNotBlank()) s.nameFr else s.nameAr.ifBlank { s.nameFr }), maxLines = 2)
+                            if (exempt) Text(stringResource(R.string.gm_short_exempt), style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.tertiary, fontWeight = FontWeight.Bold)
                             if (remark != null) {
                                 Text(RemarkScale.textFor(remark, subject.code), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.primary)
                             }
@@ -202,6 +205,14 @@ fun GradesScreen(
                     title = { Text(stringResource(R.string.gm_dialog_title, "${s.rollNumber}. " + s.nameAr.ifBlank { s.nameFr })) },
                     text = {
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            // الإعفاء من المادة للسنة كلها (مثل الإعفاء الطبي من التربية البدنية)
+                            val isExempt = mk[GradeSlot.EXEMPT] == GradeMark.EXEMPT
+                            FilterChip(selected = isExempt, onClick = {
+                                if (isExempt) onSetGrade(s.id, GradeSlot.EXEMPT, null, null)
+                                else onSetGrade(s.id, GradeSlot.EXEMPT, 0.0, GradeMark.EXEMPT)
+                            }, label = { Text(stringResource(R.string.gm_exempt)) })
+                            if (isExempt) Text(stringResource(R.string.gm_exempt_hint), style = MaterialTheme.typography.bodySmall)
+                            HorizontalDivider()
                             Text(stringResource(R.string.gm_dialog_intro), style = MaterialTheme.typography.bodySmall)
                             slots.forEach { (slot, label) ->
                                 val cur = mk[slot]
