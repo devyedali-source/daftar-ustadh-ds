@@ -76,6 +76,13 @@ object GradeMath {
         if (v == null) "" else BigDecimal.valueOf(v).setScale(2, RoundingMode.HALF_UP).stripTrailingZeros().toPlainString()
 
     /** هل نتائج الطالب في المادة مكتملة لكشف هذا الفصل؟ */
+    /**
+     * اكتمال رصد الأستاذ قبل رفع الفصل: في الفصل الثالث يكفي امتحانه واختبار واحد على الأقل،
+     * فالأستاذ الذي استلم المادة وسط السنة (رصد الفصلين الأولين غيره) يرفع فصله. الإدارة تجمع الفصول وتتحقق بـ isComplete.
+     */
+    fun isCompleteForTeacher(term: Int, grades: Map<String, Double>): Boolean =
+        if (term < 3) isComplete(term, grades) else grades[GradeSlot.E3] != null && GradeSlot.allTests(grades).isNotEmpty()
+
     fun isComplete(term: Int, grades: Map<String, Double>): Boolean = when (term) {
         1 -> grades[GradeSlot.E1] != null
         2 -> grades[GradeSlot.E2] != null

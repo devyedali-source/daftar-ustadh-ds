@@ -65,7 +65,9 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
     }
     private val classImporter = ClassFileImporter(db)
 
-    private fun norm(t: String) = t.trim().replace(Regex("\\s+"), " ").lowercase()
+    // نفس توحيد اسم المؤسسة عند الإدارة (RecordImporter): «اعدادية» = «إعدادية»
+    private fun norm(t: String) = t.trim().lowercase().replace(Regex("[\\u064B-\\u0652\\u0670\\u0640]"), "")
+        .replace(Regex("[أإآ]"), "ا").replace('ة', 'ه').replace('ى', 'ي').replace(Regex("\\s+"), " ")
 
     /**
      * قسم وصل من قبل بنفس المؤسسة (بالاسم) والسنة والمستوى والرقم لكن برمز آخر:
@@ -101,17 +103,31 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
         olds.forEach { old ->
             db.gradeDao().listTeacherSubjects(old.id).forEach { ts -> if (ts.testsMode.isNotBlank()) modes[ts.subjectCode] = ts.testsMode }
             val oldStudents = db.studentDao().listByClass(old.id).associateBy { it.id }
+            // طالب القسم القديم ← طالب الإدارة: باسمه أولًا (الأستاذ رقّم قائمته بترتيب آخر)، ثم برقم النداء
+            // إن لم يكن اسم صاحب الرقم عند الإدارة اسمًا آخر واضحًا
+            val target = HashMap<String, String>()
+            val taken = HashSet<String>()
+            oldStudents.values.forEach { os ->
+                val hits = file.students.filter { it.id !in taken && (sameName(os.nameAr, it.nameAr) || sameName(os.nameFr, it.nameFr)) }
+                if (hits.size == 1) { target[os.id] = hits[0].id; taken += hits[0].id }
+            }
+            oldStudents.values.filter { it.id !in target }.forEach { os ->
+                val to = newByRoll[os.rollNumber] ?: return@forEach
+                if (to.id in taken) return@forEach
+                val named = os.nameAr.isNotBlank() && to.nameAr.isNotBlank()
+                if (named && file.students.any { sameName(os.nameAr, it.nameAr) }) return@forEach
+                target[os.id] = to.id; taken += to.id
+            }
             db.gradeDao().listClasses(listOf(old.id)).forEach { g ->
-                val roll = oldStudents[g.studentId]?.rollNumber ?: return@forEach
-                val to = newByRoll[roll] ?: return@forEach
-                moved += g.copy(studentId = to.id, classId = incoming.id)
+                val to = target[g.studentId] ?: return@forEach
+                moved += g.copy(studentId = to, classId = incoming.id)
             }
             // الغياب الذي سجّله الأستاذ في القسم القديم (مثل العمل الحر) يُنقل أيضًا بأرقام النداء، ولا يُحذف
             val absents = db.absenceDao().listAbsencesOfClass(old.id).groupBy { it.sessionId }
             db.absenceDao().listSessionsOfClass(old.id).forEach { s ->
                 val ns = s.copy(id = com.elyedali.daftarustadh.data.AbsenceSessionEntity.idOf(incoming.id, s.subjectCode, s.date, s.period),
                     classId = incoming.id)
-                val ids = absents[s.id].orEmpty().mapNotNull { a -> oldStudents[a.studentId]?.rollNumber?.let { newByRoll[it]?.id } }.distinct()
+                val ids = absents[s.id].orEmpty().mapNotNull { a -> target[a.studentId] }.distinct()
                 sessions += ns to ids
             }
             db.documentDao().moveClass(old.id, incoming.id)
@@ -127,6 +143,16 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
                 db.timetableDao().clearTeacherTimetable(old.institutionId, old.schoolYear)
         }
         return Moved(moved, sessions, modes)
+    }
+
+    /** نفس اسم الطالب رغم اختلاف الكتابة (الحركات، الهمزات، «ولد/بنت/منت»): يكفي تطابق الاسمين الأولين. */
+    private fun sameName(a: String, b: String): Boolean {
+        val links = setOf("ولد", "بنت", "منت", "ابن", "بن", "ould", "mint", "ben")
+        fun w(t: String) = norm(t).replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim().replace(Regex("(^|\\s)عبد\\s+"), "$1عبد")
+            .split(" ").filter { it.isNotBlank() && it !in links }
+        val x = w(a); val y = w(b)
+        if (x.isEmpty() || y.isEmpty()) return false
+        return x == y || (x.size >= 2 && y.size >= 2 && x.take(2) == y.take(2))
     }
 
     private class ConflictAbort(val className: String) : Exception()
@@ -170,6 +196,15 @@ class TeacherBundleImporter(private val db: DaftarDatabase) {
                 is ImportOutcome.ConflictingSource -> throw ConflictAbort(r.className)
             }
         } } catch (e: ConflictAbort) { conflicts += e.className } }
+        // قسم من هذه المؤسسة لم يعد في الحزمة: سحبت الإدارة منه كل مواد الأستاذ، فلا يبقى في قائمته (نقاطه تبقى)
+        if (!com.elyedali.daftarustadh.AppRole.isAdmin && conflicts.isEmpty()) {
+            val inBundle = bundle.classes.map { it.first.schoolClass.id }.toSet()
+            bundle.classes.map { it.first.institution.id to it.first.schoolClass.schoolYear }.distinct().forEach { (instId, year) ->
+                db.classDao().listByInstitution(instId).filter { it.schoolYear == year && it.id !in inBundle }.forEach { c ->
+                    db.gradeDao().listTeacherSubjects(c.id).forEach { db.gradeDao().removeTeacherSubject(c.id, it.subjectCode) }
+                }
+            }
+        }
         // اسم الأستاذ كما سجّلته إدارة هذه المؤسسة: يُكتب في سجلاته التي يرسلها إليها، فتتطابق مع إسنادها
         if (bundle.teacherName.isNotBlank()) bundle.classes.map { it.first.institution.id }.distinct().forEach { id ->
             db.appMetaDao().put(com.elyedali.daftarustadh.data.AppMetaEntity(nameKey(id), bundle.teacherName))

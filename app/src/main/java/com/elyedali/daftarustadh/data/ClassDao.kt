@@ -37,6 +37,9 @@ interface ClassDao {
         "AND institutionId IN (SELECT id FROM institution WHERE isOwn = 1)")
     suspend fun findSelfWork(schoolYear: String, levelCode: String, number: Int): List<ClassEntity>
 
+    @Query("SELECT * FROM school_class WHERE institutionId = :institutionId")
+    suspend fun listByInstitution(institutionId: String): List<ClassEntity>
+
     @Query("SELECT * FROM school_class WHERE institutionId = :institutionId AND schoolYear = :schoolYear AND levelCode = :levelCode AND number = :number LIMIT 1")
     suspend fun findSlot(institutionId: String, schoolYear: String, levelCode: String, number: Int): ClassEntity?
 

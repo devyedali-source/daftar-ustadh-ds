@@ -1248,9 +1248,19 @@ class MainActivity : AppCompatActivity() {
                         // سجلان لنفس المادة في نفس القسم ولنفس الفصل: يُؤخذ الأحدث إرسالًا، ثم الأكثر نقاطًا.
                         // (سجلا فصلين مختلفين يُرفعان كلاهما: تصحيح الفصل الأول لا يُسقط سجل الفصل الثاني)
                         // ويُرفع الفصل الأقدم أولًا، فلا يكتب سجلُ فصلٍ سابق فوق خانات فصل لاحق
+                        // وإن كانا من أستاذين: يُقدَّم سجل الأستاذ المسند للمادة في الجدول الزمني، ولا يُعدّ الآخر «مكررًا»
                         val chosen = ready.groupBy { it.schoolClass.id + "|" + it.file.subjectCode + "|" + recordImporter.termOf(it.file) }.values.map { group ->
-                            duplicates += group.size - 1
-                            group.maxWith(compareBy<RecordCheck.Ready>({ it.file.exportedAt }, { r -> r.file.students.sumOf { it.grades.size } }))
+                            val assigned = ttAssignments.firstOrNull { it.classId == group[0].schoolClass.id && it.subjectCode == group[0].file.subjectCode }
+                                ?.teacherName?.takeIf { it.isNotBlank() }
+                            fun isAssigned(r: RecordCheck.Ready) = assigned == null || sameTeacher(assigned, r.file.teacherName)
+                            val best = group.maxWith(compareBy<RecordCheck.Ready>({ isAssigned(it) }, { it.file.exportedAt }, { r -> r.file.students.sumOf { it.grades.size } }))
+                            group.filter { it !== best }.forEach { r ->
+                                if (isAssigned(best) && !isAssigned(r) && !sameTeacher(best.file.teacherName, r.file.teacherName))
+                                    rejected += "${r.file.className} — ${if (isFrUi) r.file.subjectNameFr else r.file.subjectNameAr} (${r.file.teacherName}) — " +
+                                        getString(R.string.record_other_teacher, assigned.orEmpty())
+                                else duplicates++
+                            }
+                            best
                         }.sortedWith(compareBy({ recordImporter.termOf(it.file) }, { it.file.exportedAt }))
                         val imported = ArrayList<String>()
                         val warnings = ArrayList<String>()
@@ -1267,7 +1277,8 @@ class MainActivity : AppCompatActivity() {
                             }
                             if (chk.byOrder)
                                 warnings += label + ": " + getString(R.string.record_by_order, chk.matched)
-                            else if (chk.classByName || chk.byRoll > 0)
+                            // العمل الحر: رأت الإدارة المطابقة في نافذة التأكيد قبل الرفع
+                            else if (!chk.classByName && chk.byRoll > 0)
                                 warnings += label + ": " + getString(R.string.record_by_roll, chk.byRoll)
                         }
                         // الفصل الذي يُفحص: آخر فصل وصلت امتحاناته في هذه الملفات
@@ -1333,14 +1344,27 @@ class MainActivity : AppCompatActivity() {
                                                 rejected += "$label — " + getString(R.string.record_bad_subject, any.subjectNameAr, chk.schoolClass.name)
                                             // سجل أقدم من الذي رُفع لهذه المادة: يُتجاوز حتى لا تعود نقاط قديمة
                                             chk.older -> { older++; }
+                                            // سجل بلا أي نقطة: لا شيء يُرفع (ولا يُمحى به شيء)
+                                            any.students.all { it.grades.isEmpty() } ->
+                                                rejected += "$label — " + getString(R.string.record_empty)
+                                            // لم يُعرف أي طالب من السجل في القسم: لا يُعدّ مرفوعًا
+                                            chk.matched == 0 && any.students.isNotEmpty() ->
+                                                rejected += "$label — " + getString(R.string.record_no_match, chk.schoolClass.name)
                                             else -> {
                                                 // سجل يحتاج تأكيد الإدارة قبل رفعه (لا يُرفض):
                                                 // أستاذ في العمل الحر لم يصله ملف القسم، أو ليس الأستاذ المسند للمادة في الجدول الزمني
                                                 val assigned = ttAssignments.firstOrNull { it.classId == chk.schoolClass.id && it.subjectCode == any.subjectCode }
                                                     ?.teacherName?.takeIf { it.isNotBlank() }
                                                 val reasons = ArrayList<String>()
-                                                if (chk.otherSchool) reasons += getString(R.string.record_confirm_school, any.schoolName, inst?.schoolName.orEmpty())
+                                                if (chk.otherSchool) reasons += getString(R.string.record_confirm_school,
+                                                    "${any.schoolName} — ${any.wilaya}", "${inst?.schoolName.orEmpty()} — ${inst?.wilaya.orEmpty()}")
                                                 else if (chk.classByName) reasons += getString(R.string.record_confirm_free)
+                                                // قبل الرفع: من طوبق بأسماء مختلفة، ومن لم يُعرف
+                                                if (chk.byOrder) reasons += getString(R.string.record_by_order, chk.matched)
+                                                if (chk.nameDiffs.isNotEmpty())
+                                                    reasons += getString(R.string.record_confirm_names, chk.nameDiffs.size, chk.nameDiffs.take(5).joinToString("\n"))
+                                                if (chk.classByName && (chk.unknownStudents.isNotEmpty() || chk.missingStudents.isNotEmpty()))
+                                                    reasons += getString(R.string.bu_students_diff, chk.unknownStudents.size, chk.missingStudents.size)
                                                 if (assigned != null && !sameTeacher(assigned, any.teacherName))
                                                     reasons += getString(R.string.record_confirm_teacher, any.teacherName.ifBlank { "—" }, assigned)
                                                 if (reasons.isEmpty()) ready += chk else toConfirm += ConfirmItem(chk, name, label, reasons)
@@ -2613,7 +2637,7 @@ class MainActivity : AppCompatActivity() {
                             val done = withSubjects.filter { c ->
                                 val st = studentsBy[c.id].orEmpty()
                                 st.isNotEmpty() && progPairs.filter { it.first.id == c.id }.all { (_, code) ->
-                                    st.all { GradeMath.isComplete(t, gradesBy[Triple(c.id, code, it.id)].orEmpty()) }
+                                    st.all { GradeMath.isCompleteForTeacher(t, gradesBy[Triple(c.id, code, it.id)].orEmpty()) }
                                 }
                             }
                             com.elyedali.daftarustadh.ui.TeacherTermProgress(t, done.map { it.name }, withSubjects.size)

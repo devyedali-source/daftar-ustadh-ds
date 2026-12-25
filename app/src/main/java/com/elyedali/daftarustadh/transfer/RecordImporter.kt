@@ -35,17 +35,24 @@ sealed class RecordCheck {
         /** سجل من الوضع الحر: عدد التلاميذ مطابق، فطوبقوا حسب ترتيبهم في القائمة دون أرقام النداء أو الأسماء. */
         val byOrder: Boolean = false,
         /** اسم المؤسسة في السجل لا يطابق مؤسستك (أستاذ في العمل الحر كتب اسمها بنفسه): القسم عُرف بمستواه ورقمه وسنته فقط. */
-        val otherSchool: Boolean = false
+        val otherSchool: Boolean = false,
+        /** طلاب طوبقوا برقم النداء أو بالترتيب واسمهم في السجل يختلف عن اسمهم عندك («3. أحمد ← محمد»): تُعرض قبل الرفع. */
+        val nameDiffs: List<String> = emptyList()
     ) : RecordCheck()
 }
 
 class RecordImporter(private val db: DaftarDatabase) {
 
-    /** نفس التلميذ رغم اختلاف الكتابة: الحركات والهمزات والمسافات لا تهم، ويكفي تطابق الاسمين الأولين. */
+    /**
+     * نفس التلميذ رغم اختلاف الكتابة: الحركات والهمزات والمسافات و«ولد/بنت/منت» لا تهم،
+     * ويكفي تطابق الاسمين الأولين («محمد أحمد» = «محمد ولد أحمد سالم»، و«محمد ولد أحمد» ≠ «محمد ولد سالم»).
+     */
     private fun sameStudentName(a: String, b: String): Boolean {
+        val links = setOf("ولد", "بنت", "منت", "ابن", "بن", "ould", "mint", "ben")
         fun w(t: String) = t.lowercase().replace(Regex("[\\u064B-\\u0652\\u0670\\u0640]"), "")
             .replace(Regex("[أإآ]"), "ا").replace('ة', 'ه').replace('ى', 'ي')
-            .replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim().split(" ").filter { it.isNotBlank() }
+            .replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim().replace(Regex("(^|\\s)عبد\\s+"), "$1عبد")
+            .split(" ").filter { it.isNotBlank() && it !in links }
         val x = w(a); val y = w(b)
         if (x.isEmpty() || y.isEmpty()) return false
         return x == y || (x.size >= 2 && y.size >= 2 && x.take(2) == y.take(2))
@@ -93,14 +100,26 @@ class RecordImporter(private val db: DaftarDatabase) {
         val mapping = HashMap<String, String>()
         file.students.filter { it.id in ids }.forEach { mapping[it.id] = it.id }
         val usedTargets = mapping.values.toMutableSet()
+        fun sameName(fs: RecordStudent, st: com.elyedali.daftarustadh.data.StudentEntity) =
+            sameStudentName(fs.name, st.nameAr) || sameStudentName(fs.name, st.nameFr)
+        // ثم بالاسم: تلميذ له في القسم اسم واحد مطابق (الأستاذ رقّم قائمته بترتيب آخر)
+        file.students.filter { it.id !in mapping && it.name.isNotBlank() }.forEach { fs ->
+            val hits = students.filter { it.id !in usedTargets && sameName(fs, it) }
+            if (hits.size == 1) { mapping[fs.id] = hits[0].id; usedTargets += hits[0].id }
+        }
         val byRollNumber = students.filter { it.id !in usedTargets }.associateBy { it.rollNumber }
         var byRoll = 0
+        val nameDiffs = ArrayList<String>()
+        fun note(fs: RecordStudent, st: com.elyedali.daftarustadh.data.StudentEntity) {
+            if (fs.name.isNotBlank() && !sameName(fs, st)) nameDiffs += "${st.rollNumber}. ${fs.name} ← ${st.nameAr.ifBlank { st.nameFr }}"
+        }
         file.students.filter { it.id !in mapping && it.roll > 0 }.forEach { fs ->
             val target = byRollNumber[fs.roll]
             // القسم عُرف برمزه (أرسلته الإدارة): تلميذ لا يُعرف برقمه الخفي حذفته الإدارة غالبًا،
-            // فلا تُكتب نقاطه على تلميذ آخر أخذ رقم ندائه إلا إن كان الاسم نفسه (تلميذ أُعيد إدخاله)
-            if (target != null && target.id !in usedTargets && (classByName || (sameStudentName(fs.name, target.nameAr) || sameStudentName(fs.name, target.nameFr)))) {
-                mapping[fs.id] = target.id; usedTargets += target.id; byRoll++
+            // فلا تُكتب نقاطه على تلميذ آخر أخذ رقم ندائه إلا إن كان الاسم نفسه (تلميذ أُعيد إدخاله).
+            // العمل الحر: يُطابق برقم النداء، وكل اسم مختلف يُعرض على الإدارة قبل الرفع
+            if (target != null && target.id !in usedTargets && (classByName || sameName(fs, target))) {
+                mapping[fs.id] = target.id; usedTargets += target.id; byRoll++; note(fs, target)
             }
         }
         // الوضع الحر (القسم عُرف باسمه): إن كان عدد التلاميذ مطابقًا يُطابقون حسب ترتيبهم في القائمة،
@@ -109,9 +128,9 @@ class RecordImporter(private val db: DaftarDatabase) {
         // لا تُستعمل إلا إذا لم يُطابق أي تلميذ برقمه الخفي ولا برقم النداء: المطابقة الجزئية برقم النداء أدق،
         // والمطابقة بالترتيب فوقها قد تُزيح نقاط التلاميذ إن اختلف ترتيب القائمتين
         if (classByName && file.students.isNotEmpty() && file.students.size == students.size && mapping.isEmpty()) {
-            mapping.clear(); usedTargets.clear(); byRoll = 0
+            mapping.clear(); usedTargets.clear(); byRoll = 0; nameDiffs.clear()
             file.students.sortedBy { it.roll }.zip(students.sortedBy { it.rollNumber }).forEach { (fs, st) ->
-                mapping[fs.id] = st.id; usedTargets += st.id
+                mapping[fs.id] = st.id; usedTargets += st.id; note(fs, st)
             }
             byOrder = true
         }
@@ -132,7 +151,8 @@ class RecordImporter(private val db: DaftarDatabase) {
             byRoll = byRoll,
             classByName = classByName,
             byOrder = byOrder,
-            otherSchool = otherSchool
+            otherSchool = otherSchool,
+            nameDiffs = nameDiffs
         )
     }
 
@@ -193,6 +213,10 @@ class RecordImporter(private val db: DaftarDatabase) {
         // فتعديلُه نقطةً من فصل سابق يصل مع سجل الفصل الحالي (كان يضيع بصمت حتى يعيد سجل ذلك الفصل)
         val lastByTerm = (1..3).associateWith { k -> db.appMetaDao().get(exportedKey(c.id, file.subjectCode, k))?.toLongOrNull() ?: 0L }
         fun newerThanTerm(slot: String) = file.exportedAt > 0 && slotTerm(slot)?.let { k -> k < term && file.exportedAt > (lastByTerm[k] ?: 0L) } == true
+        // فصول فيها اختبارات في السجل (لأي تلميذ): سجل لا يحمل أي اختبار من فصلٍ ما (أستاذ غيّر هاتفه وأعاد كتابة
+        // الامتحانات فقط) لا يمحو اختبارات ذلك الفصل عند الإدارة. وسجل فارغ تمامًا لا يمحو شيئًا
+        val termsWithTests = file.students.flatMap { it.grades.keys }.filter { S.isTest(it) }.mapNotNull { S.testTerm(it) }.toSet()
+        val emptyFile = file.students.all { it.grades.isEmpty() }
         file.students.forEach { s ->
             val sid = target(s.id) ?: return@forEach
             val mine = existing[sid].orEmpty()
@@ -200,7 +224,8 @@ class RecordImporter(private val db: DaftarDatabase) {
             // اختبار فصل سابق غاب من السجل الأخير يُمسح فقط إن كان السجل يحمل للتلميذ شيئًا من ذلك الفصل
             // (أستاذ غيّر هاتفه ولم يبق عنده إلا الفصل الأخير: لا تُمحى اختبارات الفصل الأول بصمت)
             val fileTerms = s.grades.keys.mapNotNull { slotTerm(it) }.toSet()
-            fun mayClear(slot: String) = slotTerm(slot)?.let { k -> k >= term || k in fileTerms } ?: true
+            fun mayClear(slot: String) = !emptyFile && (!S.isTest(slot) || S.testTerm(slot) in termsWithTests) &&
+                (slotTerm(slot)?.let { k -> k >= term || k in fileTerms } ?: true)
             (mine.keys + S.exam(term)).filter { owns(it) && it !in s.grades && !editedByAdmin(mine[it]) && mayClear(it) }
                 .forEach { slot -> gradeDao.clear(sid, file.subjectCode, slot) }
             // خانة فصل سابق مسحها الأستاذ بعد إرسال سجل ذلك الفصل: تُمسح أيضًا إن كان السجل أحدث منه

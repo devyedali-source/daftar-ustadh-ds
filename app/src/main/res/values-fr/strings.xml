@@ -1111,7 +1111,11 @@
     <string name="src_schools">La liste des établissements provient du site officiel :</string>
     <string name="record_confirm_title">Confirmer l\'import</string>
     <string name="record_confirm_intro">Ces relevés ne sont importés qu\'avec votre confirmation. Vérifiez les remarques puis appuyez sur « Importer » s\'ils sont corrects :</string>
-    <string name="record_confirm_free">Relevé d\'un enseignant qui n\'a pas reçu le fichier de cette classe (travail libre) ou en a reçu un ancien : élèves associés par numéro d\'appel, vérifiez après l\'import.</string>
+    <string name="record_confirm_free">Relevé d\'un enseignant qui n\'a pas reçu le fichier de cette classe (travail libre) ou en a reçu un ancien : élèves associés par nom puis par numéro d\'appel.</string>
+    <string name="record_confirm_names">%1$d élèves associés par numéro d\'appel avec un nom différent (n°. nom du relevé ← nom chez vous) :\n%2$s</string>
+    <string name="record_other_teacher">Non importé : le relevé de la même matière de l\'enseignant affecté (%1$s) a été importé</string>
+    <string name="record_empty">Relevé sans aucune note : non importé</string>
+    <string name="record_no_match">Aucun élève du relevé reconnu dans la classe %1$s (ni nom ni numéro d\'appel) : non importé</string>
     <string name="record_confirm_school">Le nom de l\'établissement dans le relevé « %1$s » diffère du vôtre « %2$s » (saisi par l\'enseignant) : la classe est reconnue par son niveau et son numéro seulement.</string>
     <string name="record_confirm_teacher">Relevé au nom de %1$s, mais la matière est attribuée à %2$s dans l\'emploi du temps.</string>
     <string name="record_confirm_upload">Importer</string>
