@@ -41,6 +41,12 @@ object FsNet {
      * كتابة يجب أن يؤكدها الخادم. الكتابات هنا آمنة للتكرار (نفس الوثيقة ونفس القيم)، فإعادتها لا تضاعف شيئًا.
      * حتى إن انتهت المهلة تبقى الكتابة في قائمة انتظار Firestore على الهاتف وتصل حين يتحسن الاتصال.
      */
-    suspend fun write(attempts: Int = 3, perTryMs: Long = 20_000L, task: () -> Task<Void>): Boolean =
-        retry(attempts, perTryMs, task) != null
+    suspend fun write(attempts: Int = 3, perTryMs: Long = 20_000L, task: () -> Task<Void>): Boolean {
+        for (i in 1..attempts) {
+            // نجاح كتابة Firestore نتيجته null (Void): يُعرف بالنجاح لا بالقيمة
+            if (once(perTryMs, task)?.isSuccess == true) return true
+            if (i < attempts) delay(1_500L * i)
+        }
+        return false
+    }
 }
