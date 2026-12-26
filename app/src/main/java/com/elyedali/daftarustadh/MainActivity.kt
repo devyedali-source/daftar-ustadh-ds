@@ -400,6 +400,17 @@ class MainActivity : AppCompatActivity() {
                 var myTtInst by rememberSaveable { mutableStateOf<String?>(null) }
                 /** سنة عمل الإدارة: السنة المختارة في وضع الإدارة، وإلا سنة المؤسسة. كل أدوات الإدارة تعمل عليها. */
                 val adminYear: String? = selectedYear?.takeIf { homeMode == com.elyedali.daftarustadh.ui.MODE_ADMIN } ?: inst?.schoolYear
+                // توثيق المؤسسة على الخادم لهذه السنة: تلقائيًا عند توفر الإنترنت، ويُعاد إن تغيّر اسمها أو ولايتها
+                val instVerifiedText by remember { metaDao.observe(com.elyedali.daftarustadh.auth.DsSubscriptions.VERIFIED_KEY) }.collectAsState(initial = null)
+                val instVerifiedLines = remember(instVerifiedText) { instVerifiedText.orEmpty().lines().filter { it.isNotBlank() }.toSet() }
+                LaunchedEffect(inst?.id, inst?.schoolName, inst?.wilaya, inst?.schoolListId, adminYear, signedIn?.uid, instVerifiedText) {
+                    val i = inst; val y = adminYear
+                    if (AppRole.isAdmin && i != null && y != null && signedIn != null &&
+                        com.elyedali.daftarustadh.auth.DsSubscriptions.verifiedLine(i, y) !in instVerifiedLines) {
+                        // بلا إنترنت: يُعاد كل دقيقة حتى يصل
+                        while (!com.elyedali.daftarustadh.auth.DsSubscriptions.verifyInstitution(db, i, y)) kotlinx.coroutines.delay(60_000)
+                    }
+                }
                 val managedFlow = remember(inst?.id, adminYear) {
                     if (inst == null || adminYear == null) flowOf(emptyList()) else classDao.observeManaged(adminYear)
                 }
@@ -2703,6 +2714,8 @@ class MainActivity : AppCompatActivity() {
                         }
                     }
                     HomeYearsScreen(
+                        instVerified = if (AppRole.isAdmin && inst != null && adminYear != null)
+                            com.elyedali.daftarustadh.auth.DsSubscriptions.verifiedLine(inst, adminYear) in instVerifiedLines else null,
                         classes = homeClasses,
                         currentInstitutionYear = inst?.schoolYear,
                         selectedYear = selectedYear,

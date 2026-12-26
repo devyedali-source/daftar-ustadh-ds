@@ -47,6 +47,32 @@ object DsSubscriptions {
         return (100000 + n % 900000).toString()
     }
 
+    /** توثيق المؤسسة: ما وصل الخادم منها لكل سنة («السنة|مفتاح المؤسسة|الاسم» في كل سطر). */
+    const val VERIFIED_KEY = "inst_verified"
+
+    fun verifiedLine(inst: InstitutionEntity, schoolYear: String) = "${schoolYear.trim()}|${institutionKey(inst)}|${norm(inst.schoolName)}"
+
+    /**
+     * يسجّل المؤسسة وسنتها على الخادم (في سجل المستخدم: ds_users/uid ← institutions ← رقم المستخدم)،
+     * فتصير «موثّقة». بلا إنترنت يرجع false ويُعاد لاحقًا. (لا يحتاج تغييرًا في قواعد الخادم: المستخدم يكتب سجله.)
+     */
+    suspend fun verifyInstitution(db: DaftarDatabase, inst: InstitutionEntity, schoolYear: String): Boolean {
+        val u = DsAuth.user ?: return false
+        val key = institutionKey(inst)
+        val code = userNumber(u.uid, key, schoolYear)
+        return try {
+            FirebaseFirestore.getInstance().collection("ds_users").document(u.uid).update(
+                com.google.firebase.firestore.FieldPath.of("institutions", code), hashMapOf(
+                    "userCode" to code, "institutionKey" to key, "schoolYear" to schoolYear.trim(),
+                    "institutionName" to inst.schoolName, "institutionNameFr" to inst.nameFr, "wilaya" to inst.wilaya,
+                    "verifiedAt" to FieldValue.serverTimestamp()
+                )).await()
+            val old = db.appMetaDao().get(VERIFIED_KEY).orEmpty().lines().filter { it.isNotBlank() }
+            putIfChanged(db, VERIFIED_KEY, (old + verifiedLine(inst, schoolYear)).distinct().sorted().joinToString("\n"))
+            true
+        } catch (e: Exception) { false }
+    }
+
     /** نهاية السنة الدراسية «2026-2027»: آخر يوم من أغسطس 2027. */
     fun yearEnd(schoolYear: String): Long {
         val end = schoolYear.substringAfter('-').trim().toIntOrNull() ?: (Calendar.getInstance().get(Calendar.YEAR) + 1)

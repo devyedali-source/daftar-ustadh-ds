@@ -536,6 +536,10 @@
     <string name="act_msg_request">Code de la demande : %1$s</string>
     <string name="act_msg_user">N° utilisateur : %1$s</string>
     <string name="op_user_number">N° utilisateur</string>
+    <string name="inst_verified">✅ Vérifié</string>
+    <string name="inst_unverified">⏳ Pas encore vérifié</string>
+    <string name="inst_verified_hint">L\'établissement est enregistré sur le serveur pour cette année scolaire : vous pouvez demander l\'activation de ses classes.</string>
+    <string name="inst_unverified_hint">Les données de l\'établissement sont sur votre téléphone et seront vérifiées automatiquement dès qu\'Internet sera disponible. Une demande d\'activation n\'est envoyée qu\'après son arrivée sur le serveur.</string>
     <string name="act_msg_total">Montant : %1$d MRU</string>
     <string name="day_0">Lundi</string>
     <string name="day_1">Mardi</string>

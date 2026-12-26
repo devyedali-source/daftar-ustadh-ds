@@ -131,7 +131,9 @@ fun HomeYearsScreen(
     /** الإدارة: عدد الأساتذة المسجلين، وحال الجدول الزمني (0 لم يُنشأ، 1 أُنشئ، 2 معتمد). */
     teachersCount: Int = 0,
     timetableState: Int = 0,
-    classesWithoutStudents: Int = 0
+    classesWithoutStudents: Int = 0,
+    /** الإدارة: المؤسسة وصلت الخادم لهذه السنة (موثّقة)؟ null: لا يُعرض. */
+    instVerified: Boolean? = null
 ) {
     val current = SchoolYear.current()
     val years = remember(classes, currentInstitutionYear) {
@@ -298,6 +300,18 @@ fun HomeYearsScreen(
                                 Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                     Text((if (mode == MODE_ADMIN) "🏫 " + (institutionName ?: "") else "👨‍🏫 " + (teacherName ?: "")),
                                         fontWeight = FontWeight.Black, fontSize = 15.sp, maxLines = 2)
+                                    // التوثيق: وصلت المؤسسة الخادم (مثل الأقسام في دفتر المعلم)
+                                    if (mode == MODE_ADMIN && instVerified != null) {
+                                        val ctx = androidx.compose.ui.platform.LocalContext.current
+                                        val msg = stringResource(if (instVerified) R.string.inst_verified_hint else R.string.inst_unverified_hint)
+                                        Text(stringResource(if (instVerified) R.string.inst_verified else R.string.inst_unverified),
+                                            fontSize = 11.sp, fontWeight = FontWeight.Bold,
+                                            color = if (instVerified) androidx.compose.ui.graphics.Color(0xFF2E7D32) else MaterialTheme.colorScheme.error,
+                                            modifier = Modifier.clip(RoundedCornerShape(6.dp))
+                                                .background(if (instVerified) androidx.compose.ui.graphics.Color(0xFFE8F5E9) else MaterialTheme.colorScheme.errorContainer)
+                                                .clickable { android.widget.Toast.makeText(ctx, msg, android.widget.Toast.LENGTH_LONG).show() }
+                                                .padding(horizontal = 8.dp, vertical = 3.dp))
+                                    }
                                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                                         tools.forEach { (label, items) ->
                                             if (items.size == 1) {

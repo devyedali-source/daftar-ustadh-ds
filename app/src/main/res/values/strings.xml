@@ -536,6 +536,10 @@
     <string name="act_msg_request">رمز الطلب: %1$s</string>
     <string name="act_msg_user">رقم المستخدم: %1$s</string>
     <string name="op_user_number">رقم المستخدم</string>
+    <string name="inst_verified">✅ موثّقة</string>
+    <string name="inst_unverified">⏳ لم تُوثَّق بعد</string>
+    <string name="inst_verified_hint">وصلت المؤسسة إلى الخادم لهذه السنة الدراسية، ويمكنك طلب تفعيل أقسامها.</string>
+    <string name="inst_unverified_hint">بيانات المؤسسة محفوظة في هاتفك، وستُوثَّق تلقائيًا عند توفر الإنترنت. طلب التفعيل لا يُرسل إلا بعد وصوله إلى الخادم.</string>
     <string name="act_msg_total">المبلغ: %1$d أوقية جديدة</string>
     <string name="day_0">الاثنين</string>
     <string name="day_1">الثلاثاء</string>
