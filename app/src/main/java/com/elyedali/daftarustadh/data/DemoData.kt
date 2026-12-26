@@ -158,6 +158,27 @@ object DemoData {
         }
     }
 
+    /**
+     * نتائج تجربة واقعية: لكل طالب مستوى عام، ولكل مادة فرق صغير، في كل فصل اختباران وامتحان،
+     * والنقاط بأرباع (12.25، 13.5...) بين 0 و20.
+     */
+    fun sampleGrades(classId: String, students: List<StudentEntity>, subjects: List<String>): List<GradeEntity> {
+        val now = System.currentTimeMillis()
+        val rnd = Random(now xor 0x5DEECE66DL)
+        fun q(x: Double) = (Math.round(x.coerceIn(0.0, 20.0) * 4) / 4.0)
+        return students.flatMap { st ->
+            val level = 4.0 + rnd.nextDouble() * 13.0
+            subjects.flatMap { code ->
+                val base = level + (rnd.nextDouble() - 0.5) * 5.0
+                (1..3).flatMap { t ->
+                    listOf(GradeSlot.test(t, 1), GradeSlot.test(t, 2), GradeSlot.exam(t)).map { slot ->
+                        GradeEntity(st.id, classId, code, slot, q(base + (rnd.nextDouble() - 0.5) * 4.0), now)
+                    }
+                }
+            }
+        }
+    }
+
     private val FAMILY = listOf(
         "سالم" to "Salem", "الشيخ" to "Cheikh", "بابه" to "Babe", "اعل" to "Ely", "محمود" to "Mahmoud",
         "الحسن" to "El Hassen", "ابراهيم" to "Brahim", "يحيى" to "Yahya", "عبد الله" to "Abdallahi", "المصطفى" to "El Moustapha"

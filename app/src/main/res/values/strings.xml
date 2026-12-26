@@ -916,7 +916,7 @@
     <string name="tt_swap_two_sessions">تبادل بين حصتين (حسب القسم)</string>
     <string name="tt_swap_two_teachers">تبادل بين أستاذين (حسب الأستاذ)</string>
     <string name="tt_new_generation">توليد جدول جديد (يحل محل الجدول المعتمد)</string>
-    <string name="demo_students_button">بيانات افتراضية (50 طالبًا للتجربة)</string>
+    <string name="demo_students_button">بيانات افتراضية (50 طالبًا ونتائجهم للتجربة)</string>
     <string name="tt_manual_title">إدخال الجدول يدويًا</string>
     <string name="tt_manual_desc">لمؤسسة أعدّت جدولها خارج التطبيق: تُفرغ جداول جميع الأقسام ويتوقف التوزيع التلقائي للأساتذة، ثم تملأ كل خانة بالمادة والأستاذ من تبويب «حسب القسم».</string>
     <string name="tt_manual_start">بدء الإدخال اليدوي</string>

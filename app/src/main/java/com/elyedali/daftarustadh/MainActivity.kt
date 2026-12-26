@@ -534,6 +534,21 @@ class MainActivity : AppCompatActivity() {
                     }
                 }
 
+                /**
+                 * بيانات التجربة (لمدير الأقسام في قسم فارغ): 50 طالبًا ونتائج الفصول الثلاثة (اختباران وامتحان في كل فصل):
+                 * في الإدارة لكل مواد المستوى، وعند الأستاذ لمواده في القسم.
+                 */
+                fun fillDemoClass(c: ClassEntity) {
+                    scope.launch {
+                        val list = com.elyedali.daftarustadh.data.DemoData.sampleStudents(c.id)
+                        val codes = if (AppRole.isAdmin)
+                            CurriculumRepository.level(this@MainActivity, c.schoolYear, c.levelCode)?.subjects.orEmpty().map { it.code }
+                        else gradeDao.listTeacherSubjects(c.id).map { it.subjectCode }
+                        val grades = com.elyedali.daftarustadh.data.DemoData.sampleGrades(c.id, list, codes)
+                        db.withTransaction { studentDao.saveAll(list); grades.forEach { gradeDao.save(it) } }
+                    }
+                }
+
                 /** كشف الفصل الثاني ينتظر الاختيار: مع نتائج الفصل الأول أو بدونها. */
                 var kashfT2Ask by remember { mutableStateOf<ClassEntity?>(null) }
                 /** إنتاج كشوف الدرجات لقسم: ملف PDF واحد، كشف في كل صفحة، يُرسل للوراقة. */
@@ -2246,7 +2261,7 @@ class MainActivity : AppCompatActivity() {
                                         onCards = { shareClassCards(c) },
                                         // بيانات 50 طالبًا افتراضيًا: لمدير الأقسام (صاحب التطبيق) فقط، وفي قسم فارغ فقط
                                         onDemo = if (com.elyedali.daftarustadh.auth.DsAuth.isOwner) ({
-                                            scope.launch { studentDao.saveAll(com.elyedali.daftarustadh.data.DemoData.sampleStudents(c.id)) }
+                                            fillDemoClass(c)
                                         }) else null
                                     )
                                     if (showSubjects) ClassSubjectsDialog(c, onPick = { code ->
@@ -2366,7 +2381,7 @@ class MainActivity : AppCompatActivity() {
                                     onBack = { screen = hubBack },
                                     showHeader = false,
                                     onDemo = if (com.elyedali.daftarustadh.auth.DsAuth.isOwner) ({
-                                        scope.launch { studentDao.saveAll(com.elyedali.daftarustadh.data.DemoData.sampleStudents(c.id)) }
+                                        fillDemoClass(c)
                                     }) else null,
                                     // يرصد على أرقام النداء فقط: أرقام من 1 إلى n بلا أسماء (الموجود لا يتكرر)
                                     onRollsOnly = { n ->
@@ -2427,7 +2442,7 @@ class MainActivity : AppCompatActivity() {
                             subtitle = schoolNames[c.institutionId],
                             onOpenResults = if (readOnly) null else { { screen = Screen.RESULTS } },
                             onDemo = if (!readOnly && com.elyedali.daftarustadh.auth.DsAuth.isOwner) ({
-                                scope.launch { studentDao.saveAll(com.elyedali.daftarustadh.data.DemoData.sampleStudents(c.id)) }
+                                fillDemoClass(c)
                             }) else null
                         )
                         if (showSubjects) ClassSubjectsDialog(
