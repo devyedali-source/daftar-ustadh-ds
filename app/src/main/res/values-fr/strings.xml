@@ -752,7 +752,7 @@
     <string name="rolls_only_count">Nombre d\'élèves de la classe</string>
     <string name="rolls_only_noname">Sans nom</string>
     <string name="kashf_t2_title">Bulletins du 2e trimestre</string>
-    <string name="kashf_t2_hint">Avec les résultats du 1er trimestre : la composition du 1er trimestre de chaque matière, ainsi que la moyenne générale et le rang du 1er trimestre en bas du bulletin (pour information, sans effet sur la moyenne du 2e trimestre).</string>
+    <string name="kashf_t2_hint">Avec les résultats du 1er trimestre : la composition du 1er trimestre de chaque matière, ainsi que la moyenne générale du 1er trimestre en bas du bulletin (pour information, sans effet sur la moyenne du 2e trimestre).</string>
     <string name="kashf_t2_with">Avec les résultats du 1er trimestre</string>
     <string name="kashf_t2_without">Sans les résultats du 1er trimestre</string>
     <string name="gm_present">Note normale</string>
