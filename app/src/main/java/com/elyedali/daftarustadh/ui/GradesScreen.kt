@@ -153,7 +153,7 @@ fun GradesScreen(
                 modifier = Modifier.padding(vertical = 2.dp)) { Text("➕ " + stringResource(R.string.add_test)) }
             // الجدول يُمرَّر أفقيًا إن كثرت الاختبارات
             val colW = 60.dp
-            val tableW = maxOf(LocalConfiguration.current.screenWidthDp.dp - 24.dp, 130.dp + colW * (testCount + 1) + 48.dp)
+            val tableW = maxOf(with(androidx.compose.ui.platform.LocalDensity.current) { androidx.compose.ui.platform.LocalContext.current.resources.displayMetrics.widthPixels.toDp() } - 24.dp, 130.dp + colW * (testCount + 1) + 48.dp)
             val hScroll = androidx.compose.foundation.rememberScrollState()
             Column(Modifier.weight(1f).horizontalScroll(hScroll)) {
             Column(Modifier.width(tableW)) {

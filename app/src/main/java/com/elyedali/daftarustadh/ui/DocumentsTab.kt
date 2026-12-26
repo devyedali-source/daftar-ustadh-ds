@@ -729,7 +729,7 @@ private fun MathPreview(tex: String, display: Boolean, modifier: Modifier) {
 <body><div id="m"></div><script>try{katex.render(${q(tex)},document.getElementById('m'),{displayMode:$display,throwOnError:false,strict:'ignore'})}catch(e){}</script></body></html>"""
     }
     AndroidView(modifier = modifier, factory = { ctx ->
-        WebView(ctx).apply { settings.javaScriptEnabled = true; settings.allowFileAccess = false; setBackgroundColor(android.graphics.Color.WHITE) }
+        WebView(ctx).apply { settings.javaScriptEnabled = true; settings.allowFileAccess = false; settings.textZoom = 100; setBackgroundColor(android.graphics.Color.WHITE) }
     }, update = { w ->
         if (w.tag != html) { w.tag = html; w.loadDataWithBaseURL(DocSheet.BASE_URL, html, "text/html", "utf-8", null) }
     })

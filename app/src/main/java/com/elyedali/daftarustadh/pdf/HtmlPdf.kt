@@ -25,6 +25,8 @@ object HtmlPdf {
         try {
             web.settings.javaScriptEnabled = true
             web.settings.allowFileAccess = false
+            // ملف PDF لا يتأثر بتكبير الخط في الهاتف
+            web.settings.textZoom = 100
             web.addJavascriptInterface(object {
                 @JavascriptInterface fun ready() { ready.complete(Unit) }
             }, "Bridge")

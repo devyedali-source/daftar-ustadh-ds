@@ -77,6 +77,20 @@ private val AppTypography = base.copy(
 
 @Composable
 fun DaftarTheme(content: @Composable () -> Unit) {
+    // الواجهات ثابتة على كل الهواتف وإعداداتها: تكبير الخط في الهاتف يُحدّ (حتى 110%)، وتكبير «حجم العرض»
+    // أو شاشة ضيقة تُعامَل كعرض 360 على الأقل، فلا تتكسر الصفحات ولا تختفي معلومات ولا تتداخل الأزرار.
+    val sys = androidx.compose.ui.platform.LocalDensity.current
+    val conf = androidx.compose.ui.platform.LocalConfiguration.current
+    val widthPx = conf.screenWidthDp * sys.density
+    val shortPx = minOf(conf.screenWidthDp, conf.screenHeightDp).coerceAtLeast(1) * sys.density
+    val density = minOf(sys.density, shortPx / 360f).coerceAtLeast(sys.density * 0.75f)
+    val fixed = androidx.compose.ui.unit.Density(density, sys.fontScale.coerceIn(0.85f, 1.1f))
+    if (widthPx <= 0f) { Themed(content); return }
+    androidx.compose.runtime.CompositionLocalProvider(androidx.compose.ui.platform.LocalDensity provides fixed) { Themed(content) }
+}
+
+@Composable
+private fun Themed(content: @Composable () -> Unit) {
     MaterialTheme(
         colorScheme = Light,  // مثل دفتر المعلم: ألوان فاتحة دائمًا
         shapes = AppShapes,
