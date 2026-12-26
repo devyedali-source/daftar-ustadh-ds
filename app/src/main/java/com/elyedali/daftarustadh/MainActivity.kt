@@ -1348,7 +1348,7 @@ class MainActivity : AppCompatActivity() {
                             group.filter { it !== best }.forEach { r ->
                                 if (isAssigned(best) && !isAssigned(r) && !sameTeacher(best.file.teacherName, r.file.teacherName))
                                     rejected += "${r.file.className} — ${if (isFrUi) r.file.subjectNameFr else r.file.subjectNameAr} (${r.file.teacherName}) — " +
-                                        getString(R.string.record_other_teacher, assigned.orEmpty())
+                                        getString(R.string.record_other_teacher_skip, assigned.orEmpty())
                                 else duplicates++
                             }
                             best

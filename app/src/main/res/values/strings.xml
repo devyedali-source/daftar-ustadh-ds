@@ -1141,7 +1141,7 @@
     <string name="record_confirm_intro">هذه السجلات لا تُرفع إلا بتأكيدك. راجع الملاحظات ثم اضغط «رفع» إن كانت صحيحة:</string>
     <string name="record_confirm_free">سجل من أستاذ لم يصله ملف هذا القسم من الإدارة (عمل حر)، أو وصله ملف قديم للقسم: طوبق الطلاب بأسمائهم ثم بأرقام النداء.</string>
     <string name="record_confirm_names">%1$d طالبًا طوبقوا برقم النداء واسمهم في السجل مختلف (رقم النداء. الاسم في السجل ← الاسم عندك):\n%2$s</string>
-    <string name="record_other_teacher">لم يُرفع: وصل معه سجل المادة نفسها من الأستاذ المسند لها %1$s</string>
+    <string name="record_other_teacher_skip">لم يُرفع: وصل معه سجل المادة نفسها من الأستاذ المسند لها %1$s</string>
     <string name="record_empty">سجل بلا أي نقطة: لم يُرفع</string>
     <string name="record_no_match">لم يُعرف أي طالب من السجل في القسم %1$s (لا الأسماء ولا أرقام النداء): لم يُرفع</string>
     <string name="record_confirm_school">اسم المؤسسة في السجل «%1$s» يختلف عن اسم مؤسستك «%2$s» (كتبه الأستاذ بنفسه): القسم عُرف بمستواه ورقمه فقط.</string>
