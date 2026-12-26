@@ -27,8 +27,21 @@ object OwnerAdmin {
         val adminUsers: Long, val teacherUsers: Long,
         val years: List<YearStat>,
         val exchangesActive: Long, val exchangesInactive: Long,
-        val pending: Int
+        val pending: Int,
+        /** الولاية ← (عدد الحسابات، عدد التفعيلات). */
+        val wilayas: List<WilayaStat> = emptyList(),
+        /** المادة ← عدد الأساتذة المستخدمين (أستاذ أكثر من مادة يُحسب أمام كل مادة). */
+        val subjects: List<Pair<String, Int>> = emptyList(),
+        /** الشهر «2026-12» ← المبلغ المقبوض (بلا ولاية كوركول). */
+        val months: List<Pair<String, Int>> = emptyList(),
+        /** تفعيلات ولاية كوركول (تُعدّ ولا يُحسب مبلغها). */
+        val gorgolActivations: Int = 0
     )
+
+    data class WilayaStat(val wilaya: String, val accounts: Int, val activations: Int)
+
+    /** ولاية كوركول: تُعدّ تفعيلاتها فقط، ولا يدخل مبلغها في الحساب. */
+    fun isGorgol(w: String) = w.contains("كوركول") || w.contains("غورغول") || w.contains("gorgol", ignoreCase = true)
 
     data class Exchange(val id: String, val code: String, val email: String, val wilaya: String, val specialties: List<String>, val active: Boolean)
 
@@ -45,7 +58,8 @@ object OwnerAdmin {
                 l.count { it.getString("app") == DsSubscriptions.APP_TEACHER },
                 l.sumOf { (it.get("classIds") as? List<*>)?.size ?: 0 },
                 // المبالغ لكل طلب (amounts) + المبلغ المجمّع في الاشتراكات القديمة (amount، لم يعد يُزاد)
-                l.sumOf { d -> ((d.get("amounts") as? Map<*, *>)?.values?.sumOf { (it as? Number)?.toInt() ?: 0 } ?: 0) +
+                // ولاية كوركول: تُعدّ تفعيلاتها ولا يُحسب مبلغها
+                l.filter { !isGorgol(it.getString("wilaya").orEmpty()) }.sumOf { d -> ((d.get("amounts") as? Map<*, *>)?.values?.sumOf { (it as? Number)?.toInt() ?: 0 } ?: 0) +
                     (d.getLong("amount") ?: 0L).toInt() })
         }.sortedByDescending { it.year }
         return Stats(
@@ -55,7 +69,47 @@ object OwnerAdmin {
             exchangesActive = count(ex.whereEqualTo("active", true)),
             exchangesInactive = count(ex.whereEqualTo("active", false)),
             pending = count(fs.collection("ds_activation_requests").whereEqualTo("status", "pending")).toInt()
-        )
+        ).let { base -> withDetails(base) }
+    }
+
+    /** الولايات والمواد والأشهر: من سجلات المستخدمين والطلبات المقبولة. */
+    private suspend fun withDetails(base: Stats): Stats {
+        val users = try { read(fs.collection("ds_users")).documents } catch (e: Exception) { emptyList() }
+        val approved = try { read(fs.collection("ds_activation_requests").whereEqualTo("status", "approved")).documents
+            .filter { it.getString("app") != DsSubscriptions.APP_EDIT } } catch (e: Exception) { emptyList() }
+        fun clean(w: String?) = w.orEmpty().trim()
+        // ولايات كل حساب: ما نشره (wilayas) ومؤسساته الموثّقة
+        val userWilayas = users.associate { d ->
+            val list = ((d.get("wilayas") as? List<*>)?.map { clean(it?.toString()) }.orEmpty() +
+                (d.get("institutions") as? Map<*, *>)?.values?.mapNotNull { clean((it as? Map<*, *>)?.get("wilaya")?.toString()) }.orEmpty())
+                .filter { it.isNotBlank() }.distinct()
+            d.id to list
+        }
+        // ولاية الطلب: المكتوبة فيه، وإلا أول ولاية لصاحبه (طلبات الأستاذ القديمة)
+        fun reqWilaya(d: com.google.firebase.firestore.DocumentSnapshot) =
+            clean(d.getString("wilaya")).ifBlank { userWilayas[d.getString("uid")].orEmpty().firstOrNull().orEmpty() }
+        val accounts = HashMap<String, Int>(); val acts = HashMap<String, Int>()
+        userWilayas.values.forEach { l -> l.forEach { accounts[it] = (accounts[it] ?: 0) + 1 } }
+        approved.forEach { d -> val w = reqWilaya(d).ifBlank { "—" }; acts[w] = (acts[w] ?: 0) + 1 }
+        val wilayas = (accounts.keys + acts.keys).map { WilayaStat(it, accounts[it] ?: 0, acts[it] ?: 0) }
+            .sortedWith(compareByDescending<WilayaStat> { it.accounts }.thenByDescending { it.activations })
+        // الأساتذة المستخدمون حسب المادة
+        val bySubject = HashMap<String, Int>()
+        users.filter { (it.get("apps") as? Map<*, *>)?.get("teacher") == true }.forEach { d ->
+            (d.get("subjects") as? List<*>)?.map { it.toString() }?.distinct()?.forEach { s -> bySubject[s] = (bySubject[s] ?: 0) + 1 }
+        }
+        // المبالغ حسب شهر القبول، بلا كوركول
+        val fmt = java.text.SimpleDateFormat("yyyy-MM", java.util.Locale.US)
+        val byMonth = java.util.TreeMap<String, Int>(Comparator.reverseOrder())
+        var gorgol = 0
+        approved.forEach { d ->
+            if (isGorgol(reqWilaya(d))) { gorgol++; return@forEach }
+            val t = (d.getTimestamp("decidedAt") ?: d.getTimestamp("createdAt"))?.toDate() ?: return@forEach
+            val m = fmt.format(t)
+            byMonth[m] = (byMonth[m] ?: 0) + (d.getLong("amount") ?: 0L).toInt()
+        }
+        return base.copy(wilayas = wilayas, subjects = bySubject.toList().sortedByDescending { it.second },
+            months = byMonth.toList(), gorgolActivations = gorgol)
     }
 
     /** من الخادم (بمحاولات)، وإلا من نسخة الهاتف: اللوحة تفتح ولو ضعف الإنترنت. */

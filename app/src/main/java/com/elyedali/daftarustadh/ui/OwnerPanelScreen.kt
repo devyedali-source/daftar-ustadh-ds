@@ -6,6 +6,8 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -139,6 +141,68 @@ private fun StatsTab(reload: Int, onReload: () -> Unit) {
                         Text("🏫 " + stringResource(R.string.op_year_admin, y.admin, y.classes), fontSize = 13.sp)
                         Text("👨‍🏫 " + stringResource(R.string.op_year_teacher, y.teacher), fontSize = 13.sp)
                         Text("💰 " + stringResource(R.string.op_year_amount, y.amount), fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                    }
+                }
+            }
+            // الحسابات والتفعيلات حسب الولاية
+            item { Text("🗺️ " + stringResource(R.string.op_by_wilaya), fontWeight = FontWeight.Black, fontSize = 15.sp) }
+            item {
+                Card(Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Row {
+                            Text(stringResource(R.string.op_wilaya), Modifier.weight(1f), fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                            Text(stringResource(R.string.op_accounts), Modifier.width(64.dp), fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                            Text(stringResource(R.string.op_activations), Modifier.width(64.dp), fontWeight = FontWeight.Bold, fontSize = 12.sp)
+                        }
+                        if (s.wilayas.isEmpty()) Text(stringResource(R.string.op_none), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        s.wilayas.forEach { w ->
+                            HorizontalDivider()
+                            Row {
+                                Text("📍 " + w.wilaya, Modifier.weight(1f), fontSize = 13.sp)
+                                Text(w.accounts.toString(), Modifier.width(64.dp), fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                                Text(w.activations.toString(), Modifier.width(64.dp), fontSize = 13.sp, fontWeight = FontWeight.Bold,
+                                    color = Color(0xFF2E7D32))
+                            }
+                        }
+                    }
+                }
+            }
+            // الأساتذة المستخدمون حسب المادة
+            item { Text("📘 " + stringResource(R.string.op_by_subject), fontWeight = FontWeight.Black, fontSize = 15.sp) }
+            item {
+                Card(Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Text(stringResource(R.string.op_by_subject_hint), fontSize = 11.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        if (s.subjects.isEmpty()) Text(stringResource(R.string.op_none), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        s.subjects.forEach { (name, n) ->
+                            HorizontalDivider()
+                            Row {
+                                Text(name, Modifier.weight(1f), fontSize = 13.sp)
+                                Text(stringResource(R.string.op_teachers_n, n), fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                            }
+                        }
+                    }
+                }
+            }
+            // المبالغ المدفوعة حسب الشهر (بلا كوركول)
+            item { Text("💰 " + stringResource(R.string.op_by_month), fontWeight = FontWeight.Black, fontSize = 15.sp) }
+            item {
+                Card(Modifier.fillMaxWidth()) {
+                    Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        if (s.months.isEmpty()) Text(stringResource(R.string.op_none), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        s.months.forEach { (m, amount) ->
+                            Row {
+                                Text("📆 " + m.replace('-', '/'), Modifier.weight(1f), fontSize = 13.sp)
+                                Text(stringResource(R.string.op_year_amount, amount), fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                            }
+                            HorizontalDivider()
+                        }
+                        Row {
+                            Text(stringResource(R.string.op_total), Modifier.weight(1f), fontSize = 13.sp, fontWeight = FontWeight.Black)
+                            Text(stringResource(R.string.op_year_amount, s.months.sumOf { it.second }), fontSize = 13.sp, fontWeight = FontWeight.Black)
+                        }
+                        Text("📍 " + stringResource(R.string.op_gorgol, s.gorgolActivations), fontSize = 12.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
             }

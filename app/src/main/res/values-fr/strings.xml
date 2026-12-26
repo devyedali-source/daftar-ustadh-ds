@@ -1006,6 +1006,16 @@
     <string name="op_st_approved">Acceptées</string>
     <string name="op_st_rejected">Refusées</string>
     <string name="op_queued">Connexion faible : la décision est enregistrée sur votre téléphone et atteindra le serveur automatiquement dès que la connexion s\'améliorera (ne la validez pas une seconde fois).</string>
+    <string name="op_by_wilaya">Comptes et activations par wilaya</string>
+    <string name="op_wilaya">Wilaya</string>
+    <string name="op_accounts">Comptes</string>
+    <string name="op_activations">Activations</string>
+    <string name="op_by_subject">Enseignants utilisateurs par matière</string>
+    <string name="op_by_subject_hint">Un enseignant de plusieurs matières est compté dans chaque matière.</string>
+    <string name="op_teachers_n">%1$d enseignant(s)</string>
+    <string name="op_by_month">Montants payés par mois</string>
+    <string name="op_total">Total</string>
+    <string name="op_gorgol">Wilaya du Gorgol : %1$d activation(s) (montant non compté)</string>
     <string name="op_search">Rechercher par n° utilisateur, code, e-mail ou établissement</string>
     <string name="op_app_admin">Administration DS</string>
     <string name="op_app_teacher">Cahier du professeur DS</string>

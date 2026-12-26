@@ -63,6 +63,14 @@ object DsAuth {
         }
     }
 
+    /**
+     * لإحصائيات لوحة التحكم: ولايات المستخدم ومواده (الأستاذ: مواد أقسامه، يُحسب أمام كل مادة).
+     * لا يُكتب إلا إذا تغيّر، وبمحاولات مع إنترنت ضعيف. true = وصل الخادم.
+     */
+    suspend fun publishStats(u: FirebaseUser, wilayas: List<String>, subjects: List<String>): Boolean =
+        FsNet.write { FirebaseFirestore.getInstance().collection("ds_users").document(u.uid)
+            .set(hashMapOf("uid" to u.uid, "wilayas" to wilayas.distinct().sorted(), "subjects" to subjects.distinct().sorted()), SetOptions.merge()) }
+
     fun signOut(context: Context) {
         FirebaseAuth.getInstance().signOut()
         try { googleClient(context).signOut() } catch (e: Exception) { }

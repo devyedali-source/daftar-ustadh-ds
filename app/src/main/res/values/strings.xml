@@ -1006,6 +1006,16 @@
     <string name="op_st_approved">مقبولة</string>
     <string name="op_st_rejected">مرفوضة</string>
     <string name="op_queued">الإنترنت ضعيف: حُفظ القرار في هاتفك وسيصل إلى الخادم تلقائيًا حين يتحسن الاتصال (لا تقبله مرة ثانية).</string>
+    <string name="op_by_wilaya">الحسابات والتفعيلات حسب الولاية</string>
+    <string name="op_wilaya">الولاية</string>
+    <string name="op_accounts">الحسابات</string>
+    <string name="op_activations">التفعيلات</string>
+    <string name="op_by_subject">الأساتذة المستخدمون حسب المادة</string>
+    <string name="op_by_subject_hint">الأستاذ الذي يدرّس أكثر من مادة يُحسب أمام كل مادة.</string>
+    <string name="op_teachers_n">%1$d أستاذ</string>
+    <string name="op_by_month">المبالغ المدفوعة حسب الشهر</string>
+    <string name="op_total">المجموع</string>
+    <string name="op_gorgol">ولاية كوركول: %1$d تفعيلات (لا يُحسب مبلغها)</string>
     <string name="op_search">بحث برقم المستخدم أو رمز الطلب أو البريد أو المؤسسة</string>
     <string name="op_app_admin">دفتر الإدارة DS</string>
     <string name="op_app_teacher">دفتر الأستاذ DS</string>

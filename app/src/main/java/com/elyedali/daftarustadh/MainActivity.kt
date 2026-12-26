@@ -388,6 +388,26 @@ class MainActivity : AppCompatActivity() {
                 val isFrUi = androidx.compose.ui.platform.LocalConfiguration.current.locales[0].language == "fr"
 
                 val teachingClasses by remember { classDao.observeTeaching() }.collectAsState(initial = emptyList())
+                // إحصائيات لوحة التحكم: ولايات المستخدم ومواده على الخادم (تُحدَّث إذا تغيّرت فقط)
+                val statsSubjects by remember { gradeDao.observeAllTeacherSubjects() }.collectAsState(initial = emptyList())
+                val statsKey = remember(teachingClasses, statsSubjects, institutions, inst?.wilaya) {
+                    val wil = if (AppRole.isAdmin) listOfNotNull(inst?.wilaya?.takeIf { it.isNotBlank() })
+                        else teachingClasses.mapNotNull { c -> institutions.firstOrNull { it.id == c.institutionId }?.wilaya?.takeIf { it.isNotBlank() } }
+                    val ids = teachingClasses.map { it.id }.toSet()
+                    val subs = if (AppRole.isAdmin) emptyList() else statsSubjects.filter { it.classId in ids }.mapNotNull { ts ->
+                        teachingClasses.firstOrNull { it.id == ts.classId }?.let { c ->
+                            CurriculumRepository.level(this@MainActivity, c.schoolYear, c.levelCode)?.subjects?.firstOrNull { it.code == ts.subjectCode }?.nameAr
+                        } }
+                    wil.distinct().sorted() to subs.distinct().sorted()
+                }
+                LaunchedEffect(statsKey, signedIn?.uid) {
+                    val u = signedIn ?: return@LaunchedEffect
+                    val line = statsKey.first.joinToString(",") + "|" + statsKey.second.joinToString(",")
+                    if (metaDao.get("stats_published") == line) return@LaunchedEffect
+                    kotlinx.coroutines.delay(3_000)   // بعد استقرار البيانات عند فتح التطبيق
+                    while (!com.elyedali.daftarustadh.auth.DsAuth.publishStats(u, statsKey.first, statsKey.second)) kotlinx.coroutines.delay(120_000)
+                    metaDao.put(AppMetaEntity("stats_published", line))
+                }
                 val allClasses by remember { classDao.observeAll() }.collectAsState(initial = emptyList())
                 val homeGenderCounts by remember { studentDao.observeGenderCounts() }.collectAsState(initial = emptyList())
                 // وضع التطبيق ثابت: «دفتر الإدارة DS» = الإدارة، «دفتر الأستاذ DS» = الأستاذ
@@ -2958,7 +2978,8 @@ class MainActivity : AppCompatActivity() {
                                         kotlinx.coroutines.withTimeoutOrNull(150_000) {
                                             com.elyedali.daftarustadh.auth.DsSubscriptions.request(
                                                 com.elyedali.daftarustadh.auth.DsSubscriptions.APP_TEACHER, null, year,
-                                                emptyList(), emptyList(), amount, tName, subjects, levels)
+                                                emptyList(), emptyList(), amount, tName, subjects, levels,
+                                                wilaya = statsKey.first.firstOrNull().orEmpty())
                                         }
                                     } finally { actRequesting = false }
                                     if (reqCode == null) { actError = getString(R.string.act_need_internet); return@launch }

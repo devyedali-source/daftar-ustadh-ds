@@ -174,11 +174,13 @@ object DsSubscriptions {
     suspend fun request(
         app: String, inst: InstitutionEntity?, schoolYear: String,
         classIds: List<String>, classNames: List<String>, amount: Int, teacherName: String = "",
-        subjects: List<String> = emptyList(), levels: List<String> = emptyList()
+        subjects: List<String> = emptyList(), levels: List<String> = emptyList(),
+        /** ولاية الأستاذ (من مؤسساته) لإحصائيات لوحة التحكم؛ الإدارة: ولاية مؤسستها. */
+        wilaya: String = ""
     ): String? {
         val u = DsAuth.user ?: return null
         // طلب واحد في كل مرة: ضغطات متكررة تنتظر الطلب الأول ولا تُنشئ طلبات جديدة
-        return requestLock.withLock { requestOnce(u, app, inst, schoolYear, classIds, classNames, amount, teacherName, subjects, levels) }
+        return requestLock.withLock { requestOnce(u, app, inst, schoolYear, classIds, classNames, amount, teacherName, subjects, levels, wilaya) }
     }
 
     private val requestLock = kotlinx.coroutines.sync.Mutex()
@@ -186,7 +188,7 @@ object DsSubscriptions {
     private suspend fun requestOnce(
         u: com.google.firebase.auth.FirebaseUser, app: String, inst: InstitutionEntity?, schoolYear: String,
         classIds: List<String>, classNames: List<String>, amount: Int, teacherName: String,
-        subjects: List<String>, levels: List<String>
+        subjects: List<String>, levels: List<String>, wilaya: String = ""
     ): String? {
         val instKey = if (app == APP_ADMIN) institutionKey(inst) else ""
         // طلب معلّق مطابق من نفس الحساب (نفس التطبيق والمؤسسة والسنة والمحتوى): يُعاد استعماله ولا يتكرر في لوحة التحكم
@@ -208,7 +210,7 @@ object DsSubscriptions {
                 "uid" to u.uid, "email" to (u.email ?: ""), "name" to (u.displayName ?: teacherName),
                 "app" to app, "status" to "pending",
                 "institutionKey" to instKey,
-                "institutionName" to (inst?.schoolName ?: ""), "wilaya" to (inst?.wilaya ?: ""),
+                "institutionName" to (inst?.schoolName ?: ""), "wilaya" to (inst?.wilaya ?: wilaya),
                 "schoolYear" to schoolYear, "classIds" to classIds, "classNames" to classNames,
                 "amount" to amount, "code" to ref.id.take(6).uppercase(),
                 "userCode" to userNumber(u.uid, instKey, schoolYear),
