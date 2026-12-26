@@ -3044,7 +3044,7 @@ class MainActivity : AppCompatActivity() {
                         onDismissRequest = { docSubjectChoice = null },
                         title = { Text(stringResource(R.string.doc_pick_subject)) },
                         text = {
-                            androidx.compose.foundation.layout.Column {
+                            androidx.compose.foundation.layout.Column(androidx.compose.ui.Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState())) {
                                 opts.forEach { sub ->
                                     TextButton(onClick = { docSubjectChoice = null; exportDocument(d, n, sub.code) }) {
                                         Text(com.elyedali.daftarustadh.data.SubjectNames.display(sub, isFrUi))

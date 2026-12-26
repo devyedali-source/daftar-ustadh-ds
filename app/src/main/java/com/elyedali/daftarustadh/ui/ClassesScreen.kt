@@ -1,5 +1,6 @@
 package com.elyedali.daftarustadh.ui
 
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -149,7 +150,7 @@ fun CreateClassDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.create_class)) },
         text = {
-            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Column(androidx.compose.ui.Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 ExposedDropdownMenuBox(expanded = menu, onExpandedChange = { menu = it }) {
                     OutlinedTextField(
                         value = levelCode?.let { "$it — ${levelDescription(it)}" } ?: "",

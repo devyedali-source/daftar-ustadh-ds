@@ -1,5 +1,6 @@
 package com.elyedali.daftarustadh.ui
 
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.FlowRow
@@ -204,7 +205,7 @@ fun GradesScreen(
                     onDismissRequest = { absentFor = null },
                     title = { Text(stringResource(R.string.gm_dialog_title, "${s.rollNumber}. " + s.nameAr.ifBlank { s.nameFr })) },
                     text = {
-                        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Column(androidx.compose.ui.Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                             // الإعفاء من المادة للسنة كلها (مثل الإعفاء الطبي من التربية البدنية)
                             val isExempt = mk[GradeSlot.EXEMPT] == GradeMark.EXEMPT
                             FilterChip(selected = isExempt, onClick = {

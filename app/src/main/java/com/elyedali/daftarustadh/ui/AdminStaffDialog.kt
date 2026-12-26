@@ -1,5 +1,6 @@
 package com.elyedali.daftarustadh.ui
 
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -86,7 +87,7 @@ fun AdminStaffShareDialog(
             onDismissRequest = { editing = null },
             title = { Text(stringResource(if (old == null) R.string.staff_add else R.string.staff_edit)) },
             text = {
-                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                Column(androidx.compose.ui.Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedTextField(name, { name = it }, label = { Text(stringResource(R.string.staff_name)) },
                         singleLine = true, modifier = Modifier.fillMaxWidth())
                     Text(stringResource(R.string.staff_role), fontSize = 12.sp, fontWeight = FontWeight.Bold)

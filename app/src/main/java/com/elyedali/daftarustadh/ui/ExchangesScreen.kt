@@ -616,7 +616,7 @@ private fun ContactDialog(
         onDismissRequest = onDismiss,
         title = { Text("💬 " + stringResource(R.string.ex_contact_title)) },
         text = {
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Column(androidx.compose.ui.Modifier.verticalScroll(androidx.compose.foundation.rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(stringResource(R.string.ex_contact_intro), fontSize = 12.sp)
                 OutlinedTextField(specialty, { specialty = it }, label = { Text(lSpec) }, singleLine = true,
                     placeholder = { Text(specialties.firstOrNull()?.label ?: "") }, modifier = Modifier.fillMaxWidth())

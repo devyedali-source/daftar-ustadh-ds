@@ -1,5 +1,6 @@
 package com.elyedali.daftarustadh.ui
 
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -74,7 +75,7 @@ fun KashfTab(
     locked: Boolean = false,          // القسم غير مفعّل: الكشف السنوي (الفصل الأخير) مقفل
     onActivate: () -> Unit = {}
 ) {
-    Column(Modifier.fillMaxSize().padding(top = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    Column(Modifier.fillMaxSize().verticalScroll(androidx.compose.foundation.rememberScrollState()).padding(top = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         listOf(1 to R.string.term_1, 2 to R.string.term_2, 3 to R.string.kashf_annual).forEach { (term, res) ->
             val missing = missingByTerm[term] ?: 0
             val ready = missing == 0
