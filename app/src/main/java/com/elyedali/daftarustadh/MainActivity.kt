@@ -534,8 +534,12 @@ class MainActivity : AppCompatActivity() {
                     }
                 }
 
+                /** كشف الفصل الثاني ينتظر الاختيار: مع نتائج الفصل الأول أو بدونها. */
+                var kashfT2Ask by remember { mutableStateOf<ClassEntity?>(null) }
                 /** إنتاج كشوف الدرجات لقسم: ملف PDF واحد، كشف في كل صفحة، يُرسل للوراقة. */
-                fun generateKashf(c: ClassEntity, term: Int) {
+                fun generateKashf(c: ClassEntity, term: Int, withTerm1: Boolean? = null) {
+                    // كشف الفصل الثاني: يُسأل أولًا هل يُسحب مع نتائج الفصل الأول أو بدونها
+                    if (term == 2 && withTerm1 == null) { kashfT2Ask = c; return }
                     // الفصلان الأول والثاني مجانيان؛ الكشف السنوي (الفصل الأخير) يحتاج تفعيل القسم
                     if (com.elyedali.daftarustadh.data.ClassActivation.needsActivation(term) && c.id !in activatedClasses) {
                         activationBack = screen; screen = Screen.ACTIVATION
@@ -558,7 +562,16 @@ class MainActivity : AppCompatActivity() {
                             term, subjects, list, cGrades, cRecords,
                             cMine.associate { it.subjectCode to it.testsMode }
                         )
+                        // نتائج الفصل الأول (المعدل العام والرتبة) لمن اكتملت نتائجه في الفصل الأول
+                        val term1 = if (term == 2 && withTerm1 == true) {
+                            val miss1 = com.elyedali.daftarustadh.report.ReportCalc.missing(1, subjects, list, cGrades)
+                            if (miss1.isEmpty()) ReportCalc.build(1, subjects, list, cGrades, cRecords, cMine.associate { it.subjectCode to it.testsMode })
+                                .associate { it.student.id to Triple(it.generalAverage, it.rank, it.classSize) }
+                            else emptyMap()
+                        } else emptyMap()
                         val info = ReportCardPdf.Info(
+                            withTerm1 = withTerm1 != false,
+                            term1 = term1,
                             schoolYear = c.schoolYear,
                             schoolName = owner.schoolName,
                             schoolNameFr = owner.frName,
@@ -577,6 +590,26 @@ class MainActivity : AppCompatActivity() {
                         ShareHelper.share(this@MainActivity, bytes, name, getString(R.string.kashf_share), "application/pdf")
                     }
                 }
+                kashfT2Ask?.let { kc ->
+                    AlertDialog(
+                        onDismissRequest = { kashfT2Ask = null },
+                        title = { Text(getString(R.string.kashf_t2_title)) },
+                        text = {
+                            androidx.compose.foundation.layout.Column(verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp)) {
+                                Text(getString(R.string.kashf_t2_hint), style = androidx.compose.material3.MaterialTheme.typography.bodySmall)
+                                androidx.compose.material3.Button(onClick = { kashfT2Ask = null; generateKashf(kc, 2, true) }, modifier = Modifier.fillMaxWidth()) {
+                                    Text(getString(R.string.kashf_t2_with), maxLines = 2)
+                                }
+                                androidx.compose.material3.OutlinedButton(onClick = { kashfT2Ask = null; generateKashf(kc, 2, false) }, modifier = Modifier.fillMaxWidth()) {
+                                    Text(getString(R.string.kashf_t2_without), maxLines = 2)
+                                }
+                            }
+                        },
+                        confirmButton = {},
+                        dismissButton = { TextButton(onClick = { kashfT2Ask = null }) { Text(getString(R.string.cancel)) } }
+                    )
+                }
+
                 // طابع الأستاذ في «تحريراتي»: يكتبه مرة ويعدّله متى شاء، ويظهر أسفل كل تحرير وفي الـPDF
                 val docStamp by remember { metaDao.observe(DOC_STAMP_KEY) }.collectAsState(initial = null)
 

@@ -17,7 +17,8 @@ import java.io.ByteArrayOutputStream
 /**
  * كشوف الدرجات على هيئة الكشف الرسمي، كشف واحد في كل صفحة A4 طولية.
  * term = 1: الاختبارات (للاطلاع) ثم امتحان الفصل الأول، وهو المعدل.
- * term = 2: الاختبارات وامتحان الفصل الأول (للاطلاع)، والمعدل = امتحان الفصل الثاني وحده.
+ * term = 2: الاختبارات، والمعدل = امتحان الفصل الثاني وحده. وباختيار «مع نتائج الفصل الأول» (withTerm1):
+ * يُضاف امتحان الفصل الأول (للاطلاع)، ومعدل الفصل الأول العام ورتبته أسفل الكشف.
  * الاختبارات كلها في خانة واحدة (12.5/ 13/ 15.7)، ولا تدخل في الحساب إلا في الكشف السنوي حيث يظهر معدلها فقط.
  * term = 3: الكشف السنوي: الامتحان الأول ×1، الثاني ×2، الثالث ×3، معدل الاختبارات ×3،
  * معدل المادة، الضارب، المجموع — والقيم تُكتب مضروبة كما في الكشف الرسمي.
@@ -37,7 +38,11 @@ object ReportCardPdf {
         val date: String,
         val seal: Bitmap?,
         /** اسم المؤسسة بالفرنسية للجزء الفرنسي من الكشف (فارغ = العربي). */
-        val schoolNameFr: String = ""
+        val schoolNameFr: String = "",
+        /** كشف الفصل الثاني: مع نتائج الفصل الأول أو بدونها. */
+        val withTerm1: Boolean = true,
+        /** نتائج الفصل الأول لكل طالب (المعدل العام، الرتبة، عدد القسم)؛ null للطالب الذي لم تكتمل نتائجه. */
+        val term1: Map<String, Triple<Double, Int, Int>> = emptyMap()
     )
 
     fun build(term: Int, reports: List<StudentReport>, info: Info): ByteArray =
@@ -62,6 +67,9 @@ object ReportCardPdf {
 
     private fun drawCard(c: Canvas, term: Int, r: StudentReport, info: Info) {
         val annual = term == 3
+        // كشف الفصل الثاني بدون نتائج الفصل الأول: نفس أعمدة كشف الفصل الأول
+        val t1 = term == 2 && info.withTerm1
+        val simple = term == 1 || (term == 2 && !info.withTerm1)
         val half = (W - 2 * M) / 2f
         PdfCommon.drawOfficialHeader(c, info.seal)
         var y = M + PdfCommon.HEADER
@@ -104,10 +112,11 @@ object ReportCardPdf {
             Col("الامتحان الأول ×1", "1° Compo ×1", 44f), Col("الامتحان الثاني ×2", "2° Compo ×2", 44f),
             Col("الامتحان الثالث ×3", "3° Compo ×3", 44f), Col("معدل الاختبارات ×3", "Moy. Interrog ×3", 48f),
             Col("معدل المادة", "Moy. Discipl", 40f), Col("الضارب", "Coeff", 32f), Col("المجموع", "Total", 42f)
-        ) else if (term == 1) listOf(
+        ) else if (simple) listOf(
             Col("المواد", "", 80f), Col("", "Matières", 80f),
             Col("الاختبارات", "Interrogations", 62f),
-            Col("امتحان الفصل", "Composition", 54f), Col("الضارب", "Coeff", 36f), Col("المجموع", "Total", 50f)
+            if (term == 1) Col("امتحان الفصل", "Composition", 54f) else Col("امتحان الفصل الثاني", "2° Compo", 54f),
+            Col("الضارب", "Coeff", 36f), Col("المجموع", "Total", 50f)
         ) else listOf(
             Col("المواد", "", 72f), Col("", "Matières", 72f),
             Col("الاختبارات", "Interrogations", 66f),
@@ -129,12 +138,12 @@ object ReportCardPdf {
         r.lines.forEach { ln ->
             val values: List<String> = if (ln.exempt) {
                 // معفى: لا نقاط، ولا ضارب يدخل في معدله
-                val n = if (annual) 7 else if (term == 1) 4 else 5
+                val n = if (annual) 7 else if (simple) 4 else 5
                 List(n) { k -> if (k == n - 3) "معفى\nDispensé" else "" }
             } else if (annual) listOf(
                 num(ln.e1), num(ln.e2?.times(2)), num(ln.e3?.times(3)), num(ln.testsAvg?.times(3)),
                 num(ln.average), ln.subject.coefficient.toString(), num(ln.total)
-            ) else if (term == 1) listOf(
+            ) else if (simple) listOf(
                 ln.testsShown, num(ln.average), ln.subject.coefficient.toString(), num(ln.total)
             ) else listOf(
                 ln.testsShown, num(ln.e1), num(ln.average), ln.subject.coefficient.toString(), num(ln.total)
@@ -161,11 +170,15 @@ object ReportCardPdf {
         val blockW = 250f
         val avgAr = if (annual) "المعدل السنوي العام" else "المعدل العام"
         val avgFr = if (annual) "Moyenne Générale Annuelle" else "Moyenne Générale"
+        val prev = if (t1) info.term1[r.student.id] else null
         val lefts = listOf(
             Triple("Total", num(r.total), "المجموع"),
             Triple(avgFr, num(r.generalAverage), avgAr),
             Triple("Rang", "${r.rank} / ${r.classSize}", "الرتبة")
-        )
+        ) + (if (t1) listOf(
+            Triple("Moy. 1er Trim.", prev?.let { num(it.first) } ?: "", "معدل الفصل الأول"),
+            Triple("Rang 1er Trim.", prev?.let { "${it.second} / ${it.third}" } ?: "", "رتبة الفصل الأول")
+        ) else emptyList())
         var ly = y
         lefts.forEach { (fr, v, ar) ->
             cell(c, fr, M, ly, 95f, 20f, 9f, bold = true, align = Layout.Alignment.ALIGN_NORMAL, lines = 1)

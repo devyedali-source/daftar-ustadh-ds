@@ -751,6 +751,10 @@
     <string name="rolls_only_hint">Saisissez les notes sur les numéros d\'appel sans écrire les noms : les numéros de 1 au nombre indiqué sont ajoutés (ceux qui existent ne sont pas répétés). Vous pouvez écrire un nom plus tard en touchant le numéro.</string>
     <string name="rolls_only_count">Nombre d\'élèves de la classe</string>
     <string name="rolls_only_noname">Sans nom</string>
+    <string name="kashf_t2_title">Bulletins du 2e trimestre</string>
+    <string name="kashf_t2_hint">Avec les résultats du 1er trimestre : la composition du 1er trimestre de chaque matière, ainsi que la moyenne générale et le rang du 1er trimestre en bas du bulletin (pour information, sans effet sur la moyenne du 2e trimestre).</string>
+    <string name="kashf_t2_with">Avec les résultats du 1er trimestre</string>
+    <string name="kashf_t2_without">Sans les résultats du 1er trimestre</string>
     <string name="gm_present">Note normale</string>
     <string name="gm_justified">Absent justifié (10)</string>
     <string name="gm_unjustified">Absent non justifié (0)</string>

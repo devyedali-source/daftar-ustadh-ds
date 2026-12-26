@@ -751,6 +751,10 @@
     <string name="rolls_only_hint">ترصد النقاط على أرقام النداء دون كتابة الأسماء: تُضاف الأرقام من 1 إلى العدد الذي تكتبه (الموجود منها لا يتكرر). يمكنك كتابة الاسم لاحقًا بالضغط على الرقم.</string>
     <string name="rolls_only_count">عدد طلاب القسم</string>
     <string name="rolls_only_noname">بدون اسم</string>
+    <string name="kashf_t2_title">كشوف الفصل الثاني</string>
+    <string name="kashf_t2_hint">مع نتائج الفصل الأول: يظهر امتحان الفصل الأول في كل مادة، ومعدل الفصل الأول العام ورتبته أسفل الكشف (للاطلاع، لا يدخل في معدل الفصل الثاني).</string>
+    <string name="kashf_t2_with">مع نتائج الفصل الأول</string>
+    <string name="kashf_t2_without">بدون نتائج الفصل الأول</string>
     <string name="gm_present">نقطة عادية</string>
     <string name="gm_justified">غائب بتبرير (10)</string>
     <string name="gm_unjustified">غائب بدون تبرير (0)</string>
