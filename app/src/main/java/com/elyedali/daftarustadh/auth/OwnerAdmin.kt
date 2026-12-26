@@ -32,18 +32,21 @@ object OwnerAdmin {
 
     data class Exchange(val id: String, val code: String, val email: String, val wilaya: String, val specialties: List<String>, val active: Boolean)
 
-    private suspend fun count(q: Query): Long = q.count().get(AggregateSource.SERVER).await().count
+    /** عدد من الخادم بمحاولات؛ مع إنترنت ضعيف جدًا: 0 بدل انتظار بلا نهاية (الإحصائيات فقط). */
+    private suspend fun count(q: Query): Long = FsNet.retry(attempts = 2) { q.count().get(AggregateSource.SERVER) }?.count ?: 0L
 
     suspend fun stats(): Stats {
         val users = fs.collection("ds_users")
         val ex = fs.collection("ds_exchanges")
-        val subs = fs.collection("ds_subscriptions").get().await().documents
+        val subs = read(fs.collection("ds_subscriptions")).documents
         val years = subs.groupBy { it.getString("schoolYear").orEmpty() }.map { (y, l) ->
             YearStat(y,
                 l.count { it.getString("app") == DsSubscriptions.APP_ADMIN },
                 l.count { it.getString("app") == DsSubscriptions.APP_TEACHER },
                 l.sumOf { (it.get("classIds") as? List<*>)?.size ?: 0 },
-                l.sumOf { (it.getLong("amount") ?: 0L).toInt() })
+                // المبالغ لكل طلب (amounts) + المبلغ المجمّع في الاشتراكات القديمة (amount، لم يعد يُزاد)
+                l.sumOf { d -> ((d.get("amounts") as? Map<*, *>)?.values?.sumOf { (it as? Number)?.toInt() ?: 0 } ?: 0) +
+                    (d.getLong("amount") ?: 0L).toInt() })
         }.sortedByDescending { it.year }
         return Stats(
             adminUsers = count(users.whereEqualTo("apps.admin", true)),
@@ -55,8 +58,15 @@ object OwnerAdmin {
         )
     }
 
+    /** من الخادم (بمحاولات)، وإلا من نسخة الهاتف: اللوحة تفتح ولو ضعف الإنترنت. */
+    private suspend fun read(q: Query): com.google.firebase.firestore.QuerySnapshot =
+        FsNet.serverQuery(q, attempts = 3)
+            ?: q.get(com.google.firebase.firestore.Source.CACHE).await().takeIf { !it.isEmpty }
+            // لا خادم ولا نسخة: خطأ يُعرض معه زر «إعادة المحاولة» (لا «لا توجد طلبات» كاذبة)
+            ?: throw IllegalStateException("offline")
+
     suspend fun requests(status: String): List<Request> =
-        fs.collection("ds_activation_requests").whereEqualTo("status", status).get().await().documents.map { d ->
+        read(fs.collection("ds_activation_requests").whereEqualTo("status", status)).documents.map { d ->
             Request(d.id, d.getString("code") ?: d.id.take(6).uppercase(), d.getString("uid").orEmpty(), d.getString("email").orEmpty(),
                 d.getString("name").orEmpty(), d.getString("app").orEmpty(), d.getString("institutionKey").orEmpty(),
                 d.getString("institutionName").orEmpty(), d.getString("wilaya").orEmpty(), d.getString("schoolYear").orEmpty(),
@@ -68,7 +78,8 @@ object OwnerAdmin {
         }.sortedByDescending { it.createdAt }
 
     suspend fun request(id: String): Request? = try {
-        val d = fs.collection("ds_activation_requests").document(id).get().await()
+        val d = FsNet.serverDoc(fs.collection("ds_activation_requests").document(id), attempts = 3)
+            ?: fs.collection("ds_activation_requests").document(id).get(com.google.firebase.firestore.Source.CACHE).await()
         if (!d.exists()) null else requests(d.getString("status") ?: "pending").firstOrNull { it.id == id }
     } catch (e: Exception) { null }
 
@@ -80,8 +91,8 @@ object OwnerAdmin {
     suspend fun approve(r: Request) {
         // طلب تعديل بيانات المؤسسة: لا اشتراك ولا مبلغ، يُقبل فقط فيُفتح التعديل للمستخدم مرة واحدة
         if (r.app == DsSubscriptions.APP_EDIT) {
-            fs.collection("ds_activation_requests").document(r.id)
-                .update(mapOf("status" to "approved", "decidedAt" to FieldValue.serverTimestamp())).await()
+            commit(fs.batch().update(fs.collection("ds_activation_requests").document(r.id),
+                mapOf("status" to "approved", "decidedAt" to FieldValue.serverTimestamp())))
             return
         }
         val batch = fs.batch()
@@ -90,7 +101,8 @@ object OwnerAdmin {
             "uid" to r.uid, "email" to r.email, "name" to r.name, "app" to r.app,
             "institutionKey" to r.institutionKey, "institutionName" to r.institutionName, "wilaya" to r.wilaya,
             "schoolYear" to r.schoolYear, "expiresAt" to DsSubscriptions.yearEnd(r.schoolYear),
-            "amount" to FieldValue.increment(r.amount.toLong()),
+            // مبلغ كل طلب في خانته: قبول الطلب مرتين (إنترنت ضعيف) لا يضاعف المبلغ
+            "amounts" to hashMapOf(r.id to r.amount),
             "approvedAt" to FieldValue.serverTimestamp(), "lastRequest" to r.id
         )
         if (r.classIds.isNotEmpty()) data["classIds"] = FieldValue.arrayUnion(*r.classIds.toTypedArray())
@@ -100,7 +112,17 @@ object OwnerAdmin {
         batch.set(sub, data, SetOptions.merge())
         batch.update(fs.collection("ds_activation_requests").document(r.id),
             mapOf("status" to "approved", "decidedAt" to FieldValue.serverTimestamp()))
-        batch.commit().await()
+        commit(batch)
+    }
+
+    /**
+     * كتابة لوحة التحكم مع إنترنت ضعيف: تنتظر تأكيد الخادم بمهلة. إن لم يصل تبقى في انتظار Firestore على الهاتف
+     * وتصل وحدها حين يتحسن الاتصال (الكتابات آمنة للتكرار)، فيُبلَّغ صاحب التطبيق بذلك بدل الانتظار بلا نهاية.
+     */
+    class Queued : Exception()
+    private suspend fun commit(batch: com.google.firebase.firestore.WriteBatch) {
+        val ok = kotlinx.coroutines.withTimeoutOrNull(25_000) { batch.commit().await(); true } ?: false
+        if (!ok) throw Queued()
     }
 
     /** مفتاح الطلبات المكررة: نفس الحساب والتطبيق والمؤسسة والسنة والمحتوى. */
@@ -113,12 +135,12 @@ object OwnerAdmin {
         val batch = fs.batch()
         dups.forEach { batch.update(fs.collection("ds_activation_requests").document(it.id),
             mapOf("status" to "duplicate", "decidedAt" to FieldValue.serverTimestamp())) }
-        batch.commit().await()
+        commit(batch)
     }
 
     suspend fun reject(r: Request) {
-        fs.collection("ds_activation_requests").document(r.id)
-            .update(mapOf("status" to "rejected", "decidedAt" to FieldValue.serverTimestamp())).await()
+        commit(fs.batch().update(fs.collection("ds_activation_requests").document(r.id),
+            mapOf("status" to "rejected", "decidedAt" to FieldValue.serverTimestamp())))
     }
 
     suspend fun exchanges(active: Boolean): List<Exchange> =

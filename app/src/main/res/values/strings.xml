@@ -1005,6 +1005,7 @@
     <string name="op_st_pending">تنتظر</string>
     <string name="op_st_approved">مقبولة</string>
     <string name="op_st_rejected">مرفوضة</string>
+    <string name="op_queued">الإنترنت ضعيف: حُفظ القرار في هاتفك وسيصل إلى الخادم تلقائيًا حين يتحسن الاتصال (لا تقبله مرة ثانية).</string>
     <string name="op_search">بحث برقم المستخدم أو رمز الطلب أو البريد أو المؤسسة</string>
     <string name="op_app_admin">دفتر الإدارة DS</string>
     <string name="op_app_teacher">دفتر الأستاذ DS</string>

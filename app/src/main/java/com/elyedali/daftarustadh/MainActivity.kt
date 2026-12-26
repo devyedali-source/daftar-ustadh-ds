@@ -464,6 +464,18 @@ class MainActivity : AppCompatActivity() {
                 }
                 val requestedText by remember { metaDao.observe(com.elyedali.daftarustadh.data.ClassActivation.REQUESTED_KEY) }.collectAsState(initial = null)
                 val requestedClasses = remember(requestedText) { com.elyedali.daftarustadh.data.ClassActivation.decode(requestedText) }
+                // طلب تفعيل ينتظر: يُسأل الخادم كل دقيقتين والتطبيق مفتوح، فيظهر قبول مدير الأقسام دون إعادة فتح التطبيق
+                LaunchedEffect(requestedText, signedIn?.uid) {
+                    if (signedIn == null) return@LaunchedEffect
+                    while (true) {
+                        val pendingAdmin = AppRole.isAdmin && requestedClasses.isNotEmpty()
+                        val pendingTeacher = !AppRole.isAdmin && com.elyedali.daftarustadh.data.TeacherActivation.decode(
+                            metaDao.get(com.elyedali.daftarustadh.data.TeacherActivation.REQUESTED_KEY)).isNotEmpty()
+                        if (!pendingAdmin && !pendingTeacher) break
+                        kotlinx.coroutines.delay(120_000)
+                        com.elyedali.daftarustadh.auth.DsSubscriptions.refresh(db)
+                    }
+                }
                 // تفعيل الأستاذ (190 أوقية للسنة): التخطيط والتحاضير للفصلين 2 و3؛ رصد النتائج مجاني دائمًا
                 val teacherActText by remember { metaDao.observe(com.elyedali.daftarustadh.data.TeacherActivation.KEY) }.collectAsState(initial = null)
                 val teacherActivated = remember(teacherActText) { com.elyedali.daftarustadh.data.TeacherActivation.decode(teacherActText) }
@@ -1824,7 +1836,7 @@ class MainActivity : AppCompatActivity() {
                                 if (!hasInternet()) { actError = getString(R.string.act_no_internet); return@launch }
                                 actRequesting = true
                                 val reqCode = try {
-                                    kotlinx.coroutines.withTimeoutOrNull(25_000) {
+                                    kotlinx.coroutines.withTimeoutOrNull(150_000) {
                                         DSS.request(DSS.APP_EDIT, owner, selectedYear ?: owner.schoolYear, emptyList(), emptyList(), 0)
                                     }
                                 } finally { actRequesting = false }
@@ -2158,7 +2170,7 @@ class MainActivity : AppCompatActivity() {
                             if (!hasInternet()) { actError = getString(R.string.act_no_internet); return@launch }
                             actRequesting = true
                             val reqCode = try {
-                                kotlinx.coroutines.withTimeoutOrNull(25_000) {
+                                kotlinx.coroutines.withTimeoutOrNull(150_000) {
                                     com.elyedali.daftarustadh.auth.DsSubscriptions.request(
                                         com.elyedali.daftarustadh.auth.DsSubscriptions.APP_ADMIN, owner, reqYear,
                                         chosen.map { it.id }, chosen.map { it.name }, total)
@@ -2943,7 +2955,7 @@ class MainActivity : AppCompatActivity() {
                                     if (!hasInternet()) { actError = getString(R.string.act_no_internet); return@launch }
                                     actRequesting = true
                                     val reqCode = try {
-                                        kotlinx.coroutines.withTimeoutOrNull(25_000) {
+                                        kotlinx.coroutines.withTimeoutOrNull(150_000) {
                                             com.elyedali.daftarustadh.auth.DsSubscriptions.request(
                                                 com.elyedali.daftarustadh.auth.DsSubscriptions.APP_TEACHER, null, year,
                                                 emptyList(), emptyList(), amount, tName, subjects, levels)

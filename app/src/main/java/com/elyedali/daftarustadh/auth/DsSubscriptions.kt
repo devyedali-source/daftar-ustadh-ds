@@ -61,12 +61,14 @@ object DsSubscriptions {
         val key = institutionKey(inst)
         val code = userNumber(u.uid, key, schoolYear)
         return try {
-            FirebaseFirestore.getInstance().collection("ds_users").document(u.uid).update(
-                com.google.firebase.firestore.FieldPath.of("institutions", code), hashMapOf(
-                    "userCode" to code, "institutionKey" to key, "schoolYear" to schoolYear.trim(),
-                    "institutionName" to inst.schoolName, "institutionNameFr" to inst.nameFr, "wilaya" to inst.wilaya,
-                    "verifiedAt" to FieldValue.serverTimestamp()
-                )).await()
+            val ref = FirebaseFirestore.getInstance().collection("ds_users").document(u.uid)
+            val entry = hashMapOf<String, Any>(
+                "userCode" to code, "institutionKey" to key, "schoolYear" to schoolYear.trim(),
+                "institutionName" to inst.schoolName, "institutionNameFr" to inst.nameFr, "wilaya" to inst.wilaya,
+                "verifiedAt" to FieldValue.serverTimestamp())
+            // set+merge: يعمل ولو لم يُنشأ سجل المستخدم بعد (أول دخول بإنترنت ضعيف)
+            val ok = FsNet.write { ref.set(hashMapOf("uid" to u.uid, "institutions" to hashMapOf(code to entry)), com.google.firebase.firestore.SetOptions.merge()) }
+            if (!ok) return false
             val old = db.appMetaDao().get(VERIFIED_KEY).orEmpty().lines().filter { it.isNotBlank() }
             putIfChanged(db, VERIFIED_KEY, (old + verifiedLine(inst, schoolYear)).distinct().sorted().joinToString("\n"))
             true
@@ -83,7 +85,9 @@ object DsSubscriptions {
     suspend fun refresh(db: DaftarDatabase): Boolean {
         val u = DsAuth.user ?: return false
         return try {
-            val snap = FirebaseFirestore.getInstance().collection("ds_subscriptions").whereEqualTo("uid", u.uid).get().await()
+            // من الخادم نفسه: نسخة الهاتف قد تكون فارغة (تثبيت جديد) فتمحو تفعيلات سارية
+            val snap = FsNet.serverQuery(FirebaseFirestore.getInstance().collection("ds_subscriptions").whereEqualTo("uid", u.uid))
+                ?: return false
             val arr = JSONArray()
             snap.documents.forEach { d ->
                 arr.put(JSONObject()
@@ -96,8 +100,9 @@ object DsSubscriptions {
             }
             putIfChanged(db, CACHE_KEY, arr.toString())
             // الطلبات التي ما زالت تنتظر (المقبولة أو المرفوضة لا تبقى «⏳ قيد الانتظار»)
-            val allReq = FirebaseFirestore.getInstance().collection("ds_activation_requests")
-                .whereEqualTo("uid", u.uid).get().await().documents
+            val allReq = FsNet.serverQuery(FirebaseFirestore.getInstance().collection("ds_activation_requests")
+                .whereEqualTo("uid", u.uid))?.documents
+            if (allReq == null) { apply(db); return true }   // الاشتراكات حُفظت؛ حال الطلبات يُحدَّث في المرة القادمة
             val pending = allReq.filter { it.getString("status") == "pending" }
             if (com.elyedali.daftarustadh.AppRole.isAdmin) {
                 val edits = allReq.filter { it.getString("app") == APP_EDIT }
@@ -186,8 +191,9 @@ object DsSubscriptions {
         val instKey = if (app == APP_ADMIN) institutionKey(inst) else ""
         // طلب معلّق مطابق من نفس الحساب (نفس التطبيق والمؤسسة والسنة والمحتوى): يُعاد استعماله ولا يتكرر في لوحة التحكم
         try {
-            val mine = FirebaseFirestore.getInstance().collection("ds_activation_requests")
-                .whereEqualTo("uid", u.uid).get().await().documents
+            // من الخادم فقط: طلب ما زال في انتظار الإرسال على الهاتف لا يُعدّ واصلًا
+            val mine = FsNet.serverQuery(FirebaseFirestore.getInstance().collection("ds_activation_requests")
+                .whereEqualTo("uid", u.uid), attempts = 2)?.documents.orEmpty()
             mine.firstOrNull { d ->
                 d.getString("status") == "pending" && d.getString("app") == app && d.getString("schoolYear") == schoolYear &&
                     d.getString("institutionKey").orEmpty() == instKey &&
@@ -198,7 +204,7 @@ object DsSubscriptions {
         } catch (e: Exception) { }
         return try {
             val ref = FirebaseFirestore.getInstance().collection("ds_activation_requests").document()
-            ref.set(hashMapOf(
+            val data = hashMapOf(
                 "uid" to u.uid, "email" to (u.email ?: ""), "name" to (u.displayName ?: teacherName),
                 "app" to app, "status" to "pending",
                 "institutionKey" to instKey,
@@ -209,8 +215,10 @@ object DsSubscriptions {
                 // تفعيل الأستاذ: المواد الثلاث والمستويات الأربع التي اختارها
                 "subjects" to subjects, "levels" to levels,
                 "createdAt" to FieldValue.serverTimestamp()
-            )).await()
-            ref.id
+            )
+            // نفس الوثيقة في كل محاولة (لا طلبات مكررة)، ثم التأكد أنها على الخادم قبل فتح الواتساب
+            FsNet.write { ref.set(data) }
+            if (FsNet.serverDoc(ref)?.exists() == true) ref.id else null
         } catch (e: Exception) { null }
     }
 }

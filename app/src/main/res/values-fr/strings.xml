@@ -1005,6 +1005,7 @@
     <string name="op_st_pending">En attente</string>
     <string name="op_st_approved">Acceptées</string>
     <string name="op_st_rejected">Refusées</string>
+    <string name="op_queued">Connexion faible : la décision est enregistrée sur votre téléphone et atteindra le serveur automatiquement dès que la connexion s\'améliorera (ne la validez pas une seconde fois).</string>
     <string name="op_search">Rechercher par n° utilisateur, code, e-mail ou établissement</string>
     <string name="op_app_admin">Administration DS</string>
     <string name="op_app_teacher">Cahier du professeur DS</string>

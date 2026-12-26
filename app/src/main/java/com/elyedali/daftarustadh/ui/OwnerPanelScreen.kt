@@ -160,6 +160,9 @@ private fun RequestsTab(focusId: String?, reload: Int, onReload: () -> Unit) {
     var confirmDups by remember { mutableStateOf<List<OwnerAdmin.Request>>(emptyList()) }
     var busy by remember { mutableStateOf(false) }
     var focused by remember { mutableStateOf<OwnerAdmin.Request?>(null) }
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    /** طلبات قُرّر فيها وما زال القرار في الطريق إلى الخادم: لا تُعرض للقبول مرة أخرى. */
+    val queued = remember { androidx.compose.runtime.mutableStateListOf<String>() }
     LaunchedEffect(focusId) { if (focusId != null) focused = OwnerAdmin.request(focusId) }
     LaunchedEffect(reload, status) {
         failed = false; list = null
@@ -183,7 +186,7 @@ private fun RequestsTab(focusId: String?, reload: Int, onReload: () -> Unit) {
                 val groups = if (status == "pending") all.groupBy { OwnerAdmin.dupKey(it) } else all.associateBy { it.id }.mapValues { listOf(it.value) }
                 val picked = groups.values.map { g -> val pick = g.firstOrNull { it.id == focused?.id } ?: g.maxBy { it.createdAt }; pick to (g - pick) }
                 val dupsOf = picked.associate { (pick, rest) -> pick.id to rest }
-                val shown = picked.map { it.first }
+                val shown = picked.map { it.first }.filter { it.id !in queued }
                     .sortedByDescending { it.createdAt }
                     .sortedByDescending { it.id == focused?.id }
                     .filter { query.isBlank() || it.userCode == query || it.code.contains(query) || it.email.uppercase().contains(query) || it.institutionName.uppercase().contains(query) }
@@ -240,6 +243,10 @@ private fun RequestsTab(focusId: String?, reload: Int, onReload: () -> Unit) {
                         try {
                             if (ok) OwnerAdmin.approve(r) else OwnerAdmin.reject(r)
                             OwnerAdmin.closeDuplicates(dups.filter { it.id != r.id })
+                        } catch (e: OwnerAdmin.Queued) {
+                            // إنترنت ضعيف: القرار محفوظ وسيصل الخادم وحده (لا تكرار للقبول)
+                            queued += r.id
+                            android.widget.Toast.makeText(ctx, ctx.getString(R.string.op_queued), android.widget.Toast.LENGTH_LONG).show()
                         } catch (e: Exception) { failed = true }
                         busy = false; focused = null; onReload()
                     }
