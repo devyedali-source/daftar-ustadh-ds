@@ -20,7 +20,7 @@ object StudentCardPdf {
     private const val CW = (W - 2 * M - GAP) / 2f
     private const val CH = 146f
     private const val ROWS = 5
-    private val INK = 0xFF2E1A6E.toInt()
+    private val INK = 0xFF000000.toInt()   // أسود 100% للطباعة
 
     data class Card(
         val nameAr: String, val nameFr: String, val rim: String,
@@ -63,7 +63,7 @@ object StudentCardPdf {
         // الشريط العلوي: المؤسسة والسنة
         val band = RectF(left, top, left + CW, top + 30f)
         c.save(); c.clipRect(band)
-        c.drawRoundRect(RectF(left, top, left + CW, top + 40f), 10f, 10f, Paint().apply { color = 0xFFEDE7F6.toInt(); style = Paint.Style.FILL })
+        c.drawRoundRect(RectF(left, top, left + CW, top + 40f), 10f, 10f, Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL })
         c.restore()
         info.seal?.let { c.drawBitmap(it, null, RectF(left + 6f, top + 3f, left + 30f, top + 27f), Paint(Paint.FILTER_BITMAP_FLAG)) }
         PdfText.draw(c, info.schoolName, left + 32f, top + 1f, CW - 38f, 16f, 8.5f, bold = true, color = INK, maxLines = 1)
@@ -80,8 +80,8 @@ object StudentCardPdf {
             }
             c.drawBitmap(photo, src, ph, Paint(Paint.FILTER_BITMAP_FLAG))
         } else {
-            c.drawRect(ph, Paint().apply { color = 0xFFF3F3F3.toInt(); style = Paint.Style.FILL })
-            PdfText.draw(c, "صورة\nPhoto", ph.left, ph.top, ph.width(), ph.height(), 7.5f, color = 0xFF9E9E9E.toInt())
+            c.drawRect(ph, Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL })
+            PdfText.draw(c, "صورة\nPhoto", ph.left, ph.top, ph.width(), ph.height(), 7.5f, color = 0xFF000000.toInt())
         }
         c.drawRect(ph, Paint().apply { color = INK; style = Paint.Style.STROKE; strokeWidth = 0.8f })
         // المعلومات يسار الصورة (بمحاذاة اليمين)
@@ -95,6 +95,6 @@ object StudentCardPdf {
         PdfText.draw(c, "القسم: ⁦${card.className}⁩", tx, y, tw, 15f, 8.5f, align = right, maxLines = 1); y += 16f
         PdfText.draw(c, "رقم النداء: ⁦${card.roll}⁩", tx, y, tw, 15f, 9f, bold = true, align = right, maxLines = 1)
         PdfText.draw(c, "RIM : ${card.rim.ifBlank { "—" }} — Classe : ${card.className} — N° ${card.roll}", left + 6f, top + CH - 18f,
-            CW - 12f, 14f, 6.5f, color = 0xFF616161.toInt(), maxLines = 1)
+            CW - 12f, 14f, 6.5f, color = 0xFF000000.toInt(), maxLines = 1)
     }
 }

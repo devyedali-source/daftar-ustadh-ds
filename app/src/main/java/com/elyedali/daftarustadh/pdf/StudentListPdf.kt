@@ -52,7 +52,7 @@ object StudentListPdf {
         val perPage = ((H - 2 * M - TITLE - HEAD - 16f) / ROW).toInt()
         val pages = sorted.chunked(perPage).ifEmpty { listOf(emptyList()) }
         val line = Paint().apply { color = BLACK; strokeWidth = 0.7f; style = Paint.Style.STROKE }
-        val fill = Paint().apply { color = 0xFFEDEDED.toInt(); style = Paint.Style.FILL }
+        val fill = Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL }
 
         pages.forEachIndexed { pi, rows ->
             val page = doc.startPage(PdfDocument.PageInfo.Builder(W.toInt(), H.toInt(), startNo + pi).create())

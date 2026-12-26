@@ -25,7 +25,7 @@ import java.io.ByteArrayOutputStream
  */
 object ReportCardPdf {
     private val BLACK = 0xFF000000.toInt()
-    private val GREY = 0xFFEDEDED.toInt()
+    private val GREY = 0xFFFFFFFF.toInt()   // لا رمادي: الطباعة على ساحبات أبيض وأسود قديمة
 
     data class Info(
         val schoolYear: String,

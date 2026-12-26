@@ -45,7 +45,7 @@ object AllClassesTimetablePdf {
 
         val thin = Paint().apply { color = BLACK; strokeWidth = 0.4f; style = Paint.Style.STROKE }
         val thick = Paint().apply { color = BLACK; strokeWidth = 1.1f; style = Paint.Style.STROKE }
-        val fill = Paint().apply { color = 0xFFEDEDED.toInt(); style = Paint.Style.FILL }
+        val fill = Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL }
         val dayW = 42f
         val perW = 46f
         val headH = 20f

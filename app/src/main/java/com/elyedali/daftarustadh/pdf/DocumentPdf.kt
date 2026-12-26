@@ -19,7 +19,7 @@ import java.io.ByteArrayOutputStream
  * و«توقيع الأستاذ» وطابعه في أسفل الصفحة الأخيرة.
  */
 object DocumentPdf {
-    private val INK = 0xFF1F3A93.toInt()
+    private val INK = 0xFF000000.toInt()   // أسود 100% للطباعة
 
     data class Info(
         val infoLineAr: String,

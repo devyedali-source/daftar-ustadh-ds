@@ -92,7 +92,7 @@ object AbsencePdf {
 
     private fun drawTable(c: Canvas, top: Float, m: Month, rows: List<Student>, info: Info) {
         val line = Paint().apply { color = BLACK; strokeWidth = 0.6f; style = Paint.Style.STROKE }
-        val fill = Paint().apply { color = 0xFFEDEDED.toInt(); style = Paint.Style.FILL }
+        val fill = Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL }
         val right = W - M
         val thick = Paint().apply { color = BLACK; strokeWidth = 1.1f; style = Paint.Style.STROKE }
         val days = m.days.size.coerceAtLeast(1)

@@ -27,7 +27,7 @@ object TeacherRecordPdf {
     private const val TABLE_HEAD = 32f
     private const val FOOTER = 110f
     private val BLACK = 0xFF000000.toInt()
-    private val INK = 0xFF1F3A93.toInt()   // لون الطابع: حبر أزرق
+    private val INK = 0xFF000000.toInt()   // الطابع أسود 100%: الطباعة على ساحبات أبيض وأسود
 
     data class Labels(
         val headerAr: List<String> = OfficialHeader.AR,   // أسطر الرأسية بالعربية (يمين)
@@ -100,7 +100,7 @@ object TeacherRecordPdf {
     /** يرسم الجدول من اليمين إلى اليسار ويرجع أسفل الجدول. */
     private fun drawTable(c: Canvas, top: Float, rows: List<StudentEntity>, l: Labels, grades: Map<String, Map<String, Double>>): Float {
         val line = Paint().apply { color = BLACK; strokeWidth = 0.7f; style = Paint.Style.STROKE }
-        val fill = Paint().apply { color = 0xFFEDEDED.toInt(); style = Paint.Style.FILL }
+        val fill = Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL }
         val right = W - M
         val rollW = 28f
         val gradeW = 48f

@@ -41,7 +41,7 @@ object TimetablePdf {
         y += 50f
 
         val line = Paint().apply { color = BLACK; strokeWidth = 0.7f; style = Paint.Style.STROKE }
-        val fill = Paint().apply { color = 0xFFEDEDED.toInt(); style = Paint.Style.FILL }
+        val fill = Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL }
         val dayW = 70f
         val headH = 30f
         val cols = info.periodLabels.size.coerceAtLeast(1)

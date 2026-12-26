@@ -48,8 +48,8 @@ object DsqPdf {
             PdfText.draw(c, title, M, y, W - 2 * M, 70f, 15f, bold = true, maxLines = 3)
             y += 90f
             val box = RectF(M + 20f, y, W - M - 20f, y + 230f)
-            c.drawRoundRect(box, 14f, 14f, Paint().apply { color = 0xFFF3EDF7.toInt(); style = Paint.Style.FILL })
-            c.drawRoundRect(box, 14f, 14f, Paint().apply { color = 0xFF6750A4.toInt(); style = Paint.Style.STROKE; strokeWidth = 1.5f })
+            c.drawRoundRect(box, 14f, 14f, Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL })
+            c.drawRoundRect(box, 14f, 14f, Paint().apply { color = 0xFF000000.toInt(); style = Paint.Style.STROKE; strokeWidth = 1.5f })
             val text = listOf(
                 "📂 ملف بيانات لتطبيق «$app»",
                 "لإضافة محتواه: افتح تطبيق «$app» ثم اضغط «فتح ملف» واختر هذا الملف،",

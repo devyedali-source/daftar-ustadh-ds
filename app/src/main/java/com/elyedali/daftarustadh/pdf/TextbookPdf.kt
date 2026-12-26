@@ -63,7 +63,7 @@ object TextbookPdf {
 
     private fun drawTable(c: Canvas, top: Float, rows: Int, headers: List<String>) {
         val line = Paint().apply { color = BLACK; strokeWidth = 0.7f; style = Paint.Style.STROKE }
-        val fill = Paint().apply { color = 0xFFEDEDED.toInt(); style = Paint.Style.FILL }
+        val fill = Paint().apply { color = 0xFFFFFFFF.toInt(); style = Paint.Style.FILL }
         val right = W - M
         val total = W - 2 * M
         val sum = WEIGHTS.sum()
