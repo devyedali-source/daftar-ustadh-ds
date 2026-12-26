@@ -1,0 +1,106 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+Passing custom test runner argument android.testInstrumentationRunnerArguments.lang from gradle.properties or command line is not compatible with configuration caching. Please specify this argument using android gradle dsl.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preAdminDebugBuild UP-TO-DATE
+> Task :app:generateAdminDebugBuildConfig UP-TO-DATE
+> Task :app:checkAdminDebugAarMetadata UP-TO-DATE
+> Task :app:generateAdminDebugResValues UP-TO-DATE
+> Task :app:processAdminDebugGoogleServices UP-TO-DATE
+> Task :app:mapAdminDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateAdminDebugResources UP-TO-DATE
+> Task :app:mergeAdminDebugResources UP-TO-DATE
+> Task :app:packageAdminDebugResources UP-TO-DATE
+> Task :app:parseAdminDebugLocalResources UP-TO-DATE
+> Task :app:createAdminDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksAdminDebug UP-TO-DATE
+> Task :app:processAdminDebugMainManifest UP-TO-DATE
+> Task :app:processAdminDebugManifest UP-TO-DATE
+> Task :app:processAdminDebugManifestForPackage UP-TO-DATE
+> Task :app:processAdminDebugResources UP-TO-DATE
+> Task :app:kspAdminDebugKotlin UP-TO-DATE
+> Task :app:compileAdminDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileAdminDebug UP-TO-DATE
+> Task :app:compileAdminDebugJavaWithJavac UP-TO-DATE
+> Task :app:bundleAdminDebugClassesToCompileJar UP-TO-DATE
+> Task :app:preAdminDebugAndroidTestBuild SKIPPED
+> Task :app:processAdminDebugAndroidTestManifest UP-TO-DATE
+> Task :app:generateAdminDebugAndroidTestBuildConfig UP-TO-DATE
+> Task :app:checkAdminDebugAndroidTestAarMetadata UP-TO-DATE
+> Task :app:generateAdminDebugAndroidTestResValues UP-TO-DATE
+> Task :app:mapAdminDebugAndroidTestSourceSetPaths UP-TO-DATE
+> Task :app:generateAdminDebugAndroidTestResources UP-TO-DATE
+> Task :app:mergeAdminDebugAndroidTestResources UP-TO-DATE
+> Task :app:processAdminDebugAndroidTestResources UP-TO-DATE
+> Task :app:kspAdminDebugAndroidTestKotlin UP-TO-DATE
+> Task :app:compileAdminDebugAndroidTestKotlin UP-TO-DATE
+> Task :app:javaPreCompileAdminDebugAndroidTest UP-TO-DATE
+> Task :app:compileAdminDebugAndroidTestJavaWithJavac UP-TO-DATE
+> Task :app:mergeAdminDebugShaders UP-TO-DATE
+> Task :app:compileAdminDebugShaders NO-SOURCE
+> Task :app:generateAdminDebugAssets UP-TO-DATE
+> Task :app:mergeAdminDebugAssets UP-TO-DATE
+> Task :app:compressAdminDebugAssets UP-TO-DATE
+> Task :app:desugarAdminDebugFileDependencies UP-TO-DATE
+> Task :app:dexBuilderAdminDebug UP-TO-DATE
+> Task :app:mergeAdminDebugGlobalSynthetics UP-TO-DATE
+> Task :app:processAdminDebugJavaRes UP-TO-DATE
+> Task :app:mergeAdminDebugJavaResource UP-TO-DATE
+> Task :app:checkAdminDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexAdminDebug UP-TO-DATE
+> Task :app:mergeLibDexAdminDebug UP-TO-DATE
+> Task :app:mergeProjectDexAdminDebug UP-TO-DATE
+> Task :app:mergeAdminDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeAdminDebugNativeLibs UP-TO-DATE
+> Task :app:stripAdminDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningAdminDebug UP-TO-DATE
+> Task :app:writeAdminDebugAppMetadata UP-TO-DATE
+> Task :app:writeAdminDebugSigningConfigVersions UP-TO-DATE
+> Task :app:packageAdminDebug UP-TO-DATE
+> Task :app:createAdminDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:mergeAdminDebugAndroidTestShaders UP-TO-DATE
+> Task :app:compileAdminDebugAndroidTestShaders NO-SOURCE
+> Task :app:generateAdminDebugAndroidTestAssets UP-TO-DATE
+> Task :app:mergeAdminDebugAndroidTestAssets UP-TO-DATE
+> Task :app:compressAdminDebugAndroidTestAssets UP-TO-DATE
+> Task :app:desugarAdminDebugAndroidTestFileDependencies UP-TO-DATE
+> Task :app:dexBuilderAdminDebugAndroidTest UP-TO-DATE
+> Task :app:mergeAdminDebugAndroidTestGlobalSynthetics UP-TO-DATE
+> Task :app:processAdminDebugAndroidTestJavaRes UP-TO-DATE
+> Task :app:mergeAdminDebugAndroidTestJavaResource UP-TO-DATE
+> Task :app:checkAdminDebugAndroidTestDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexAdminDebugAndroidTest UP-TO-DATE
+> Task :app:mergeLibDexAdminDebugAndroidTest UP-TO-DATE
+> Task :app:mergeProjectDexAdminDebugAndroidTest UP-TO-DATE
+> Task :app:mergeAdminDebugAndroidTestJniLibFolders UP-TO-DATE
+> Task :app:mergeAdminDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:stripAdminDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:validateSigningAdminDebugAndroidTest UP-TO-DATE
+> Task :app:writeAdminDebugAndroidTestSigningConfigVersions UP-TO-DATE
+> Task :app:packageAdminDebugAndroidTest UP-TO-DATE
+> Task :app:createAdminDebugAndroidTestApkListingFileRedirect UP-TO-DATE
+[EmulatorConsole]: Failed to start Emulator console for 5554
+
+> Task :app:connectedAdminDebugAndroidTest
+Starting 16 tests on emulator-5554 - 11
+
+emulator-5554 - 11 Tests 4/16 completed. (0 skipped) (0 failed)
+emulator-5554 - 11 Tests 8/16 completed. (0 skipped) (0 failed)
+emulator-5554 - 11 Tests 12/16 completed. (0 skipped) (0 failed)
+Finished 16 tests on emulator-5554 - 11
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__reactivecircus_android-emulator-runner-1798254273944.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/daftar-ustadh-ds/daftar-ustadh-ds/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 59s
+70 actionable tasks: 1 executed, 69 up-to-date
