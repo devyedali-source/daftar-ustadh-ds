@@ -15,6 +15,8 @@ object TutorialLang {
     /** يطبّق لغة الواجهة على النشاط والتطبيق قبل رسم الشاشات (كما يفعل اختيار اللغة في التطبيق). */
     @Suppress("DEPRECATION")
     fun apply(vararg contexts: Context) {
+        // نفس حدّ الخط وحجم العرض الذي يطبّقه التطبيق على نشاطه (لتظهر النوافذ المنبثقة كما في التطبيق)
+        contexts.forEach { com.elyedali.daftarustadh.ui.DisplayCap.applyTo(it) }
         if (!fr) return
         val loc = Locale("fr")
         Locale.setDefault(loc)

@@ -196,6 +196,11 @@ class MainActivity : AppCompatActivity() {
     private val activationLink = mutableStateOf<String?>(null)
     private val incomingFiles = mutableStateOf<List<Uri>>(emptyList())
 
+    /** حدّ تكبير الخط وحجم العرض للنشاط كله (الصفحات والنوافذ المنبثقة): الواجهات لا تتكسر على أي هاتف. */
+    override fun attachBaseContext(newBase: android.content.Context) {
+        super.attachBaseContext(com.elyedali.daftarustadh.ui.DisplayCap.wrap(newBase))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // تطبيق الأستاذ: متابعة تنزيل صور الكتب من المتجر (تظهر نسبتها في التخطيط السنوي)

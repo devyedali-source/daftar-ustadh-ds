@@ -130,7 +130,7 @@ class TutorialTeacher {
 
     @Test fun t07_new_document() {
         planning(); click(ctx.getString(R.string.tact_stage_college)); click("1AS")
-        click(ctx.getString(R.string.doc_tab_mine)); click(ctx.getString(R.string.doc_new)); save("t07-doc-new")
+        click(ctx.getString(R.string.doc_tab_mine)); click(ctx.getString(R.string.doc_new)); Thread.sleep(2500); save("t07-doc-new", dialog = true)
     }
 
     @Test fun t08_prep_board() {
