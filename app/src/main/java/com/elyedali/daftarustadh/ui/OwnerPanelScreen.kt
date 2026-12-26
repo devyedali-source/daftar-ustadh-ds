@@ -186,7 +186,7 @@ private fun RequestsTab(focusId: String?, reload: Int, onReload: () -> Unit) {
                 val shown = picked.map { it.first }
                     .sortedByDescending { it.createdAt }
                     .sortedByDescending { it.id == focused?.id }
-                    .filter { query.isBlank() || it.code.contains(query) || it.email.uppercase().contains(query) || it.institutionName.uppercase().contains(query) }
+                    .filter { query.isBlank() || it.userCode == query || it.code.contains(query) || it.email.uppercase().contains(query) || it.institutionName.uppercase().contains(query) }
                 LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(vertical = 6.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     if (shown.isEmpty()) item { Text(stringResource(R.string.op_none), color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(16.dp)) }
                     items(shown, key = { it.id }) { r ->
@@ -201,6 +201,7 @@ private fun RequestsTab(focusId: String?, reload: Int, onReload: () -> Unit) {
                                         fontWeight = FontWeight.Black, modifier = Modifier.weight(1f))
                                     Text("#${r.code}", fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
                                 }
+                                Text("🔢 " + stringResource(R.string.op_user_number) + ": " + r.userCode, fontSize = 13.sp, fontWeight = FontWeight.Bold)
                                 Text("👤 ${r.name.ifBlank { "—" }} • ${r.email}", fontSize = 12.5.sp)
                                 if (isAdmin) Text("🏛️ ${r.institutionName} — ${r.wilaya}", fontSize = 12.5.sp)
                                 Text("📅 ${r.schoolYear}", fontSize = 12.5.sp)

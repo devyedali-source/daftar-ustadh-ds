@@ -16,7 +16,9 @@ object OwnerAdmin {
         val app: String, val institutionKey: String, val institutionName: String, val wilaya: String,
         val schoolYear: String, val classIds: List<String>, val classNames: List<String>,
         val amount: Int, val status: String, val createdAt: Long,
-        val subjects: List<String> = emptyList(), val levels: List<String> = emptyList()
+        val subjects: List<String> = emptyList(), val levels: List<String> = emptyList(),
+        /** رقم المستخدم لمؤسسته وسنته (يُبحث به). */
+        val userCode: String = ""
     )
 
     data class YearStat(val year: String, val admin: Int, val teacher: Int, val classes: Int, val amount: Int)
@@ -60,7 +62,9 @@ object OwnerAdmin {
                 d.getString("institutionName").orEmpty(), d.getString("wilaya").orEmpty(), d.getString("schoolYear").orEmpty(),
                 (d.get("classIds") as? List<*>)?.map { it.toString() }.orEmpty(), (d.get("classNames") as? List<*>)?.map { it.toString() }.orEmpty(),
                 (d.getLong("amount") ?: 0L).toInt(), d.getString("status").orEmpty(), d.getTimestamp("createdAt")?.toDate()?.time ?: 0L,
-                (d.get("subjects") as? List<*>)?.map { it.toString() }.orEmpty(), (d.get("levels") as? List<*>)?.map { it.toString() }.orEmpty())
+                (d.get("subjects") as? List<*>)?.map { it.toString() }.orEmpty(), (d.get("levels") as? List<*>)?.map { it.toString() }.orEmpty(),
+                // الطلبات القديمة بلا رقم: يُحسب بنفس الطريقة
+                d.getString("userCode") ?: DsSubscriptions.userNumber(d.getString("uid").orEmpty(), d.getString("institutionKey").orEmpty(), d.getString("schoolYear").orEmpty()))
         }.sortedByDescending { it.createdAt }
 
     suspend fun request(id: String): Request? = try {

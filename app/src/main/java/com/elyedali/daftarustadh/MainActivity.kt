@@ -2162,12 +2162,10 @@ class MainActivity : AppCompatActivity() {
                                     append(getString(R.string.act_msg_wilaya, owner.wilaya)).append('\n')
                                     append(getString(R.string.act_msg_year, reqYear)).append('\n')
                                 }
-                                append(getString(R.string.act_msg_classes, chosen.size)).append('\n')
-                                chosen.forEach { append("• ${it.name} — ${com.elyedali.daftarustadh.data.ClassActivation.code(it.id)}\n") }
-                                append(getString(R.string.act_msg_total, total)).append('\n')
-                                append(getString(R.string.act_msg_account, signedIn?.email.orEmpty()))
-                                append('\n').append(getString(R.string.act_msg_request, com.elyedali.daftarustadh.auth.DsSubscriptions.shortCode(reqCode)))
-                                append('\n').append(getString(R.string.act_msg_link, com.elyedali.daftarustadh.auth.DsSubscriptions.activationLink(reqCode)))
+                                // معلومات المؤسسة والسنة فقط، ورقم المستخدم الذي يبحث به مدير الأقسام في لوحة التحكم
+                                val uid = com.elyedali.daftarustadh.auth.DsAuth.user?.uid.orEmpty()
+                                append(getString(R.string.act_msg_user, com.elyedali.daftarustadh.auth.DsSubscriptions.userNumber(uid,
+                                    com.elyedali.daftarustadh.auth.DsSubscriptions.institutionKey(owner), reqYear)))
                             }
                             val uri = Uri.parse("https://api.whatsapp.com/send?phone=${com.elyedali.daftarustadh.data.ClassActivation.ADMIN_PHONE}&text=" + Uri.encode(msg))
                             try {

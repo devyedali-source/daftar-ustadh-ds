@@ -37,6 +37,16 @@ object DsSubscriptions {
     fun institutionKey(inst: InstitutionEntity?): String =
         inst?.schoolListId?.takeIf { it.isNotBlank() }?.let { "L$it" } ?: "N${norm(inst?.schoolName)}|${norm(inst?.wilaya)}"
 
+    /**
+     * رقم المستخدم الخاص بمؤسسته وسنته الدراسية (6 أرقام، ثابت): يُرسل في رسالة التفعيل،
+     * ويبحث به مدير الأقسام في لوحة التحكم فيجد طلبات هذا الحساب لهذه المؤسسة وهذه السنة.
+     */
+    fun userNumber(uid: String, instKey: String, schoolYear: String): String {
+        val h = java.security.MessageDigest.getInstance("SHA-256").digest("$uid|$instKey|${schoolYear.trim()}".toByteArray())
+        val n = ((h[0].toLong() and 0xFF) shl 24) or ((h[1].toLong() and 0xFF) shl 16) or ((h[2].toLong() and 0xFF) shl 8) or (h[3].toLong() and 0xFF)
+        return (100000 + n % 900000).toString()
+    }
+
     /** نهاية السنة الدراسية «2026-2027»: آخر يوم من أغسطس 2027. */
     fun yearEnd(schoolYear: String): Long {
         val end = schoolYear.substringAfter('-').trim().toIntOrNull() ?: (Calendar.getInstance().get(Calendar.YEAR) + 1)
@@ -169,6 +179,7 @@ object DsSubscriptions {
                 "institutionName" to (inst?.schoolName ?: ""), "wilaya" to (inst?.wilaya ?: ""),
                 "schoolYear" to schoolYear, "classIds" to classIds, "classNames" to classNames,
                 "amount" to amount, "code" to ref.id.take(6).uppercase(),
+                "userCode" to userNumber(u.uid, instKey, schoolYear),
                 // تفعيل الأستاذ: المواد الثلاث والمستويات الأربع التي اختارها
                 "subjects" to subjects, "levels" to levels,
                 "createdAt" to FieldValue.serverTimestamp()
