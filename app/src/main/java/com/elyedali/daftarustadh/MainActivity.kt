@@ -2494,9 +2494,12 @@ class MainActivity : AppCompatActivity() {
                                 }
                             },
                             onPrintRecord = { blank ->
-                                // الإدارة: اسم الأستاذ المسند للمادة في الجدول الزمني؛ الأستاذ: اسمه
-                                val n = if (gradesFromAdmin) ttAssignments.firstOrNull { it.classId == c.id && it.subjectCode == code }?.teacherName
-                                    ?.takeIf { it.isNotBlank() } ?: teacherName else teacherName
+                                // الإدارة: اسم الأستاذ المسند للمادة في الجدول الزمني، وإلا اسم الأستاذ الذي وصل منه سجل المادة،
+                                // وإلا يُسأل عن الاسم (ولا يؤخذ اسم محفوظ لمادة أخرى)؛ الأستاذ: اسمه
+                                val n = if (AppRole.isAdmin) (ttAssignments.firstOrNull { it.classId == c.id && it.subjectCode == code }?.teacherName
+                                    ?.takeIf { it.isNotBlank() }
+                                    ?: records.firstOrNull { it.classId == c.id && it.subjectCode == code }?.teacherName?.takeIf { it.isNotBlank() })
+                                    else teacherName
                                 askNameBlank = blank
                                 if (n.isNullOrBlank()) askNameFor = code else printRecord(c, code, n, blank)
                             },
@@ -2955,7 +2958,8 @@ class MainActivity : AppCompatActivity() {
                             TextButton(enabled = typed.isNotBlank(), onClick = {
                                 val n = typed.trim()
                                 askNameFor = null
-                                scope.launch { metaDao.put(AppMetaEntity(TEACHER_NAME_KEY, n)) }
+                                // الإدارة تكتب اسم أستاذ هذه المادة فقط: لا يُحفظ اسمًا عامًا يُطبع على سجلات المواد الأخرى
+                                if (!AppRole.isAdmin) scope.launch { metaDao.put(AppMetaEntity(TEACHER_NAME_KEY, n)) }
                                 val doc = askNameDoc
                                 val up = askNameUpload
                                 when {
