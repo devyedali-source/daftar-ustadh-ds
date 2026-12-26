@@ -2941,6 +2941,9 @@ class MainActivity : AppCompatActivity() {
                                     val msg = getString(R.string.tact_msg, year,
                                         subjects.joinToString(" ، ") { c -> subjectOpts.firstOrNull { it.code == c }?.let { com.elyedali.daftarustadh.data.SubjectNames.display(it, isFrUi) } ?: c },
                                         amount) +
+                                        // رقم المستخدم لهذه السنة: يبحث به مدير الأقسام في لوحة التحكم
+                                        "\n" + getString(R.string.act_msg_user, com.elyedali.daftarustadh.auth.DsSubscriptions.userNumber(
+                                            com.elyedali.daftarustadh.auth.DsAuth.user?.uid.orEmpty(), "", year)) +
                                         "\n" + getString(R.string.act_msg_link, com.elyedali.daftarustadh.auth.DsSubscriptions.activationLink(reqCode))
                                     val uri = Uri.parse("https://api.whatsapp.com/send?phone=${com.elyedali.daftarustadh.data.ClassActivation.ADMIN_PHONE}&text=" + Uri.encode(msg))
                                     try {
