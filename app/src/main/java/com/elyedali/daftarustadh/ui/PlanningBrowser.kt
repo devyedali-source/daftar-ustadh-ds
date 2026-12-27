@@ -96,7 +96,9 @@ fun PlanningBrowserScreen(
     onBack: () -> Unit,
     onMenu: () -> Unit,
     /** «تحريراتي» لهذا المستوى (الوثائق وطابع الأستاذ، تأتي من MainActivity). */
-    documents: @Composable (level: String, subjects: List<Pair<String, String>>) -> Unit = { _, _ -> }
+    documents: @Composable (level: String, subjects: List<Pair<String, String>>) -> Unit = { _, _ -> },
+    /** مقترح امتحان ← ورقة في «تحريراتي» (المستوى، المادة، عنوان الامتحان، المقترح). */
+    onExamPaper: ((String, String, String, com.elyedali.daftarustadh.data.PracticeItem) -> Unit)? = null
 ) {
     val context = LocalContext.current
     val levels = remember(year) { CurriculumRepository.levels(context, year) }
@@ -158,6 +160,8 @@ fun PlanningBrowserScreen(
                     Box(Modifier.weight(1f).fillMaxWidth().padding(horizontal = 12.dp)) {
                         if (docsTab) documents(lv, subjects.filter { it.first != "EPS" })
                         else PlanningTab(
+                            onExamPaper = onExamPaper?.let { f -> { code: String, title: String, item: com.elyedali.daftarustadh.data.PracticeItem ->
+                                f(lv, code, title, item); docsTab = true } },
                             levelCode = lv,
                             schoolYear = year,
                             mySubjects = subjects,

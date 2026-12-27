@@ -54,7 +54,9 @@ fun PlanningTab(
     /** المادة غير مفعّلة في هذا المستوى: الفصل الأول مجاني، والفصلان الثاني والثالث مقفلان. */
     lockedFor: (String) -> Boolean = { false },
     onActivate: () -> Unit = {}
-) {
+,
+    /** مقترح امتحان ← ورقة A4 في «تحريراتي» (المادة، عنوان الامتحان، المقترح). */
+    onExamPaper: ((String, String, com.elyedali.daftarustadh.data.PracticeItem) -> Unit)? = null) {
     val context = LocalContext.current
     // ممنوع التقاط الشاشة وتسجيلها في التخطيط السنوي (إلا لحساب مدير الأقسام)
     SecureScreen()
@@ -98,7 +100,9 @@ fun PlanningTab(
     var openedPractice by remember { mutableStateOf<com.elyedali.daftarustadh.data.PracticeBlock?>(null) }
     openedPractice?.let { b ->
         com.elyedali.daftarustadh.ui.PracticeDialog(b, practice?.lang ?: "ar",
-            available.firstOrNull { it.first == subject }?.second.orEmpty(), practice?.word.orEmpty()) { openedPractice = null }
+            available.firstOrNull { it.first == subject }?.second.orEmpty(), practice?.word.orEmpty(),
+            onToPaper = if (onExamPaper != null && subject != null) ({ item -> openedPractice = null; onExamPaper(subject, b.title, item) }) else null
+        ) { openedPractice = null }
     }
     var opened by remember { mutableStateOf<Pair<com.elyedali.daftarustadh.data.BookLesson, String>?>(null) }
     var openedView by remember { mutableStateOf(0) }

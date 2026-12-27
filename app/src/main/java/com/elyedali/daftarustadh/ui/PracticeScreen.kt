@@ -57,7 +57,10 @@ private fun labelsFor(lang: String) = when (lang) {
 
 /** سلسلة تمارين أسبوع الإدماج/التقويم/العلاج، أو مقترحات أسبوع الامتحان، مع الحلول. */
 @Composable
-fun PracticeDialog(block: PracticeBlock, lang: String, subjectLabel: String, word: String = "", onDismiss: () -> Unit) {
+fun PracticeDialog(block: PracticeBlock, lang: String, subjectLabel: String, word: String = "",
+                   /** مقترح امتحان ← ورقة A4 في «تحريراتي» (برأسية الأستاذ، تُعدَّل وتُسحب PDF). */
+                   onToPaper: ((com.elyedali.daftarustadh.data.PracticeItem) -> Unit)? = null,
+                   onDismiss: () -> Unit) {
     val L = labelsFor(lang).let { if (word.isNotBlank()) it.copy(exercise = word) else it }
     val shown = remember { mutableStateMapOf<Int, Boolean>() }
     val isExam = block.kind == "exam"
@@ -85,6 +88,12 @@ fun PracticeDialog(block: PracticeBlock, lang: String, subjectLabel: String, wor
                                 Text(if (isExam) it.title else "${L.exercise} ${i + 1} — ${it.title}",
                                     fontWeight = FontWeight.Bold, fontSize = 15.sp, color = if (isExam) Color(0xFFC62828) else Color(0xFFB23A1F))
                                 Text(marked(it.text), fontSize = 14.5.sp, lineHeight = 23.sp)
+                                if (isExam && onToPaper != null) {
+                                    val item = it
+                                    androidx.compose.material3.Button(onClick = { onToPaper(item) }, modifier = Modifier.fillMaxWidth()) {
+                                        Text("📄 " + androidx.compose.ui.res.stringResource(com.elyedali.daftarustadh.R.string.exam_to_paper), maxLines = 2)
+                                    }
+                                }
                                 if (it.solution.isNotBlank()) {
                                     val open = shown[i] == true
                                     Text((if (open) "▲ " + L.hide else "▼ " + L.show), color = Color(0xFF2E7D32), fontWeight = FontWeight.Bold,

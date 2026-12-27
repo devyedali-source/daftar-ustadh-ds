@@ -677,6 +677,8 @@ class MainActivity : AppCompatActivity() {
                 val docStamp by remember { metaDao.observe(DOC_STAMP_KEY) }.collectAsState(initial = null)
 
                 val docLastHead by remember { metaDao.observe(DOC_LAST_HEAD_KEY) }.collectAsState(initial = null)
+                /** ورقة امتحان أُنشئت من المقترحات: تُفتح في «تحريراتي». */
+                var openDocId by remember { mutableStateOf<String?>(null) }
 
                 /** اسم مادة المستوى بلغة الورقة (لرأسها). */
                 fun docSubjectName(year: String, level: String, code: String, lang: com.elyedali.daftarustadh.ui.DocLang): String? {
@@ -2688,9 +2690,25 @@ class MainActivity : AppCompatActivity() {
                             onActivate = { teacherActivateYear = year },
                             onBack = { teacherSection = null },
                             onMenu = { scope.launch { drawerState.open() } },
+                            // مقترح امتحان ← ورقة A4 في «تحريراتي»: رأسية الأستاذ (المؤسسة، القسم، اسمه) دون اسم الطالب
+                            onExamPaper = { lv, code, title, item ->
+                                scope.launch {
+                                    val lang = com.elyedali.daftarustadh.ui.DocLang.of(code, isFrUi)
+                                    val last = com.elyedali.daftarustadh.ui.DocHead.parse(docLastHead.orEmpty())
+                                    val head = last.copy(teacher = last.teacher.ifBlank { teacherName.orEmpty() },
+                                        duration = last.duration.ifBlank { if (lang == com.elyedali.daftarustadh.ui.DocLang.AR) "ساعتان" else if (lang == com.elyedali.daftarustadh.ui.DocLang.FR) "2 heures" else "2 hours" },
+                                        date = "", number = "")
+                                    val d = DocumentEntity(id = java.util.UUID.randomUUID().toString(), classId = "", type = com.elyedali.daftarustadh.data.DocType.EXAM,
+                                        title = title, body = com.elyedali.daftarustadh.ui.ExamSheet.body(item.text),
+                                        updatedAt = System.currentTimeMillis(), levelCode = lv, subjectCode = code, header = head.toJson())
+                                    documentDao.save(d)
+                                    openDocId = d.id
+                                }
+                            },
                             documents = { lv, subs ->
                                 val docs by remember(lv) { documentDao.observeByLevel(lv) }.collectAsState(initial = emptyList())
                                 com.elyedali.daftarustadh.ui.LevelDocuments(
+                                    openId = openDocId, onOpened = { openDocId = null },
                                     level = lv, levelSubjects = subs, documents = docs, stamp = docStamp.orEmpty(),
                                     lastHeader = docLastHead.orEmpty(), frUi = isFrUi,
                                     subjectNameFor = { code, lang -> docSubjectName(year, lv, code, lang) },

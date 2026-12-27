@@ -85,9 +85,15 @@ fun LevelDocuments(
     lastHeader: String = "",
     frUi: Boolean = false,
     subjectNameFor: (String, DocLang) -> String? = { _, _ -> null },
-    onLastHeader: (String) -> Unit = {}
+    onLastHeader: (String) -> Unit = {},
+    /** وثيقة تُفتح مباشرة (مثل ورقة امتحان أُنشئت من مقترحات الامتحانات). */
+    openId: String? = null,
+    onOpened: () -> Unit = {}
 ) {
     var viewingId by rememberSaveable { mutableStateOf<String?>(null) }
+    LaunchedEffect(openId, documents.any { it.id == openId }) {
+        if (openId != null && documents.any { it.id == openId }) { viewingId = openId; onOpened() }
+    }
     var editing by remember { mutableStateOf<DocumentEntity?>(null) }
     var toDelete by remember { mutableStateOf<DocumentEntity?>(null) }
     var editStamp by remember { mutableStateOf(false) }

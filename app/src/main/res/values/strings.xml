@@ -761,6 +761,7 @@
     <string name="kashf_t2_hint">مع نتائج الفصل الأول: يظهر امتحان الفصل الأول في كل مادة، ومعدل الفصل الأول العام أسفل الكشف (للاطلاع، لا يدخل في معدل الفصل الثاني).</string>
     <string name="kashf_t2_with">مع نتائج الفصل الأول</string>
     <string name="kashf_t2_without">بدون نتائج الفصل الأول</string>
+    <string name="exam_to_paper">ورقة امتحان A4 (تُعدَّل وتُسحب PDF)</string>
     <string name="gm_present">نقطة عادية</string>
     <string name="gm_justified">غائب بتبرير (10)</string>
     <string name="gm_unjustified">غائب بدون تبرير (0)</string>

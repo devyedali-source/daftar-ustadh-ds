@@ -102,3 +102,9 @@ font[size="4"] { font-size: 15pt; } font[size="5"] { font-size: 18pt; } font[siz
 .asign .name { font-size: 12pt; font-weight: 700; margin-top: 2px; }
 .asign .space { height: 70px; }
 .m-edit .asign .space { border: 1px dashed #999; border-radius: 6px; }
+/* ورقة امتحان من المقترحات: النص في إطار */
+.body .exbox { border: 1.2px solid #000; padding: 6px 12px; margin: 4px 0 8px; }
+.body .exbox p { margin: 2px 0; text-align: justify; }
+.body .src { text-align: left; font-size: 11pt; }
+.body p.q { display: flex; justify-content: space-between; gap: 12px; margin: 3px 0; }
+.body p.q span.r { font-weight: 700; white-space: nowrap; }
