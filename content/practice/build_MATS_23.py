@@ -1,5 +1,6 @@
 """سلاسل ومقترحات الرياضيات 2AS و3AS."""
 import json, random
+from gen_common import bareme
 import tpl_math_college2 as u
 from build_MATS_1AS import unique
 
@@ -15,8 +16,8 @@ def exams_for(TERM):
             if key in seen: continue
             seen.add(key); n = len(props) + 1
             props.append({"title": f"Proposition {n} — Examen du {ORD[term]} trimestre",
-                          "text": "\n\n".join(f"Exercice {i+1} : {p['title']}\n{p['text']}" for i, p in enumerate(parts)),
-                          "solution": "\n\n".join(f"Exercice {i+1}\n{p['solution']}" for i, p in enumerate(parts))})
+                          "text": bareme(parts)[0],
+                          "solution": bareme(parts)[1]})
         out.append({"week": c["week"], "term": term, "kind": "exam", "title": f"Examen du {ORD[term]} trimestre", "covers": c["covers"], "items": props})
     return out
 

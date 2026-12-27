@@ -33,8 +33,13 @@ def build(subject, level, lang="ar", word=None):
                            "covers": st["lessons"][:10], "items": its})
         else:
             t3 = max(1, len(items) // 3); t = st["term"]
+            # امتحانات بنموذج الامتحانات الموريتانية (نص + أسئلة عليه) إن وُجدت: exams/{المادة}_{المستوى}_T{الفصل}.json
+            import os, json as _j
+            own = f"exams/{subject}_{level}_T{t}.json"
+            props = _j.load(open(own)) if os.path.exists(own) else \
+                exam_props([items[:t3], items[t3:2*t3], items[2*t3:]], 20, 300 + t + sum(map(ord, st["week"])), L["prop"](t), word)
             exams.append({"week": st["week"], "term": st["term"], "kind": "exam", "title": L["ex"](t), "covers": st["lessons"][:10],
-                          "items": exam_props([items[:t3], items[t3:2*t3], items[2*t3:]], 20, 300 + t + sum(map(ord, st["week"])), L["prop"](t), word)})
+                          "items": props})
     save(subject, level, lang, series, exams)
     import json; p = f"../../app/src/teacher/assets/practice/{subject}_{level}.json"
     d = json.load(open(p))

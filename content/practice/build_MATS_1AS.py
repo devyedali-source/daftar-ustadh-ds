@@ -1,5 +1,6 @@
 """يبني ملف سلاسل التمارين ومقترحات الامتحانات للرياضيات 1AS."""
 import json, random
+from gen_common import bareme
 import tpl_math_college as t
 from MATS_1AS_S1 import S1
 
@@ -50,8 +51,8 @@ for term, c in TERM.items():
         if key in seen: continue
         seen.add(key)
         props.append({"title": f"Proposition {k+1} — Examen du {ORD[term]} trimestre",
-                      "text": "\n\n".join(f"Exercice {i+1} : {p['title']}\n{p['text']}" for i, p in enumerate(parts)),
-                      "solution": "\n\n".join(f"Exercice {i+1}\n{p['solution']}" for i, p in enumerate(parts))})
+                      "text": bareme(parts)[0],
+                      "solution": bareme(parts)[1]})
     assert len(props) == 20
     exams.append({"week": c["week"], "term": term, "kind": "exam", "title": f"Examen du {ORD[term]} trimestre", "covers": c["covers"], "items": props})
 

@@ -36,6 +36,19 @@ import com.elyedali.daftarustadh.data.PracticeBlock
 /** عناوين الشاشة بلغة المادة نفسها (الأستاذ قد لا يفهم لغة أخرى). */
 private data class PracticeLabels(val exercise: String, val proposal: String, val show: String, val hide: String, val covers: String)
 
+/** «[[كلمة]]» في نص الامتحان = كلمة تحتها خط (أعرب ما تحته خط)؛ وتُكتب بالخط العريض لتبقى واضحة. */
+private fun marked(t: String): androidx.compose.ui.text.AnnotatedString = androidx.compose.ui.text.buildAnnotatedString {
+    var i = 0
+    Regex("\\[\\[(.+?)]]").findAll(t).forEach { m ->
+        append(t.substring(i, m.range.first))
+        pushStyle(androidx.compose.ui.text.SpanStyle(textDecoration = androidx.compose.ui.text.style.TextDecoration.Underline,
+            fontWeight = FontWeight.Bold))
+        append(m.groupValues[1]); pop()
+        i = m.range.last + 1
+    }
+    append(t.substring(i))
+}
+
 private fun labelsFor(lang: String) = when (lang) {
     "fr" -> PracticeLabels("Exercice", "Proposition", "Afficher la solution", "Masquer la solution", "Révision de")
     "en" -> PracticeLabels("Exercise", "Proposal", "Show the answer", "Hide the answer", "Review of")
@@ -71,7 +84,7 @@ fun PracticeDialog(block: PracticeBlock, lang: String, subjectLabel: String, wor
                                 .padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 Text(if (isExam) it.title else "${L.exercise} ${i + 1} — ${it.title}",
                                     fontWeight = FontWeight.Bold, fontSize = 15.sp, color = if (isExam) Color(0xFFC62828) else Color(0xFFB23A1F))
-                                Text(it.text, fontSize = 14.5.sp, lineHeight = 23.sp)
+                                Text(marked(it.text), fontSize = 14.5.sp, lineHeight = 23.sp)
                                 if (it.solution.isNotBlank()) {
                                     val open = shown[i] == true
                                     Text((if (open) "▲ " + L.hide else "▼ " + L.show), color = Color(0xFF2E7D32), fontWeight = FontWeight.Bold,

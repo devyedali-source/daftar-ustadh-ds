@@ -59,3 +59,28 @@ def save(subject, level, lang, series, exams):
     json.dump({"subject": subject, "level": level, "lang": lang, "series": series, "exams": exams},
               open(f"../../app/src/teacher/assets/practice/{subject}_{level}.json", "w"), ensure_ascii=False, indent=1)
     print(subject, level, "series", len(series), "exams", len(exams))
+
+
+def bareme(parts, total=20):
+    """Barème d'un examen (comme les examens mauritaniens) : points de chaque exercice selon le nombre de questions,
+    au demi-point, somme = 20 ; le dernier (situation) s'appelle « Problème »."""
+    import re
+    def q(p):
+        t = p["text"]
+        n = len(re.findall(r"^\s*(\d+\)|[a-z]\)|[A-Z]\s*=)", t, re.M))
+        return max(n, 2)
+    w = [q(p) for p in parts]
+    w[-1] = max(w[-1], max(w))          # le problème pèse au moins autant que le plus long exercice
+    raw = [total * x / sum(w) for x in w]
+    pts = [max(3.0, round(x * 2) / 2) for x in raw]
+    i = 0
+    while sum(pts) != total:            # ajuste au demi-point pour faire 20
+        k = (len(pts) - 1 - i % len(pts))
+        d = 0.5 if sum(pts) < total else -0.5
+        if pts[k] + d >= 3: pts[k] += d
+        i += 1
+    def fmt(x): return (str(int(x)) if x == int(x) else str(x).replace(".", ",")) + (" points" if x > 1 else " point")
+    names = [f"Exercice {i+1}" for i in range(len(parts) - 1)] + ["Problème"]
+    text = "\n\n".join(f"{names[i]} ({fmt(pts[i])}) : {p['title']}\n{p['text']}" for i, p in enumerate(parts))
+    sol = "\n\n".join(f"{names[i]}\n{p['solution']}" for i, p in enumerate(parts))
+    return text, sol
