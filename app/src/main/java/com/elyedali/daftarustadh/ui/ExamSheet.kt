@@ -8,7 +8,7 @@ object ExamSheet {
     private fun esc(s: String) = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     private fun inline(s: String) = Regex("\\[\\[(.+?)]]").replace(esc(s)) { "<u><b>${it.groupValues[1]}</b></u>" }
 
-    fun body(text: String): String {
+    fun body(text: String, lang: DocLang = DocLang.AR): String {
         val out = StringBuilder("<!--html-->")
         val lines = text.lines()
         var i = 0
@@ -48,6 +48,9 @@ object ExamSheet {
                 }
             }
         }
+        // في أسفل الورقة عبارة تمنٍّ للطلاب (تُعدَّل كأي سطر في الورقة)
+        val wish = when (lang) { DocLang.AR -> "بالتوفيق والسداد"; DocLang.FR -> "Bonne chance"; DocLang.EN -> "Good luck" }
+        out.append("<p class=\"wish\">$wish</p>")
         return out.toString()
     }
 }

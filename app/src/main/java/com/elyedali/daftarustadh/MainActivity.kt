@@ -2699,7 +2699,7 @@ class MainActivity : AppCompatActivity() {
                                         duration = last.duration.ifBlank { if (lang == com.elyedali.daftarustadh.ui.DocLang.AR) "ساعتان" else if (lang == com.elyedali.daftarustadh.ui.DocLang.FR) "2 heures" else "2 hours" },
                                         date = "", number = "")
                                     val d = DocumentEntity(id = java.util.UUID.randomUUID().toString(), classId = "", type = com.elyedali.daftarustadh.data.DocType.EXAM,
-                                        title = title, body = com.elyedali.daftarustadh.ui.ExamSheet.body(item.text),
+                                        title = title, body = com.elyedali.daftarustadh.ui.ExamSheet.body(item.text, lang),
                                         updatedAt = System.currentTimeMillis(), levelCode = lv, subjectCode = code, header = head.toJson())
                                     documentDao.save(d)
                                     openDocId = d.id

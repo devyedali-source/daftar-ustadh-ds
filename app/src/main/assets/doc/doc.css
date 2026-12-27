@@ -108,3 +108,4 @@ font[size="4"] { font-size: 15pt; } font[size="5"] { font-size: 18pt; } font[siz
 .body .src { text-align: left; font-size: 11pt; }
 .body p.q { display: flex; justify-content: space-between; gap: 12px; margin: 3px 0; }
 .body p.q span.r { font-weight: 700; white-space: nowrap; }
+.body p.wish { text-align: center; font-weight: 700; margin-top: 18px; }

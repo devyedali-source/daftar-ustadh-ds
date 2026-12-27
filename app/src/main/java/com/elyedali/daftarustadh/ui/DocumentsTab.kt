@@ -99,7 +99,7 @@ fun LevelDocuments(
     var editStamp by remember { mutableStateOf(false) }
     // بلا طابع لا يُسحب تحرير: يُطلب الطابع أولًا ثم يُسحب
     var exportAfterStamp by remember { mutableStateOf<DocumentEntity?>(null) }
-    fun export(d: DocumentEntity) { if (stamp.isBlank()) { exportAfterStamp = d; editStamp = true } else onExport(d) }
+    fun export(d: DocumentEntity) { if (stamp.isBlank() && !com.elyedali.daftarustadh.data.DocType.timed(d.type)) { exportAfterStamp = d; editStamp = true } else onExport(d) }
     fun subjectName(code: String) = levelSubjects.firstOrNull { it.first == code }?.second
     val stampLines = stamp.lines().map { it.trim() }.filter { it.isNotEmpty() }
     val appContext = LocalContext.current.applicationContext
@@ -126,7 +126,7 @@ fun LevelDocuments(
             d.subjectCode.takeIf { it.isNotBlank() }?.let { subjectNameFor(it, lang) }, lang, stampLines, DocMode.VIEW)
         DocumentView(d, subjectName(d.subjectCode), html,
             onEdit = { editing = d }, onExport = { export(d) }, onDelete = { toDelete = d },
-            onEditStamp = { editStamp = true }, stampMissing = stamp.isBlank(), onClose = { viewingId = null })
+            onEditStamp = { editStamp = true }, stampMissing = stamp.isBlank() && !com.elyedali.daftarustadh.data.DocType.timed(d.type), onClose = { viewingId = null })
         return
     }
 

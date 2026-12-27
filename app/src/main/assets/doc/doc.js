@@ -192,6 +192,7 @@
   }
   function stamp() {
     if (D.admin) return adminSign();
+    if (D.noStamp) return "";
     var s = D.stamp || [];
     if (!s.length) return MODE === "edit" ? '<div class="end" id="stamp"><div class="sig">' + esc(D.signature || "") +
       '</div><div class="stamp empty">' + esc(D.stampEmpty || "") + "</div></div>" : "";

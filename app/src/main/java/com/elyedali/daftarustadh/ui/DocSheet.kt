@@ -129,6 +129,8 @@ object DocSheet {
             .put("head", JSONObject(head.copy(duration = if (DocType.timed(type)) head.duration else "").toJson()))
             .put("body", body).put("images", imgs)
             .put("stamp", org.json.JSONArray(stampLines))
+            // الاختبار والامتحان ورقة للطالب: اسم الأستاذ في الرأسية فقط، بلا طابع ولا توقيع في الأسفل
+            .put("noStamp", com.elyedali.daftarustadh.data.DocType.timed(type))
             .put("quran", quran)
         if (admin != null) {
             val fr = lang == DocLang.FR
