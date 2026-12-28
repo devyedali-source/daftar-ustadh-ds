@@ -121,7 +121,7 @@ fun LevelDocuments(
         return
     }
     documents.firstOrNull { it.id == viewingId }?.let { d ->
-        val lang = DocLang.of(d.subjectCode, frUi)
+        val lang = DocLang.forDoc(d.subjectCode, frUi, DocHead.parse(d.header))
         val html = DocSheet.html(appContext, d.type, d.title, d.body, d.images, DocHead.parse(d.header),
             d.subjectCode.takeIf { it.isNotBlank() }?.let { subjectNameFor(it, lang) }, lang, stampLines, DocMode.VIEW)
         DocumentView(d, subjectName(d.subjectCode), html,
@@ -140,7 +140,7 @@ fun LevelDocuments(
                 tint = MaterialTheme.colorScheme.secondary) {
                 // رأس الورقة الجديدة: آخر رأس استعمله الأستاذ (المؤسسة، القسم، اسمه)؛ التاريخ يُقترح حسب لغة المادة
                 val last = DocHead.parse(lastHeader)
-                val head = last.copy(teacher = last.teacher.ifBlank { stampLines.firstOrNull().orEmpty() }, date = "")
+                val head = last.copy(teacher = last.teacher.ifBlank { stampLines.firstOrNull().orEmpty() }, date = "", lang = "")
                 editing = DocumentEntity(UUID.randomUUID().toString(), "", DocType.TEST, "", "", System.currentTimeMillis(),
                     levelCode = level, header = head.toJson())
             }
@@ -300,7 +300,7 @@ private fun PaperEditor(
     var newLines by remember { mutableStateOf(false) }
     var askClose by remember { mutableStateOf(false) }
     var showHelp by remember { mutableStateOf(false) }
-    val lang = if (admin != null) DocLang.ofAdmin(head) else DocLang.of(subject, frUi)
+    val lang = if (admin != null) DocLang.ofAdmin(head) else DocLang.forDoc(subject, frUi, head)
     val stampEmpty = stringResource(R.string.doc_stamp_tap)
 
     fun imagesJson(html: String): String {
@@ -352,8 +352,10 @@ private fun PaperEditor(
         onDone = { t, ti, h -> type = t; title = ti; head = h; metaDialog = false; dirty = true; reload() },
         onDismiss = { metaDialog = false })
     else if (metaDialog) MetaDialog(type, subject, title, head, levelSubjects, frUi,
-        onDone = { t, s, ti, h ->
+        onDone = { t, s, ti, h0 ->
             val langChanged = DocLang.of(s, frUi) != lang
+            // تغيير المادة يعيد الورقة إلى لغة المادة
+            val h = if (s != subject) h0.copy(lang = "") else h0
             type = t; subject = s; title = ti
             // التاريخ المقترح يتبع لغة المادة ما لم يغيّره الأستاذ
             head = if (langChanged && h.date == DocSheet.monthYear(lang)) h.copy(date = DocSheet.monthYear(DocLang.of(s, frUi))) else h

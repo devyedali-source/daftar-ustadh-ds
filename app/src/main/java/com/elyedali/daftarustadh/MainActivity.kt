@@ -693,7 +693,7 @@ class MainActivity : AppCompatActivity() {
                 /** سحب تحرير مستوى PDF: الورقة المنظمة كما في المعاينة (الرأس، المعادلات، المنحنيات، الصور، والطابع في آخرها). */
                 fun exportLevelDocument(d: DocumentEntity, stamp: String, year: String) {
                     busy {
-                        val lang = com.elyedali.daftarustadh.ui.DocLang.of(d.subjectCode, isFrUi)
+                        val lang = com.elyedali.daftarustadh.ui.DocLang.forDoc(d.subjectCode, isFrUi, com.elyedali.daftarustadh.ui.DocHead.parse(d.header))
                         val html = com.elyedali.daftarustadh.ui.DocSheet.html(this@MainActivity,
                             d.type, d.title, d.body, d.images, com.elyedali.daftarustadh.ui.DocHead.parse(d.header),
                             d.subjectCode.takeIf { it.isNotBlank() }?.let { docSubjectName(year, d.levelCode, it, lang) }, lang,
@@ -2693,13 +2693,18 @@ class MainActivity : AppCompatActivity() {
                             // مقترح امتحان ← ورقة A4 في «تحريراتي»: رأسية الأستاذ (المؤسسة، القسم، اسمه) دون اسم الطالب
                             onExamPaper = { lv, code, title, item ->
                                 scope.launch {
-                                    val lang = com.elyedali.daftarustadh.ui.DocLang.of(code, isFrUi)
+                                    // ورقة رسمية بلغة غير لغة المادة (موضوع قديم بالعربية): لغة الورقة نفسها
+                                    val lang = when (item.lang) { "ar" -> com.elyedali.daftarustadh.ui.DocLang.AR; "fr" -> com.elyedali.daftarustadh.ui.DocLang.FR
+                                        "en" -> com.elyedali.daftarustadh.ui.DocLang.EN; else -> com.elyedali.daftarustadh.ui.DocLang.of(code, isFrUi) }
                                     val last = com.elyedali.daftarustadh.ui.DocHead.parse(docLastHead.orEmpty())
                                     val head = last.copy(teacher = last.teacher.ifBlank { teacherName.orEmpty() },
                                         duration = last.duration.ifBlank { if (lang == com.elyedali.daftarustadh.ui.DocLang.AR) "ساعتان" else if (lang == com.elyedali.daftarustadh.ui.DocLang.FR) "2 heures" else "2 hours" },
-                                        date = "", number = "")
+                                        date = "", number = "",
+                                        // لغة الورقة تُحفظ إن اختلفت عن لغة المادة (موضوع رسمي قديم بالعربية)
+                                        lang = if (lang != com.elyedali.daftarustadh.ui.DocLang.of(code, isFrUi)) item.lang else "")
                                     val d = DocumentEntity(id = java.util.UUID.randomUUID().toString(), classId = "", type = com.elyedali.daftarustadh.data.DocType.EXAM,
                                         title = title, body = com.elyedali.daftarustadh.ui.ExamSheet.body(item.text, lang),
+                                        images = com.elyedali.daftarustadh.ui.ExamSheet.images(this@MainActivity, item.text),
                                         updatedAt = System.currentTimeMillis(), levelCode = lv, subjectCode = code, header = head.toJson())
                                     documentDao.save(d)
                                     openDocId = d.id

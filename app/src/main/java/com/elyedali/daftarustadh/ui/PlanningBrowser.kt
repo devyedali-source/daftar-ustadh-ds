@@ -138,7 +138,9 @@ fun PlanningBrowserScreen(
                     item { Text(stringResource(R.string.pb_pick_level), fontWeight = FontWeight.Bold, fontSize = 15.sp, color = MaterialTheme.colorScheme.primary) }
                     // مستويات أقسام الأستاذ أولًا
                     items(levels.filter { it.stage == stage }.sortedBy { if (it.code in myLevels) 0 else 1 }, key = { it.code }) { l ->
-                        val hasPlan = remember(l.code) { AnnualPlans.subjectsWithPlan(context, l.code).isNotEmpty() }
+                        // مستوى بلا تخطيط بعد لكن له مواضيع رسمية (الرابعة إعدادية): لا يُكتب «قريبًا»
+                        val hasPlan = remember(l.code) { AnnualPlans.subjectsWithPlan(context, l.code).isNotEmpty() ||
+                            com.elyedali.daftarustadh.data.OfficialExams.subjects(context, l.code).isNotEmpty() }
                         ChoiceCard(l.code, levelDescription(l.code),
                             stringResource(R.string.pb_subjects_n, l.subjects.count { it.code != "EPS" }),
                             if (hasPlan) null else stringResource(R.string.tact_soon),

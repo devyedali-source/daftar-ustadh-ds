@@ -24,6 +24,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.LayoutDirection
@@ -63,7 +64,7 @@ fun PracticeDialog(block: PracticeBlock, lang: String, subjectLabel: String, wor
                    onDismiss: () -> Unit) {
     val L = labelsFor(lang).let { if (word.isNotBlank()) it.copy(exercise = word) else it }
     val shown = remember { mutableStateMapOf<Int, Boolean>() }
-    val isExam = block.kind == "exam"
+    val isExam = block.kind == "exam" || block.kind == "official"
     CompositionLocalProvider(LocalLayoutDirection provides if (lang == "ar") LocalLayoutDirection.current else LayoutDirection.Ltr) {
         Dialog(onDismissRequest = onDismiss, properties = DialogProperties(usePlatformDefaultWidth = false, securePolicy = ScreenSecurity.dialogPolicy)) {
             Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
@@ -83,11 +84,14 @@ fun PracticeDialog(block: PracticeBlock, lang: String, subjectLabel: String, wor
                             Text("${L.covers} : " + block.covers.joinToString(" · "), fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
                         }
                         itemsIndexed(block.items) { i, it ->
+                          // ورقة بلغة غير لغة المادة (موضوع رسمي قديم بالعربية مثلا): تُعرض باتجاه لغتها
+                          val dir = when (it.lang) { "" -> LocalLayoutDirection.current; "ar" -> LayoutDirection.Rtl; else -> LayoutDirection.Ltr }
+                          CompositionLocalProvider(LocalLayoutDirection provides dir) {
                             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(MaterialTheme.colorScheme.surface)
                                 .padding(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 Text(if (isExam) it.title else "${L.exercise} ${i + 1} — ${it.title}",
                                     fontWeight = FontWeight.Bold, fontSize = 15.sp, color = if (isExam) Color(0xFFC62828) else Color(0xFFB23A1F))
-                                Text(marked(it.text), fontSize = 14.5.sp, lineHeight = 23.sp)
+                                ExamText(it.text, 14.5f, 23f)
                                 if (isExam && onToPaper != null) {
                                     val item = it
                                     androidx.compose.material3.Button(onClick = { onToPaper(item) }, modifier = Modifier.fillMaxWidth()) {
@@ -98,14 +102,39 @@ fun PracticeDialog(block: PracticeBlock, lang: String, subjectLabel: String, wor
                                     val open = shown[i] == true
                                     Text((if (open) "▲ " + L.hide else "▼ " + L.show), color = Color(0xFF2E7D32), fontWeight = FontWeight.Bold,
                                         fontSize = 13.sp, modifier = Modifier.clip(RoundedCornerShape(8.dp)).clickable { shown[i] = !open }.padding(vertical = 4.dp))
-                                    if (open) Text(it.solution, fontSize = 14.sp, lineHeight = 22.sp,
-                                        modifier = Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp)).background(Color(0xFFEEF7EE)).padding(10.dp))
+                                    if (open) Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(8.dp)).background(Color(0xFFEEF7EE)).padding(10.dp)) {
+                                        ExamText(it.solution, 14f, 22f)
+                                    }
                                 }
                             }
+                          }
                         }
                     }
                 }
             }
         }
+    }
+}
+
+/** نص موضوع أو حل: «[[كلمة]]» تحتها خط، وسطر «{{fig:id}}» شكلٌ من المواضيع الرسمية (assets/official/fig). */
+@Composable
+private fun ExamText(text: String, size: Float, line: Float) {
+    val fig = com.elyedali.daftarustadh.data.OfficialExams.FIG
+    if (!fig.containsMatchIn(text)) { Text(marked(text), fontSize = size.sp, lineHeight = line.sp); return }
+    val context = androidx.compose.ui.platform.LocalContext.current
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        var i = 0
+        fig.findAll(text).forEach { m ->
+            text.substring(i, m.range.first).trim('\n').takeIf { it.isNotBlank() }?.let { Text(marked(it), fontSize = size.sp, lineHeight = line.sp) }
+            val bmp = remember(m.groupValues[1]) {
+                com.elyedali.daftarustadh.data.OfficialExams.figure(context, m.groupValues[1])
+                    ?.let { b -> android.graphics.BitmapFactory.decodeByteArray(b, 0, b.size)?.asImageBitmap() }
+            }
+            if (bmp != null) androidx.compose.foundation.Image(bmp, null,
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(6.dp)).background(Color.White).padding(4.dp),
+                contentScale = androidx.compose.ui.layout.ContentScale.FillWidth)
+            i = m.range.last + 1
+        }
+        text.substring(i).trim('\n').takeIf { it.isNotBlank() }?.let { Text(marked(it), fontSize = size.sp, lineHeight = line.sp) }
     }
 }

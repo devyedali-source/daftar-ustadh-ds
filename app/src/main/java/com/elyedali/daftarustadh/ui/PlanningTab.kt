@@ -61,6 +61,8 @@ fun PlanningTab(
     // ممنوع التقاط الشاشة وتسجيلها في التخطيط السنوي (إلا لحساب مدير الأقسام)
     SecureScreen()
     val withPlan = remember(levelCode) { AnnualPlans.subjectsWithPlan(context, levelCode) }
+    // المواضيع الرسمية (ختم الدروس الإعدادية / الباكالوريا) مع حلولها: تظهر بعد البرنامج السنوي، وحدها إن لم يكن للمستوى تخطيط
+    val withOfficial = remember(levelCode) { com.elyedali.daftarustadh.data.OfficialExams.subjects(context, levelCode) }
     // ترتيب المواد يحدده الأستاذ بنفسه (يرفع مادة أو ينزلها) ويُحفظ على الجهاز
     val prefs = remember { context.getSharedPreferences("planning_order", android.content.Context.MODE_PRIVATE) }
     var order by remember { mutableStateOf(prefs.getString("order", "").orEmpty().split(",").filter { it.isNotBlank() }) }
@@ -71,7 +73,7 @@ fun PlanningTab(
         favs = if (code in favs) favs - code else favs + code
         prefs.edit().putStringSet("fav_subjects", favs).apply()
     }
-    val available = mySubjects.filter { it.first in withPlan }.let { list ->
+    val available = mySubjects.filter { it.first in withPlan || it.first in withOfficial }.let { list ->
         list.sortedWith(compareBy({ if (it.first in favs) 0 else 1 },
             { s -> order.indexOf(s.first).let { i -> if (i < 0) Int.MAX_VALUE else i } }))
     }
@@ -85,7 +87,7 @@ fun PlanningTab(
         prefs.edit().putString("order", order.joinToString(",")).apply()
     }
     // التربية البدنية ليس لها تخطيط سنوي: لا تُعدّ ناقصة
-    val missing = mySubjects.filter { it.first !in withPlan && it.first != NO_PLAN }
+    val missing = if (withPlan.isEmpty()) emptyList() else mySubjects.filter { it.first !in withPlan && it.first != NO_PLAN }
     val onlyNoPlan = available.isEmpty() && mySubjects.isNotEmpty() && mySubjects.all { it.first == NO_PLAN }
     var chosen by rememberSaveable { mutableStateOf(available.firstOrNull()?.first) }
     val subject = chosen?.takeIf { c -> available.any { it.first == c } } ?: available.firstOrNull()?.first
@@ -98,10 +100,16 @@ fun PlanningTab(
     // سلاسل التمارين ومقترحات الامتحانات لأسابيع الإدماج والتقويم والامتحان
     val practice = remember(subject, levelCode) { subject?.let { com.elyedali.daftarustadh.data.PracticeBank.load(context, it, levelCode) } }
     var openedPractice by remember { mutableStateOf<com.elyedali.daftarustadh.data.PracticeBlock?>(null) }
+    val official = remember(subject, levelCode) { subject?.let { com.elyedali.daftarustadh.data.OfficialExams.load(context, it, levelCode) } }
+    val officialTitle = stringResource(if (com.elyedali.daftarustadh.data.OfficialExams.isBepc(levelCode)) R.string.official_bepc else R.string.official_bac)
     openedPractice?.let { b ->
-        com.elyedali.daftarustadh.ui.PracticeDialog(b, practice?.lang ?: "ar",
-            available.firstOrNull { it.first == subject }?.second.orEmpty(), practice?.word.orEmpty(),
-            onToPaper = if (onExamPaper != null && subject != null) ({ item -> openedPractice = null; onExamPaper(subject, b.title, item) }) else null
+        val isOfficial = b.kind == "official"
+        // المواضيع الرسمية: لغة العناوين من لغة الأوراق نفسها
+        val lang = (if (isOfficial) b.items.firstOrNull()?.lang?.takeIf { it.isNotBlank() } else null) ?: practice?.lang ?: "ar"
+        com.elyedali.daftarustadh.ui.PracticeDialog(b, lang,
+            available.firstOrNull { it.first == subject }?.second.orEmpty(), if (isOfficial) "" else practice?.word.orEmpty(),
+            onToPaper = if (onExamPaper != null && subject != null) ({ item -> openedPractice = null
+                onExamPaper(subject, if (isOfficial) item.title else b.title, item) }) else null
         ) { openedPractice = null }
     }
     var opened by remember { mutableStateOf<Pair<com.elyedali.daftarustadh.data.BookLesson, String>?>(null) }
@@ -160,7 +168,7 @@ fun PlanningTab(
             return@LazyColumn
         }
         // مستوى لا تخطيط له بعد (الرابعة إعدادية والثانوي): رسالة واحدة واضحة
-        if (withPlan.isEmpty()) {
+        if (withPlan.isEmpty() && withOfficial.isEmpty()) {
             item {
                 androidx.compose.material3.Card(Modifier.fillMaxWidth().padding(top = 24.dp),
                     colors = androidx.compose.material3.CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.primaryContainer)) {
@@ -197,6 +205,9 @@ fun PlanningTab(
             if (src.isNotBlank()) Text("📄 " + src, fontSize = 11.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
             if (lessonSet != null) Text("📖 " + stringResource(R.string.plan_lessons_hint), fontSize = 12.sp,
                 color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+            // مادة لها مواضيع رسمية بلا برنامج سنوي بعد (الرابعة إعدادية مثلا)
+            if (rows.isEmpty()) Text("🛠️ " + stringResource(R.string.plan_level_in_progress), fontSize = 12.sp,
+                color = MaterialTheme.colorScheme.onSurfaceVariant)
         }
         // غير مفعّل: يُعرض الفصل الأول فقط، وتحل محل الفصلين الثاني والثالث بطاقة التفعيل
         val shownRows = if (locked) rows.filter { !com.elyedali.daftarustadh.data.TeacherActivation.planningNeedsActivation(it.term, schoolYear) } else rows
@@ -261,6 +272,16 @@ fun PlanningTab(
                                     .clickable { openedPractice = b }.padding(horizontal = 10.dp, vertical = 6.dp))
                         }
                     }
+                }
+            }
+        }
+        // بعد البرنامج السنوي: مواضيع المسابقة الوطنية للسنوات الماضية مع حلولها
+        official?.let { b ->
+            item {
+                Column(Modifier.fillMaxWidth().padding(top = 8.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF1A237E))
+                    .clickable { openedPractice = b.copy(title = officialTitle) }.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text("🎓 " + officialTitle, color = Color.White, fontWeight = FontWeight.Black, fontSize = 15.sp)
+                    Text(stringResource(R.string.official_hint, b.items.size, b.week), color = Color.White.copy(alpha = .85f), fontSize = 12.sp)
                 }
             }
         }

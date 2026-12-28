@@ -8,6 +8,16 @@ object ExamSheet {
     private fun esc(s: String) = s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     private fun inline(s: String) = Regex("\\[\\[(.+?)]]").replace(esc(s)) { "<u><b>${it.groupValues[1]}</b></u>" }
 
+    /** أشكال الموضوع ({{fig:id}}) ← صور الوثيقة (id → base64) لترافق الورقة. */
+    fun images(context: android.content.Context, text: String): String {
+        val o = org.json.JSONObject()
+        com.elyedali.daftarustadh.data.OfficialExams.FIG.findAll(text).forEach { m ->
+            com.elyedali.daftarustadh.data.OfficialExams.figure(context, m.groupValues[1])?.let {
+                o.put(m.groupValues[1], android.util.Base64.encodeToString(it, android.util.Base64.NO_WRAP)) }
+        }
+        return if (o.length() == 0) "" else o.toString()
+    }
+
     fun body(text: String, lang: DocLang = DocLang.AR): String {
         val out = StringBuilder("<!--html-->")
         val lines = text.lines()
@@ -21,6 +31,7 @@ object ExamSheet {
                 val t = l.trim()
                 when {
                     t.isEmpty() -> {}
+                    com.elyedali.daftarustadh.data.OfficialExams.FIG.matches(t) -> out.append("<div class=\"fig\"><img data-id=\"${com.elyedali.daftarustadh.data.OfficialExams.FIG.matchEntire(t)!!.groupValues[1]}\" style=\"width:80%\"></div>")
                     "***" in t -> { val p = t.split("***", limit = 2); out.append("<div class=\"bayt\"><span>${inline(p[0].trim())}</span><span>${inline(p[1].trim())}</span></div>") }
                     t.startsWith("(") && t.endsWith(")") && t.length < 120 -> out.append("<p class=\"src\">${inline(t)}</p>")
                     else -> out.append("<p>${inline(t)}</p>")
@@ -31,8 +42,11 @@ object ExamSheet {
         }
         lines.drop(i).forEach { l ->
             val t = l.trim()
+            val fig = com.elyedali.daftarustadh.data.OfficialExams.FIG.matchEntire(t)
             when {
                 t.isEmpty() -> {}
+                // شكل من الموضوع الرسمي: صورة الورقة (تُرفق بياناتها مع الوثيقة)
+                fig != null -> out.append("<div class=\"fig\"><img data-id=\"${fig.groupValues[1]}\" style=\"width:80%\"></div>")
                 Regex("^(أولا|ثانيا|ثالثا|رابعا)\\s*[:—-]").containsMatchIn(t) ||
                     Regex("^(Exercice \\d+|Problème|Exercise \\d+|Problem)\\b").containsMatchIn(t) -> {
                     // «Exercice 1 (5 points) : titre» ← العنوان يمينًا والنقاط في الطرف الآخر

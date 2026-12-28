@@ -49,6 +49,10 @@ enum class DocLang { AR, FR, EN;
     companion object {
         /** لغة وثيقة الإدارة: يختارها المدير (عربية افتراضيًا). */
         fun ofAdmin(head: DocHead): DocLang = if (head.lang == "fr") FR else AR
+        /** لغة ورقة الأستاذ: لغة الورقة المحفوظة في رأسها إن وُجدت (موضوع رسمي قديم بالعربية مثلا)، وإلا لغة المادة. */
+        fun forDoc(subjectCode: String, frUi: Boolean, head: DocHead): DocLang = when (head.lang) {
+            "ar" -> AR; "fr" -> FR; "en" -> EN; else -> of(subjectCode, frUi)
+        }
         fun of(subjectCode: String, frUi: Boolean): DocLang = when {
             subjectCode == "ANG" -> EN
             subjectCode in SubjectNames.TAUGHT_IN_FRENCH -> FR

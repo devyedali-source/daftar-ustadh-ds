@@ -1164,4 +1164,7 @@
     <string name="login_subtitle"></string>
     <string name="school_name_fr">Nom de l\'établissement en français</string>
     <string name="school_name_fr_hint">La liste du ministère est en arabe seulement : écrivez le nom en français pour l\'interface française, les relevés et les documents en français. Vide = le nom arabe.</string>
+    <string name="official_bepc">Sujets du BEPC et corrigés</string>
+    <string name="official_bac">Sujets du Baccalauréat et corrigés</string>
+    <string name="official_hint">%1$d sujets officiels (%2$s) — le sujet tel quel, un corrigé type et une feuille A4</string>
 </resources>

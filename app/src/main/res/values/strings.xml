@@ -1165,4 +1165,7 @@
     <string name="login_subtitle"></string>
     <string name="school_name_fr">اسم المؤسسة بالفرنسية</string>
     <string name="school_name_fr_hint">لائحة الوزارة بالعربية فقط: اكتب الاسم بالفرنسية ليظهر في الواجهة الفرنسية والكشوف والوثائق الفرنسية. إن تركته فارغًا يبقى الاسم العربي.</string>
+    <string name="official_bepc">مواضيع ختم الدروس الإعدادية وحلولها</string>
+    <string name="official_bac">مواضيع الباكالوريا وحلولها</string>
+    <string name="official_hint">%1$d موضوعًا رسميًا (%2$s) — الموضوع كما ورد، وحل نموذجي، وزر ورقة A4</string>
 </resources>
