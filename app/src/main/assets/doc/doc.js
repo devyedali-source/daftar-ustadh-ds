@@ -253,7 +253,7 @@
     e = t.closest(".gr"); if (e) { b.edit("graph", key(e), e.getAttribute("data-spec") || ""); return; }
     e = t.closest(".lines"); if (e) { b.edit("lines", key(e), e.getAttribute("data-n") || "3"); return; }
     e = t.closest(".quran"); if (e) { b.edit("quran", key(e), e.getAttribute("data-ref") || ""); return; }
-    e = t.closest("img[data-id]"); if (e) { b.edit("image", key(e.parentNode), String(parseInt(e.style.width, 10) || 60)); return; }
+    e = t.closest("img[data-id]"); if (e) { b.edit("image", key(e.parentNode), (parseInt(e.style.width, 10) || 60) + "|" + (e.getAttribute("data-id") || "")); return; }
     if (t.closest("#head")) { b.edit("head", "", ""); return; }
     if (t.closest("#stamp")) { b.edit("stamp", "", ""); return; }
   });
@@ -367,6 +367,12 @@
     image: function (id, b64) {
       (D.images = D.images || {})[id] = b64;
       insert('<div class="fig"><img data-id="' + esc(id) + '" style="width:60%"></div><p data-c><br></p>');
+    },
+    // صورة قُصّت: بياناتها الجديدة في مكانها
+    replaceImage: function (k, id, b64) {
+      var e = byKey(k); if (!e) return;
+      (D.images = D.images || {})[id] = b64;
+      var im = e.querySelector("img"); if (im) im.src = "data:image/jpeg;base64," + b64; changed();
     },
     setImage: function (k, w) {
       var e = byKey(k); if (!e) return;

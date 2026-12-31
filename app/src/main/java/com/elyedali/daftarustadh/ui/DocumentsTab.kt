@@ -327,9 +327,9 @@ private fun PaperEditor(
         }, onChanged = { dirty = true })
     }
 
-    val pickImage = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri: Uri? ->
-        if (uri != null) scope.launch {
-            val b64 = withContext(Dispatchers.IO) { encodeImage(context, uri) }
+    // صورة تنتظر القص: جديدة (id فارغ) أو موجودة في الورقة (id الصورة ومفتاح موضعها)
+    var cropSrc by remember { mutableStateOf<Triple<Bitmap, String, String>?>(null) }
+    fun insertImage(b64: String?) {
             when {
                 b64 == null -> android.widget.Toast.makeText(context, context.getString(R.string.doc_img_fail), android.widget.Toast.LENGTH_SHORT).show()
                 images.values.sumOf { it.length } + b64.length > MAX_IMAGES_CHARS ->
@@ -342,7 +342,27 @@ private fun PaperEditor(
                     dirty = true
                 }
             }
+    }
+    val pickImage = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri: Uri? ->
+        if (uri != null) scope.launch {
+            val bmp = withContext(Dispatchers.IO) { loadImage(context, uri) }
+            if (bmp == null) insertImage(null) else cropSrc = Triple(bmp, "", "")
         }
+    }
+    cropSrc?.let { (bmp, id, k) ->
+        ImageCropDialog(bmp, showWhole = id.isEmpty(), onDismiss = { cropSrc = null }, onDone = { out ->
+            cropSrc = null
+            scope.launch {
+                val b64 = withContext(Dispatchers.IO) { encodeBitmap(out) }
+                if (id.isEmpty() || b64 == null) insertImage(b64)
+                else {
+                    // قص صورة موجودة: تُستبدل بياناتها في مكانها
+                    images[id] = b64
+                    js("DOCED.replaceImage(${q(k)}, ${q(id)}, ${q(b64)})")
+                    dirty = true
+                }
+            }
+        })
     }
 
     androidx.activity.compose.BackHandler { if (dirty) askClose = true else onClose() }
@@ -377,9 +397,19 @@ private fun PaperEditor(
             "lines" -> NumberDialog(stringResource(R.string.doc_tool_lines), r.data.toIntOrNull() ?: 3, 1, 40,
                 onDone = { n -> req = null; js("DOCED.setLines(${q(r.key)}, $n)") },
                 onDelete = { req = null; js("DOCED.remove(${q(r.key)})") }, onDismiss = { req = null })
-            "image" -> NumberDialog(stringResource(R.string.doc_img_width), r.data.toIntOrNull() ?: 60, 15, 100,
-                onDone = { n -> req = null; js("DOCED.setImage(${q(r.key)}, $n)") },
-                onDelete = { req = null; js("DOCED.remove(${q(r.key)})") }, onDismiss = { req = null }, step = 5, unit = "%")
+            "image" -> {
+                // «العرض|معرّف الصورة»
+                val imgId = r.data.substringAfter('|', "")
+                NumberDialog(stringResource(R.string.doc_img_width), r.data.substringBefore('|').toIntOrNull() ?: 60, 15, 100,
+                    onDone = { n -> req = null; js("DOCED.setImage(${q(r.key)}, $n)") },
+                    onDelete = { req = null; js("DOCED.remove(${q(r.key)})") }, onDismiss = { req = null }, step = 5, unit = "%",
+                    extra = images[imgId]?.let { b64 -> ("✂️ " + stringResource(R.string.doc_crop_btn)) to {
+                        req = null
+                        val bytes = Base64.decode(b64, Base64.DEFAULT)
+                        BitmapFactory.decodeByteArray(bytes, 0, bytes.size)?.let { cropSrc = Triple(it, imgId, r.key) }
+                        Unit
+                    } })
+            }
             "quran" -> AlertDialog(onDismissRequest = { req = null },
                 title = { Text("📖 " + stringResource(R.string.doc_quran_title)) },
                 text = { Text(stringResource(R.string.doc_quran_fixed)) },
@@ -746,15 +776,19 @@ private fun MathPreview(tex: String, display: Boolean, modifier: Modifier) {
 /** عدد بين حدين (سطور الإجابة، عرض الصورة)، مع الحذف للعنصر الموجود. */
 @Composable
 private fun NumberDialog(title: String, value0: Int, min: Int, max: Int, onDone: (Int) -> Unit, onDelete: (() -> Unit)?,
-                         onDismiss: () -> Unit, step: Int = 1, unit: String = "") {
+                         onDismiss: () -> Unit, step: Int = 1, unit: String = "", extra: Pair<String, () -> Unit>? = null) {
     var v by remember { mutableStateOf(value0.coerceIn(min, max)) }
     AlertDialog(onDismissRequest = onDismiss,
         title = { Text(title) },
         text = {
-            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                OutlinedButton(onClick = { v = (v - step).coerceAtLeast(min) }) { Text("−") }
-                Text("$v$unit", fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                OutlinedButton(onClick = { v = (v + step).coerceAtMost(max) }) { Text("+") }
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    OutlinedButton(onClick = { v = (v - step).coerceAtLeast(min) }) { Text("−") }
+                    Text("$v$unit", fontSize = 22.sp, fontWeight = FontWeight.Bold)
+                    OutlinedButton(onClick = { v = (v + step).coerceAtMost(max) }) { Text("+") }
+                }
+                // زر إضافي (قص الصورة)
+                extra?.let { (label, action) -> OutlinedButton(onClick = action, modifier = Modifier.fillMaxWidth()) { Text(label) } }
             }
         },
         confirmButton = { TextButton(onClick = { onDone(v) }) { Text(stringResource(R.string.ok)) } },
@@ -893,8 +927,8 @@ private fun GraphDialog(spec0: String, onInsert: (String) -> Unit, onDelete: (()
 /** مجموع حجم صور الورقة الواحدة (base64)، نحو 8 صور عادية. */
 private const val MAX_IMAGES_CHARS = 1_200_000
 
-/** صورة للورقة: تُدار حسب EXIF، وتُصغَّر إلى 1200 بكسل، وتُحفظ JPEG بـbase64. */
-private fun encodeImage(context: android.content.Context, uri: Uri): String? = try {
+/** صورة للورقة: تُدار حسب EXIF، وتُصغَّر إلى 1200 بكسل، والخلفية الشفافة بيضاء. */
+private fun loadImage(context: android.content.Context, uri: Uri): Bitmap? = try {
     val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() } ?: throw IllegalStateException()
     val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
     BitmapFactory.decodeByteArray(bytes, 0, bytes.size, bounds)
@@ -919,7 +953,12 @@ private fun encodeImage(context: android.content.Context, uri: Uri): String? = t
     // الخلفية الشفافة (PNG) تصير بيضاء
     val out = Bitmap.createBitmap(bmp.width, bmp.height, Bitmap.Config.ARGB_8888)
     android.graphics.Canvas(out).apply { drawColor(android.graphics.Color.WHITE); drawBitmap(bmp, 0f, 0f, null) }
+    out
+} catch (e: Exception) { null }
+
+/** الصورة (بعد القص) ← JPEG بـbase64 كما تُحفظ في الوثيقة. */
+private fun encodeBitmap(bmp: Bitmap): String? = try {
     val buf = ByteArrayOutputStream()
-    out.compress(Bitmap.CompressFormat.JPEG, 82, buf)
+    bmp.compress(Bitmap.CompressFormat.JPEG, 82, buf)
     Base64.encodeToString(buf.toByteArray(), Base64.NO_WRAP)
 } catch (e: Exception) { null }
