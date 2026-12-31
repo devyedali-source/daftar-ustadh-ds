@@ -1171,4 +1171,6 @@
     <string name="doc_crop_ok">Rogner et insérer</string>
     <string name="doc_crop_whole">Image entière</string>
     <string name="doc_crop_btn">Rogner l\'image</string>
+    <string name="doc_quran_syllabus">Versets au programme de ce niveau (programme annuel) :</string>
+    <string name="doc_quran_none">Aucun verset au programme n\'est encore enregistré pour ce niveau.</string>
 </resources>

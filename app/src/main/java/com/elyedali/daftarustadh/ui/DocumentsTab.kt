@@ -384,7 +384,7 @@ private fun PaperEditor(
     if (newMath) MathDialog("", false, isNew = true, onDone = { tex, d -> newMath = false; if (tex.isNotBlank()) js("DOCED.math(${q(tex)}, $d)") },
         onDelete = null, onDismiss = { newMath = false })
     if (newGraph) GraphDialog("", onInsert = { spec -> newGraph = false; js("DOCED.graph(${q(spec)})") }, onDelete = null, onDismiss = { newGraph = false })
-    if (newQuran) QuranDialog(onInsert = { ref -> newQuran = false; js("DOCED.quran(${q(ref)})") }, onDismiss = { newQuran = false })
+    if (newQuran) QuranDialog(level = if (admin != null) null else doc.levelCode, onInsert = { ref -> newQuran = false; js("DOCED.quran(${q(ref)})") }, onDismiss = { newQuran = false })
     if (newLines) NumberDialog(stringResource(R.string.doc_tool_lines), 3, 1, 40, onDone = { n -> newLines = false; js("DOCED.lines($n)") },
         onDelete = null, onDismiss = { newLines = false })
     req?.let { r ->
@@ -805,17 +805,23 @@ private fun NumberDialog(title: String, value0: Int, min: Int, max: Int, onDone:
 
 /** إدراج آيات من المصحف: السورة ومن آية إلى آية؛ النص يُؤخذ من المصحف المحفوظ في التطبيق. */
 @Composable
-private fun QuranDialog(onInsert: (String) -> Unit, onDismiss: () -> Unit) {
+private fun QuranDialog(level: String?, onInsert: (String) -> Unit, onDismiss: () -> Unit) {
     val context = LocalContext.current
     val names = remember { try { com.elyedali.daftarustadh.data.QuranText.suraNames(context) } catch (e: Exception) { emptyList() } }
+    // ورقة مادة: الآيات المقررة في المستوى فقط (من البرنامج السنوي)، لا كل السور. وثائق الإدارة: المصحف كله.
+    val passages = remember(level) { level?.let { com.elyedali.daftarustadh.data.QuranText.syllabus(context, it) } }
     var query by remember { mutableStateOf("") }
     var sura by remember { mutableStateOf(0) }
+    // حدود المقطع المقرر المختار (hi = 0: السورة كلها، في المصحف الكامل للإدارة)
+    var lo by remember { mutableStateOf(1) }
+    var hi by remember { mutableStateOf(0) }
     var from by remember { mutableStateOf("1") }
     var to by remember { mutableStateOf("") }
     val count = remember(sura) { if (sura > 0) com.elyedali.daftarustadh.data.QuranText.ayahCount(context, sura) else 0 }
     val a1 = from.trim().toIntOrNull()
     val a2 = to.trim().toIntOrNull() ?: a1
-    val ok = sura > 0 && a1 != null && a2 != null && a1 >= 1 && a2 >= a1 && a2 <= count && a2 - a1 < 60
+    val top = if (hi > 0) hi else count
+    val ok = sura > 0 && a1 != null && a2 != null && a1 >= lo && a2 >= a1 && a2 <= top && a2 - a1 < 60
     val previewText = remember(sura, a1, a2, ok) {
         if (!ok) "" else com.elyedali.daftarustadh.data.QuranText.ayat(context, sura, a1!!, a2!!).joinToString(" ") { (a, t) -> "$t ($a)" }
     }
@@ -823,22 +829,35 @@ private fun QuranDialog(onInsert: (String) -> Unit, onDismiss: () -> Unit) {
         title = { Text("📖 " + stringResource(R.string.doc_quran_title)) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                if (sura == 0) {
+                if (sura == 0 && passages != null) {
+                    if (passages.isEmpty()) Text(stringResource(R.string.doc_quran_none))
+                    else {
+                        Text(stringResource(R.string.doc_quran_syllabus), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        LazyColumn(Modifier.fillMaxWidth().heightIn(max = 320.dp)) {
+                            items(passages) { (s, a, b) ->
+                                Text("سورة " + names.getOrElse(s - 1) { "" } + " — " + (if (a == b) "$a" else "$a–$b"),
+                                    modifier = Modifier.fillMaxWidth().clickable { sura = s; lo = a; hi = b; from = "$a"; to = "$b" }.padding(vertical = 9.dp))
+                            }
+                        }
+                    }
+                } else if (sura == 0) {
                     OutlinedTextField(query, { query = it }, label = { Text(stringResource(R.string.doc_quran_sura)) }, singleLine = true,
                         modifier = Modifier.fillMaxWidth())
                     val shown = names.mapIndexed { k, n -> (k + 1) to n }
                         .filter { (k, n) -> query.isBlank() || n.contains(query.trim()) || k.toString() == query.trim() }
                     LazyColumn(Modifier.fillMaxWidth().heightIn(max = 260.dp)) {
                         items(shown, key = { it.first }) { (k, n) ->
-                            Text("$k. $n", modifier = Modifier.fillMaxWidth().clickable { sura = k; from = "1"; to = "" }.padding(vertical = 9.dp))
+                            Text("$k. $n", modifier = Modifier.fillMaxWidth().clickable { sura = k; lo = 1; hi = 0; from = "1"; to = "" }.padding(vertical = 9.dp))
                         }
                     }
                 } else {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text("سورة " + names.getOrElse(sura - 1) { "" } + " — " + stringResource(R.string.doc_quran_count, count),
+                        Text("سورة " + names.getOrElse(sura - 1) { "" } + " — " +
+                            (if (hi > 0) (if (lo == hi) "$lo" else "$lo–$hi") else stringResource(R.string.doc_quran_count, count)),
                             fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
                         TextButton(onClick = { sura = 0 }) { Text(stringResource(R.string.doc_quran_change)) }
                     }
+                    // داخل المقطع المقرر يمكن أخذ جزء منه فقط
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         OutlinedTextField(from, { from = it.filter(Char::isDigit) }, label = { Text(stringResource(R.string.doc_quran_from)) },
                             singleLine = true, modifier = Modifier.weight(1f))

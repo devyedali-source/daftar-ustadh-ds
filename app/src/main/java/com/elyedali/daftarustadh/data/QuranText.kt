@@ -29,6 +29,13 @@ object QuranText {
             .map { it.trim() }.filter { it.isNotEmpty() }.also { names = it }
     }
 
+    /** مقاطع القرآن المقررة في المستوى (من البرامج السنوية): [السورة، من، إلى]. قائمة فارغة إن لم تُسجَّل للمستوى. */
+    fun syllabus(context: Context, level: String): List<Triple<Int, Int, Int>> = try {
+        val o = org.json.JSONObject(context.assets.open("doc/quran_syllabus.json").bufferedReader(Charsets.UTF_8).use { it.readText() })
+        val a = o.optJSONArray(level) ?: org.json.JSONArray()
+        (0 until a.length()).map { k -> a.getJSONArray(k).let { Triple(it.getInt(0), it.getInt(1), it.getInt(2)) } }
+    } catch (e: Exception) { emptyList() }
+
     fun ayahCount(context: Context, sura: Int): Int = load(context)[sura]?.size ?: 0
 
     /** الآيات من a1 إلى a2 في السورة، أو قائمة فارغة إن كان المرجع خارج المصحف. */

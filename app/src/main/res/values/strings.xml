@@ -1172,4 +1172,6 @@
     <string name="doc_crop_ok">قص وإدراج</string>
     <string name="doc_crop_whole">الصورة كاملة</string>
     <string name="doc_crop_btn">قص الصورة</string>
+    <string name="doc_quran_syllabus">الآيات المقررة في هذا المستوى (من البرنامج السنوي):</string>
+    <string name="doc_quran_none">لا توجد آيات مقررة مسجلة لهذا المستوى بعد.</string>
 </resources>
