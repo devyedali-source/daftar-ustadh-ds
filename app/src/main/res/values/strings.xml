@@ -1174,4 +1174,6 @@
     <string name="doc_crop_btn">قص الصورة</string>
     <string name="doc_quran_syllabus">الآيات المقررة في هذا المستوى (من البرنامج السنوي):</string>
     <string name="doc_quran_none">لا توجد آيات مقررة مسجلة لهذا المستوى بعد.</string>
+    <string name="plan_pick_subject">اختر المادة لعرض تخطيطها ودروسها:</string>
+    <string name="plan_all_subjects">كل المواد</string>
 </resources>

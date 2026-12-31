@@ -1173,4 +1173,6 @@
     <string name="doc_crop_btn">Rogner l\'image</string>
     <string name="doc_quran_syllabus">Versets au programme de ce niveau (programme annuel) :</string>
     <string name="doc_quran_none">Aucun verset au programme n\'est encore enregistré pour ce niveau.</string>
+    <string name="plan_pick_subject">Choisissez la matière pour afficher sa progression et ses leçons :</string>
+    <string name="plan_all_subjects">Toutes les matières</string>
 </resources>

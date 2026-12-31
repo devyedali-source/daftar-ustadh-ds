@@ -74,7 +74,8 @@ fun PlanningTab(
         prefs.edit().putStringSet("fav_subjects", favs).apply()
     }
     val available = mySubjects.filter { it.first in withPlan || it.first in withOfficial }.let { list ->
-        list.sortedWith(compareBy({ if (it.first in favs) 0 else 1 },
+        // موادي أولا: المفضّلة ثم المفعّلة، ثم بقية المواد
+        list.sortedWith(compareBy({ if (it.first in favs) 0 else 1 }, { if (lockedFor(it.first)) 1 else 0 },
             { s -> order.indexOf(s.first).let { i -> if (i < 0) Int.MAX_VALUE else i } }))
     }
     fun move(code: String, delta: Int) {
@@ -89,8 +90,10 @@ fun PlanningTab(
     // التربية البدنية ليس لها تخطيط سنوي: لا تُعدّ ناقصة
     val missing = if (withPlan.isEmpty()) emptyList() else mySubjects.filter { it.first !in withPlan && it.first != NO_PLAN }
     val onlyNoPlan = available.isEmpty() && mySubjects.isNotEmpty() && mySubjects.all { it.first == NO_PLAN }
-    var chosen by rememberSaveable { mutableStateOf(available.firstOrNull()?.first) }
-    val subject = chosen?.takeIf { c -> available.any { it.first == c } } ?: available.firstOrNull()?.first
+    // أولا صفحة لائحة المواد، ثم صفحة تخطيط المادة المختارة (مادة واحدة: تُفتح مباشرة)
+    var chosen by rememberSaveable(levelCode) { mutableStateOf<String?>(null) }
+    val subject = chosen?.takeIf { c -> available.any { it.first == c } } ?: available.singleOrNull()?.first
+    androidx.activity.compose.BackHandler(enabled = chosen != null && available.size > 1) { chosen = null }
     val locked = subject != null && lockedFor(subject)
     val rows = remember(subject, levelCode) { subject?.let { AnnualPlans.rows(context, it, levelCode) }.orEmpty() }
     val termNames = listOf("", stringResource(R.string.term_1), stringResource(R.string.term_2), stringResource(R.string.term_3))
@@ -144,7 +147,8 @@ fun PlanningTab(
             Text("🗓️ " + stringResource(R.string.plan_title), fontWeight = FontWeight.Black, fontSize = 17.sp,
                 color = MaterialTheme.colorScheme.primary)
         }
-        if (available.size > 1) item {
+        // ترتيب المواد من صفحة لائحة المواد
+        if (available.size > 1 && (subject == null || reordering)) item {
             Text(if (reordering) "✔ " + stringResource(R.string.plan_reorder_done) else "⭐ " + stringResource(R.string.plan_reorder),
                 fontSize = 13.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary,
                 modifier = Modifier.clip(RoundedCornerShape(8.dp)).background(MaterialTheme.colorScheme.primaryContainer)
@@ -182,18 +186,34 @@ fun PlanningTab(
             }
             return@LazyColumn
         }
-        if (available.size > 1) item {
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                items(available, key = { it.first }) { (code, label) ->
-                    // ★ من «موادي»، 🔒 الفصلان الثاني والثالث مقفلان
-                    FilterChip(selected = code == subject, onClick = { chosen = code },
-                        label = { Text((if (lockedFor(code)) "🔒 " else "") + (if (code in favs) "★ " else "") + label) })
+        // صفحة لائحة المواد: موادي في الأعلى (★ مفضّلة، ثم المفعّلة)، و🔒 للمادة غير المفعّلة
+        if (subject == null && available.size > 1) {
+            item { Text(stringResource(R.string.plan_pick_subject), fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant) }
+            items(available, key = { "pick_" + it.first }) { (code, label) ->
+                val mine = code in favs || !lockedFor(code)
+                Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
+                    .background(if (mine) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceVariant)
+                    .clickable { chosen = code }.padding(horizontal = 14.dp, vertical = 14.dp),
+                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text(if (code in favs) "★" else "☆", fontSize = 22.sp,
+                        color = if (code in favs) Color(0xFFF9A825) else MaterialTheme.colorScheme.outline,
+                        modifier = Modifier.clip(RoundedCornerShape(6.dp)).clickable { toggleFav(code) }.padding(horizontal = 4.dp))
+                    Text(label, Modifier.weight(1f), fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                    if (lockedFor(code)) Text("🔒", fontSize = 16.sp)
+                    Text("‹", fontSize = 22.sp, color = MaterialTheme.colorScheme.primary)
                 }
             }
+            if (missing.isNotEmpty()) item {
+                Text(stringResource(R.string.plan_missing, missing.joinToString(listSep()) { it.second }), fontSize = 12.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            return@LazyColumn
         }
-        if (missing.isNotEmpty()) item {
-            Text(stringResource(R.string.plan_missing, missing.joinToString(listSep()) { it.second }), fontSize = 12.sp,
-                color = MaterialTheme.colorScheme.onSurfaceVariant)
+        // صفحة المادة: الرجوع إلى لائحة المواد
+        if (available.size > 1) item {
+            Text("‹ " + stringResource(R.string.plan_all_subjects), fontSize = 14.sp, fontWeight = FontWeight.Bold,
+                color = MaterialTheme.colorScheme.primary,
+                modifier = Modifier.clip(RoundedCornerShape(8.dp)).clickable { chosen = null }.padding(vertical = 6.dp, horizontal = 4.dp))
         }
         if (subject == null) {
             item { Text(stringResource(if (onlyNoPlan) R.string.plan_no_eps else R.string.plan_none), color = MaterialTheme.colorScheme.onSurfaceVariant) }
