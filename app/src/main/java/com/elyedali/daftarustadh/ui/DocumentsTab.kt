@@ -456,7 +456,7 @@ private fun PaperEditor(
             Tool("( )") { js("DOCED.wrap('(', ')')") }
             Tool("[ ]") { js("DOCED.wrap('[', ']')") }
             Tool("« »") { js("DOCED.wrap('«', '»')") }
-            Tool("﴿ ﴾") { js("DOCED.wrap('﴿', '﴾')") }
+            if (DocTools.quran(subject, admin != null)) Tool("﴿ ﴾") { js("DOCED.wrap('﴿', '﴾')") }
             Tool("⇥ " + stringResource(R.string.doc_t_right)) { js("DOCED.align('right')") }
             Tool("☰ " + stringResource(R.string.doc_t_center)) { js("DOCED.align('center')") }
             Tool("⇤ " + stringResource(R.string.doc_t_left)) { js("DOCED.align('left')") }
@@ -469,21 +469,24 @@ private fun PaperEditor(
         // شريط الإدراج
         ToolRow {
             if (admin == null) Tool("# " + stringResource(R.string.doc_tool_exercise)) { js("DOCED.exercise(${q(exLabel.first)}, ${q(exLabel.second)})") }
-            Tool("∑ " + stringResource(R.string.doc_tool_formula)) { newMath = true }
-            Tool("📖 " + stringResource(R.string.doc_tool_quran)) { newQuran = true }
-            Tool("📈 " + stringResource(R.string.doc_tool_graph)) { newGraph = true }
+            // أدوات خاصة بالمادة: لا يظهر للمادة إلا ما تحتاجه
+            if (DocTools.formula(subject, admin != null)) Tool("∑ " + stringResource(R.string.doc_tool_formula)) { newMath = true }
+            if (DocTools.quran(subject, admin != null)) Tool("📖 " + stringResource(R.string.doc_tool_quran)) { newQuran = true }
+            if (DocTools.graph(subject, admin != null)) Tool("📈 " + stringResource(R.string.doc_tool_graph)) { newGraph = true }
             Tool("🖼 " + stringResource(R.string.doc_tool_image)) { pickImage.launch("image/*") }
             Tool("▦ " + stringResource(R.string.doc_tool_table)) { js("DOCED.table(3, 3)") }
             Tool("+ " + stringResource(R.string.doc_t_row)) { tableOp(web, "addRow", context) }
             Tool("+ " + stringResource(R.string.doc_t_col)) { tableOp(web, "addCol", context) }
             Tool("− " + stringResource(R.string.doc_t_row)) { tableOp(web, "delRow", context) }
             Tool("− " + stringResource(R.string.doc_t_col)) { tableOp(web, "delCol", context) }
-            Tool("✒ " + stringResource(R.string.doc_tool_verse)) { js("DOCED.bayt()") }
-            Tool("📃 " + stringResource(R.string.doc_tool_text)) { js("DOCED.ntext()") }
+            if (DocTools.verse(subject, admin != null)) Tool("✒ " + stringResource(R.string.doc_tool_verse)) { js("DOCED.bayt()") }
+            if (DocTools.text(subject, admin != null)) Tool("📃 " + stringResource(R.string.doc_tool_text)) { js("DOCED.ntext()") }
             Tool("…… " + stringResource(R.string.doc_tool_lines)) { newLines = true }
             Tool("☐") { js("DOCED.text('☐ ')") }
-            Tool("↗") { js("DOCED.text('↗')") }
-            Tool("↘") { js("DOCED.text('↘')") }
+            if (DocTools.arrows(subject, admin != null)) {
+                Tool("↗") { js("DOCED.text('↗')") }
+                Tool("↘") { js("DOCED.text('↘')") }
+            }
             Tool("⤓ " + stringResource(R.string.doc_tool_page)) { js("DOCED.pagebreak()") }
         }
         // الورقة
@@ -962,3 +965,28 @@ private fun encodeBitmap(bmp: Bitmap): String? = try {
     bmp.compress(Bitmap.CompressFormat.JPEG, 82, buf)
     Base64.encodeToString(buf.toByteArray(), Base64.NO_WRAP)
 } catch (e: Exception) { null }
+
+/**
+ * أدوات الإدراج حسب مادة الورقة: لا تظهر أداة لا تحتاجها المادة
+ * (لا آيات في الرياضيات، ولا دوال ومعادلات في التربية الإسلامية...).
+ * الأدوات العامة (تمرين، صورة، جدول، أسطر، فاصل صفحة، التنسيق) تظهر لكل المواد.
+ * وثائق الإدارة أو ورقة بلا مادة: كل الأدوات.
+ */
+private object DocTools {
+    private val SCIENCE = setOf("MATS", "PC", "SN")
+    private val ISLAMIC_ARABIC = setOf("AR", "IR", "LEG", "PH")
+    private val KNOWN = SCIENCE + ISLAMIC_ARABIC + setOf("FR", "ANG", "HG", "IC", "EPS", "TI")
+    private fun any(subject: String, admin: Boolean) = admin || subject.isBlank() || subject !in KNOWN
+    /** المعادلات والصيغ: المواد العلمية. */
+    fun formula(subject: String, admin: Boolean) = any(subject, admin) || subject in SCIENCE
+    /** المنحنيات والبيانات: المواد العلمية والتاريخ والجغرافيا (منحنيات السكان والمناخ). */
+    fun graph(subject: String, admin: Boolean) = any(subject, admin) || subject in SCIENCE || subject == "HG"
+    /** إدراج الآيات وقوسا القرآن ﴿ ﴾: العربية والتربية الإسلامية والتشريع والفكر. */
+    fun quran(subject: String, admin: Boolean) = any(subject, admin) || subject in ISLAMIC_ARABIC
+    /** البيت الشعري (صدر وعجز): المواد العربية. */
+    fun verse(subject: String, admin: Boolean) = any(subject, admin) || subject in ISLAMIC_ARABIC
+    /** إطار النص المقروء: كل المواد إلا الرياضيات والفيزياء. */
+    fun text(subject: String, admin: Boolean) = any(subject, admin) || subject !in setOf("MATS", "PC")
+    /** سهما جدول التغيرات: المواد العلمية. */
+    fun arrows(subject: String, admin: Boolean) = any(subject, admin) || subject in SCIENCE
+}
